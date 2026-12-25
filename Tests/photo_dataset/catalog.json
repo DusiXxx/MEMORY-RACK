@@ -2875,21 +2875,21 @@
   }
  ],
  "baseline": {
-  "version": "0.12.0",
-  "algorithm": "rmcv-0.12.0",
+  "version": "0.14.0",
+  "algorithm": "rmcv-0.14.0",
   "found": 72,
   "expected": 83,
   "falsePositives": 0,
-  "correct": 374,
+  "correct": 385,
   "truth": 672,
   "wrong": 8,
   "note": "photoset: nic z toho se nesmi zhorsit (found >=, falsePositives <=, correct >=, wrong <=)",
   "before": {
-   "version": "0.11.0",
-   "found": 60,
-   "falsePositives": 3,
-   "correct": 348,
-   "wrong": 14
+   "version": "0.12.0",
+   "found": 72,
+   "falsePositives": 0,
+   "correct": 374,
+   "wrong": 8
   }
  }
 }

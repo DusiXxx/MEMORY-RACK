@@ -37,6 +37,7 @@ struct Result
     bool cancelled = false;                // analyza zrusena (novejsi fotka / zavreni okna) - vysledek se nepouzije
     bool fromCache = false;                // stejna fotka + profil + verze algoritmu uz byla analyzovana
     juce::String algorithm;                // verze algoritmu, ktera vysledek spocitala
+    std::map<juce::String, std::pair<double, double>> raw;   // ladeni: zarez -> (uhel v panelu, jistota) pred prahem
 };
 
 // Verze cteni z fotky. Meni se pri kazde zmene algoritmu, ktera muze zmenit vysledek (cache, opravy, regresni test).

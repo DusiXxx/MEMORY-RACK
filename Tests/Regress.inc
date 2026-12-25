@@ -10,6 +10,8 @@ static int runRegress (int argc, char** argv)
     std::map<juce::String, Agg> per;
     Agg all;
     juce::Array<juce::var> rows;
+    std::unique_ptr<juce::FileOutputStream> dump;
+    if (auto* dp = std::getenv ("RM_DUMP")) { juce::File df (dp); df.deleteFile(); dump = std::make_unique<juce::FileOutputStream> (df); }
     for (auto& tf : files)
     {
         juce::var t;
@@ -30,6 +32,15 @@ static int runRegress (int argc, char** argv)
             {
                 ++readable;
                 auto it = r.values.find (kv.name.toString());
+                if (dump != nullptr)
+                    if (auto* def = prof->find (kv.name.toString()); def != nullptr && def->read == "notch")
+                    {
+                        auto rw = r.raw.find (kv.name.toString());
+                        *dump << t["file"].toString() << "\t" << prof->id << "\t" << kv.name.toString() << "\t" << (def->type == rm::ControlType::stepped ? def->steps : 0) << "\t"
+                              << (rw != r.raw.end() ? juce::String (rw->second.first, 2) : juce::String ("nan")) << "\t"
+                              << (rw != r.raw.end() ? juce::String (rw->second.second, 3) : juce::String ("-1")) << "\t"
+                              << (it != r.values.end() && it->second.known ? 1 : 0) << "\tp" << juce::String ((double) kv.value["pos"], 4) << "\tsynth\n";
+                    }
                 if (it == r.values.end() || ! it->second.known) { unread.add (kv.name.toString()); continue; }
                 ++read;
                 const double want = (double) kv.value["pos"], got = it->second.pos;

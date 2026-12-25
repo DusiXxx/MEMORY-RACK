@@ -32,6 +32,8 @@ static int runPhotoSet (int argc, char** argv)
     Agg all;
     juce::Array<juce::var> rows;
     int missing = 0;
+    std::unique_ptr<juce::FileOutputStream> dump;
+    if (auto* dp = std::getenv ("RM_DUMP")) { juce::File df (dp); df.deleteFile(); dump = std::make_unique<juce::FileOutputStream> (df); }
     for (auto& ph : *cat["photos"].getArray())
     {
         const auto use = ph["use"].toString();
@@ -76,6 +78,7 @@ static int runPhotoSet (int argc, char** argv)
             auto dt = truth["devices"][juce::Identifier (pid)];
             if (dt.isVoid() || k >= profs.size()) continue;
             auto* prof = profs[k];
+            juce::String wantText;
             auto score = [&] (const juce::String& cid, std::function<bool (const rm::ControlValue&, const rm::ControlDef&)> ok, bool expectUnknown)
             {
                 auto* def = prof->find (cid); if (def == nullptr) return;
@@ -84,6 +87,14 @@ static int runPhotoSet (int argc, char** argv)
                 rm::ControlValue v;
                 if (found) { auto it = res[k].values.find (cid); if (it != res[k].values.end()) v = it->second; }
                 if (expectUnknown) { if (v.known) { ++row.wrong; ++m.wrong; ++kd.wrong; notes.add (cid + " ma byt nezadano"); } else { ++row.correct; ++m.correct; ++kd.correct; } return; }
+                if (dump != nullptr && found && def->read == "notch")
+                {
+                    auto rw = res[k].raw.find (cid);
+                    *dump << id << "\t" << pid << "\t" << cid << "\t" << (def->type == rm::ControlType::stepped ? def->steps : 0) << "\t"
+                          << (rw != res[k].raw.end() ? juce::String (rw->second.first, 2) : juce::String ("nan")) << "\t"
+                          << (rw != res[k].raw.end() ? juce::String (rw->second.second, 3) : juce::String ("-1")) << "\t"
+                          << (v.known ? 1 : 0) << "\t" << (expectUnknown ? juce::String ("unknown") : wantText) << "\t" << condition << "\n";
+                }
                 if (! v.known) { ++row.unknown; ++m.unknown; ++kd.unknown; return; }
                 if (ok (v, *def)) { ++row.correct; ++m.correct; ++kd.correct; }
                 else { ++row.wrong; ++m.wrong; ++kd.wrong; notes.add (cid + "=" + juce::String (juce::roundToInt (rm::angleFor (*def, v))) + "st."); }
@@ -92,6 +103,7 @@ static int runPhotoSet (int argc, char** argv)
                 for (auto& kv : a->getProperties())
                 {
                     const double want = (double) kv.value;
+                    wantText = "a" + juce::String (want, 1);
                     score (kv.name.toString(), [want, tol] (const rm::ControlValue& v, const rm::ControlDef& d)
                     { double dd = std::abs (rm::angleFor (d, v) - want); if (dd > 180) dd = 360 - dd; return dd <= tol; }, false);
                 }
@@ -99,6 +111,7 @@ static int runPhotoSet (int argc, char** argv)
                 for (auto& kv : a->getProperties())
                 {
                     const double want = (double) kv.value;
+                    wantText = "p" + juce::String (want, 1);
                     score (kv.name.toString(), [want] (const rm::ControlValue& v, const rm::ControlDef&) { return std::abs (v.pos - want) < 0.5; }, false);
                 }
             if (auto* a = dt.getProperty ("unknown", juce::var()).getArray())

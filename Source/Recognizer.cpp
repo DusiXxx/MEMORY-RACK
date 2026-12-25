@@ -364,7 +364,12 @@ Cap fitCap (const Plane& g, double cx0, double cy0, double R0)
     for (int t = 0; t < NA; t += 2) for (double rr : { 0.10, 0.22, 0.34 }) core.push_back (g.bil (cx0 + rr * R0 * sinT[t], cy0 - rr * R0 * cosT[t]));
     std::sort (core.begin(), core.end());
     const float B = core[core.size() / 2];
-    if (B < 0.25f) return cap;
+    // 0.14: prahy podle jasu samotneho cela, ne pevne. Na tmave fotce (B ~0.2) se celo drive vubec nehledalo
+    // a pas tmaveho cela se meril prisneji nez svetleho. Nikdy ale volneji nez drive (0.030): volnejsi pas
+    // na svetlych fotkach zhorsil umelou sadu (761 -> 728) a nahradni volnejsi pokus pridal chyby (8 -> 18).
+    if (B < 0.15f) return cap;
+    const float spreadLim = juce::jmin (0.030f, 0.030f * B / 0.75f);
+    const float medLim = B * (1.0f - 0.10f / 0.75f);
 
     double bestScore = -1e9;
     const double cstep = juce::jmax (0.5, R0 / 24.0), rstep = juce::jmax (0.5, R0 / 40.0);
@@ -376,7 +381,7 @@ Cap fitCap (const Plane& g, double cx0, double cy0, double R0)
             for (double r = 0.50 * R0; r <= 1.02 * R0; r += rstep)
             {
                 float med, spread; band (cx0 + dx, cy0 + dy, r, med, spread);
-                if (med > B - 0.10f && spread < 0.030f) { rOk = r; spreadOk = spread; }
+                if (med > medLim && spread < spreadLim) { rOk = r; spreadOk = spread; }
                 else if (rOk > 0) break;
             }
             if (rOk <= 0) continue;
@@ -396,7 +401,7 @@ Cap fitCap (const Plane& g, double cx0, double cy0, double R0)
             for (double r = br - 2 * rstep; r <= br + 3 * rstep; r += juce::jmax (0.25, rstep / 4.0))
             {
                 float med, spread; band (bx + dx, by + dy, r, med, spread);
-                if (med > B - 0.10f && spread < 0.030f) { rOk = r; spreadOk = spread; }
+                if (med > medLim && spread < spreadLim) { rOk = r; spreadOk = spread; }
                 else if (rOk > 0) break;
             }
             if (rOk <= 0) continue;
@@ -467,7 +472,7 @@ bool findNotch (const Plane& g, const Cap& cap, double& angleOut, double& confOu
     return true;
 }
 
-rm::ControlValue readNotch (const Photo& ph, const rm::ControlDef& c, const Frame& f)
+rm::ControlValue readNotch (const Photo& ph, const rm::ControlDef& c, const Frame& f, double* rawAngle = nullptr, double* rawConf = nullptr)
 {
     rm::ControlValue v; v.source = "recognized"; v.confidence = 0;
     const double R0 = c.readR * f.scale();
@@ -480,6 +485,8 @@ rm::ControlValue readNotch (const Photo& ph, const rm::ControlDef& c, const Fram
     // smer "nahoru" panelu na fotce
     const double upx = -f.j[1], upy = -f.j[3];
     const double upAngle = std::atan2 (upx, -upy) * 180.0 / kPi;
+    if (rawAngle != nullptr) *rawAngle = wrapDeg (angle - upAngle);
+    if (rawConf != nullptr)  *rawConf = conf;
     auto out = fromAngle (c, angle - upAngle, conf);
     // u zarezu radsi prisneji: spatne precteny knob je horsi nez neprecteny; maly knob na fotce = jeste prisneji
     const double minConf = juce::jlimit (0.6, 0.8, 0.6 + (32.0 - cap.r) * 0.02);
@@ -1631,7 +1638,7 @@ juce::Image loadPhoto (const juce::File& file, String& error)
 }
 
 //==============================================================================
-const char* const kAlgorithmVersion = "rmcv-0.12.0";
+const char* const kAlgorithmVersion = "rmcv-0.14.0";
 
 namespace { thread_local const std::atomic<bool>* tCancel = nullptr; }
 CancelScope::CancelScope (const std::atomic<bool>* flag) : previous (tCancel)   { tCancel = flag; }
@@ -2183,7 +2190,7 @@ Result recognizeImpl (const juce::Image& image, const rm::DeviceProfile& prof, c
             xf.jacobian (c.x, c.y, f.j);
             for (auto& an : anchors)
                 if (an.c == &c && an.found && prof.anchor == "disc") { f.cx = an.q.real(); f.cy = an.q.imag(); }   // skutecny stred knobu (paralaxa)
-            if (c.read == "notch") v = readNotch (ph, c, f);
+            if (c.read == "notch") { double ra = 0, rc = -1; v = readNotch (ph, c, f, &ra, &rc); if (rc >= 0) res.raw[c.id] = { ra, rc }; }
             else if (haveParallax)  v = lineValue (c, segs[&c], plx, ply);
             else                    v = readLine (ph, c, f);
         }
