@@ -28,6 +28,7 @@ ControlDef parseControl (const juce::var& v)
         for (auto& e : *o) c.options.add (e.toString());
     c.minLabel = str (v, "minLabel"); c.maxLabel = str (v, "maxLabel"); c.centreLabel = str (v, "centreLabel");
     c.note = str (v, "note");
+    c.help = str (v, "help"); c.helpSource = str (v, "helpSource");
     c.verified = (bool) v.getProperty ("verified", true);
     c.optional = (bool) v.getProperty ("optional", false);
     c.x = num (v, "x"); c.y = num (v, "y"); c.r = num (v, "r", 20);
@@ -132,6 +133,29 @@ juce::File hardwareLibraryDir()
 
 int hardwareLibraryVersion()   { profiles(); return loadedLibraryVersion; }
 
+// Assets/control_help.json: { "profiles": { "<profil>": { "source": "...", "controls": { "<ovladac>": "text" | { "help": "...", "source": "..." } } } } }
+// Texty jsou oddelene od geometrie (profiles.json se generuje) - prepisuji jen prazdny help.
+void applyControlHelp (std::vector<DeviceProfile>& list)
+{
+    juce::var root;
+    if (juce::JSON::parse (String::fromUTF8 (BinaryData::control_help_json, BinaryData::control_help_jsonSize), root).failed()) return;
+    auto profs = root.getProperty ("profiles", juce::var());
+    for (auto& p : list)
+    {
+        auto entry = profs.getProperty (p.id, juce::var());
+        if (! entry.isObject()) continue;
+        const auto defSrc = entry.getProperty ("source", "").toString();
+        auto ctrls = entry.getProperty ("controls", juce::var());
+        for (auto& c : p.controls)
+        {
+            if (c.help.isNotEmpty()) continue;
+            auto h = ctrls.getProperty (c.id, juce::var());
+            if (h.isString()) { c.help = h.toString(); c.helpSource = defSrc; }
+            else if (h.isObject()) { c.help = h.getProperty ("help", "").toString(); c.helpSource = h.getProperty ("source", defSrc).toString(); }
+        }
+    }
+}
+
 namespace
 {
 std::vector<DeviceProfile> loadProfiles()
@@ -148,6 +172,7 @@ std::vector<DeviceProfile> loadProfiles()
         out = mergeProfiles (out, lib);
         loadedLibraryVersion = (int) lib.getProperty ("libraryVersion", 0);
     }
+    applyControlHelp (out);
     return out;
 }
 }
@@ -197,6 +222,7 @@ juce::var controlToVar (const ControlDef& c)
     if (c.steps > 0) o->setProperty ("steps", c.steps);
     if (! c.options.isEmpty()) { juce::Array<juce::var> a; for (auto& x : c.options) a.add (x); o->setProperty ("options", a); }
     o->setProperty ("minLabel", c.minLabel); o->setProperty ("maxLabel", c.maxLabel); o->setProperty ("note", c.note);
+    if (c.help.isNotEmpty()) { o->setProperty ("help", c.help); o->setProperty ("helpSource", c.helpSource); }
     o->setProperty ("verified", c.verified);
     o->setProperty ("x", c.x); o->setProperty ("y", c.y); o->setProperty ("r", c.r);
     o->setProperty ("angleMin", c.angleMin); o->setProperty ("angleMax", c.angleMax);

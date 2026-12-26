@@ -31,6 +31,8 @@ public:
     void setShowValues (bool);
     void setPhoto (const juce::Image& rectified, bool show, float alpha = 1.0f);     // fotka uzivatele narovnana na panel (alpha < 1 = vrstva pres kresbu)
     const rm::DeviceProfile* getProfile() const   { return profile; }
+    static juce::String helpFor (const rm::ControlDef&);     // co ovladac dela (manual) + zdroj
+    void hoverControl (const juce::String& controlId);      // ukaze bublinu jako pri najeti mysi (testy)
     void setFocus (juce::Rectangle<float> profileArea)   { focus = profileArea; updateTransform(); repaint(); }   // detail: jen cast panelu
     static bool highContrast;                    // vyrazne ukazatele (cerny obrys + zluta rucicka)
     static bool overlayPointers;
@@ -439,7 +441,21 @@ private:
     juce::ComboBox snapshotBox;
     juce::TextButton saveButton, undoButton, updateButton, valuesButton, menuButton, addHwButton, overlayButton;
     juce::Slider overlaySlider;
-    juce::Label tip;
+    struct TipLabel : juce::Label
+    {
+        juce::AttributedString rich;      // prazdne = obycejny jednoradkovy popisek
+        bool hasRich = false;
+        void paint (juce::Graphics& g) override
+        {
+            if (! hasRich) { juce::Label::paint (g); return; }
+            auto r = getLocalBounds().toFloat();
+            g.setColour (findColour (backgroundColourId)); g.fillRoundedRectangle (r, 4.0f);
+            g.setColour (findColour (outlineColourId));    g.drawRoundedRectangle (r.reduced (0.5f), 4.0f, 1.0f);
+            juce::TextLayout tl; tl.createLayout (rich, r.getWidth() - 20.0f);
+            tl.draw (g, r.reduced (10.0f, 6.0f));
+        }
+    };
+    TipLabel tip;
 
     juce::StringArray order;                                     // aktualni poradi v racku
     std::map<juce::String, std::unique_ptr<PanelView>> panels;

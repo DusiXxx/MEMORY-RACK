@@ -1,0 +1,256 @@
+{
+ "note": "Co ovladače dělají – texty podle manuálů výrobců (zdroj u profilu). Ukazuje se při najetí myší na ovladač. Klíče = id profilu a id ovladače z profiles.json.",
+ "profiles": {
+  "elysia.xmax.500": {
+   "source": "manuál elysia xmax",
+   "controls": {
+    "link": "Propojí řídicí napětí tří pásem kompresoru – od úplně nezávislých po plně propojená. Při plném propojení se xmax chová jako klasický stereo VCA kompresor: pásmo s nejvíc energií řídí i ostatní. Tip: chceš-li, aby řídilo pásmo Mid, stáhni low threshold a zvyšuj mid threshold.",
+    "thr_mid": "Práh pásma Mid: od jaké úrovně začne komprimovat. Kolik ubírá, ukazuje jeho měřák – nastavuj podle něj.",
+    "thr_side": "Práh pásma Side (stereo složka): od jaké úrovně začne komprimovat. Kolik ubírá, ukazuje jeho měřák.",
+    "thr_low": "Práh pásma Low (pod x-freq): od jaké úrovně začne komprimovat. Kolik ubírá, ukazuje jeho měřák.",
+    "xfreq": "Dělicí frekvence mezi pásmy Low a Mid, 40–470 Hz. Níž = pásmo Low hlídá jen sub a basu. Výš = do Low spadne i spodní střed, takže se jinak komprimuje kick, basa a synthy.",
+    "release": "Release všech tří kompresorů najednou: za jak dlouho se po poklesu signálu pod práh vrátí zesílení zpět.",
+    "tone": "High shelf na celý signál, −8 až +8 dB. Přidá vzduch a prezenci (vokál, synth, kytara, celý mix), nebo zkrotí ostré výšky. Podle elysie dost jemný i na mastering.",
+    "gain_mid": "Make-up zisk pásma Mid – vrací hlasitost ubranou kompresí. Dá se použít i jako EQ středu.",
+    "gain_side": "Make-up zisk pásma Side – vrací hlasitost ubranou kompresí. Přidáním rozšíříš stereo.",
+    "gain_low": "Make-up zisk pásma Low – vrací hlasitost ubranou kompresí. Funguje i jako low shelf EQ.",
+    "sclip": "Soft clip limiter: zakulatí krátké hlasité špičky (spíš jako přebuzený pásák než brickwall) a chrání A/D převodník. S mírou – při silném nastavení je slyšet zkreslení, hlavně u akustické a klasické hudby. Nastavuj podle rychlého PPM měřáku.",
+    "level": "Hlavní výstup, ±12 dB. Nastav podle vstupu A/D převodníku, aby DAW dostal správnou úroveň.",
+    "lowmo": "Mono maker basů: high-pass 12 dB/okt pod 150 Hz jen na pásmu Side, před kompresí (LED červená). Na basové synthy, kick nebo živé nahrávky: lepší mono kompatibilita a pevnější bas, výšky zůstanou široké.",
+    "punch": "Zvýší poměr všech pásem z 1:1,45 na 1:2,55 (LED červená). Na bicí, basu a všechno, co má víc kopnout. Výchozí jemnější poměr se hodí na celý mix.",
+    "hitit": "Zapne xmax (LED žlutá), nebo ho přemostí hardwire bypassem (LED bílá). Měřáky běží i v bypassu."
+   }
+  },
+  "elysia.xfilter.500": {
+   "source": "manuál elysia xfilter 500",
+   "controls": {
+    "ls_gain": "Zvedá nebo ubírá basy (low shelf).",
+    "ls_freq": "Frekvence low shelfu – od ní dolů se basy zvedají nebo ubírají.",
+    "low_cut": "Přepne low shelf na low cut (horní propust) s rezonancí – LED svítí. Nesvítí = obyčejný shelf.",
+    "lm_gain": "Zvedá nebo ubírá spodní střed (peak filtr).",
+    "lm_freq": "Střední frekvence low mid filtru.",
+    "lm_q": "Šířka pásma low mid: nesvítí = široká, svítí = úzká (přesnější zásah).",
+    "hm_gain": "Zvedá nebo ubírá horní střed (peak filtr).",
+    "hm_freq": "Střední frekvence high mid filtru.",
+    "hm_q": "Šířka pásma high mid: nesvítí = široká, svítí = úzká (přesnější zásah).",
+    "hs_gain": "Zvedá nebo ubírá výšky (high shelf).",
+    "hs_freq": "Frekvence high shelfu – od ní nahoru se výšky zvedají nebo ubírají.",
+    "high_cut": "Přepne high shelf na high cut (dolní propust) s rezonancí – LED svítí. Nesvítí = obyčejný shelf.",
+    "passive": "Pevný pasivní LC obvod (cívka a kondenzátor v každém kanálu): jemná rezonanční špička na 12 kHz a pokles od 17 kHz. Dodá „lesk“ pasivního EQ, aniž by zvedal celé výšky.",
+    "hitit": "Zapne EQ (LED svítí), nebo ho přemostí hardwire bypassem (LED nesvítí)."
+   }
+  },
+  "elysia.xfilter.me": {
+   "source": "manuál elysia xfilter Mastering Edition",
+   "controls": {
+    "ls_gain": "Zvedá nebo ubírá basy (low shelf, ±5 dB).",
+    "ls_freq": "Frekvence low shelfu – od ní dolů se basy zvedají nebo ubírají.",
+    "low_cut": "Přepne low shelf na low cut (horní propust) s rezonancí – LED svítí. Nesvítí = obyčejný shelf.",
+    "lm_gain": "Zvedá nebo ubírá spodní střed (peak filtr, ±5 dB).",
+    "lm_freq": "Střední frekvence low mid filtru.",
+    "lm_q": "Šířka pásma low mid: nesvítí = široká, svítí = úzká (přesnější zásah).",
+    "hm_gain": "Zvedá nebo ubírá horní střed (peak filtr, ±5 dB).",
+    "hm_freq": "Střední frekvence high mid filtru.",
+    "hm_q": "Šířka pásma high mid: nesvítí = široká, svítí = úzká (přesnější zásah).",
+    "hs_gain": "Zvedá nebo ubírá výšky (high shelf, ±5 dB).",
+    "hs_freq": "Frekvence high shelfu – od ní nahoru se výšky zvedají nebo ubírají.",
+    "high_cut": "Přepne high shelf na high cut (dolní propust) s rezonancí – LED svítí. Nesvítí = obyčejný shelf.",
+    "passive": "Pevný pasivní LC obvod (cívka a kondenzátor v každém kanálu): jemná rezonanční špička na 12 kHz a pokles od 17 kHz. Dodá „lesk“ pasivního EQ, aniž by zvedal celé výšky.",
+    "hitit": "Zapne EQ (LED svítí), nebo ho přemostí hardwire bypassem (LED nesvítí)."
+   }
+  },
+  "elysia.xfilter.1u": {
+   "source": "manuál elysia xfilter",
+   "controls": {
+    "ls_gain": "Zvedá nebo ubírá basy (low shelf, ±16 dB).",
+    "ls_freq": "Frekvence low shelfu – od ní dolů se basy zvedají nebo ubírají.",
+    "low_cut": "Přepne low shelf na low cut (horní propust) s rezonancí – LED svítí. Nesvítí = obyčejný shelf.",
+    "lm_gain": "Zvedá nebo ubírá spodní střed (peak filtr, ±13 dB).",
+    "lm_freq": "Střední frekvence low mid filtru.",
+    "lm_q": "Šířka pásma low mid: nesvítí = široká, svítí = úzká (přesnější zásah).",
+    "hm_gain": "Zvedá nebo ubírá horní střed (peak filtr, ±13 dB).",
+    "hm_freq": "Střední frekvence high mid filtru.",
+    "hm_q": "Šířka pásma high mid: nesvítí = široká, svítí = úzká (přesnější zásah).",
+    "hs_gain": "Zvedá nebo ubírá výšky (high shelf, ±16 dB).",
+    "hs_freq": "Frekvence high shelfu – od ní nahoru se výšky zvedají nebo ubírají.",
+    "high_cut": "Přepne high shelf na high cut (dolní propust) s rezonancí – LED svítí. Nesvítí = obyčejný shelf.",
+    "passive": "Pevný pasivní LC obvod (cívka a kondenzátor v každém kanálu): jemná rezonanční špička na 12 kHz a pokles od 17 kHz. Dodá „lesk“ pasivního EQ, aniž by zvedal celé výšky.",
+    "hitit": "Zapne EQ (LED svítí), nebo ho přemostí hardwire bypassem (LED nesvítí)."
+   }
+  },
+  "elysia.nvelope.500": {
+   "source": "manuál elysia nvelope 500",
+   "controls": {
+    "ch1_attack": "Full Range a Dual Band: doprava zesílí náběh (attack) tónu, doleva ho zjemní. EQ Mode: zvedá nebo ubírá výšky (high shelf). Nejlíp funguje na perkusivní zvuky: víc attacku = průraznější bicí, méně = zkrotí ostré tóny.",
+    "ch2_attack": "Full Range a Dual Band: doprava zesílí náběh (attack) tónu, doleva ho zjemní. EQ Mode: zvedá nebo ubírá výšky (high shelf). Nejlíp funguje na perkusivní zvuky: víc attacku = průraznější bicí, méně = zkrotí ostré tóny.",
+    "ch1_freq_a": "Full Range: čím výš, tím míň basy ovlivňují zpracování attacku (jako sidechain filtr u kompresoru). Dual Band: od jaké frekvence se attack zpracovává. EQ Mode: frekvence high shelfu.",
+    "ch2_freq_a": "Full Range: čím výš, tím míň basy ovlivňují zpracování attacku (jako sidechain filtr u kompresoru). Dual Band: od jaké frekvence se attack zpracovává. EQ Mode: frekvence high shelfu.",
+    "ch1_sustain": "Full Range a Dual Band: doprava prodlouží doznívání (sustain), doleva ho zkrátí. EQ Mode: zvedá nebo ubírá basy (low shelf). Méně sustainu = těsnější nástroj nebo kratší dozvuk reverbu, víc = hloubka a délka. Attack se sustainem spolu posunou zvuk v mixu dopředu nebo dozadu.",
+    "ch2_sustain": "Full Range a Dual Band: doprava prodlouží doznívání (sustain), doleva ho zkrátí. EQ Mode: zvedá nebo ubírá basy (low shelf). Méně sustainu = těsnější nástroj nebo kratší dozvuk reverbu, víc = hloubka a délka. Attack se sustainem spolu posunou zvuk v mixu dopředu nebo dozadu.",
+    "ch1_freq_s": "Full Range: bez funkce. Dual Band: do jaké frekvence se zpracovává sustain. EQ Mode: frekvence low shelfu.",
+    "ch2_freq_s": "Full Range: bez funkce. Dual Band: do jaké frekvence se zpracovává sustain. EQ Mode: frekvence low shelfu.",
+    "autogain": "Jen ve Full Range: hlídá špičky. Zapni, když zesílený attack způsobí clipping, zkreslení nebo velké skoky hlasitosti. V Dual Band není, v EQ Mode nemá vliv.",
+    "ch1_fullrange": "Přepíná kanál mezi Dual Band (nesvítí) a Full Range (svítí).",
+    "ch2_fullrange": "Přepíná kanál mezi Dual Band (nesvítí) a Full Range (svítí).",
+    "ch1_eqmode": "Místo tvarování obálky udělá z kanálu dvoupásmový shelf EQ (Attack = výšky, Sustain = basy). Full Range a Auto Gain v tomhle režimu nemají vliv.",
+    "ch2_eqmode": "Místo tvarování obálky udělá z kanálu dvoupásmový shelf EQ (Attack = výšky, Sustain = basy). Full Range a Auto Gain v tomhle režimu nemají vliv.",
+    "ch1_on": "Zapne levý kanál, jinak hardwire bypass.",
+    "ch2_on": "Zapne pravý kanál, jinak hardwire bypass.",
+    "link": "Propojí oba kanály pro stereo (ve všech režimech). Oba pak řídí levé knoby a spodní přepínače."
+   }
+  },
+  "spl.vitalizer.mk3t": {
+   "source": "manuál SPL Vitalizer Mk3-T (spl.audio)",
+   "controls": {
+    "drive": "Úroveň do filtrové sítě, −20 až +6 dB. Uprostřed (0 dB) je stejná jako vstup. Kontrolka OVL se rozsvítí 3 dB před přebuzením.",
+    "bass": "Charakter basů: doleva měkčí a teplejší („Soft“), doprava sušší, perkusivnější a pevnější („Tight“). Uprostřed neutrální.",
+    "basscomp": "Kompresor na jeden knob jen pro basovou cestu – původní basy nechá být. Attack, release a práh jsou pevné, otáčením roste poměr a zároveň klesá práh. LED GR svítí, když komprimuje.",
+    "midhi": "Od jaké frekvence se zpracovávají středo-výšky (širokopásmový shelf): 1,1 kHz zcela doprava až 22 kHz zcela doleva – pozor, je to obráceně. Kolik se přidá, určuje PROCESS.",
+    "process": "Kolik zpracování z BASS SOUND a MID-HI TUNE se přimíchá k originálu. Zároveň ubírá dominantní středy.",
+    "lceq": "Frekvence pasivního LC stupně (cívka + kondenzátor) pro prezenci a srozumitelnost: asi 2 kHz zcela doleva až 20 kHz zcela doprava.",
+    "intensity": "Kolik LC-EQ přidat: zvedne zvolené výšky a středo-výšky. Podle SPL tak tiché výšky nezaniknou pod hlasitými – jasnost bez ostrosti.",
+    "expander": "Rozšíří stereo obraz.",
+    "on": "Zapne Vitalizer (tlačítko svítí), nesvítí = bypass. Bliká = lampy se ještě nahřívají."
+   }
+  },
+  "wesaudio.rhea": {
+   "source": "WesAudio _RHEA User Manual",
+   "controls": {
+    "input": "Vstupní úroveň, −15 až +15 dB. Pro víc komprese přidávej spíš Input – Threshold má jemnější účinek. Silná komprese velmi dynamického signálu může přebudit lampy a zkreslit (na bicí to může sedět).",
+    "threshold": "Úroveň, od které kompresor začne pracovat. Účinek je jemný – víc komprese uděláš spíš knobem INPUT.",
+    "output": "Výstupní úroveň, −15 až +15 dB.",
+    "attack": "Jak rychle kompresor zareaguje: 0,5 / 1 / 3 / 10 / 20 / 50 ms.",
+    "mix": "Poměr komprimovaného a čistého signálu – paralelní komprese přímo v přístroji.",
+    "release": "Za jak dlouho kompresor pustí (pevné kroky, podle specifikace 0,1–3,6 s).",
+    "thd": "Přidá do komprimovaného signálu harmonické zkreslení: MED asi 1 %, HIGH asi 2,5–3 %.",
+    "bypass": "True bypass – vyřadí přístroj ze signálu.",
+    "scfilter": "Horní propust v sidechainu (60 / 90 / 150 Hz): basy pak tolik nerozhodují o kompresi."
+   }
+  },
+  "warmaudio.wa76": {
+   "source": "Warm Audio WA76 User Manual",
+   "controls": {
+    "input": "Vstupní úroveň – zároveň určuje práh, takže čím víc, tím víc komprese.",
+    "output": "Výstupní úroveň. Nastav podle měřáku (+4 / +8).",
+    "attack": "Jak rychle začne komprimovat: 20 µs až 800 µs.",
+    "release": "Jak rychle pustí: 50 ms až 1 100 ms.",
+    "ratio": "Poměr komprese: 4, 8, 12, 20. „All-buttons in“ = všechna tlačítka stisknutá najednou.",
+    "meter": "Co ukazuje měřák: GR = kolik ubírá komprese, +8 / +4 = výstupní úroveň. OFF vypne celý přístroj."
+   }
+  },
+  "warmaudio.wa2a": {
+   "source": "Warm Audio WA-2A User Manual",
+   "controls": {
+    "gain": "Výstupní (make-up) zisk, asi 40 dB. Nastavuje se až po PEAK REDUCTION.",
+    "peak": "Míra komprese (práh) – nastavuje se první. Zcela vlevo = komprese vypnutá.",
+    "mode": "LIMIT = tvrdší, vyšší poměr. COMPRESS = mírnější komprese.",
+    "meter": "Co ukazuje měřák: gain reduction, nebo výstup (+10 / +4)."
+   }
+  },
+  "ua.1176ln": {
+   "source": "Universal Audio 1176LN Owner's Manual",
+   "controls": {
+    "input": "Vstupní úroveň: zároveň určuje práh a míru komprese – doprava = víc komprese.",
+    "output": "Výstupní úroveň (výstupní zesilovač). Nastav podle měřáku +4 / +8.",
+    "attack": "Náběh 20 µs až 800 µs. Zcela doprava = nejrychlejší. Zcela doleva (cvak) = komprese vypnutá.",
+    "release": "Návrat 50 ms až 1,1 s. Zcela doprava = nejrychlejší.",
+    "ratio": "Poměr komprese: 4:1 a 8:1 = komprese, 12:1 a 20:1 = limiter.",
+    "meter": "GR = kolik dB ubírá komprese, +8 / +4 = výstupní úroveň, OFF = přístroj vypnutý."
+   }
+  },
+  "ua.la2a": {
+   "source": "Universal Audio LA-2A Manual",
+   "controls": {
+    "gain": "Výstupní úroveň. Kompresi neovlivňuje – nastavuje se až po PEAK REDUCTION.",
+    "peak": "Práh a míra komprese – nastavuje se jako první.",
+    "mode": "LIMIT = vyšší poměr komprese, COMPRESS = mírnější.",
+    "meter": "Prostřední poloha = gain reduction, krajní = výstupní úroveň (+4 / +10)."
+   }
+  },
+  "empiricallabs.distressor": {
+   "source": "Empirical Labs Distressor EL8 Manual",
+   "controls": {
+    "input": "Vstup: čím víc, tím víc komprese. Číslovaný knob 0 až 10½.",
+    "attack": "Náběh 50 µs – 30 ms. Nižší číslo = rychlejší, k 10 = pomalejší.",
+    "release": "Návrat 0,05 – 3,5 s (v režimu 10:1 Opto až asi 20 s). Nižší číslo = rychlejší.",
+    "output": "Výstupní úroveň, kalibrovaná: 8 = +4 (studiová úroveň), 6,5 = zařízení −10.",
+    "ratio": "Tlačítko přepíná poměr dokola: 1:1 (bez komprese, jen „hřejivé“ obvody), 2:1, 3:1, 4:1, 6:1, 10:1 Opto, 20:1 a Nuke.",
+    "det_hp": "Detektor: horní propust v sidechainu – basy tolik nespouštějí kompresi (zelená LED).",
+    "det_band": "Detektor: Band Emphasis – zdůrazní v detektoru pásmo kolem 6 kHz (žlutá LED).",
+    "link": "Stereo link dvou Distressorů (červená LED).",
+    "audio_hp": "Horní propust přímo v audio cestě, asi 80 Hz (zelená LED).",
+    "dist": "Zkreslení: Dist 2 zdůrazní 2. harmonickou (teplejší), Dist 3 třetí harmonickou (výraznější).",
+    "bypass": "Bypass – červená LED svítí, když je přístroj přemostěný."
+   }
+  },
+  "api.2500plus": {
+   "source": "API 2500+ User Manual",
+   "controls": {
+    "thresh": "Práh komprese +20 až −20 dBu. Červená LED = signál je nad prahem.",
+    "ratio": "Poměr komprese: 1.5:1, 2:1, 3:1, 4:1, 6:1, 10:1, ∞:1.",
+    "attack": "Náběh: 0,03 / 0,1 / 0,3 / 1 / 3 / 10 / 30 ms.",
+    "release": "Návrat: 0,05 / 0,1 / 0,2 / 0,5 / 1 / 2 s, nebo VAR = plynule knobem RELEASE VAR.",
+    "release_var": "Plynulý release 50 ms – 3 s. Platí jen v poloze RELEASE = VAR.",
+    "knee": "Jak ostře komprese nastoupí: HARD (červená), MED (žlutá), SOFT (zelená).",
+    "thrust": "Filtr v detektoru kompresoru: NORM = bez filtru, MED, LOUD.",
+    "type": "Zapojení kompresoru: NEW = feed-forward, OLD = feed-back.",
+    "link": "Jak moc jsou kanály propojené: IND = nezávisle, 50 až 100 %.",
+    "shape": "Detekce: FAST = podle špiček, SLOW = podle RMS (průměr), BOTH = obojí.",
+    "manual": "Zapne ruční make-up zisk knobem GAIN, jinak je automatický.",
+    "gain": "Ruční make-up zisk 0 až +24 dB. Platí jen se zapnutým MANUAL.",
+    "blend": "100 % komprese, X = crossfade, || = paralelní komprese. Poměr určuje MIX.",
+    "mix": "Poměr komprimovaného a čistého signálu, aretace v 50 %. Platí jen v BLEND X nebo ||.",
+    "in": "Tiché zapnutí a vypnutí komprese (zelená LED).",
+    "byp": "Tvrdý bypass relé (červená LED). Sepne se i při vypnutí napájení.",
+    "meter": "Co ukazují měřáky: GR = ubraná úroveň, OUT = výstup, IN = vstup. 0 VU = +4 dBu."
+   }
+  },
+  "api.512c": {
+   "source": "API 512c manuál",
+   "controls": {
+    "gain": "Zesílení předzesilovače: MIC 10–65 dB, HI-Z 14–50 dB.",
+    "polarity": "Otočí polaritu výstupu o 180°.",
+    "phantom": "Fantomové napájení 48 V pro kondenzátorové mikrofony.",
+    "pad": "Útlum 20 dB pro hlasité zdroje (MIC i HI-Z).",
+    "hiz": "Výběr vstupu: MIC (zadní XLR), nebo HI-Z (přední jack pro kytaru a basu)."
+   }
+  },
+  "amsneve.1073lb": {
+   "source": "AMS Neve 1073LB User Manual",
+   "controls": {
+    "gain": "Hrubé zesílení po krocích: LINE −20 až +10, MIC −20 až −80. OFF je mezi −50 a −55.",
+    "trim": "Jemné doladění výstupu −10 až +5 dB, aretace v 0 dB. Stiskem knobu se zapíná fantom.",
+    "phantom": "Fantomové napájení 48 V (zapíná se stiskem knobu TRIM, LED červená).",
+    "phase": "Otočí fázi o 180°.",
+    "loz": "Impedance mikrofonního vstupu: ON = 300 Ω, OFF = 1200 Ω.",
+    "frip": "Přední vstup (combo) místo zadního."
+   }
+  },
+  "cranborne.camden500": {
+   "source": "Cranborne Audio Camden 500 User Manual",
+   "controls": {
+    "mojo": "Saturace Mojo – čím víc, tím víc harmonických. Zcela vlevo = vypnuto.",
+    "mojo_style": "Charakter saturace Mojo: Thump, nebo Cream.",
+    "hpf": "Horní propust 80 Hz, 12 dB/okt – ubere dunění a hluk pod basou.",
+    "polarity": "Otočí polaritu.",
+    "gain": "Zesílení ve 12 krocích po 5,5 dB: MIC 8–68,5 dB, LINE 0–60,5 dB, HI-Z 3–63,5 dB.",
+    "phantom": "Fantomové napájení 48 V pro zadní XLR.",
+    "input": "Typ vstupu: MIC, LINE (automaticky se zapne pad 8 dB), HI-Z."
+   }
+  },
+  "warmaudio.eqpwa": {
+   "source": "Warm Audio EQP-WA User Manual",
+   "controls": {
+    "low_freq": "Frekvence dolního pásma (platí pro BOOST i ATTEN): 20, 30, 60, 100, 200, 400, 800 Hz.",
+    "low_boost": "Zvedne basy 0 až +12 dB na frekvenci LOW FREQ.",
+    "low_cut": "Stáhne basy 0 až −18 dB na frekvenci LOW FREQ.",
+    "bandwidth": "Šířka zdvihu výšek: 0 = úzký (ostrý), 10 = široký.",
+    "high_boost": "Zvedne výšky 0 až +18 dB na frekvenci HIGH FREQ.",
+    "high_cut": "Stáhne výšky 0 až −14 dB na frekvenci ATTEN SEL.",
+    "high_freq": "Frekvence zdvihu výšek: 3, 4, 5, 8, 10, 12, 16 kHz.",
+    "high_cut_freq": "Frekvence útlumu výšek: 3, 4, 5, 10, 20 kHz.",
+    "bypass": "Bypass EQ. Podle manuálu to není „true bypass“."
+   }
+  }
+ }
+}

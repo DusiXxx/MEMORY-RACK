@@ -211,13 +211,31 @@ String PanelView::tipFor (const rm::ControlDef& c) const
     return s;
 }
 
+String PanelView::helpFor (const rm::ControlDef& c)
+{
+    if (c.help.isEmpty()) return {};
+    String s = c.help;
+    if (c.helpSource.isNotEmpty()) s << "\n" << U ("Zdroj: ") << c.helpSource;
+    return s;
+}
+
+void PanelView::hoverControl (const String& controlId)
+{
+    if (profile == nullptr) return;
+    for (int i = 0; i < (int) profile->controls.size(); ++i)
+        if (profile->controls[(size_t) i].id == controlId) { hover = i; sendHover (i); repaint(); return; }
+}
+
 void PanelView::sendHover (int index)
 {
     if (! onHover) return;
     if (index < 0 || profile == nullptr) { onHover ({}, {}, 0); return; }
     auto& c = profile->controls[(size_t) index];
     const auto p = centre (c);
-    onHover (tipFor (c), { juce::roundToInt (p.x), juce::roundToInt (p.y) }, juce::roundToInt (radius (c)));
+    auto text = tipFor (c);
+    const auto h = helpFor (c);
+    if (h.isNotEmpty()) text << "\n" << h;
+    onHover (text, { juce::roundToInt (p.x), juce::roundToInt (p.y) }, juce::roundToInt (radius (c)));
 }
 
 void PanelView::setValueFull (int index, const rm::ControlValue& v)
@@ -2403,8 +2421,34 @@ void RackMemoryEditor::openDetail (const String& instanceId, int controlIndex)
 void RackMemoryEditor::showTip (PanelView& panel, const String& text, juce::Point<int> where, int radius)
 {
     if (text.isEmpty() || grabActive || panel.isEditing()) { tip.setVisible (false); return; }
-    tip.setText (text, juce::dontSendNotification);
-    const int w = juce::roundToInt (juce::GlyphArrangement::getStringWidth (tip.getFont(), text)) + 22, h = 24;
+    // 1. radek = nazev a hodnota (jako driv), dalsi = co ovladac dela podle manualu (zalomene, sirka max ~400 px)
+    const auto first = text.upToFirstOccurrenceOf ("\n", false, false);
+    const auto rest = text.fromFirstOccurrenceOf ("\n", false, false);
+    int w = juce::roundToInt (juce::GlyphArrangement::getStringWidth (tip.getFont(), first)) + 22, h = 24;
+    if (rest.isEmpty())
+    {
+        tip.setJustificationType (juce::Justification::centred);
+        tip.setText (text, juce::dontSendNotification);
+    }
+    else
+    {
+        const int maxW = juce::jlimit (240, 420, getWidth() - 8);
+        w = juce::jlimit (w, maxW, juce::jmax (w, maxW));
+        juce::AttributedString as;
+        as.append (first + "\n", font (14.0f, true), juce::Colours::white);
+        const auto body = rest.upToLastOccurrenceOf (U ("\nZdroj: "), false, false);
+        const auto src = rest.fromLastOccurrenceOf (U ("\nZdroj: "), true, false);
+        as.append (rest.contains (U ("\nZdroj: ")) ? body : rest, font (13.0f, false), juce::Colours::white.withAlpha (0.92f));
+        if (rest.contains (U ("\nZdroj: "))) as.append (src, font (11.0f, false), juce::Colours::white.withAlpha (0.55f));
+        as.setWordWrap (juce::AttributedString::byWord);
+        juce::TextLayout tl; tl.createLayout (as, (float) (w - 20));
+        h = juce::roundToInt (tl.getHeight()) + 12;
+        tip.setJustificationType (juce::Justification::topLeft);
+        tip.setText (text, juce::dontSendNotification);
+        tip.rich = as;
+    }
+    tip.hasRich = rest.isNotEmpty();
+    tip.repaint();
     const auto p = getLocalPoint (&panel, where);
     const int x = juce::jlimit (4, juce::jmax (4, getWidth() - w - 4), p.x - w / 2);
     int y = p.y - radius - h - 8;                              // nad ovladacem

@@ -221,6 +221,28 @@ int main (int argc, char** argv)
         std::cout << "  celkem " << rm::totalControls() << std::endl;
     }
 
+    section ("napoveda ovladacu (co dela, podle manualu)");
+    {
+        int total = 0, withHelp = 0;
+        for (auto& pr : rm::profiles())
+            for (auto& c : pr.controls)
+            {
+                ++total;
+                if (c.help.isNotEmpty() && c.helpSource.isNotEmpty()) ++withHelp;
+                else std::cout << "  bez napovedy: " << pr.id << " " << c.id << std::endl;
+            }
+        std::cout << "  napoveda " << withHelp << "/" << total << " ovladacu" << std::endl;
+        CHECK (total > 0 && withHelp == total);
+        auto* xm = rm::findProfile (XM);
+        CHECK (xm != nullptr && xm->find ("punch") != nullptr && xm->find ("punch")->help.contains ("1:2,55"));
+        CHECK (PanelView::helpFor (*xm->find ("punch")).contains ("Zdroj: "));
+        // vlastni (zkopirovany) profil si napovedu nese dal
+        juce::Array<juce::var> arr; arr.add (rm::profileToVar (*xm));
+        auto* rootObj = new juce::DynamicObject(); rootObj->setProperty ("profiles", arr);
+        auto copies = rm::parseProfiles (juce::var (rootObj), "test");
+        CHECK (copies.size() == 1 && copies[0].find ("punch") != nullptr && copies[0].find ("punch")->help == xm->find ("punch")->help);
+    }
+
     section ("novy hardware 0.13: hodnoty podle manualu, psani hodnot");
     {
         for (auto* id : { "ua.1176ln", "ua.la2a", "empiricallabs.distressor", "api.2500plus", "warmaudio.eqpwa" })
@@ -1254,6 +1276,13 @@ int main (int argc, char** argv)
         }
         e->refreshAll(); pump (50);
         if (pngDir != juce::File()) savePng (*ed, pngDir.getChildFile ("rack_dirty.png"));
+        if (auto* pv = e->panelFor ("elysia.nvelope.500"))     // xmax ma otevrene psani hodnoty (bublina se pri psani schova)
+        {
+            pv->hoverControl ("ch1_freq_a"); pump (20);
+            if (pngDir != juce::File()) savePng (*ed, pngDir.getChildFile ("rack_help_tip.png"));
+            pv->mouseExit (juce::MouseEvent (juce::Desktop::getInstance().getMainMouseSource(), {}, {}, 0.0f, 0.0f, 0.0f, 0.0f, 0.0f,
+                                             pv, pv, juce::Time::getCurrentTime(), {}, juce::Time::getCurrentTime(), 1, false));
+        }
         CHECK (p.save().wasOk());
         fillRack (p.working, 5, 6); p.markDirty(); CHECK (p.save().wasOk());
         p.showValues = true;

@@ -33,6 +33,8 @@ struct ControlDef
     String minLabel, maxLabel;    // krajni hodnoty podle potisku / manualu (prazdne = nezname)
     String centreLabel;
     String note;
+    String help;                  // co ovladac dela (podle manualu vyrobce) - ukazuje se pri najeti mysi
+    String helpSource;            // odkud help pochazi (manual / stranka vyrobce)
     bool verified = true;         // false = pocet kroku nebo rozsah neni potvrzen
     bool optional = false;
     float x = 0, y = 0;           // stred v pixelech obrazku panelu
