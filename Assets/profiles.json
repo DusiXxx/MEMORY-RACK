@@ -7186,6 +7186,629 @@
      }
     }
    ]
+  },
+  {
+   "id": "amsneve.1084",
+   "name": "AMS Neve 1084",
+   "manufacturer": "AMS Neve",
+   "formFactor": "modul 45 × 222 mm (do racku 3U / 5U)",
+   "kind": "eq",
+   "category": "mixing",
+   "w": 450,
+   "h": 2300,
+   "image": "neve1084.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a hodnoty podle manuálu AMS Neve, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "AMS Neve 1073/1084 User Guide Issue 5 (technicalaudio.com/pdf/Neve/Neve_1073_1084_User_Manual_Issue5.pdf), kap. Amplifier Controls – 1084 Module, Specifications"
+   ],
+   "openQuestions": [
+    "Manuál nepopisuje rozmístění ovladačů ani soustředné knoby – pošli fotku zepředu.",
+    "Pořadí poloh přepínačů (zisk, HF, MID, LF, HPF, LPF) po otočení neověřeno.",
+    "Manuál neříká, čím se volí rozsah středu ±12 / ±18 dB.",
+    "Výstupní úroveň (Output Level Control) je podle manuálu v racku, ne na modulu – zde chybí.",
+    "Fantom se zapíná na racku 3U / 5U, ne na modulu."
+   ],
+   "controls": [
+    {
+     "id": "gain",
+     "name": "MIC / LINE GAIN",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": true,
+     "note": "Přepínač zisku po 5 dB: MIC +20 až +80 dB, LINE −10 až +20 dB (Specifications, manuál AMS Neve). Úplné pořadí poloh na panelu manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 280,
+     "r": 85,
+     "angleMin": -160,
+     "angleMax": 160,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#b3261e"
+     }
+    },
+    {
+     "id": "hf_freq",
+     "name": "HF kHz",
+     "group": "",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "OFF",
+      "10 kHz",
+      "12 kHz",
+      "16 kHz"
+     ],
+     "verified": false,
+     "note": "Kmitočet výškového shelvingu 10, 12, 16 kHz; OFF podle potisku. Pořadí poloh po otočení manuál neuvádí – ověřit na kusu.",
+     "x": 225.0,
+     "y": 545,
+     "r": 50,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#b3261e"
+     }
+    },
+    {
+     "id": "hf_gain",
+     "name": "HF dB",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-16",
+     "maxLabel": "+16",
+     "verified": true,
+     "note": "Výškový shelving ±16 dB (manuál).",
+     "x": 225.0,
+     "y": 770,
+     "r": 52,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "small",
+      "colour": "#2a5ea8"
+     }
+    },
+    {
+     "id": "mid_freq",
+     "name": "MID kHz",
+     "group": "",
+     "type": "stepped",
+     "steps": 7,
+     "options": [
+      "OFF",
+      "0.36 kHz",
+      "0.7 kHz",
+      "1.6 kHz",
+      "3.2 kHz",
+      "4.8 kHz",
+      "7.2 kHz"
+     ],
+     "verified": false,
+     "note": "Střed (peak): 0,36 / 0,7 / 1,6 / 3,2 / 4,8 / 7,2 kHz; OFF podle potisku (potisk uvádí 0,35). Pořadí poloh po otočení manuál neuvádí – ověřit na kusu.",
+     "x": 225.0,
+     "y": 995,
+     "r": 50,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#b3261e"
+     }
+    },
+    {
+     "id": "mid_gain",
+     "name": "MID dB",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-",
+     "maxLabel": "+",
+     "verified": true,
+     "note": "Střed ±12 dB nebo ±18 dB (manuál neříká, čím se rozsah volí).",
+     "x": 225.0,
+     "y": 1220,
+     "r": 52,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "small",
+      "colour": "#2a5ea8"
+     }
+    },
+    {
+     "id": "lf_freq",
+     "name": "LF Hz",
+     "group": "",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "OFF",
+      "35 Hz",
+      "60 Hz",
+      "110 Hz",
+      "220 Hz"
+     ],
+     "verified": false,
+     "note": "Kmitočet basového shelvingu 35, 60, 110, 220 Hz; OFF podle potisku. Pořadí poloh po otočení manuál neuvádí – ověřit na kusu.",
+     "x": 225.0,
+     "y": 1445,
+     "r": 50,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#b3261e"
+     }
+    },
+    {
+     "id": "lf_gain",
+     "name": "LF dB",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-16",
+     "maxLabel": "+16",
+     "verified": true,
+     "note": "Basový shelving ±16 dB (manuál).",
+     "x": 225.0,
+     "y": 1670,
+     "r": 52,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "small",
+      "colour": "#2a5ea8"
+     }
+    },
+    {
+     "id": "hpf",
+     "name": "HPF Hz",
+     "group": "",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "OFF",
+      "45 Hz",
+      "70 Hz",
+      "160 Hz",
+      "360 Hz"
+     ],
+     "verified": false,
+     "note": "Horní propust 18 dB/okt.: 45, 70, 160, 360 Hz; OFF podle potisku. Pořadí poloh po otočení manuál neuvádí – ověřit na kusu.",
+     "x": 120,
+     "y": 1880,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "lpf",
+     "name": "LPF kHz",
+     "group": "",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "OFF",
+      "6 kHz",
+      "8 kHz",
+      "10 kHz",
+      "14 kHz",
+      "18 kHz"
+     ],
+     "verified": false,
+     "note": "Dolní propust 18 dB/okt.: 6, 8, 10, 14, 18 kHz; OFF podle potisku. Pořadí poloh po otočení manuál neuvádí – ověřit na kusu.",
+     "x": 330,
+     "y": 1880,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "hiq",
+     "name": "HI-Q",
+     "group": "Switches",
+     "type": "button",
+     "note": "Přepínatelné „High Q“ středního pásma (manuál).",
+     "verified": true,
+     "x": 90,
+     "y": 2080,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        90,
+        2080
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "eql",
+     "name": "EQL",
+     "group": "Switches",
+     "type": "button",
+     "note": "EQL: zapíná / vypíná ekvalizér (manuál).",
+     "verified": true,
+     "x": 225,
+     "y": 2080,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        225,
+        2080
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "phase",
+     "name": "Ø",
+     "group": "Switches",
+     "type": "button",
+     "note": "Phase: otočení fáze o 180° na symetrickém výstupu (manuál).",
+     "verified": true,
+     "x": 360,
+     "y": 2080,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        360,
+        2080
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "api.550b",
+   "name": "API 550b",
+   "manufacturer": "API",
+   "formFactor": "500 series, 1 slot",
+   "slots500": 1,
+   "kind": "eq",
+   "category": "mixing",
+   "w": 450,
+   "h": 1576,
+   "image": "api550b.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Hodnoty podle manuálu API, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "API 550b – manuál / specifikace výrobce (barryrudolph.com/recall/manuals/api550b.pdf)"
+   ],
+   "openQuestions": [
+    "Manuál neuvádí rozmístění ani to, zda jsou knoby soustředné – pošli fotku zepředu.",
+    "Počet kroků zdvihu / útlumu manuál neuvádí – ukládá se poloha.",
+    "Pořadí kmitočtů po otočení a polohy páček peak / shelf neověřeny."
+   ],
+   "controls": [
+    {
+     "id": "hf_gain",
+     "name": "HIGH dB",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-12",
+     "maxLabel": "+12",
+     "verified": true,
+     "note": "Krokový zdvih / útlum ±12 dB (manuál API). Počet kroků manuál neuvádí – ukládá se poloha.",
+     "x": 130,
+     "y": 290,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "small",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "hf_freq",
+     "name": "HIGH FREQ",
+     "group": "",
+     "type": "stepped",
+     "steps": 7,
+     "options": [
+      "2.5 kHz",
+      "5 kHz",
+      "7 kHz",
+      "10 kHz",
+      "12.5 kHz",
+      "15 kHz",
+      "20 kHz"
+     ],
+     "verified": false,
+     "note": "Kmitočet pásma, 7 poloh: 2.5 kHz, 5 kHz, 7 kHz, 10 kHz, 12.5 kHz, 15 kHz, 20 kHz (manuál API). Pořadí po otočení neověřeno.",
+     "x": 320,
+     "y": 290,
+     "r": 46,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "hf_shape",
+     "name": "HIGH PEAK/SHELF",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "PEAK",
+      "SHELF"
+     ],
+     "verified": false,
+     "note": "Páčka peak / shelf jen u pásem Low a High (manuál). Která poloha páčky je která, neověřeno.",
+     "x": 225.0,
+     "y": 385,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        195.0,
+        385
+       ],
+       [
+        255.0,
+        385
+       ]
+      ],
+      "colour": "#e0e0e0"
+     }
+    },
+    {
+     "id": "hmf_gain",
+     "name": "MID-HIGH dB",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-12",
+     "maxLabel": "+12",
+     "verified": true,
+     "note": "Krokový zdvih / útlum ±12 dB (manuál API). Počet kroků manuál neuvádí – ukládá se poloha.",
+     "x": 130,
+     "y": 560,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "small",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "hmf_freq",
+     "name": "MID-HIGH FREQ",
+     "group": "",
+     "type": "stepped",
+     "steps": 7,
+     "options": [
+      "0.8 kHz",
+      "1.5 kHz",
+      "3 kHz",
+      "5 kHz",
+      "8 kHz",
+      "10 kHz",
+      "12.5 kHz"
+     ],
+     "verified": false,
+     "note": "Kmitočet pásma, 7 poloh: 0.8 kHz, 1.5 kHz, 3 kHz, 5 kHz, 8 kHz, 10 kHz, 12.5 kHz (manuál API). Pořadí po otočení neověřeno.",
+     "x": 320,
+     "y": 560,
+     "r": 46,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "lmf_gain",
+     "name": "LOW-MID dB",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-12",
+     "maxLabel": "+12",
+     "verified": true,
+     "note": "Krokový zdvih / útlum ±12 dB (manuál API). Počet kroků manuál neuvádí – ukládá se poloha.",
+     "x": 130,
+     "y": 830,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "small",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "lmf_freq",
+     "name": "LOW-MID FREQ",
+     "group": "",
+     "type": "stepped",
+     "steps": 7,
+     "options": [
+      "75 Hz",
+      "150 Hz",
+      "180 Hz",
+      "240 Hz",
+      "500 Hz",
+      "700 Hz",
+      "1 kHz"
+     ],
+     "verified": false,
+     "note": "Kmitočet pásma, 7 poloh: 75 Hz, 150 Hz, 180 Hz, 240 Hz, 500 Hz, 700 Hz, 1 kHz (manuál API). Pořadí po otočení neověřeno.",
+     "x": 320,
+     "y": 830,
+     "r": 46,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "lf_gain",
+     "name": "LOW dB",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-12",
+     "maxLabel": "+12",
+     "verified": true,
+     "note": "Krokový zdvih / útlum ±12 dB (manuál API). Počet kroků manuál neuvádí – ukládá se poloha.",
+     "x": 130,
+     "y": 1100,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "small",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "lf_freq",
+     "name": "LOW FREQ",
+     "group": "",
+     "type": "stepped",
+     "steps": 7,
+     "options": [
+      "30 Hz",
+      "40 Hz",
+      "50 Hz",
+      "100 Hz",
+      "200 Hz",
+      "300 Hz",
+      "400 Hz"
+     ],
+     "verified": false,
+     "note": "Kmitočet pásma, 7 poloh: 30 Hz, 40 Hz, 50 Hz, 100 Hz, 200 Hz, 300 Hz, 400 Hz (manuál API). Pořadí po otočení neověřeno.",
+     "x": 320,
+     "y": 1100,
+     "r": 46,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "lf_shape",
+     "name": "LOW PEAK/SHELF",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "PEAK",
+      "SHELF"
+     ],
+     "verified": false,
+     "note": "Páčka peak / shelf jen u pásem Low a High (manuál). Která poloha páčky je která, neověřeno.",
+     "x": 225.0,
+     "y": 1195,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        195.0,
+        1195
+       ],
+       [
+        255.0,
+        1195
+       ]
+      ],
+      "colour": "#e0e0e0"
+     }
+    },
+    {
+     "id": "eq_in",
+     "name": "IN",
+     "group": "Switches",
+     "type": "button",
+     "note": "Tichý přepínač IN / OUT ekvalizéru (manuál).",
+     "verified": true,
+     "x": 225.0,
+     "y": 1360,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        225.0,
+        1360
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#3dff6e",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }

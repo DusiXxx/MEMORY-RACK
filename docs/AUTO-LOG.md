@@ -2,6 +2,18 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-26 21:16 – naplánovaný běh
+- **Nové přístroje (jen ruční zadání, z fotky se nečtou – rozmístění neověřené):**
+  - AMS Neve 1084 (`amsneve.1084`, 12 ovladačů): zisk, HF 10/12/16 kHz ±16 dB, MID 0,36–7,2 kHz, Hi-Q, LF 35–220 Hz ±16 dB, HPF 45/70/160/360 Hz, LPF 6–18 kHz, EQL, Ø. Zdroj: AMS Neve 1073/1084 User Guide Issue 5.
+  - API 550b (`api.550b`, 11 ovladačů): 4 pásma × kmitočet (7 poloh) + krokový zisk ±12 dB, peak/shelf u Low a High, IN. Zdroj: manuál API 550b.
+  - Nápovědy pro všech 23 nových ovladačů v `Assets/control_help.json`; kresby a profily generuje `Tools/build_batch_1084_550b.py`; testy zápisu hodnot v Tests.cpp.
+  - Otevřené: pořadí poloh přepínačů po otočení, počet kroků zisku 550b, čím se volí ±12/±18 dB u 1084 – v openQuestions profilů.
+- Samson S-patch Plus: přepínače N/HN/T už jsou v profilu jako režimy patchbaye (24 kanálů) – další ovladače nepřidány, byly by zdvojené.
+- Fotky z internetu: commons.wikimedia.org a api.openverse.org dál blokované proxy (403).
+- Celý běh testů: 3462 kontrol OK, 0 selhalo (před: main 3131), nápověda 205/205 ovladačů.
+- Čísla (před → po, beze změny algoritmu rmcv-0.14.0): umělá sada 761/910, 1 špatně → stejné; skutečné fotky 72/83, falešné 0, 385/672, 8 špatně → stejné; celý rack 5/5, 37/53, 1 špatně → stejné.
+- Další běh: vzít další položky „plán“ z `Data/hardware_db.json` (Pultec EQP-1A, Manley Vari-Mu, Heritage 73JR…), nebo ladění čtení (xmax/xfilter čelo).
+
 ## 2026-12-26 22:20 – chat: nové přístroje
 - **dbx 160A** (7 ovladačů) a **Tube-Tech CL 1B** (9 ovladačů): profily, vlastní kresby panelu a nápověda ke všem ovladačům, vše podle oficiálních manuálů. Rozmístění orientační = ruční zadání, z fotky se zatím nečtou. Builder: `Tools/build_gear_2026_12.py`.
 - **SSL 500 Bus Compressor** a **API 550A** vráceny do „plán“: oficiální manuály neuvádějí hodnoty přepínačů (SSL ATTACK/RATIO/RELEASE/HPF, API kmitočty pásem) a obchody se rozcházejí podle verze. Nejdřív najít oficiální specifikaci.

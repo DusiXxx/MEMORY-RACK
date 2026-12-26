@@ -277,6 +277,39 @@
     "bus": "Propojení více CL 1B přes zadní side-chain: bus 1, bus 2, nebo OFF = samostatně.",
     "in": "IN = kompresor v cestě, OUT = úplně vyřazený (bypass)."
    }
+  },
+  "amsneve.1084": {
+   "source": "manuál AMS Neve 1073/1084, Issue 5",
+   "controls": {
+    "gain": "Vstupní zisk po 5 dB krocích: pro mikrofon +20 až +80 dB, pro linku −10 až +20 dB. Nastav tak, aby signál nebyl přebuzený; pořadí poloh na panelu ověř na svém kusu.",
+    "hf_freq": "Volba kmitočtu výškového shelvingu: 10, 12 nebo 16 kHz (OFF = pásmo vypnuté podle potisku).",
+    "hf_gain": "Zdvih nebo útlum výšek shelvingem, plynule ±16 dB.",
+    "mid_freq": "Středový kmitočet pásma peak: 0,36 / 0,7 / 1,6 / 3,2 / 4,8 / 7,2 kHz (OFF = pásmo vypnuté podle potisku).",
+    "mid_gain": "Zdvih nebo útlum středu, ±12 dB nebo ±18 dB (podle manuálu). Tip: s HI-Q je pásmo užší – na prezenci.",
+    "lf_freq": "Volba kmitočtu basového shelvingu: 35, 60, 110 nebo 220 Hz (OFF = pásmo vypnuté podle potisku).",
+    "lf_gain": "Zdvih nebo útlum basů shelvingem, plynule ±16 dB.",
+    "hpf": "Horní propust se strmostí 18 dB/okt.: 45, 70, 160 nebo 360 Hz. Ořízne hluk a rachot pod zvoleným kmitočtem.",
+    "lpf": "Dolní propust se strmostí 18 dB/okt.: 6, 8, 10, 14 nebo 18 kHz. Ořízne syčení a ostré výšky nad zvoleným kmitočtem.",
+    "hiq": "High Q: zúží středové pásmo (vyšší Q). Podle Neve určené pro prezenci.",
+    "eql": "EQL: zařadí nebo vyřadí celý ekvalizér – rychlé porovnání s / bez EQ.",
+    "phase": "Otočí fázi o 180° na symetrickém výstupu."
+   }
+  },
+  "api.550b": {
+   "source": "manuál API 550b",
+   "controls": {
+    "hf_gain": "Zdvih / útlum pásma High v krocích, ±12 dB. API „Proportional Q“: čím větší zdvih nebo útlum, tím užší pásmo.",
+    "hf_freq": "Kmitočet pásma High, 7 poloh: 2,5 / 5 / 7 / 10 / 12,5 / 15 / 20 kHz.",
+    "hf_shape": "Páčka peak / shelf pásma High: zvon (peak) nebo police (shelf). Pásma Low-Mid a Mid-High jsou jen peak.",
+    "hmf_gain": "Zdvih / útlum pásma Mid-High v krocích, ±12 dB. API „Proportional Q“: čím větší zdvih nebo útlum, tím užší pásmo.",
+    "hmf_freq": "Kmitočet pásma Mid-High, 7 poloh: 0,8 / 1,5 / 3 / 5 / 8 / 10 / 12,5 kHz.",
+    "lmf_gain": "Zdvih / útlum pásma Low-Mid v krocích, ±12 dB. API „Proportional Q“: čím větší zdvih nebo útlum, tím užší pásmo.",
+    "lmf_freq": "Kmitočet pásma Low-Mid, 7 poloh: 75 / 150 / 180 / 240 / 500 / 700 Hz / 1 kHz.",
+    "lf_gain": "Zdvih / útlum pásma Low v krocích, ±12 dB. API „Proportional Q“: čím větší zdvih nebo útlum, tím užší pásmo.",
+    "lf_freq": "Kmitočet pásma Low, 7 poloh: 30 / 40 / 50 / 100 / 200 / 300 / 400 Hz.",
+    "lf_shape": "Páčka peak / shelf pásma Low: zvon (peak) nebo police (shelf). Pásma Low-Mid a Mid-High jsou jen peak.",
+    "eq_in": "Tichý přepínač IN / OUT: zařadí nebo vyřadí ekvalizér bez lupnutí – na porovnání s / bez EQ."
+   }
   }
  }
 }
