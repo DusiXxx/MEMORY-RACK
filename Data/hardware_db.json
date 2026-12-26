@@ -198,9 +198,9 @@
    "model": "550A",
    "kind": "eq",
    "format": "500",
-   "status": "rozpracováno – chat 26. 12.",
-   "manual": "",
-   "note": ""
+   "status": "plán",
+   "manual": "https://www.apiaudio.com/docs/brochures/br550a.pdf",
+   "note": "Oficiální brožura neuvádí kmitočty jednotlivých pásem (jen 7 na pásmo, ±12 dB). Najít oficiální list kmitočtů."
   },
   {
    "id": "ssl.buscomp500",
@@ -208,9 +208,9 @@
    "model": "500 Series Bus Compressor (G Comp)",
    "kind": "compressor",
    "format": "500",
-   "status": "rozpracováno – chat 26. 12.",
-   "manual": "",
-   "note": ""
+   "status": "plán",
+   "manual": "https://www.solidstatelogic.com/assets/uploads/downloads/SSL_500_Series_G_Comp_Module_User_Guide.pdf",
+   "note": "Oficiální User Guide neuvádí hodnoty ATTACK/RATIO/RELEASE/HPF; obchody se rozcházejí podle verze (MkI–MkIII). Nejdřív najít oficiální specifikaci konkrétní verze."
   },
   {
    "id": "dbx.160a",
@@ -218,9 +218,9 @@
    "model": "160A",
    "kind": "compressor",
    "format": "19\" 1U",
-   "status": "rozpracováno – chat 26. 12.",
-   "manual": "",
-   "note": ""
+   "status": "profil hotový",
+   "manual": "https://r2.gear4music.com/media/22/221629/download_221629.pdf",
+   "note": "ruční zadání (rozmístění orientační), nápověda ke všem ovladačům"
   },
   {
    "id": "tubetech.cl1b",
@@ -228,9 +228,9 @@
    "model": "CL 1B",
    "kind": "compressor",
    "format": "19\" 2U",
-   "status": "rozpracováno – chat 26. 12.",
-   "manual": "",
-   "note": ""
+   "status": "profil hotový",
+   "manual": "https://im.static-thomann.de/pics/atg/atgdata/document/manual/manual_cl_1b_101115w.pdf",
+   "note": "ruční zadání (rozmístění orientační), nápověda ke všem ovladačům"
   },
   {
    "id": "amsneve.1084",

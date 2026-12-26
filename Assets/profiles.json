@@ -6733,6 +6733,459 @@
      }
     }
    ]
+  },
+  {
+   "id": "dbx.160a",
+   "name": "dbx 160A",
+   "manufacturer": "dbx",
+   "formFactor": "19\" 1U",
+   "category": "mixing",
+   "kind": "compressor",
+   "w": 2400,
+   "h": 221,
+   "image": "dbx160a.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle manuálu dbx 160A, rozmístění orientační.",
+   "sources": [
+    "dbx 160A Compressor/Limiter manual – Operating Controls (r2.gear4music.com/media/22/221629/download_221629.pdf)"
+   ],
+   "openQuestions": [
+    "Manuál uvádí jen krajní hodnoty knobů – mezilehlé značky potisku neověřeny, ukládá se poloha.",
+    "Rozmístění ovladačů orientační – pošli fotku zepředu."
+   ],
+   "controls": [
+    {
+     "id": "bypass",
+     "name": "BYPASS",
+     "group": "Switches",
+     "type": "button",
+     "note": "Hard-wire bypass: vstup jde beze změny na výstup i bez napájení; LED svítí v bypassu (manuál dbx 160A).",
+     "verified": true,
+     "x": 430,
+     "y": 105,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        430,
+        105
+       ]
+      ],
+      "w": 56,
+      "h": 40,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "slave",
+     "name": "SLAVE",
+     "group": "Switches",
+     "type": "button",
+     "note": "Stereo spojení dvou 160A (kabel STEREO STRAPPING vzadu); LED = tento kus řídí druhý (master) (manuál).",
+     "verified": true,
+     "x": 540,
+     "y": 105,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        540,
+        105
+       ]
+      ],
+      "w": 56,
+      "h": 40,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "threshold",
+     "name": "THRESHOLD",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-40 dBu",
+     "maxLabel": "+20 dBu",
+     "verified": true,
+     "note": "Práh −40 dBu až +20 dBu (manuál dbx 160A). Mezilehlé značky potisku neověřeny – ukládá se poloha.",
+     "x": 760,
+     "y": 105,
+     "r": 62,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#2a2a2a"
+     }
+    },
+    {
+     "id": "overeasy",
+     "name": "OVEREASY",
+     "group": "Switches",
+     "type": "button",
+     "note": "Stisknuto = OverEasy (měkké koleno), vymáčknuto = Hard Knee (manuál).",
+     "verified": true,
+     "x": 1050,
+     "y": 105,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1050,
+        105
+       ]
+      ],
+      "w": 56,
+      "h": 40,
+      "colour": "#ffb020",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ratio",
+     "name": "COMPRESSION RATIO",
+     "group": "",
+     "type": "knob",
+     "minLabel": "1:1",
+     "maxLabel": "-1:1",
+     "verified": true,
+     "note": "Poměr 1:1 (bez komprese) až ∞:1, dál doprava oblast INFINITY+ až −1:1 (obrací dynamiku) (manuál). Mezilehlé značky neověřeny – ukládá se poloha.",
+     "x": 1250,
+     "y": 105,
+     "r": 62,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#2a2a2a"
+     }
+    },
+    {
+     "id": "output",
+     "name": "OUTPUT GAIN",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-20 dB",
+     "maxLabel": "+20 dB",
+     "verified": true,
+     "note": "Výstupní zisk −20 až +20 dB, práh neovlivňuje (manuál).",
+     "x": 1480,
+     "y": 105,
+     "r": 62,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#2a2a2a"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "display",
+     "name": "DISPLAY",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "OUTPUT",
+      "INPUT"
+     ],
+     "verified": true,
+     "note": "Horní měřák: stisknuto = vstup (INPUT), vymáčknuto = výstup (OUTPUT); 0 dB = +4 dBu (manuál).",
+     "x": 1660,
+     "y": 105,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1660,
+        105
+       ]
+      ],
+      "w": 56,
+      "h": 40,
+      "colour": "#ffb020",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "tubetech.cl1b",
+   "name": "Tube-Tech CL 1B",
+   "manufacturer": "Tube-Tech (Lydkraft)",
+   "formFactor": "19\" 2U",
+   "category": "mixing",
+   "kind": "compressor",
+   "w": 2400,
+   "h": 442,
+   "image": "cl1b.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle manuálu Tube-Tech CL 1B, rozmístění orientační.",
+   "sources": [
+    "Tube-Tech CL 1B manual (Lydkraft) – Controls (im.static-thomann.de/pics/atg/atgdata/document/manual/manual_cl_1b_101115w.pdf)"
+   ],
+   "openQuestions": [
+    "Manuál uvádí jen krajní hodnoty knobů – mezilehlé značky potisku neověřeny, ukládá se poloha.",
+    "THRESHOLD: text manuálu říká +20 až −40 dBu, specifikace „off“ až −40 dBu.",
+    "Pořadí poloh přepínačů a rozmístění orientační – pošli fotku zepředu."
+   ],
+   "controls": [
+    {
+     "id": "threshold",
+     "name": "THRESHOLD",
+     "group": "",
+     "type": "knob",
+     "minLabel": "off",
+     "maxLabel": "-40 dBu",
+     "verified": true,
+     "note": "Práh (= 1 dB zeslabení) zhruba od +20 dBu („off“) po −40 dBu (manuál CL 1B). Mezilehlé značky neověřeny – ukládá se poloha.",
+     "x": 700,
+     "y": 170,
+     "r": 95,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1c1c1c"
+     }
+    },
+    {
+     "id": "ratio",
+     "name": "RATIO",
+     "group": "",
+     "type": "knob",
+     "minLabel": "2:1",
+     "maxLabel": "10:1",
+     "verified": true,
+     "note": "Poměr plynule 2:1 až 10:1 (manuál CL 1B).",
+     "x": 980,
+     "y": 170,
+     "r": 95,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1c1c1c"
+     }
+    },
+    {
+     "id": "attack",
+     "name": "ATTACK",
+     "group": "",
+     "type": "knob",
+     "minLabel": "0.5 ms",
+     "maxLabel": "300 ms",
+     "verified": true,
+     "note": "Náběh 0,5 – 300 ms v režimu MAN.; ve FIX./MAN. funguje jako zpoždění releasu (manuál).",
+     "x": 1260,
+     "y": 170,
+     "r": 95,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1c1c1c"
+     }
+    },
+    {
+     "id": "release",
+     "name": "RELEASE",
+     "group": "",
+     "type": "knob",
+     "minLabel": "0.05 s",
+     "maxLabel": "10 s",
+     "verified": true,
+     "note": "Návrat 0,05 – 10 s (manuál).",
+     "x": 1540,
+     "y": 170,
+     "r": 95,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1c1c1c"
+     }
+    },
+    {
+     "id": "gain",
+     "name": "GAIN",
+     "group": "",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "+30 dB",
+     "verified": true,
+     "note": "Make-up zisk od „off“ do +30 dB, za kompresí – práh neovlivňuje (manuál).",
+     "x": 1820,
+     "y": 170,
+     "r": 95,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1c1c1c"
+     }
+    },
+    {
+     "id": "ar_select",
+     "name": "ATTACK/RELEASE",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "FIX.",
+      "MAN.",
+      "FIX./MAN."
+     ],
+     "verified": false,
+     "note": "FIX. = pevný attack 1 ms a release 50 ms; MAN. = podle knobů; FIX./MAN. = pevný rychlý attack, release podle délky špiček (manuál).",
+     "x": 840,
+     "y": 400,
+     "r": 40,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        800,
+        400
+       ],
+       [
+        840,
+        360
+       ],
+       [
+        880,
+        400
+       ]
+      ],
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "meter",
+     "name": "METER",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "INPUT",
+      "COMPRESSION",
+      "OUTPUT"
+     ],
+     "verified": false,
+     "note": "Měřák: INPUT = vstup, COMPRESSION = zeslabení (klid 0 VU), OUTPUT = výstup (0 VU = +4 dBu). Manuál doporučuje nechat na COMPRESSION.",
+     "x": 1260,
+     "y": 400,
+     "r": 40,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1220,
+        400
+       ],
+       [
+        1260,
+        360
+       ],
+       [
+        1300,
+        400
+       ]
+      ],
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "bus",
+     "name": "BUS SELECT",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "1",
+      "OFF",
+      "2"
+     ],
+     "verified": false,
+     "note": "Propojení více CL 1B přes zadní side-chain: bus 1, bus 2, nebo OFF = samostatně (manuál).",
+     "x": 1680,
+     "y": 400,
+     "r": 40,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1640,
+        400
+       ],
+       [
+        1680,
+        360
+       ],
+       [
+        1720,
+        400
+       ]
+      ],
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "in",
+     "name": "IN / OUT",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "OUT",
+      "IN"
+     ],
+     "verified": false,
+     "note": "IN = kompresor v cestě, OUT = úplně vyřazený (manuál).",
+     "x": 2100,
+     "y": 200,
+     "r": 40,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2100,
+        250
+       ],
+       [
+        2100,
+        150
+       ]
+      ],
+      "colour": "#e8e8e8"
+     }
+    }
+   ]
   }
  ]
 }

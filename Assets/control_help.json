@@ -251,6 +251,32 @@
     "high_cut_freq": "Frekvence útlumu výšek: 3, 4, 5, 10, 20 kHz.",
     "bypass": "Bypass EQ. Podle manuálu to není „true bypass“."
    }
+  },
+  "dbx.160a": {
+   "source": "manuál dbx 160A",
+   "controls": {
+    "bypass": "Tvrdý bypass: signál jde beze změny ze vstupu na výstup, i když přístroj není v síti. LED svítí v bypassu. Hodí se na porovnání s kompresí a bez ní.",
+    "slave": "Spojí dva 160A do sterea (kabel STEREO STRAPPING vzadu). Na tomhle kusu se ovladače (kromě BYPASS a měřáku) zablokují a řídí ho druhý. Když je SLAVE stisknutý na obou, oba jdou do bypassu.",
+    "threshold": "Práh −40 až +20 dBu: od jaké úrovně začne komprimovat. LED pod ním: zelená BELOW = pod prahem, červená ABOVE = nad prahem, žlutá = v oblasti OverEasy. Tip: na vokál ať ubírá 6–10 dB.",
+    "overeasy": "Charakter nástupu komprese: stisknuto = OverEasy (měkké koleno, plynulý nástup), vymáčknuto = Hard Knee (tvrdý). Na vokál podle manuálu OverEasy, na ochranu reproduktorů Hard Knee.",
+    "ratio": "Poměr komprese od 1:1 (nic) přes ∞:1 (limiter) až do oblasti INFINITY+ (−1:1), kde se dynamika obrací – hlasitější místa ztiší víc, než přesáhnou. Tip: vokál kolem 4:1.",
+    "output": "Výstupní zisk −20 až +20 dB. Práh neovlivňuje – vrací hlasitost ubranou kompresí.",
+    "display": "Co ukazuje horní měřák: stisknuto = vstupní úroveň, vymáčknuto = výstupní. 0 dB = +4 dBu. Spodní měřák vždy ukazuje zeslabení (až 40 dB)."
+   }
+  },
+  "tubetech.cl1b": {
+   "source": "manuál Tube-Tech CL 1B",
+   "controls": {
+    "threshold": "Práh: od jaké úrovně začne komprimovat (počítá se od 1 dB zeslabení), zhruba +20 dBu („off“) až −40 dBu.",
+    "ratio": "Poměr komprese plynule 2:1 až 10:1.",
+    "attack": "Náběh 0,5 – 300 ms (režim MAN.). V režimu FIX./MAN. funguje jako zpoždění releasu.",
+    "release": "Návrat 0,05 – 10 s.",
+    "gain": "Make-up zisk 0 až +30 dB. Je až za kompresí, takže práh neovlivňuje.",
+    "ar_select": "FIX. = pevný attack 1 ms a release 50 ms. MAN. = attack a release podle knobů. FIX./MAN. = pevný rychlý attack, krátké špičky se pustí rychle a delší podle knobu RELEASE. Tip z manuálu na celý mix: FIX./MAN., 3–4 dB komprese.",
+    "meter": "Co ukazuje měřák: INPUT = vstup, COMPRESSION = zeslabení (v klidu 0 VU), OUTPUT = výstup (0 VU = +4 dBu). Manuál doporučuje nechat na COMPRESSION.",
+    "bus": "Propojení více CL 1B přes zadní side-chain: bus 1, bus 2, nebo OFF = samostatně.",
+    "in": "IN = kompresor v cestě, OUT = úplně vyřazený (bypass)."
+   }
   }
  }
 }
