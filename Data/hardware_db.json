@@ -1,0 +1,546 @@
+{
+ "note": "Databáze hardwaru Rack Memory: co máme, co se dělá a co je v plánu. Stav: „profil hotový“ = je v Assets/profiles.json; „rozpracováno – …“ = někdo na tom právě dělá (nebrat); „plán“ = volné. Hodnoty profilů jen podle oficiálních manuálů (pole manual).",
+ "updated": "2026-12-26",
+ "devices": [
+  {
+   "id": "elysia.xmax.500",
+   "manufacturer": "elysia",
+   "model": "elysia xmax 500",
+   "kind": "compressor",
+   "format": "500 series, 2 sloty",
+   "status": "profil hotový",
+   "manual": "elysia Recall Sheet xmax 500/qube (geometrie, potisk, stupnice); elysia.com/xmax (41 kroků, x-freq 40–470 Hz, Tone ±8 dB, poměry 1:1.45 / 1:2.55); manuál xmax (Lowmo 150 Hz, Hit It, Punch, Link)",
+   "note": "čtení z fotky"
+  },
+  {
+   "id": "elysia.xfilter.500",
+   "manufacturer": "elysia",
+   "model": "elysia xfilter 500",
+   "kind": "eq",
+   "format": "500 series, 2 sloty (stereo link)",
+   "status": "profil hotový",
+   "manual": "elysia Recall Sheet xfilter 500/qube (geometrie, potisk, stupnice); elysia.com/xfilter (41 kroků, Q 0.5 / 1.0, Passive Massage 12 kHz); manuál xfilter 500 (funkce tlačítek)",
+   "note": "čtení z fotky"
+  },
+  {
+   "id": "elysia.xfilter.me",
+   "manufacturer": "elysia",
+   "model": "elysia xfilter Mastering Edition",
+   "kind": "eq",
+   "format": "19\" rack, 1U",
+   "status": "profil hotový",
+   "manual": "elysia.com – xfilter (čelní fotografie 1U); elysia.com – xfilter Mastering Edition (fotografie: gain ±5 dB, nápis MASTERING EDITION); audiosteps / soundpure: 41 kroků, ±5 dB, Q 0.5 / 1.0, Passive Massage",
+   "note": "čtení z fotky"
+  },
+  {
+   "id": "elysia.xfilter.1u",
+   "manufacturer": "elysia",
+   "model": "elysia xfilter (1U)",
+   "kind": "eq",
+   "format": "19\" rack, 1U",
+   "status": "profil hotový",
+   "manual": "elysia.com – xfilter (čelní fotografie 1U, potisk stupnic); fotka uživatele 20.10.2026 (stejný potisk: ±16 / ±13 dB)",
+   "note": "čtení z fotky"
+  },
+  {
+   "id": "elysia.nvelope.500",
+   "manufacturer": "elysia",
+   "model": "elysia nvelope 500",
+   "kind": "transient",
+   "format": "500 series, 2 sloty (2 kanály)",
+   "status": "profil hotový",
+   "manual": "elysia Recall Sheet nvelope 500/qube (geometrie, potisk, stupnice); manuál nvelope 500 (funkce ovladačů a režimů)",
+   "note": "čtení z fotky"
+  },
+  {
+   "id": "spl.vitalizer.mk3t",
+   "manufacturer": "SPL",
+   "model": "SPL Vitalizer Mk3-T",
+   "kind": "exciter",
+   "format": "19\" rack, 1U",
+   "status": "profil hotový",
+   "manual": "spl.audio – VitalizerMk3-T_Front-flat (čelní fotografie); SPL Manual Vitalizer Mk3-T (funkce a rozsahy)",
+   "note": "čtení z fotky"
+  },
+  {
+   "id": "wesaudio.rhea",
+   "manufacturer": "WesAudio",
+   "model": "WesAudio _RHEA",
+   "kind": "compressor",
+   "format": "500 series, 2 sloty",
+   "status": "profil hotový",
+   "manual": "WesAudio _RHEA User Manual V2 – Front Panel and Main Functions",
+   "note": "čtení z fotky"
+  },
+  {
+   "id": "warmaudio.wa76",
+   "manufacturer": "Warm Audio",
+   "model": "Warm Audio WA76",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "profil hotový",
+   "manual": "Warm Audio WA76 User Manual (gear4music.com, download_148406.pdf); Fotka produktu gear4music.cz (rozmístění)",
+   "note": "ruční zadání (rozmístění orientační)"
+  },
+  {
+   "id": "warmaudio.wa2a",
+   "manufacturer": "Warm Audio",
+   "model": "Warm Audio WA-2A",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "profil hotový",
+   "manual": "Warm Audio WA-2A User Manual (bhphotovideo.com lit_files/755190.pdf); Fotka produktu thomann.cz (rozmístění)",
+   "note": "ruční zadání (rozmístění orientační)"
+  },
+  {
+   "id": "samson.spatchplus",
+   "manufacturer": "Samson",
+   "model": "Samson S-patch Plus",
+   "kind": "patchbay",
+   "format": "patchbay",
+   "status": "profil hotový",
+   "manual": "Samson S-patch Plus User Manual (goknight.com/content/documentation); Samson S-patch Plus Spec Sheet",
+   "note": "ruční zadání (rozmístění orientační)"
+  },
+  {
+   "id": "neutrik.nysspp.l1",
+   "manufacturer": "Neutrik (Rean)",
+   "model": "Neutrik NYS-SPP-L1",
+   "kind": "patchbay",
+   "format": "patchbay",
+   "status": "profil hotový",
+   "manual": "NEUTRIK NYS-SPP-L1 – popis produktu (markertek.com): 48 bodů, 2 řady, 24 desek, half-normal ve výrobě, otočením desky se mění",
+   "note": "ruční zadání (rozmístění orientační)"
+  },
+  {
+   "id": "api.512c",
+   "manufacturer": "API",
+   "model": "API 512c",
+   "kind": "preamp",
+   "format": "500 series, 1 slot",
+   "status": "profil hotový",
+   "manual": "API 512c – manuál / datasheet (barryrudolph.com/recall/manuals/api512c.pdf); apiaudio.com/512c",
+   "note": "ruční zadání (rozmístění orientační)"
+  },
+  {
+   "id": "amsneve.1073lb",
+   "manufacturer": "AMS Neve",
+   "model": "AMS Neve 1073LB",
+   "kind": "preamp",
+   "format": "500 series, 1 slot",
+   "status": "profil hotový",
+   "manual": "AMS Neve 1073LB User Manual (barryrudolph.com/recall/manuals/neve_1073_lb_mic_pre-manual.pdf)",
+   "note": "ruční zadání (rozmístění orientační)"
+  },
+  {
+   "id": "cranborne.camden500",
+   "manufacturer": "Cranborne Audio",
+   "model": "Cranborne Audio Camden 500",
+   "kind": "preamp",
+   "format": "500 series, 1 slot",
+   "status": "profil hotový",
+   "manual": "Cranborne Audio Camden 500 User Manual (scan.co.uk/PDFs/Products/96391.pdf)",
+   "note": "ruční zadání (rozmístění orientační)"
+  },
+  {
+   "id": "ua.1176ln",
+   "manufacturer": "Universal Audio",
+   "model": "Universal Audio 1176LN",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "profil hotový",
+   "manual": "Universal Audio 1176LN Owner's Manual (c3.zzounds.com/media/1176LN_manual-….pdf)",
+   "note": "ruční zadání (rozmístění orientační)"
+  },
+  {
+   "id": "ua.la2a",
+   "manufacturer": "Universal Audio",
+   "model": "Teletronix LA-2A (Universal Audio)",
+   "kind": "compressor",
+   "format": "19\" 3U",
+   "status": "profil hotový",
+   "manual": "Universal Audio LA-2A Manual (barryrudolph.com/recall/manuals/uaaudiola2.pdf)",
+   "note": "ruční zadání (rozmístění orientační)"
+  },
+  {
+   "id": "empiricallabs.distressor",
+   "manufacturer": "Empirical Labs",
+   "model": "Empirical Labs Distressor EL8",
+   "kind": "compressor",
+   "format": "19\" 1U",
+   "status": "profil hotový",
+   "manual": "Empirical Labs Distressor EL8 Manual (barryrudolph.com/recall/manuals/distressor1.pdf)",
+   "note": "ruční zadání (rozmístění orientační)"
+  },
+  {
+   "id": "api.2500plus",
+   "manufacturer": "API",
+   "model": "API 2500+",
+   "kind": "compressor",
+   "format": "19\" 1U",
+   "status": "profil hotový",
+   "manual": "API 2500+ User Manual (apiaudio.com/docs/manuals/2500+_user_23-01-09.pdf); apiaudio.com – rozměry 19\" × 1,75\"",
+   "note": "ruční zadání (rozmístění orientační)"
+  },
+  {
+   "id": "warmaudio.eqpwa",
+   "manufacturer": "Warm Audio",
+   "model": "Warm Audio EQP-WA",
+   "kind": "eq",
+   "format": "19\" 2U",
+   "status": "profil hotový",
+   "manual": "Warm Audio EQP-WA User Manual (gear4music download_148361_1.pdf); scan.co.uk – rozměry 19\" × 3,5\" (2U)",
+   "note": "ruční zadání (rozmístění orientační)"
+  },
+  {
+   "id": "api.550a",
+   "manufacturer": "API",
+   "model": "550A",
+   "kind": "eq",
+   "format": "500",
+   "status": "rozpracováno – chat 26. 12.",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "ssl.buscomp500",
+   "manufacturer": "Solid State Logic",
+   "model": "500 Series Bus Compressor (G Comp)",
+   "kind": "compressor",
+   "format": "500",
+   "status": "rozpracováno – chat 26. 12.",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "dbx.160a",
+   "manufacturer": "dbx",
+   "model": "160A",
+   "kind": "compressor",
+   "format": "19\" 1U",
+   "status": "rozpracováno – chat 26. 12.",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "tubetech.cl1b",
+   "manufacturer": "Tube-Tech",
+   "model": "CL 1B",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "rozpracováno – chat 26. 12.",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "amsneve.1084",
+   "manufacturer": "AMS Neve",
+   "model": "1084",
+   "kind": "preamp/eq",
+   "format": "rack modul",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "amsneve.1073.500",
+   "manufacturer": "AMS Neve",
+   "model": "1073 (500 Series)",
+   "kind": "preamp/eq",
+   "format": "500",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "api.550b",
+   "manufacturer": "API",
+   "model": "550B",
+   "kind": "eq",
+   "format": "500",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "pultec.eqp1a",
+   "manufacturer": "Pulse Techniques (Pultec)",
+   "model": "EQP-1A",
+   "kind": "eq",
+   "format": "19\" 3U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "manley.varimu",
+   "manufacturer": "Manley",
+   "model": "Stereo Variable Mu",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "rupertneve.portico2.mbp",
+   "manufacturer": "Rupert Neve Designs",
+   "model": "Portico II Master Buss Processor",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "rupertneve.portico2.ch",
+   "manufacturer": "Rupert Neve Designs",
+   "model": "Portico II Channel",
+   "kind": "channel strip",
+   "format": "19\" 2U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "elysia.karacter",
+   "manufacturer": "elysia",
+   "model": "karacter (500 / 1U)",
+   "kind": "saturation",
+   "format": "500 / 19\" 1U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "elysia.mpressor",
+   "manufacturer": "elysia",
+   "model": "mpressor",
+   "kind": "compressor",
+   "format": "19\" 1U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "elysia.xpressor500",
+   "manufacturer": "elysia",
+   "model": "xpressor 500",
+   "kind": "compressor",
+   "format": "500",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "elysia.alpha",
+   "manufacturer": "elysia",
+   "model": "alpha compressor",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "elysia.museq",
+   "manufacturer": "elysia",
+   "model": "museq",
+   "kind": "eq",
+   "format": "19\" 2U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "heritage.73jr",
+   "manufacturer": "Heritage Audio",
+   "model": "73JR / HA73",
+   "kind": "preamp",
+   "format": "500 / 19\"",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "goldenage.premier",
+   "manufacturer": "Golden Age Premier",
+   "model": "GA-73 / GAP Pre-73",
+   "kind": "preamp",
+   "format": "19\" 1U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "lindell.7x500",
+   "manufacturer": "Lindell Audio",
+   "model": "7X-500",
+   "kind": "compressor",
+   "format": "500",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "kush.clariphonic",
+   "manufacturer": "Kush Audio",
+   "model": "Clariphonic",
+   "kind": "eq",
+   "format": "19\" 1U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "shadowhills.mastering",
+   "manufacturer": "Shadow Hills",
+   "model": "Mastering Compressor",
+   "kind": "compressor",
+   "format": "19\" 3U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "spl.passeq",
+   "manufacturer": "SPL",
+   "model": "PassEQ",
+   "kind": "eq",
+   "format": "19\" 2U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "spl.iron",
+   "manufacturer": "SPL",
+   "model": "Iron",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "dangerous.bax",
+   "manufacturer": "Dangerous Music",
+   "model": "BAX EQ",
+   "kind": "eq",
+   "format": "19\" 1U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "chandler.tg1",
+   "manufacturer": "Chandler Limited",
+   "model": "TG1 Limiter",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "neve.33609",
+   "manufacturer": "AMS Neve",
+   "model": "33609/N",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "ssl.fusion",
+   "manufacturer": "Solid State Logic",
+   "model": "Fusion",
+   "kind": "processor",
+   "format": "19\" 2U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "warmaudio.bus",
+   "manufacturer": "Warm Audio",
+   "model": "Bus-Comp",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "warmaudio.wa73eq",
+   "manufacturer": "Warm Audio",
+   "model": "WA73-EQ",
+   "kind": "preamp/eq",
+   "format": "19\" 1U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "ua.610b",
+   "manufacturer": "Universal Audio",
+   "model": "6176 / 610",
+   "kind": "preamp",
+   "format": "19\" 2U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "focusrite.isa",
+   "manufacturer": "Focusrite",
+   "model": "ISA One / ISA 428",
+   "kind": "preamp",
+   "format": "19\"",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "dbx.pb48",
+   "manufacturer": "dbx",
+   "model": "PB48",
+   "kind": "patchbay",
+   "format": "19\" 1U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "behringer.px3000",
+   "manufacturer": "Behringer",
+   "model": "ULTRAPATCH PRO PX3000",
+   "kind": "patchbay",
+   "format": "19\" 1U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "cranborne.500r8",
+   "manufacturer": "Cranborne Audio",
+   "model": "500R8",
+   "kind": "500 rack / interface",
+   "format": "19\" 2U",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  },
+  {
+   "id": "api.lunchbox",
+   "manufacturer": "API",
+   "model": "500-6B / 500-8B Lunchbox",
+   "kind": "500 rack",
+   "format": "lunchbox",
+   "status": "plán",
+   "manual": "",
+   "note": ""
+  }
+ ]
+}
