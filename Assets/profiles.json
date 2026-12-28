@@ -9997,7 +9997,7 @@
     "Attack 20–800 µs a Release 50 ms–1,1 s (Specs), ale potisk stupnice a směr manuál neuvádí – ukládá se poloha.",
     "Pořadí poloh Ratio (4:1 / 12:1 / 100:1) a SC HPF (OFF / 100 / 200 Hz) na panelu neověřeno.",
     "Rozmístění na panelu neověřeno (kresba v manuálu se nepřečetla) – pošli fotku zepředu.",
-    "Profil je pro stereo 77X-500; mono 7X-500 (lindell.7x500) zůstává v plánu – jeho manuál se nečetl.",
+    "Profil je pro stereo 77X-500; mono 7X-500 má vlastní profil lindell.7x500.",
     "20LED GR metr se neukládá – jen ukazatel."
    ],
    "controls": [
@@ -11296,6 +11296,218 @@
       ],
       "w": 60,
       "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "lindell.7x500",
+   "name": "Lindell Audio 7X-500",
+   "manufacturer": "Lindell Audio",
+   "formFactor": "500 series, 1 slot (mono)",
+   "slots500": 1,
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 380,
+   "h": 1334,
+   "image": "lindell7x500.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle manuálu Lindell Audio, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "Lindell Audio 7X-500 User Manual, Rev.1 2012-07-05 (popis panelu, Specifications); r2.gear4music.com/media/24/243539/download_243539.pdf (čteno 28. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Manuál 7X-500 Rev.1 neuvádí číselné rozsahy Input Level, Output Level ani Comp Mix – ukládá se poloha.",
+    "Typ ovladačů Attack, Release, Ratio a SC HPF (páčka / otočný přepínač) a pořadí jejich poloh na panelu manuál výslovně neuvádí – v profilu 3polohové přepínače, ověřit fotkou.",
+    "Popisek „Gain MakeUp“ stojí v manuálu u Output Level – bráno jako jeden ovladač, ověřit fotkou.",
+    "Rozmístění na panelu neověřeno (pořadí podle textu manuálu) – pošli fotku zepředu.",
+    "GR metr (0–20 dB) a Power LED se neukládají – jen ukazatele.",
+    "Neoficiální kopie manuálu (manuals.plus) se s manuálem výrobce rozchází – nebrána."
+   ],
+   "controls": [
+    {
+     "id": "input",
+     "name": "Input Level",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Vstupní úroveň – určuje míru komprese (manuál). Číselný rozsah manuál neuvádí. Ukládá se poloha.",
+     "x": 190,
+     "y": 230,
+     "r": 60,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "mix",
+     "name": "Comp Mix",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Poměr přímého a komprimovaného signálu – paralelní komprese (manuál). Číselný rozsah manuál neuvádí. Ukládá se poloha.",
+     "x": 190,
+     "y": 690,
+     "r": 60,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "output",
+     "name": "Output Level",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Výstupní úroveň / Gain MakeUp (manuál). Číselný rozsah manuál neuvádí. Ukládá se poloha.",
+     "x": 190,
+     "y": 900,
+     "r": 60,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "release",
+     "name": "Release",
+     "group": "",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "0,7 s",
+      "80 ms",
+      "50 ms"
+     ],
+     "verified": false,
+     "note": "Doběh – tři polohy: 0,7 s / 80 ms / 50 ms (manuál). Typ přepínače a pořadí poloh na panelu neověřeno.",
+     "x": 100,
+     "y": 450,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "attack",
+     "name": "Attack",
+     "group": "",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "2 ms",
+      "0,5 ms",
+      "20 µs"
+     ],
+     "verified": false,
+     "note": "Náběh – tři polohy: 2 ms / 0,5 ms / 20 µs (manuál). Typ přepínače a pořadí poloh na panelu neověřeno.",
+     "x": 280,
+     "y": 450,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ratio",
+     "name": "Ratio",
+     "group": "",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "100:1",
+      "12:1",
+      "4:1"
+     ],
+     "verified": false,
+     "note": "Poměr – tři polohy: 100:1 „All In“ / 12:1 / 4:1 (manuál). Typ přepínače a pořadí poloh na panelu neověřeno.",
+     "x": 100,
+     "y": 1110,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "schpf",
+     "name": "SC HPF",
+     "group": "",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "300 Hz",
+      "100 Hz",
+      "OFF"
+     ],
+     "verified": false,
+     "note": "Horní propust v sidechainu – tři polohy: 300 Hz / 100 Hz / Off (manuál). Typ přepínače a pořadí poloh na panelu neověřeno.",
+     "x": 280,
+     "y": 1110,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "compin",
+     "name": "Comp In",
+     "group": "Switches",
+     "type": "button",
+     "note": "Zapne kompresor (manuál: „Compressor In“).",
+     "verified": false,
+     "x": 190,
+     "y": 580,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        190,
+        580
+       ]
+      ],
+      "w": 54,
+      "h": 40,
       "colour": "#ff3b2a",
       "map": [
        -1,

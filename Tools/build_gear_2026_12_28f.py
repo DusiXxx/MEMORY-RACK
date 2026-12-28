@@ -57,7 +57,7 @@ def lindell77x():
                                'Attack 20–800 µs a Release 50 ms–1,1 s (Specs), ale potisk stupnice a směr manuál neuvádí – ukládá se poloha.',
                                'Pořadí poloh Ratio (4:1 / 12:1 / 100:1) a SC HPF (OFF / 100 / 200 Hz) na panelu neověřeno.',
                                'Rozmístění na panelu neověřeno (kresba v manuálu se nepřečetla) – pošli fotku zepředu.',
-                               'Profil je pro stereo 77X-500; mono 7X-500 (lindell.7x500) zůstává v plánu – jeho manuál se nečetl.',
+                               'Profil je pro stereo 77X-500; mono 7X-500 má vlastní profil lindell.7x500.',
                                '20LED GR metr se neukládá – jen ukazatel.'],
                 controls=c)
 

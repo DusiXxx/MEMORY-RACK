@@ -2,6 +2,14 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-28 23:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Lindell Audio 7X-500 mono (`lindell.7x500`, 8 ovladačů): Input Level, Comp Mix, Output Level (Gain MakeUp), Attack 2 ms / 0,5 ms / 20 µs, Release 0,7 s / 80 ms / 50 ms, Ratio 100:1 / 12:1 / 4:1, SC HPF 300 Hz / 100 Hz / Off, Comp In. Zdroj: 7X-500 User Manual Rev.1 (2012-07-05), r2.gear4music.com/media/24/243539/download_243539.pdf. Číselné rozsahy knobů a typ/pořadí poloh přepínačů manuál neuvádí → openQuestions, ukládá se poloha. Neoficiální kopie (manuals.plus) se s manuálem rozchází – nebrána. Builder `Tools/build_gear_2026_12_29.py`, nápovědy ke všem 8 ovladačům, testy v Tests.cpp; profilů 33 → 34.
+- **Odloženo:** Kush Clariphonic – oficiální stránka thehouseofkush.com popisuje jen plugin Mk3, ne hardware. Shadow Hills Mastering Compressor – nalezen jen manuál pluginu (UA) a cizí PDF (Dangerous Music Compressor), hardwarový manuál ne.
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 6201 kontrol OK, 0 selhalo (před: 6109); nápověda 346/346 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: Neve 1073 (rack), dbx PB48, Pultec EQP-1A, SSL G Comp jen s oficiálním zdrojem hodnot; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-28 21:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** elysia mpressor 500 (`elysia.mpressor500`, 10 ovladačů): Thresh, Attack, Release, Ratio (i záporné poměry), GRL, Gain, Auto Fast, Anti Log, THD Boost, Hit It!. Zdroj: mpressor 500 User Manual v1.1 (2019), s. 4–11 (fullcompass.com/common/files/62573-Mpressor500UserManual.pdf). Čísla stupnic jsou jen v kresbě panelu bez přiřazení ke knobům → ukládá se poloha. Builder `Tools/build_gear_2026_12_28g.py`, nápovědy ke všem 10 ovladačům, test v Tests.cpp; profilů 32 → 33.
 - **Odloženo:** SSL 500 G Comp – oficiální user guide V2.0 neuvádí žádné rozsahy ani polohy (Threshold, Attack, Release, Ratio, HPF), jen typy ovladačů; hodnoty z obchodů nebrány. Behringer PX3000 – QSG nepopisuje žádný nastavitelný ovladač (režim NORMAL/HALF NORMAL/THRU bez přepínače) → nic k uložení.

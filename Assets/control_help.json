@@ -493,6 +493,19 @@
     "thdboost": "THD BOOST: přidá harmonické a saturaci zvednutím úrovně před řídicím prvkem; detektor tím ovlivněn není. Sílu doladíš knobem Gain.",
     "hitit": "HIT IT!: zapne kompresor (LED svítí), nebo ho obejde hardwarovým bypassem. GR metr ukazuje i v bypassu."
    }
+  },
+  "lindell.7x500": {
+   "source": "manuál Lindell Audio 7X-500 Rev.1 (2012-07-05), r2.gear4music.com/media/24/243539/download_243539.pdf",
+   "controls": {
+    "input": "INPUT LEVEL: vstupní úroveň – čím víc ho otočíš, tím víc komprese (FET kompresor ve stylu 1176).",
+    "output": "OUTPUT LEVEL (Gain MakeUp): výstupní úroveň – dorovná hlasitost po kompresi.",
+    "mix": "COMP MIX: poměr přímého a komprimovaného signálu – paralelní komprese přímo v modulu.",
+    "attack": "ATTACK: náběh 2 ms / 0,5 ms / 20 µs. Delší náběh propustí víc transientů (úder bicích).",
+    "release": "RELEASE: doběh 0,7 s / 80 ms / 50 ms – jak rychle se kompresor po špičce vrátí.",
+    "ratio": "RATIO: 4:1 mírná komprese, 12:1 silná, 100:1 „All In“ – tvrdé limitování.",
+    "schpf": "SC HPF: horní propust v sidechainu Off / 100 Hz / 300 Hz – kompresor méně reaguje na basy, méně pumpuje.",
+    "compin": "COMP IN: zapne kompresor. Tip: přepínej pro porovnání s kompresí a bez ní."
+   }
   }
  }
 }

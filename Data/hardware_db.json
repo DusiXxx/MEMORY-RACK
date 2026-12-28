@@ -388,9 +388,9 @@
    "model": "7X-500",
    "kind": "compressor",
    "format": "500",
-   "status": "plán",
-   "manual": "https://www.adorama.com/col/productManuals/LN77X500.pdf (77X-500 Rev.1)",
-   "note": "Profil lindell.77x500 (stereo 77X-500) hotový – běh 28. 12. 21:14; manuál mono 7X-500 se nečetl."
+   "status": "7X-500: profil lindell.7x500 hotový – běh 28. 12. 23:16 (jen ruční zadání, rozmístění neověřené); stereo 77X-500 = lindell.77x500 (běh 28. 12. 21:14)",
+   "manual": "https://r2.gear4music.com/media/24/243539/download_243539.pdf (7X-500 Rev.1 2012-07-05); https://www.adorama.com/col/productManuals/LN77X500.pdf (77X-500 Rev.1)",
+   "note": "Manuál 7X-500 neuvádí číselné rozsahy Input/Output/Mix ani typ a pořadí poloh přepínačů."
   },
   {
    "id": "kush.clariphonic",

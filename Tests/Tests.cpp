@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 33 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 34 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -360,6 +360,16 @@ int main (int argc, char** argv)
             CHECK (pr != nullptr && ! pr->layoutVerified && pr->sources.size() > 0 && rm::loadAsset (pr->image).isValid() && pr->controls.size() == 10);
             CHECK (pr != nullptr && pr->find ("thdboost") != nullptr && pr->find ("antilog") != nullptr && pr->find ("scf") == nullptr);  // SCF ma xpressor, ne mpressor
         }
+        // beh 28. 12. 23:16: Lindell Audio 7X-500 mono (jen rucni zadani, layoutVerified = false)
+        {
+            auto* pr = rm::findProfile ("lindell.7x500");
+            CHECK (pr != nullptr && ! pr->layoutVerified && pr->sources.size() > 0 && rm::loadAsset (pr->image).isValid() && pr->controls.size() == 8);
+            CHECK (pr != nullptr && pr->find ("trim") == nullptr && pr->find ("link") == nullptr);  // Fine Trim a LINK ma jen 77X-500
+        }
+        CHECK (entry ("lindell.7x500", "attack", "20 µs", v) && v.pos == 2);
+        CHECK (entry ("lindell.7x500", "schpf", "OFF", v) && v.pos == 2);
+        CHECK (entry ("lindell.7x500", "ratio", "100:1", v) && v.pos == 0);
+        CHECK (! entry ("lindell.7x500", "schpf", "200 Hz", v));              // 7X-500 ma 100 a 300 Hz, 200 Hz ma 77X-500
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
         rm::ControlValue a; a.known = true; a.pos = 4; CHECK (rm::entryText (*att, a) == "3 ms");
