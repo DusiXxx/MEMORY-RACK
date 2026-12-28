@@ -11049,6 +11049,261 @@
      }
     }
    ]
+  },
+  {
+   "id": "elysia.mpressor500",
+   "name": "elysia mpressor 500",
+   "manufacturer": "elysia",
+   "formFactor": "500 series, 1 slot",
+   "slots500": 1,
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 450,
+   "h": 2300,
+   "image": "mpressor500.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle manuálu elysia, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "elysia mpressor 500 User Manual, Version 1.1 (2019), s. 4–5 Controls, s. 7–11 Auto Fast / Anti Log / THD Boost / Negative Ratios / GRL; fullcompass.com/common/files/62573-Mpressor500UserManual.pdf"
+   ],
+   "openQuestions": [
+    "Manuál v textu neuvádí číselné rozsahy; čísla stupnic jsou jen v kresbě panelu (s. 3) a nejde z ní spolehlivě určit, které patří ke kterému knobu – ukládá se poloha.",
+    "Typ ovladače u Auto Fast a THD Boost manuál výslovně neuvádí (Anti Log a Hit It! jsou tlačítka) – v profilu jako tlačítka, ověřit fotkou.",
+    "Rozmístění na panelu neověřeno – pošli fotku zepředu.",
+    "GR metr a GRL LED se neukládají – jen ukazatele."
+   ],
+   "controls": [
+    {
+     "id": "threshold",
+     "name": "Thresh",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Pracovní bod kompresoru: když vstup překročí nastavenou hodnotu, začne komprese (manuál s. 4). Přiřazení čísel stupnice k ovladači manuál v textu neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 260,
+     "r": 55,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "attack",
+     "name": "Attack",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Náběh: čas, za který kompresor dosáhne 10 dB zeslabení (manuál s. 4). Přiřazení čísel stupnice k ovladači manuál v textu neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 500,
+     "r": 55,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "release",
+     "name": "Release",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Doběh: čas od poklesu signálu pod práh do návratu na jednotkový zisk (manuál s. 5). Přiřazení čísel stupnice k ovladači manuál v textu neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 740,
+     "r": 55,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "ratio",
+     "name": "Ratio",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Poměr komprese; umí i záporné poměry (manuál s. 5 a 10). Přiřazení čísel stupnice k ovladači manuál v textu neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 980,
+     "r": 55,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "grl",
+     "name": "GRL",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Gain Reduction Limiter: omezuje řídicí napětí = maximální zeslabení; zcela doleva = bez zásahu (manuál s. 5 a 11). Přiřazení čísel stupnice k ovladači manuál v textu neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 1220,
+     "r": 55,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "gain",
+     "name": "Gain",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Make-up zisk (potenciometr, manuál s. 5 a 9). Přiřazení čísel stupnice k ovladači manuál v textu neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 1460,
+     "r": 55,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "autofast",
+     "name": "Auto Fast",
+     "group": "Switches",
+     "type": "button",
+     "note": "Poloautomatika: při rychlých hlasitých špičkách sama zkrátí attack (manuál s. 5 a 7).",
+     "verified": false,
+     "x": 130,
+     "y": 1820,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        130,
+        1820
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "antilog",
+     "name": "Anti Log",
+     "group": "Switches",
+     "type": "button",
+     "note": "Antilogaritmická křivka doběhu místo standardní lineární (manuál s. 5 a 8).",
+     "verified": false,
+     "x": 320,
+     "y": 1820,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        320,
+        1820
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "thdboost",
+     "name": "THD Boost",
+     "group": "Switches",
+     "type": "button",
+     "note": "Zvedne úroveň před řídicím prvkem → víc harmonických a saturace; detektor tím ovlivněn není (manuál s. 5 a 9).",
+     "verified": false,
+     "x": 130,
+     "y": 1980,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        130,
+        1980
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "hitit",
+     "name": "Hit It!",
+     "group": "Switches",
+     "type": "button",
+     "note": "Zapne kompresor (LED svítí), nebo hardwarový bypass; GR metr zůstává aktivní (manuál s. 5).",
+     "verified": false,
+     "x": 320,
+     "y": 1980,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        320,
+        1980
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }

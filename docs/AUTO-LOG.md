@@ -2,6 +2,14 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-28 21:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** elysia mpressor 500 (`elysia.mpressor500`, 10 ovladačů): Thresh, Attack, Release, Ratio (i záporné poměry), GRL, Gain, Auto Fast, Anti Log, THD Boost, Hit It!. Zdroj: mpressor 500 User Manual v1.1 (2019), s. 4–11 (fullcompass.com/common/files/62573-Mpressor500UserManual.pdf). Čísla stupnic jsou jen v kresbě panelu bez přiřazení ke knobům → ukládá se poloha. Builder `Tools/build_gear_2026_12_28g.py`, nápovědy ke všem 10 ovladačům, test v Tests.cpp; profilů 32 → 33.
+- **Odloženo:** SSL 500 G Comp – oficiální user guide V2.0 neuvádí žádné rozsahy ani polohy (Threshold, Attack, Release, Ratio, HPF), jen typy ovladačů; hodnoty z obchodů nebrány. Behringer PX3000 – QSG nepopisuje žádný nastavitelný ovladač (režim NORMAL/HALF NORMAL/THRU bez přepínače) → nic k uložení.
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 6109 kontrol OK, 0 selhalo (před: 5985); nápověda 338/338 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: Lindell 7X-500 (mono), Shadow Hills, Kush, Neve 1073 500; SSL G Comp jen s oficiálním zdrojem hodnot; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-28 21:14 – naplánovaný běh
 - **Nové přístroje (jen ruční zadání, z fotky se nečtou – rozmístění neověřené):**
   - Lindell Audio 77X-500 (`lindell.77x500`, stereo, 2 sloty, 10 ovladačů): Input Level, Output Level, Comp Mix, Output Fine Trim, Attack (20–800 µs), Release (50 ms–1,1 s), Ratio 4:1 / 12:1 / 100:1, Side Chain HPF OFF / 100 / 200 Hz, LINK, Comp In. Zdroj: 77X-500 User Manual Rev.1 (2015-05-02), adorama.com/col/productManuals/LN77X500.pdf. Číselné rozsahy knobů a pořadí poloh manuál neuvádí → ukládá se poloha. Mono 7X-500 dál plán.

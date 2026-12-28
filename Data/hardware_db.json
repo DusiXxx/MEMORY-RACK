@@ -318,9 +318,9 @@
    "model": "mpressor",
    "kind": "compressor",
    "format": "19\" 1U",
-   "status": "plán",
-   "manual": "",
-   "note": ""
+   "status": "mpressor 500: profil elysia.mpressor500 hotový – běh 28. 12. 21:16 (jen ruční zadání, rozmístění neověřené); 1U verze plán",
+   "manual": "https://www.fullcompass.com/common/files/62573-Mpressor500UserManual.pdf (mpressor 500 v1.1)",
+   "note": "Manuál v textu neuvádí rozsahy; čísla stupnic jen v kresbě panelu bez přiřazení ke knobům."
   },
   {
    "id": "elysia.xpressor500",

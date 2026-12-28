@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 32 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 33 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -354,6 +354,12 @@ int main (int argc, char** argv)
         CHECK (entry ("rupertneve.portico2.mbp", "silk_a", "Silk : Blue", v) && v.pos == 2);
         CHECK (entry ("rupertneve.portico2.mbp", "silk_b", "OFF", v) && v.pos == 0);
         CHECK (rm::findProfile ("rupertneve.portico2.mbp")->find ("power") == nullptr);  // POWER se neuklada
+        // beh 28. 12. 21:16: elysia mpressor 500 (jen rucni zadani, layoutVerified = false)
+        {
+            auto* pr = rm::findProfile ("elysia.mpressor500");
+            CHECK (pr != nullptr && ! pr->layoutVerified && pr->sources.size() > 0 && rm::loadAsset (pr->image).isValid() && pr->controls.size() == 10);
+            CHECK (pr != nullptr && pr->find ("thdboost") != nullptr && pr->find ("antilog") != nullptr && pr->find ("scf") == nullptr);  // SCF ma xpressor, ne mpressor
+        }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
         rm::ControlValue a; a.known = true; a.pos = 4; CHECK (rm::entryText (*att, a) == "3 ms");

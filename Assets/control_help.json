@@ -478,6 +478,21 @@
     "silk_b": "SILK B: 1. stisk Silk+ (červená, víc vyšších harmonických), 2. stisk Silk (modrá, spodní pásmo). Míru určuje TEXTURE.",
     "link": "LINK: kanál B řídí kanál A (stereo vazba). Silk musí být v obou kanálech nastavený stejně."
    }
+  },
+  "elysia.mpressor500": {
+   "source": "manuál elysia mpressor 500 v1.1, s. 4–11",
+   "controls": {
+    "threshold": "THRESH: práh komprese – nad touto úrovní začne kompresor zeslabovat. Níž = víc komprese.",
+    "attack": "ATTACK: náběh – čas, za který kompresor dosáhne 10 dB zeslabení. Pomalejší propustí transienty.",
+    "release": "RELEASE: doběh – jak rychle se kompresor po poklesu signálu pod práh vrátí na jednotkový zisk.",
+    "ratio": "RATIO: poměr komprese od 1:1 přes 1:∞ až do záporných poměrů – křivka se za prahem ohne zpět dolů, hlasitější místa zeslabí víc než tišší (manuál s. 10).",
+    "grl": "GRL (Gain Reduction Limiter): omezí maximální zeslabení – „druhý threshold“. Zcela doleva = nezasahuje. Když zasahuje, svítí GRL LED.",
+    "gain": "GAIN: make-up zisk – dorovná hlasitost ztracenou kompresí; zároveň jím nastavíš sílu efektu THD Boost.",
+    "autofast": "AUTO FAST: při rychlých a hlasitých špičkách automaticky zkrátí attack – rychlý jen tehdy, když je to potřeba.",
+    "antilog": "ANTI LOG: doběh po antilogaritmické křivce – na začátku delší; chová se stejně při 10 i 20 dB zeslabení.",
+    "thdboost": "THD BOOST: přidá harmonické a saturaci zvednutím úrovně před řídicím prvkem; detektor tím ovlivněn není. Sílu doladíš knobem Gain.",
+    "hitit": "HIT IT!: zapne kompresor (LED svítí), nebo ho obejde hardwarovým bypassem. GR metr ukazuje i v bypassu."
+   }
   }
  }
 }
