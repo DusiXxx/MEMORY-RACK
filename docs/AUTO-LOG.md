@@ -2,6 +2,12 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-28 17:16 – naplánovaný běh
+- **Nic nového nepřidáno:** čtení oficiálního manuálu Rupert Neve Portico II Master Buss (rupertneve.com) znovu zablokovalo schvalování (žádost o povolení nikdo nepotvrdil). Neobcházel jsem to; bez manuálu nic nevymýšlím.
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0).
+- Kód ani data se nezměnily → testy nespouštěny (poslední měření na stejném kódu: 4356 OK, 0 selhalo, běh 16:16).
+- Další běh: má smysl až s povoleným čtením webu (manuály) nebo připojeným Macem.
+
 ## 2026-12-28 16:16 – naplánovaný běh
 - **Nic nového nepřidáno:** čtení manuálů z webu (elysia mpressor 500 – manuals.online/manualshive, dbx PB48 – manualsdir) v tomto běhu zablokoval automatický režim. Neobcházel jsem to jinou cestou; bez manuálu nic nevymýšlím.
 - Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0).
