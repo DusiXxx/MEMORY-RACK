@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 23 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 25 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -286,6 +286,18 @@ int main (int argc, char** argv)
         CHECK (entry ("api.550b", "lmf_freq", "240 Hz", v) && v.pos == 3);
         CHECK (entry ("api.550b", "hf_freq", "12.5 kHz", v) && v.pos == 4);
         CHECK (entry ("api.550b", "lf_shape", "shelf", v) && v.pos == 1);
+        // beh 28. 12.: elysia karacter 500, Manley Stereo Variable Mu (jen rucni zadani, layoutVerified = false)
+        for (auto* id : { "elysia.karacter.500", "manley.varimu" })
+        {
+            auto* pr = rm::findProfile (id);
+            CHECK (pr != nullptr && ! pr->layoutVerified && pr->sources.size() > 0 && rm::loadAsset (pr->image).isValid());
+        }
+        CHECK (entry ("manley.varimu", "l_recovery", "4 s", v) && v.pos == 3);
+        CHECK (entry ("manley.varimu", "r_input", "0 dB", v) && v.pos == 4);
+        CHECK (entry ("manley.varimu", "r_input", "+8 dB", v) && v.pos == 8);
+        CHECK (entry ("manley.varimu", "l_mode", "LIMIT", v) && v.pos == 1);
+        CHECK (! entry ("manley.varimu", "l_recovery", "1 s", v));          // poloha, kterou prepinac nema
+        CHECK (entry ("manley.varimu", "link", "LINK", v) && v.pos == 1);
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
         rm::ControlValue a; a.known = true; a.pos = 4; CHECK (rm::entryText (*att, a) == "3 ms");

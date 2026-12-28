@@ -2,6 +2,18 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-28 10:54 – naplánovaný běh
+- **Nové přístroje (jen ruční zadání, z fotky se nečtou – rozmístění neověřené):**
+  - elysia karacter 500 (`elysia.karacter.500`, 16 ovladačů): 2× Drive / Color / Gain / Mix, 2× FET Shred / Turbo Boost / On, M/S Mode, Stereo Link. Zdroj: elysia karacter 500 User Manual (EN s. 4–6). Manuál neuvádí potisk stupnic ani typ knobů → ukládá se poloha.
+  - Manley Stereo Variable Mu (`manley.varimu`, 16 ovladačů): 2× IN/BYPASS, COMP/LIMIT, RECOVERY (0,2/0,4/0,6/4/8 s), THRESHOLD, OUTPUT, ATTACK (25–70 ms), INPUT (−8…+8 dB krokově), LINK, HP SC. Zdroj: Owner's Manual Rev 5.2, s. 5 a 13. Standardní verze (ne Mastering).
+  - Nápovědy ke všem 32 novým ovladačům; builder `Tools/build_gear_2026_12_28.py`; testy zápisu hodnot v Tests.cpp; stav v `Data/hardware_db.json`.
+- **Pultec EQP-1A odložen:** dostupné manuály (Manley EQP1-A, přepis originálu Pultec) neuvádějí polohy přepínačů CPS/KCS – nevymýšlím.
+- Mac: složka ~/Downloads není v této session připojená → skutečné fotky nešly stáhnout, photoset neměřen (algoritmus beze změny, rmcv-0.14.0).
+- Fotky z internetu: fetch_open_photos 0 nových (domény dál blokované).
+- Celý běh testů: 4019 kontrol OK, 0 selhalo (main před: 3462 podle logu); nápověda 237/237 ovladačů; profilů 25.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: SSL bus comp / API 550A (najít oficiální hodnoty), Heritage 73JR, elysia mpressor; nebo ladění čtení, až bude Mac připojený.
+
 ## 2026-12-26 21:16 – naplánovaný běh
 - **Nové přístroje (jen ruční zadání, z fotky se nečtou – rozmístění neověřené):**
   - AMS Neve 1084 (`amsneve.1084`, 12 ovladačů): zisk, HF 10/12/16 kHz ±16 dB, MID 0,36–7,2 kHz, Hi-Q, LF 35–220 Hz ±16 dB, HPF 45/70/160/360 Hz, LPF 6–18 kHz, EQL, Ø. Zdroj: AMS Neve 1073/1084 User Guide Issue 5.

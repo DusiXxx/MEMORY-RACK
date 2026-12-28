@@ -270,7 +270,7 @@
    "format": "19\" 3U",
    "status": "plán",
    "manual": "",
-   "note": ""
+   "note": "28. 12.: dostupné manuály (Manley EQP1-A, přepis originálu) neuvádějí polohy přepínačů CPS/KCS – čeká na oficiální zdroj"
   },
   {
    "id": "manley.varimu",
@@ -278,9 +278,9 @@
    "model": "Stereo Variable Mu",
    "kind": "compressor",
    "format": "19\" 2U",
-   "status": "plán",
-   "manual": "",
-   "note": ""
+   "status": "profil hotový – běh 28. 12. 10:54 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "vintageking.com/cdn/shop/files/manley-variable-mu-manual.pdf (Rev 5.2)",
+   "note": "standardní verze; Mastering verze má jiné kroky"
   },
   {
    "id": "rupertneve.portico2.mbp",
@@ -308,9 +308,9 @@
    "model": "karacter (500 / 1U)",
    "kind": "saturation",
    "format": "500 / 19\" 1U",
-   "status": "plán",
-   "manual": "",
-   "note": ""
+   "status": "profil hotový (500) – běh 28. 12. 10:54 (jen ruční zadání, rozmístění neověřené); 1U verze zatím ne",
+   "manual": "images.equipboard.com/uploads/item/manual/35045/elysia-karacter-500-manual.pdf",
+   "note": "profil elysia.karacter.500"
   },
   {
    "id": "elysia.mpressor",

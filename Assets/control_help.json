@@ -310,6 +310,48 @@
     "lf_shape": "Páčka peak / shelf pásma Low: zvon (peak) nebo police (shelf). Pásma Low-Mid a Mid-High jsou jen peak.",
     "eq_in": "Tichý přepínač IN / OUT: zařadí nebo vyřadí ekvalizér bez lupnutí – na porovnání s / bez EQ."
    }
+  },
+  "elysia.karacter.500": {
+   "source": "manuál elysia karacter 500 (EN), s. 4–6",
+   "controls": {
+    "l_drive": "Drive – levý kanál (v M/S Mid): celková intenzita saturace / zkreslení. Doprava víc.",
+    "l_color": "Color – levý kanál (v M/S Mid): mění vztah harmonických a kmitočtů. Střed = rovně, doleva víc „dub“ (tmavší), doprava víc „shred“ (ostřejší).",
+    "l_gain": "Gain – levý kanál (v M/S Mid): výstupní úroveň. Střed = beze změny, doleva ubírá, doprava přidává. Tip: srovnej hlasitost se suchým signálem.",
+    "l_mix": "Mix – levý kanál (v M/S Mid): poměr suchého a zpracovaného signálu. Zcela vlevo 100 % dry, zcela vpravo 100 % wet – paralelní saturace.",
+    "l_fet": "FET Shred – levý kanál (v M/S Mid): LED nesvítí = saturace v kvalitě masteringu, LED svítí = zkreslení inspirované elektronkou.",
+    "l_turbo": "Turbo Boost – levý kanál (v M/S Mid): přidá „kopanec“ pro opravdu divoké zkreslení. Funguje jen v režimu FET Shred.",
+    "l_on": "On – levý kanál (v M/S Mid): zapne kanál, vypnutý = hardwarový bypass.",
+    "r_drive": "Drive – pravý kanál (v M/S Side): celková intenzita saturace / zkreslení. Doprava víc.",
+    "r_color": "Color – pravý kanál (v M/S Side): mění vztah harmonických a kmitočtů. Střed = rovně, doleva víc „dub“ (tmavší), doprava víc „shred“ (ostřejší).",
+    "r_gain": "Gain – pravý kanál (v M/S Side): výstupní úroveň. Střed = beze změny, doleva ubírá, doprava přidává. Tip: srovnej hlasitost se suchým signálem.",
+    "r_mix": "Mix – pravý kanál (v M/S Side): poměr suchého a zpracovaného signálu. Zcela vlevo 100 % dry, zcela vpravo 100 % wet – paralelní saturace.",
+    "r_fet": "FET Shred – pravý kanál (v M/S Side): LED nesvítí = saturace v kvalitě masteringu, LED svítí = zkreslení inspirované elektronkou.",
+    "r_turbo": "Turbo Boost – pravý kanál (v M/S Side): přidá „kopanec“ pro opravdu divoké zkreslení. Funguje jen v režimu FET Shred.",
+    "r_on": "On – pravý kanál (v M/S Side): zapne kanál, vypnutý = hardwarový bypass.",
+    "ms": "M/S Mode: přepne ze stereo na Mid/Side. Levé knoby a spodní spínače řídí Mid, pravé knoby a horní spínače Side.",
+    "link": "Stereo Link: spojí kanály pro stereo zdroj – levé knoby a spodní spínače pak řídí oba kanály."
+   }
+  },
+  "manley.varimu": {
+   "source": "manuál Manley Stereo Variable Mu Rev 5.2, s. 5 a 13",
+   "controls": {
+    "l_bypass": "IN / BYPASS – levý kanál: v BYPASS se obvod limiteru obejde a signál jde drátem ze vstupu na výstup.",
+    "l_mode": "COMP / LIMIT – levý kanál: COMPRESS = 1,5:1 s měkkým kolenem, LIMIT = 4:1 s ostřejším kolenem; nad 12 dB redukce poměr roste až na 20:1.",
+    "l_recovery": "RECOVERY – levý kanál: doba uvolnění v 5 krocích: 0,2 / 0,4 / 0,6 / 4 / 8 s.",
+    "l_threshold": "THRESHOLD – levý kanál: plynulý práh komprese; nejsilnější účinek na MIN (zcela doleva). Manley uvádí běžnou redukci 2–6 dB.",
+    "l_output": "OUTPUT – levý kanál: plynulý útlum výstupu (zcela doleva = plný útlum). Působí jen v režimu IN.",
+    "l_attack": "ATTACK – levý kanál: plynulý náběh 25 ms (Fast), 50 ms (Med) až 70 ms (Slow).",
+    "l_input": "INPUT – levý kanál: krokový vstupní zisk −8 až +8 dB, 12 hodin = jednotkový zisk. Víc vstupu = víc zkreslení a saturace elektronek.",
+    "r_bypass": "IN / BYPASS – pravý kanál: v BYPASS se obvod limiteru obejde a signál jde drátem ze vstupu na výstup.",
+    "r_mode": "COMP / LIMIT – pravý kanál: COMPRESS = 1,5:1 s měkkým kolenem, LIMIT = 4:1 s ostřejším kolenem; nad 12 dB redukce poměr roste až na 20:1.",
+    "r_recovery": "RECOVERY – pravý kanál: doba uvolnění v 5 krocích: 0,2 / 0,4 / 0,6 / 4 / 8 s.",
+    "r_threshold": "THRESHOLD – pravý kanál: plynulý práh komprese; nejsilnější účinek na MIN (zcela doleva). Manley uvádí běžnou redukci 2–6 dB.",
+    "r_output": "OUTPUT – pravý kanál: plynulý útlum výstupu (zcela doleva = plný útlum). Působí jen v režimu IN.",
+    "r_attack": "ATTACK – pravý kanál: plynulý náběh 25 ms (Fast), 50 ms (Med) až 70 ms (Slow).",
+    "r_input": "INPUT – pravý kanál: krokový vstupní zisk −8 až +8 dB, 12 hodin = jednotkový zisk. Víc vstupu = víc zkreslení a saturace elektronek.",
+    "link": "LINK: SEP = kanály nezávislé; LINK = oba kanály stejná redukce v dB (pro stereo). Měřáky zůstávají samostatné.",
+    "hp_sc": "HP SC: horní propust 6 dB/okt. v postranním řetězci – IN = kompresor méně reaguje na basy (u 100 Hz typicky −1 až −3 dB)."
+   }
   }
  }
 }
