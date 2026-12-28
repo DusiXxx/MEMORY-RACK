@@ -1,6 +1,6 @@
 {
  "note": "Databáze hardwaru Rack Memory: co máme, co se dělá a co je v plánu. Stav: „profil hotový“ = je v Assets/profiles.json; „rozpracováno – …“ = někdo na tom právě dělá (nebrat); „plán“ = volné. Hodnoty profilů jen podle oficiálních manuálů (pole manual).",
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "devices": [
   {
    "id": "elysia.xmax.500",
@@ -353,6 +353,16 @@
    "note": ""
   },
   {
+   "id": "heritage.73eqjr",
+   "manufacturer": "Heritage Audio",
+   "model": "73 EQ JR",
+   "kind": "eq",
+   "format": "500",
+   "status": "profil hotový – běh 28. 12. 11:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "adorama.com/col/productManuals/HA73EQJR.pdf (Rev. 1.0, 2022)",
+   "note": "8 ovladačů; HPF modul nemá."
+  },
+  {
    "id": "heritage.73jr",
    "manufacturer": "Heritage Audio",
    "model": "73JR / HA73",
@@ -360,7 +370,7 @@
    "format": "500 / 19\"",
    "status": "plán",
    "manual": "",
-   "note": ""
+   "note": "Předzesilovač 73JR zatím nemá profil; hotový je modul 73 EQ JR (heritage.73eqjr)."
   },
   {
    "id": "goldenage.premier",

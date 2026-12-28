@@ -2,6 +2,15 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-28 11:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Heritage Audio 73 EQ JR (`heritage.73eqjr`, 8 ovladačů): LINE INPUT GAIN (+6 až −20 dB), HIGH SHELF 10/12/16/20 kHz ±16 dB, MID PEAK 0,36/0,7/1,6/3,2/4,8/7,2 kHz ±18 dB, LOW SHELF 30/60/110/220 Hz ±16 dB, EQL. Zdroj: manuál Rev. 1.0 (2022), s. 4, 6, 7. HPF ani OFF polohy manuál neuvádí → nejsou v profilu. Builder `Tools/build_gear_2026_12_28b.py`, nápovědy ke všem 8 ovladačům, testy zápisu hodnot v Tests.cpp. Předzesilovač 73JR dál „plán“.
+- **elysia mpressor 500 a Lindell 7X-500 nehotové:** čtení jejich manuálů (fullcompass.com, gear4music.com) zablokoval automatický režim – neobcházel jsem to jinou cestou.
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0).
+- Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 4110 kontrol OK, 0 selhalo (před: 4019); nápověda 245/245 ovladačů; profilů 26 (test počtu profilů upraven 25 → 26).
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: elysia mpressor / xpressor 500, Lindell 7X-500 (až půjde přečíst manuál), Neve 1073 500, patchbaye.
+
 ## 2026-12-28 10:54 – naplánovaný běh
 - **Nové přístroje (jen ruční zadání, z fotky se nečtou – rozmístění neověřené):**
   - elysia karacter 500 (`elysia.karacter.500`, 16 ovladačů): 2× Drive / Color / Gain / Mix, 2× FET Shred / Turbo Boost / On, M/S Mode, Stereo Link. Zdroj: elysia karacter 500 User Manual (EN s. 4–6). Manuál neuvádí potisk stupnic ani typ knobů → ukládá se poloha.

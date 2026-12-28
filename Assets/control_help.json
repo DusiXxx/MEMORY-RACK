@@ -352,6 +352,19 @@
     "link": "LINK: SEP = kanály nezávislé; LINK = oba kanály stejná redukce v dB (pro stereo). Měřáky zůstávají samostatné.",
     "hp_sc": "HP SC: horní propust 6 dB/okt. v postranním řetězci – IN = kompresor méně reaguje na basy (u 100 Hz typicky −1 až −3 dB)."
    }
+  },
+  "heritage.73eqjr": {
+   "source": "manuál Heritage Audio 73 EQ JR Rev. 1.0, s. 3–4 a 6–7",
+   "controls": {
+    "gain": "LINE INPUT GAIN: linkový předzesilovač před EQ, +6 až −20 dB. Tip podle manuálu: při velkých zdvizích EQ ubírej, ať nepřebudíš převodník. Když modul nehraje, zkontroluj, že knob není v poloze „Off“.",
+    "hf_freq": "HIGH SHELF – kmitočet výškového shelvingu (Baxandall): 10, 12, 16 nebo 20 kHz. Proti klasické 73 (pevně 12 kHz) má JR na výběr 4 kmitočty.",
+    "hf_gain": "HIGH SHELF GAIN: zdvih nebo útlum výšek ±16 dB na zvoleném kmitočtu.",
+    "mid_freq": "MID PEAK – kmitočet středního pásma (peak, dvojitá cívka): 0,36 / 0,7 / 1,6 / 3,2 / 4,8 / 7,2 kHz.",
+    "mid_gain": "MID PEAK GAIN: zdvih nebo útlum středu ±18 dB. Manuál: „hutné“ nízké a „sladké“ vysoké středy.",
+    "lf_freq": "LOW SHELF – kmitočet basového shelvingu (Baxandall): 30, 60, 110 nebo 220 Hz.",
+    "lf_gain": "LOW SHELF GAIN: zdvih nebo útlum basů ±16 dB na zvoleném kmitočtu.",
+    "eql": "EQL: zapne ekvalizér. Když EQ nic nedělá, zkontroluj, že je EQL stisknuté."
+   }
   }
  }
 }

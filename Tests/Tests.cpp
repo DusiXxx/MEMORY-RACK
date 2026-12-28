@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 25 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 26 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -298,6 +298,16 @@ int main (int argc, char** argv)
         CHECK (entry ("manley.varimu", "l_mode", "LIMIT", v) && v.pos == 1);
         CHECK (! entry ("manley.varimu", "l_recovery", "1 s", v));          // poloha, kterou prepinac nema
         CHECK (entry ("manley.varimu", "link", "LINK", v) && v.pos == 1);
+        // beh 28. 12. 11:16: Heritage Audio 73 EQ JR (jen rucni zadani, layoutVerified = false)
+        {
+            auto* pr = rm::findProfile ("heritage.73eqjr");
+            CHECK (pr != nullptr && ! pr->layoutVerified && pr->sources.size() > 0 && rm::loadAsset (pr->image).isValid() && pr->controls.size() == 8);
+        }
+        CHECK (entry ("heritage.73eqjr", "hf_freq", "20 kHz", v) && v.pos == 3);
+        CHECK (entry ("heritage.73eqjr", "mid_freq", "0.7 kHz", v) && v.pos == 1);
+        CHECK (entry ("heritage.73eqjr", "lf_freq", "30 Hz", v) && v.pos == 0);
+        CHECK (! entry ("heritage.73eqjr", "lf_freq", "35 Hz", v));         // 35 Hz ma 1084, ne 73 EQ JR
+        CHECK (! entry ("heritage.73eqjr", "hf_freq", "OFF", v));           // OFF manual neuvadi
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
         rm::ControlValue a; a.known = true; a.pos = 4; CHECK (rm::entryText (*att, a) == "3 ms");

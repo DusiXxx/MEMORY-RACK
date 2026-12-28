@@ -8647,6 +8647,221 @@
      }
     }
    ]
+  },
+  {
+   "id": "heritage.73eqjr",
+   "name": "Heritage Audio 73 EQ JR",
+   "manufacturer": "Heritage Audio",
+   "formFactor": "500 series, 1 slot",
+   "slots500": 1,
+   "kind": "eq",
+   "category": "mixing",
+   "w": 450,
+   "h": 2300,
+   "image": "heritage73eqjr.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a hodnoty podle manuálu Heritage Audio, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "Heritage Audio 73 EQ JR – 3 Band EQ 500 Series Module, manuál Rev. 1.0 (srpen 2022), s. 4 Getting Started (ovladače), s. 6 specifikace, s. 7 troubleshooting; adorama.com/col/productManuals/HA73EQJR.pdf"
+   ],
+   "openQuestions": [
+    "Manuál má kresbu panelu jen s čísly 1–8; přiřazení čísel k ovladačům a rozmístění neověřeno – pošli fotku zepředu.",
+    "Manuál neuvádí, zda jsou knoby zisku plynulé, nebo krokové, ani zda jsou soustředné s voliči kmitočtu.",
+    "Pořadí poloh voličů kmitočtu po otočení neověřeno; poloha OFF u voličů v manuálu není.",
+    "Poloha „Off“ knobu LINE INPUT GAIN (troubleshooting s. 7) – kde na stupnici leží, manuál neříká.",
+    "Horní propust (HPF) manuál u tohoto modulu neuvádí – v profilu není."
+   ],
+   "controls": [
+    {
+     "id": "gain",
+     "name": "LINE INPUT GAIN",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Vstupní (linkový) zisk, rozsah +6 až −20 dB (manuál s. 4); troubleshooting zmiňuje polohu „Off“ (s. 7). Typ knobu a potisk stupnice manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 280,
+     "r": 85,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#9a2a22"
+     }
+    },
+    {
+     "id": "hf_freq",
+     "name": "HIGH SHELF FREQ",
+     "group": "",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "10 kHz",
+      "12 kHz",
+      "16 kHz",
+      "20 kHz"
+     ],
+     "verified": false,
+     "note": "Volič kmitočtu HIGH SHELF: 10 kHz, 12 kHz, 16 kHz, 20 kHz (manuál s. 4). Poloha OFF v manuálu není; pořadí poloh po otočení neověřeno.",
+     "x": 225.0,
+     "y": 545,
+     "r": 50,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#20242c"
+     }
+    },
+    {
+     "id": "hf_gain",
+     "name": "HIGH SHELF GAIN",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-16",
+     "maxLabel": "+16",
+     "verified": false,
+     "note": "Zisk pásma HIGH SHELF ±16 dB (manuál s. 4). Typ knobu (plynulý / krokový) manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 805,
+     "r": 52,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#9a2a22"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "mid_freq",
+     "name": "MID PEAK FREQ",
+     "group": "",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "0.36 kHz",
+      "0.7 kHz",
+      "1.6 kHz",
+      "3.2 kHz",
+      "4.8 kHz",
+      "7.2 kHz"
+     ],
+     "verified": false,
+     "note": "Volič kmitočtu MID PEAK: 0.36 kHz, 0.7 kHz, 1.6 kHz, 3.2 kHz, 4.8 kHz, 7.2 kHz (manuál s. 4). Poloha OFF v manuálu není; pořadí poloh po otočení neověřeno.",
+     "x": 225.0,
+     "y": 1100,
+     "r": 50,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#20242c"
+     }
+    },
+    {
+     "id": "mid_gain",
+     "name": "MID PEAK GAIN",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-18",
+     "maxLabel": "+18",
+     "verified": false,
+     "note": "Zisk pásma MID PEAK ±18 dB (manuál s. 4). Typ knobu (plynulý / krokový) manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 1360,
+     "r": 52,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#9a2a22"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "lf_freq",
+     "name": "LOW SHELF FREQ",
+     "group": "",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "30 Hz",
+      "60 Hz",
+      "110 Hz",
+      "220 Hz"
+     ],
+     "verified": false,
+     "note": "Volič kmitočtu LOW SHELF: 30 Hz, 60 Hz, 110 Hz, 220 Hz (manuál s. 4). Poloha OFF v manuálu není; pořadí poloh po otočení neověřeno.",
+     "x": 225.0,
+     "y": 1655,
+     "r": 50,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#20242c"
+     }
+    },
+    {
+     "id": "lf_gain",
+     "name": "LOW SHELF GAIN",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-16",
+     "maxLabel": "+16",
+     "verified": false,
+     "note": "Zisk pásma LOW SHELF ±16 dB (manuál s. 4). Typ knobu (plynulý / krokový) manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 1915,
+     "r": 52,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#9a2a22"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "eql",
+     "name": "EQL",
+     "group": "Switches",
+     "type": "button",
+     "note": "EQL: zapíná ekvalizér („Activates Equalizer“, manuál s. 4 a 7).",
+     "verified": false,
+     "x": 225.0,
+     "y": 2120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        225.0,
+        2120
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }
