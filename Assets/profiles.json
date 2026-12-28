@@ -8862,6 +8862,495 @@
      }
     }
    ]
+  },
+  {
+   "id": "amsneve.1073lbeq",
+   "name": "AMS Neve 1073LB EQ",
+   "manufacturer": "AMS Neve",
+   "formFactor": "500 series, 1 slot",
+   "slots500": 1,
+   "kind": "eq",
+   "category": "mixing",
+   "w": 450,
+   "h": 2300,
+   "image": "neve1073lbeq.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a hodnoty podle manuálu AMS Neve, rozmístění orientační – z fotky se nečte. Na skutečném panelu jsou volič kmitočtu a knob zisku soustředné (vnější kotouč + vnitřní knob).",
+   "sources": [
+    "AMS Neve 1073LB EQ User Manual, part no. 527-400, Issue 3.1 (2013), s. 5 Front Panel Controls, s. 8 Audio Specifications; ams-neve.com/wp-content/uploads/2021/08/1073lbequsermanualiss3.1.pdf"
+   ],
+   "openQuestions": [
+    "Soustředné ovladače (vnější volič + vnitřní knob) jsou v kresbě rozložené pod sebe – skutečné rozmístění neověřeno, pošli fotku zepředu.",
+    "Pořadí poloh voličů (HPF, MID, LF) po otočení neověřeno; poloha OFF v manuálu není.",
+    "Potisk stupnic knobů zisku a aretace na 0 dB – manuál neuvádí.",
+    "LED „Sig“ (−26 / zelená / červená od +24 dB) se neukládá – jen ukazatel úrovně."
+   ],
+   "controls": [
+    {
+     "id": "hpf",
+     "name": "HI PASS FILTER",
+     "group": "",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "50 Hz",
+      "80 Hz",
+      "160 Hz",
+      "300 Hz"
+     ],
+     "verified": false,
+     "note": "Horní propust 50 / 80 / 160 / 300 Hz, 18 dB/okt (manuál s. 5). Modrý vnější volič v horní pozici; poloha OFF v manuálu není; pořadí poloh po otočení neověřeno.",
+     "x": 225.0,
+     "y": 300,
+     "r": 50,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#2a4f9a"
+     }
+    },
+    {
+     "id": "hf_gain",
+     "name": "HI FREQ CUT/BOOST",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-16",
+     "maxLabel": "+16",
+     "verified": false,
+     "note": "Shelving s pevným kmitočtem 12 kHz, plynulý zisk ±16 dB (manuál s. 5). Potisk stupnice a aretaci na 0 dB manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 560,
+     "r": 52,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#5a5f66"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "mid_freq",
+     "name": "MID FREQ SELECT",
+     "group": "",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "0.36 kHz",
+      "0.7 kHz",
+      "1.6 kHz",
+      "3.2 kHz",
+      "4.8 kHz",
+      "7.2 kHz"
+     ],
+     "verified": false,
+     "note": "Volič kmitočtu MID FREQ: 0.36 kHz, 0.7 kHz, 1.6 kHz, 3.2 kHz, 4.8 kHz, 7.2 kHz (manuál s. 5). Na panelu vnější kotouč kolem knobu zisku; poloha OFF v manuálu není; pořadí poloh po otočení neověřeno.",
+     "x": 225.0,
+     "y": 940,
+     "r": 50,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#8a2a22"
+     }
+    },
+    {
+     "id": "mid_gain",
+     "name": "MID FREQ CUT/BOOST",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-18",
+     "maxLabel": "+18",
+     "verified": false,
+     "note": "Peak s pevným Q, plynulý zisk ±18 dB (manuál s. 5). Potisk stupnice a aretaci na 0 dB manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 1190,
+     "r": 52,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#5a5f66"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "lf_freq",
+     "name": "LOW FREQ SELECT",
+     "group": "",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "35 Hz",
+      "60 Hz",
+      "110 Hz",
+      "220 Hz"
+     ],
+     "verified": false,
+     "note": "Volič kmitočtu LOW FREQ: 35 Hz, 60 Hz, 110 Hz, 220 Hz (manuál s. 5). Na panelu vnější kotouč kolem knobu zisku; poloha OFF v manuálu není; pořadí poloh po otočení neověřeno.",
+     "x": 225.0,
+     "y": 1440,
+     "r": 50,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#8a2a22"
+     }
+    },
+    {
+     "id": "lf_gain",
+     "name": "LOW FREQ CUT/BOOST",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-16",
+     "maxLabel": "+16",
+     "verified": false,
+     "note": "Shelving, plynulý zisk ±16 dB (manuál s. 5). Potisk stupnice a aretaci na 0 dB manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 1690,
+     "r": 52,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#5a5f66"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "eq",
+     "name": "EQ IN/OUT",
+     "group": "Switches",
+     "type": "button",
+     "note": "EQ: zapíná / vypíná (bypass) ekvalizér; sousední LED svítí zeleně, když je EQ v cestě (manuál s. 5).",
+     "verified": false,
+     "x": 225.0,
+     "y": 2080,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        225.0,
+        2080
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#36c24a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "elysia.xpressor500",
+   "name": "elysia xpressor 500",
+   "manufacturer": "elysia",
+   "formFactor": "500 series, 1 slot",
+   "slots500": 1,
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 450,
+   "h": 2300,
+   "image": "xpressor500.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle manuálu elysia, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "elysia xpressor 500 manual v1.0 (2010), s. 4–5 Controls, s. 7–11 Auto Fast / Log Release / Warm Mode / Ratio / GRL; images.thomann.de/pics/prod/259750_manual.pdf"
+   ],
+   "openQuestions": [
+    "Manuál v1.0 neuvádí číselné rozsahy ani potisk stupnic (Threshold, Attack, Release, Ratio, SCF, GR Limit, Gain, Mix) – ukládá se poloha.",
+    "Typ ovladače u Auto Fast a Log Rel manuál výslovně neuvádí (u Warm a Hit It! jde o tlačítka) – v profilu jako tlačítka, ověřit fotkou.",
+    "Rozmístění na panelu neověřeno (kresba v manuálu se nepřečetla) – pošli fotku zepředu.",
+    "GR metr a GRL LED se neukládají – jen ukazatele."
+   ],
+   "controls": [
+    {
+     "id": "threshold",
+     "name": "Threshold",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Pracovní bod kompresoru: když vstup překročí nastavenou hodnotu, začne komprese (manuál s. 4). Rozsah a potisk stupnice manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 220,
+     "r": 55,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "attack",
+     "name": "Attack",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Náběh: čas, za který kompresor dosáhne 10 dB zeslabení (manuál s. 4). Rozsah a potisk stupnice manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 420,
+     "r": 55,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "release",
+     "name": "Release",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Doběh: čas od poklesu signálu pod práh do návratu na jednotkový zisk (manuál s. 4). Rozsah a potisk stupnice manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 620,
+     "r": 55,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "ratio",
+     "name": "Ratio",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Poměr komprese; umí i záporné poměry (příklady 1:1, 1:2, 1:∞, manuál s. 4 a 10). Rozsah a potisk stupnice manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 820,
+     "r": 55,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "scf",
+     "name": "SCF",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Laditelný low-cut filtr v sidechainu proti přehnané kompresi a pumpování basů (manuál s. 5). Rozsah a potisk stupnice manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 1020,
+     "r": 55,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "grl",
+     "name": "GR Limit",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Omezuje řídicí napětí = maximální zeslabení; funkce je vždy aktivní (manuál s. 5 a 11). Rozsah a potisk stupnice manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 1220,
+     "r": 55,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "gain",
+     "name": "Gain",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Make-up zisk: vyrovná ztrátu hlasitosti způsobenou kompresí (manuál s. 5). Rozsah a potisk stupnice manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 1420,
+     "r": 55,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "mix",
+     "name": "Mix",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Poměr přímého a komprimovaného signálu (paralelní komprese, manuál s. 5). Rozsah a potisk stupnice manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 1620,
+     "r": 55,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "autofast",
+     "name": "Auto Fast",
+     "group": "Switches",
+     "type": "button",
+     "note": "Poloautomatika: při rychlých hlasitých špičkách sama zkrátí attack (manuál s. 7).",
+     "verified": false,
+     "x": 130,
+     "y": 1880,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        130,
+        1880
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "logrel",
+     "name": "Log Rel",
+     "group": "Switches",
+     "type": "button",
+     "note": "Logaritmická křivka doběhu místo lineární (manuál s. 8).",
+     "verified": false,
+     "x": 320,
+     "y": 1880,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        320,
+        1880
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "warm",
+     "name": "Warm",
+     "group": "Switches",
+     "type": "button",
+     "note": "Warm Mode: druhá zvuková barva – mění spektrum, harmonické a transienty (manuál s. 9).",
+     "verified": false,
+     "x": 130,
+     "y": 2020,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        130,
+        2020
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "hitit",
+     "name": "Hit It!",
+     "group": "Switches",
+     "type": "button",
+     "note": "Zapne kompresor (LED svítí), nebo hardwarový bypass; GR metr zůstává aktivní (manuál s. 5).",
+     "verified": false,
+     "x": 320,
+     "y": 2020,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        320,
+        2020
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }

@@ -365,6 +365,35 @@
     "lf_gain": "LOW SHELF GAIN: zdvih nebo útlum basů ±16 dB na zvoleném kmitočtu.",
     "eql": "EQL: zapne ekvalizér. Když EQ nic nedělá, zkontroluj, že je EQL stisknuté."
    }
+  },
+  "amsneve.1073lbeq": {
+   "source": "manuál AMS Neve 1073LB EQ Issue 3.1, s. 5 a 8",
+   "controls": {
+    "hpf": "HI PASS FILTER (modrý vnější kotouč nahoře): ořízne basy pod 50, 80, 160 nebo 300 Hz strmostí 18 dB/okt. Modrá barva značí, že nesouvisí s knobem uprostřed (HF).",
+    "hf_gain": "HI FREQ CUT/BOOST (vnitřní knob nahoře): plynulý výškový shelving ±16 dB na pevném kmitočtu 12 kHz.",
+    "mid_freq": "MID FREQ SELECT (vnější kotouč uprostřed): střed pásma 0,36 / 0,7 / 1,6 / 3,2 / 4,8 / 7,2 kHz.",
+    "mid_gain": "MID FREQ CUT/BOOST (vnitřní knob uprostřed): plynulý zdvih/útlum středu ±18 dB, pevné Q.",
+    "lf_freq": "LOW FREQ SELECT (vnější kotouč dole): kmitočet basového shelvingu 35, 60, 110 nebo 220 Hz.",
+    "lf_gain": "LOW FREQ CUT/BOOST (vnitřní knob dole): plynulý basový shelving ±16 dB.",
+    "eq": "EQ IN/OUT: zapne EQ do cesty (LED vedle svítí zeleně), nebo ho obejde (LED nesvítí). Tip: přepínej pro porovnání s/bez EQ."
+   }
+  },
+  "elysia.xpressor500": {
+   "source": "manuál elysia xpressor 500 v1.0, s. 4–11",
+   "controls": {
+    "threshold": "THRESHOLD: práh komprese – nad touto úrovní začne kompresor zeslabovat. Níž = víc komprese.",
+    "attack": "ATTACK: náběh – čas, za který kompresor dosáhne 10 dB zeslabení. Pomalejší propustí transienty.",
+    "release": "RELEASE: doběh – jak rychle se kompresor po poklesu signálu pod práh vrátí na jednotkový zisk.",
+    "ratio": "RATIO: poměr komprese od 1:1 přes 1:∞ až po záporné poměry – specialita xpressoru (podrobně manuál s. 10).",
+    "scf": "SCF (Sidechain Filter): laditelný low-cut v sidechainu – kompresor pak méně reaguje na basy, méně pumpuje.",
+    "grl": "GR LIMIT: omezí maximální zeslabení (řídicí napětí). Když svítí GRL LED, je limit dosažen. Funkce je vždy zapnutá.",
+    "gain": "GAIN: make-up zisk – dorovná hlasitost ztracenou kompresí.",
+    "mix": "MIX: poměr suchého a komprimovaného signálu – paralelní komprese přímo v modulu.",
+    "autofast": "AUTO FAST: při rychlých a hlasitých špičkách automaticky zkrátí attack, jinak platí nastavený attack.",
+    "logrel": "LOG REL: doběh po logaritmické křivce místo lineární – přirozenější návrat.",
+    "warm": "WARM: druhá zvuková barva – změní spektrum, harmonické a reakci na transienty (měkčí).",
+    "hitit": "HIT IT!: zapne kompresor (LED svítí), nebo ho obejde hardwarovým bypassem. GR metr ukazuje i v bypassu."
+   }
   }
  }
 }

@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 26 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 28 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -308,6 +308,18 @@ int main (int argc, char** argv)
         CHECK (entry ("heritage.73eqjr", "lf_freq", "30 Hz", v) && v.pos == 0);
         CHECK (! entry ("heritage.73eqjr", "lf_freq", "35 Hz", v));         // 35 Hz ma 1084, ne 73 EQ JR
         CHECK (! entry ("heritage.73eqjr", "hf_freq", "OFF", v));           // OFF manual neuvadi
+        // beh 28. 12. 13:16: AMS Neve 1073LB EQ a elysia xpressor 500 (jen rucni zadani, layoutVerified = false)
+        for (auto* id : { "amsneve.1073lbeq", "elysia.xpressor500" })
+        {
+            auto* pr = rm::findProfile (id);
+            CHECK (pr != nullptr && ! pr->layoutVerified && pr->sources.size() > 0 && rm::loadAsset (pr->image).isValid());
+        }
+        CHECK (rm::findProfile ("amsneve.1073lbeq")->controls.size() == 7 && rm::findProfile ("elysia.xpressor500")->controls.size() == 12);
+        CHECK (entry ("amsneve.1073lbeq", "hpf", "300 Hz", v) && v.pos == 3);
+        CHECK (entry ("amsneve.1073lbeq", "lf_freq", "35 Hz", v) && v.pos == 0);
+        CHECK (entry ("amsneve.1073lbeq", "mid_freq", "4.8 kHz", v) && v.pos == 4);
+        CHECK (! entry ("amsneve.1073lbeq", "hpf", "45 Hz", v));            // 45 Hz ma 1084, ne 1073LB EQ
+        CHECK (rm::findProfile ("amsneve.1073lbeq")->find ("hf_freq") == nullptr);  // HF pevne 12 kHz, bez volice
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
         rm::ControlValue a; a.known = true; a.pos = 4; CHECK (rm::entryText (*att, a) == "3 ms");
@@ -1579,9 +1591,9 @@ int main (int argc, char** argv)
         e->openBrowser(); pump (20);
         CHECK (e->browser.isVisible() && e->browser.visibleIds().contains ("amsneve.1073lb") && ! e->browser.visibleIds().contains ("elysia.xfilter.500"));
         e->browser.search.setText ("neve", true); pump (10);
-        CHECK (e->browser.visibleIds().size() == 2 && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1084"));
+        CHECK (e->browser.visibleIds().size() == 3 && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1084") && e->browser.visibleIds().contains ("amsneve.1073lbeq"));
         e->browser.search.setText ("1073", true); pump (10);
-        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds()[0] == "amsneve.1073lb");
+        CHECK (e->browser.visibleIds().size() == 2 && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1073lbeq"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
         CHECK (e->browser.visibleIds().size() == 3);

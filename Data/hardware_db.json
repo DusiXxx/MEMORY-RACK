@@ -250,7 +250,7 @@
    "format": "500",
    "status": "plán",
    "manual": "",
-   "note": ""
+   "note": "Hotový je EQ modul 1073LB EQ (amsneve.1073lbeq, běh 28. 12. 13:16); předzesilovač 1073LB má profil amsneve.1073lb. Kombinovaný 1073 500 modul zatím ne."
   },
   {
    "id": "api.550b",
@@ -328,8 +328,8 @@
    "model": "xpressor 500",
    "kind": "compressor",
    "format": "500",
-   "status": "plán",
-   "manual": "",
+   "status": "profil hotový – běh 28. 12. 13:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "images.thomann.de/pics/prod/259750_manual.pdf (xpressor 500 manual v1.0)",
    "note": ""
   },
   {
@@ -550,6 +550,16 @@
    "format": "lunchbox",
    "status": "plán",
    "manual": "",
+   "note": ""
+  },
+  {
+   "id": "amsneve.1073lbeq",
+   "manufacturer": "AMS Neve",
+   "model": "1073LB EQ",
+   "kind": "eq",
+   "format": "500",
+   "status": "profil hotový – běh 28. 12. 13:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "ams-neve.com/wp-content/uploads/2021/08/1073lbequsermanualiss3.1.pdf",
    "note": ""
   }
  ]

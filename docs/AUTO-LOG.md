@@ -2,6 +2,17 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-28 13:16 – naplánovaný běh
+- **Nové přístroje (jen ruční zadání, z fotky se nečtou – rozmístění neověřené):**
+  - AMS Neve 1073LB EQ (`amsneve.1073lbeq`, 7 ovladačů): HPF 50/80/160/300 Hz (18 dB/okt), HF shelving ±16 dB pevně 12 kHz, MID 0,36–7,2 kHz ±18 dB, LF 35/60/110/220 Hz ±16 dB, EQ IN/OUT. Zdroj: 1073LB EQ User Manual Issue 3.1, s. 5 a 8. Soustředné ovladače jsou v kresbě rozložené pod sebe (openQuestions).
+  - elysia xpressor 500 (`elysia.xpressor500`, 12 ovladačů): Threshold, Attack, Release, Ratio, SCF, GR Limit, Gain, Mix, Auto Fast, Log Rel, Warm, Hit It!. Zdroj: xpressor 500 manual v1.0, s. 4–11. Manuál neuvádí číselné rozsahy → ukládá se poloha.
+  - Nápovědy ke všem 19 novým ovladačům; builder `Tools/build_gear_2026_12_28c.py`; testy zápisu hodnot v Tests.cpp; test hledání v knihovně („neve“, „1073“) upraven na nový počet.
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0).
+- Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 4356 kontrol OK, 0 selhalo (před: 4110); nápověda 264/264 ovladačů; profilů 28.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: elysia mpressor 500 a Lindell 7X-500 (manuály jinde než fullcompass/gear4music), patchbaye, Rupert Neve Portico II; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-28 11:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Heritage Audio 73 EQ JR (`heritage.73eqjr`, 8 ovladačů): LINE INPUT GAIN (+6 až −20 dB), HIGH SHELF 10/12/16/20 kHz ±16 dB, MID PEAK 0,36/0,7/1,6/3,2/4,8/7,2 kHz ±18 dB, LOW SHELF 30/60/110/220 Hz ±16 dB, EQL. Zdroj: manuál Rev. 1.0 (2022), s. 4, 6, 7. HPF ani OFF polohy manuál neuvádí → nejsou v profilu. Builder `Tools/build_gear_2026_12_28b.py`, nápovědy ke všem 8 ovladačům, testy zápisu hodnot v Tests.cpp. Předzesilovač 73JR dál „plán“.
 - **elysia mpressor 500 a Lindell 7X-500 nehotové:** čtení jejich manuálů (fullcompass.com, gear4music.com) zablokoval automatický režim – neobcházel jsem to jinou cestou.
