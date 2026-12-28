@@ -2,6 +2,13 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-28 16:16 – naplánovaný běh
+- **Nic nového nepřidáno:** čtení manuálů z webu (elysia mpressor 500 – manuals.online/manualshive, dbx PB48 – manualsdir) v tomto běhu zablokoval automatický režim. Neobcházel jsem to jinou cestou; bez manuálu nic nevymýšlím.
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0).
+- Fotky z internetu: fetch_open_photos 0 nových.
+- Kontrola main (b76a4b9): celý běh testů 4356 kontrol OK, 0 selhalo; nápověda 264/264 ovladačů; umělá sada 761/910, 1 špatně → beze změny.
+- Další běh: elysia mpressor 500, dbx PB48, Lindell 7X-500, Portico II – jen pokud půjde číst manuály; jinak ladění čtení, až bude Mac připojený.
+
 ## 2026-12-28 13:16 – naplánovaný běh
 - **Nové přístroje (jen ruční zadání, z fotky se nečtou – rozmístění neověřené):**
   - AMS Neve 1073LB EQ (`amsneve.1073lbeq`, 7 ovladačů): HPF 50/80/160/300 Hz (18 dB/okt), HF shelving ±16 dB pevně 12 kHz, MID 0,36–7,2 kHz ±18 dB, LF 35/60/110/220 Hz ±16 dB, EQ IN/OUT. Zdroj: 1073LB EQ User Manual Issue 3.1, s. 5 a 8. Soustředné ovladače jsou v kresbě rozložené pod sebe (openQuestions).
