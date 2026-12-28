@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 28 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 30 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -320,6 +320,27 @@ int main (int argc, char** argv)
         CHECK (entry ("amsneve.1073lbeq", "mid_freq", "4.8 kHz", v) && v.pos == 4);
         CHECK (! entry ("amsneve.1073lbeq", "hpf", "45 Hz", v));            // 45 Hz ma 1084, ne 1073LB EQ
         CHECK (rm::findProfile ("amsneve.1073lbeq")->find ("hf_freq") == nullptr);  // HF pevne 12 kHz, bez volice
+        // beh 28. 12. 19:16: API 550A (jen rucni zadani, layoutVerified = false)
+        {
+            auto* pr = rm::findProfile ("api.550a");
+            CHECK (pr != nullptr && ! pr->layoutVerified && pr->sources.size() > 0 && rm::loadAsset (pr->image).isValid() && pr->controls.size() == 10);
+        }
+        CHECK (entry ("api.550a", "mf_freq", "1.5 kHz", v) && v.pos == 4);
+        CHECK (entry ("api.550a", "hf_freq", "20 kHz", v) && v.pos == 6);
+        CHECK (entry ("api.550a", "lf_gain", "+9 dB", v) && v.pos == 9);
+        CHECK (entry ("api.550a", "hf_gain", "-2 dB", v) && v.pos == 4);
+        CHECK (! entry ("api.550a", "mf_gain", "+3 dB", v));                // krok 3 dB API 550A nema
+        CHECK (! entry ("api.550a", "lf_freq", "75 Hz", v));                // 75 Hz ma 550b, ne 550A
+        CHECK (rm::findProfile ("api.550a")->find ("mf_shape") == nullptr); // MF je vzdy peak
+        // beh 28. 12. 19:16: Golden Age Project PRE-73 Premier (jen rucni zadani, layoutVerified = false)
+        {
+            auto* pr = rm::findProfile ("goldenage.pre73premier");
+            CHECK (pr != nullptr && ! pr->layoutVerified && pr->sources.size() > 0 && rm::loadAsset (pr->image).isValid() && pr->controls.size() == 10);
+        }
+        CHECK (entry ("goldenage.pre73premier", "hpf", "OFF", v) && v.pos == 1);
+        CHECK (entry ("goldenage.pre73premier", "air", "6 dB", v) && v.pos == 2);
+        CHECK (entry ("goldenage.pre73premier", "mic_line", "LINE", v) && v.pos == 1);
+        CHECK (! entry ("goldenage.pre73premier", "air", "12 dB", v));      // AIR ma jen 3 a 6 dB
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
         rm::ControlValue a; a.known = true; a.pos = 4; CHECK (rm::entryText (*att, a) == "3 ms");
@@ -1596,7 +1617,7 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 2 && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1073lbeq"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
-        CHECK (e->browser.visibleIds().size() == 3);
+        CHECK (e->browser.visibleIds().size() == 4);
         e->browser.kindBox.setSelectedId (1, juce::sendNotificationSync);
         e->browser.formatBox.setSelectedId (4, juce::sendNotificationSync);     // patchbaye
         CHECK (e->browser.visibleIds().size() == 2);

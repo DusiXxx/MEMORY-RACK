@@ -394,6 +394,36 @@
     "warm": "WARM: druhá zvuková barva – změní spektrum, harmonické a reakci na transienty (měkčí).",
     "hitit": "HIT IT!: zapne kompresor (LED svítí), nebo ho obejde hardwarovým bypassem. GR metr ukazuje i v bypassu."
    }
+  },
+  "api.550a": {
+   "source": "oficiální stránka API 550A (apiaudio.com/product/550a-discrete-3-band-eq/) a brožura br550a.pdf",
+   "controls": {
+    "hf_freq": "HF FREQ: kmitočet výškového pásma – 2,5 / 5 / 7 / 10 / 12,5 / 15 / 20 kHz. S tlačítkem PEAK/SHELF volíš tvar.",
+    "hf_gain": "HF dB: krokový zdvih/útlum výšek 2, 4, 6, 9 nebo 12 dB nahoru i dolů. API „proportional Q“: při velkém zdvihu se pásmo zužuje.",
+    "hf_shape": "HF PEAK/SHELF: výškové pásmo jako zvon (peak), nebo jako shelving (zvedne/ubere vše nad kmitočtem).",
+    "mf_freq": "MF FREQ: střed pásma – 200 / 400 / 600 / 800 Hz, 1,5 / 3 / 5 kHz. Středové pásmo je vždy peak.",
+    "mf_gain": "MF dB: krokový zdvih/útlum středů 2, 4, 6, 9 nebo 12 dB nahoru i dolů.",
+    "lf_freq": "LF FREQ: kmitočet basového pásma – 30 / 40 / 50 / 100 / 200 / 300 / 400 Hz. S tlačítkem PEAK/SHELF volíš tvar.",
+    "lf_gain": "LF dB: krokový zdvih/útlum basů 2, 4, 6, 9 nebo 12 dB nahoru i dolů.",
+    "lf_shape": "LF PEAK/SHELF: basové pásmo jako zvon (peak), nebo jako shelving (zvedne/ubere vše pod kmitočtem).",
+    "filter": "FILTER: páčka vloží pásmový filtr 50 Hz – 15 kHz (ořízne extrémní basy i výšky). Funguje nezávisle na EQ, i když je EQ vypnutý.",
+    "eq_in": "IN: tiše zařadí ekvalizér do cesty (kontrolka svítí). Tip: přepínej pro porovnání s/bez EQ."
+   }
+  },
+  "goldenage.pre73premier": {
+   "source": "manuál Golden Age Project PRE-73 PREMIER (adorama.com/col/productManuals/GAPRE73PREMR.pdf)",
+   "controls": {
+    "mic_line": "MIC/LINE: volba vstupu – mikrofon (impedance 1200 Ω, s LOW-Z 300 Ω), nebo linka (10 kΩ, zisk o 30 dB nižší).",
+    "di": "DI: zapne přední nástrojový vstup (jack TS, cca 100 kΩ) – kytara, baskytara, klávesy.",
+    "phantom": "48 V: fantomové napájení pro mikrofony, které ho potřebují (kondenzátorové). Páskové mikrofony opatrně.",
+    "lowz": "LOW-Z: sníží vstupní impedanci v režimu MIC z 1200 na 300 Ω – mění barvu a reakci některých mikrofonů.",
+    "phase": "PHASE: otočí fázi signálu. Tip: použij při snímání více mikrofony, když zvuk „řídne“.",
+    "pad": "OUTPUT PAD: ztlumí výstup asi o 14 dB za výstupním trafem – můžeš víc vybudit předzesilovač bez přetížení dalšího zařízení.",
+    "hpf": "HIGH PASS: ořezání basů 6 dB/okt – HP1 asi 80 Hz, HP2 asi 200 Hz, střední poloha = vypnuto.",
+    "air": "AIR: jemný zdvih „vzduchu“ o 3 nebo 6 dB na 30 kHz; střední poloha = vypnuto.",
+    "gain": "GAIN: krokový zisk 20–80 dB v režimu MIC (v LINE o 30 dB méně). Hlavní nastavení úrovně a barvy.",
+    "output": "OUTPUT: výstupní úroveň. Pro nejčistší zvuk nech blízko maxima a úroveň nastav GAINem; níž stažený OUTPUT + vyšší GAIN = víc přebuzení."
+   }
   }
  }
 }

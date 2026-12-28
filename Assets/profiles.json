@@ -9351,6 +9351,628 @@
      }
     }
    ]
+  },
+  {
+   "id": "api.550a",
+   "name": "API 550A",
+   "manufacturer": "API",
+   "formFactor": "500 series, 1 slot",
+   "slots500": 1,
+   "kind": "eq",
+   "category": "mixing",
+   "w": 450,
+   "h": 1576,
+   "image": "api550a.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Hodnoty podle oficiální stránky API, rozmístění orientační – z fotky se nečte. Na skutečném panelu jsou kmitočet a zisk každého pásma jeden soustředný dvojitý ovladač; v kresbě jsou vedle sebe.",
+   "sources": [
+    "API 550A – oficiální produktová stránka, Specifications (Controls, Toggle Switch, Push Button); apiaudio.com/product/550a-discrete-3-band-eq/ (čteno 28. 12. 2026)",
+    "API 550A brožura; apiaudio.com/docs/brochures/br550a.pdf (max. ±12 dB, peak/shelf u LF a HF, band-pass filtr nezávislý na EQ)"
+   ],
+   "openQuestions": [
+    "Soustředné ovladače (kmitočet + zisk) jsou v kresbě rozložené vedle sebe – skutečné rozmístění a který kroužek je kmitočet neověřeno, pošli fotku zepředu.",
+    "Pořadí poloh voličů kmitočtu po otočení neověřeno.",
+    "Poloha 0 dB na voliči zisku: stránka uvádí kroky 2/4/6/9/12 dB nahoru i dolů, střední 0 dB je odvozená.",
+    "Polohy páčky FILTER a tlačítek PEAK/SHELF (která je která) neověřeny; oficiální recall sheet (apiaudio.com, 550A_recall-sheet_2025.pdf) se v tomto běhu nepodařilo přečíst."
+   ],
+   "controls": [
+    {
+     "id": "hf_freq",
+     "name": "HF FREQ",
+     "group": "",
+     "type": "stepped",
+     "steps": 7,
+     "options": [
+      "2.5 kHz",
+      "5 kHz",
+      "7 kHz",
+      "10 kHz",
+      "12.5 kHz",
+      "15 kHz",
+      "20 kHz"
+     ],
+     "verified": false,
+     "note": "Volič kmitočtu pásma HF, 7 poloh: 2.5 kHz, 5 kHz, 7 kHz, 10 kHz, 12.5 kHz, 15 kHz, 20 kHz (oficiální stránka API). Na panelu je to část soustředného dvojitého ovladače spolu se ziskem; pořadí poloh po otočení a který kroužek je kmitočet, neověřeno.",
+     "x": 120,
+     "y": 250,
+     "r": 42,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "hf_gain",
+     "name": "HF dB",
+     "group": "",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "-12 dB",
+      "-9 dB",
+      "-6 dB",
+      "-4 dB",
+      "-2 dB",
+      "0 dB",
+      "+2 dB",
+      "+4 dB",
+      "+6 dB",
+      "+9 dB",
+      "+12 dB"
+     ],
+     "verified": false,
+     "note": "Krokový zdvih / útlum 2, 4, 6, 9 a 12 dB nahoru i dolů (oficiální stránka API), rozsah −12 až +12 dB. Poloha 0 dB uprostřed je odvozená z rozsahu, potisk neověřen.",
+     "x": 330,
+     "y": 250,
+     "r": 42,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "hf_shape",
+     "name": "HF PEAK/SHELF",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "PEAK",
+      "SHELF"
+     ],
+     "verified": false,
+     "note": "Přepínač (na panelu tlačítko): pásmo HF jako peak, nebo shelf (oficiální stránka API). Která poloha tlačítka je která, neověřeno.",
+     "x": 225.0,
+     "y": 420,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        195.0,
+        420
+       ],
+       [
+        255.0,
+        420
+       ]
+      ],
+      "colour": "#e0e0e0"
+     }
+    },
+    {
+     "id": "mf_freq",
+     "name": "MF FREQ",
+     "group": "",
+     "type": "stepped",
+     "steps": 7,
+     "options": [
+      "200 Hz",
+      "400 Hz",
+      "600 Hz",
+      "800 Hz",
+      "1.5 kHz",
+      "3 kHz",
+      "5 kHz"
+     ],
+     "verified": false,
+     "note": "Volič kmitočtu pásma MF, 7 poloh: 200 Hz, 400 Hz, 600 Hz, 800 Hz, 1.5 kHz, 3 kHz, 5 kHz (oficiální stránka API). Na panelu je to část soustředného dvojitého ovladače spolu se ziskem; pořadí poloh po otočení a který kroužek je kmitočet, neověřeno.",
+     "x": 120,
+     "y": 620,
+     "r": 42,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "mf_gain",
+     "name": "MF dB",
+     "group": "",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "-12 dB",
+      "-9 dB",
+      "-6 dB",
+      "-4 dB",
+      "-2 dB",
+      "0 dB",
+      "+2 dB",
+      "+4 dB",
+      "+6 dB",
+      "+9 dB",
+      "+12 dB"
+     ],
+     "verified": false,
+     "note": "Krokový zdvih / útlum 2, 4, 6, 9 a 12 dB nahoru i dolů (oficiální stránka API), rozsah −12 až +12 dB. Poloha 0 dB uprostřed je odvozená z rozsahu, potisk neověřen.",
+     "x": 330,
+     "y": 620,
+     "r": 42,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "lf_freq",
+     "name": "LF FREQ",
+     "group": "",
+     "type": "stepped",
+     "steps": 7,
+     "options": [
+      "30 Hz",
+      "40 Hz",
+      "50 Hz",
+      "100 Hz",
+      "200 Hz",
+      "300 Hz",
+      "400 Hz"
+     ],
+     "verified": false,
+     "note": "Volič kmitočtu pásma LF, 7 poloh: 30 Hz, 40 Hz, 50 Hz, 100 Hz, 200 Hz, 300 Hz, 400 Hz (oficiální stránka API). Na panelu je to část soustředného dvojitého ovladače spolu se ziskem; pořadí poloh po otočení a který kroužek je kmitočet, neověřeno.",
+     "x": 120,
+     "y": 990,
+     "r": 42,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "lf_gain",
+     "name": "LF dB",
+     "group": "",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "-12 dB",
+      "-9 dB",
+      "-6 dB",
+      "-4 dB",
+      "-2 dB",
+      "0 dB",
+      "+2 dB",
+      "+4 dB",
+      "+6 dB",
+      "+9 dB",
+      "+12 dB"
+     ],
+     "verified": false,
+     "note": "Krokový zdvih / útlum 2, 4, 6, 9 a 12 dB nahoru i dolů (oficiální stránka API), rozsah −12 až +12 dB. Poloha 0 dB uprostřed je odvozená z rozsahu, potisk neověřen.",
+     "x": 330,
+     "y": 990,
+     "r": 42,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "lf_shape",
+     "name": "LF PEAK/SHELF",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "PEAK",
+      "SHELF"
+     ],
+     "verified": false,
+     "note": "Přepínač (na panelu tlačítko): pásmo LF jako peak, nebo shelf (oficiální stránka API). Která poloha tlačítka je která, neověřeno.",
+     "x": 225.0,
+     "y": 1160,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        195.0,
+        1160
+       ],
+       [
+        255.0,
+        1160
+       ]
+      ],
+      "colour": "#e0e0e0"
+     }
+    },
+    {
+     "id": "filter",
+     "name": "FILTER",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "OUT",
+      "IN"
+     ],
+     "verified": false,
+     "note": "Páčka: vloží band-pass filtr 50 Hz – 15 kHz, nezávisle na ostatním nastavení EQ (oficiální stránka a brožura API). Která poloha páčky je která, neověřeno.",
+     "x": 175.0,
+     "y": 1330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        175.0,
+        1345
+       ],
+       [
+        175.0,
+        1315
+       ]
+      ],
+      "colour": "#e0e0e0"
+     }
+    },
+    {
+     "id": "eq_in",
+     "name": "IN",
+     "group": "Switches",
+     "type": "button",
+     "note": "Tlačítko IN: zapne / vypne ekvalizaci (tiché zařazení do cesty); kontrolka svítí, když je EQ zapnutý (oficiální stránka API).",
+     "verified": false,
+     "x": 295.0,
+     "y": 1330,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        295.0,
+        1330
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#3dff6e",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "goldenage.pre73premier",
+   "name": "Golden Age Project PRE-73 Premier",
+   "manufacturer": "Golden Age Project",
+   "formFactor": "UNITE PREMIER rack kit (rozměr manuál neuvádí)",
+   "kind": "preamp",
+   "category": "mixing",
+   "w": 1200,
+   "h": 221,
+   "image": "gap73premier.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle manuálu Golden Age Project, rozmístění i rozměr orientační – z fotky se nečte.",
+   "sources": [
+    "Golden Age Project PRE-73 PREMIER – Vintage Style Preamplifier, owner's manual (s. I–II; revize neuvedena); adorama.com/col/productManuals/GAPRE73PREMR.pdf (čteno 28. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Manuál neuvádí rozměr panelu ani rozmístění ovladačů – kresba orientační, pošli fotku zepředu.",
+    "GAIN: manuál uvádí jen rozsah 20–80 dB, ne jednotlivé kroky – ukládá se poloha.",
+    "OUTPUT: číselný rozsah manuál neuvádí – ukládá se poloha.",
+    "HIGH PASS a AIR: střed = vypnuto (manuál); která krajní poloha je HP1/HP2 a 3/6 dB, neověřeno.",
+    "Typ ovladačů DI, 48 V, LOW-Z, PHASE, OUTPUT PAD (tlačítko / páčka) manuál neuvádí – v profilu jako tlačítka.",
+    "Spínač POWER a 4stupňový LED měřák výstupu se neukládají."
+   ],
+   "controls": [
+    {
+     "id": "mic_line",
+     "name": "MIC/LINE",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "MIC",
+      "LINE"
+     ],
+     "verified": false,
+     "note": "Přepíná režim mikrofon / linka; v režimu LINE je zisk o 30 dB nižší a vstupní impedance 10 kΩ (manuál). Která poloha páčky je která, neověřeno.",
+     "x": 260,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        260,
+        128
+       ],
+       [
+        260,
+        92
+       ]
+      ],
+      "colour": "#e0e0e0"
+     }
+    },
+    {
+     "id": "di",
+     "name": "DI",
+     "group": "Switches",
+     "type": "button",
+     "note": "Zapne přední nástrojový vstup TS (Hi-Z, cca 100 kΩ) (manuál).",
+     "verified": false,
+     "x": 345,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        345,
+        110
+       ]
+      ],
+      "w": 50,
+      "h": 38,
+      "colour": "#ffb020",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "phantom",
+     "name": "48 V",
+     "group": "Switches",
+     "type": "button",
+     "note": "Zapne fantomové napájení 48 V pro mikrofony, které ho potřebují (manuál).",
+     "verified": false,
+     "x": 430,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        430,
+        110
+       ]
+      ],
+      "w": 50,
+      "h": 38,
+      "colour": "#ffb020",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "lowz",
+     "name": "LOW-Z",
+     "group": "Switches",
+     "type": "button",
+     "note": "Sníží vstupní impedanci v režimu MIC z 1200 Ω na 300 Ω (manuál).",
+     "verified": false,
+     "x": 515,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        515,
+        110
+       ]
+      ],
+      "w": 50,
+      "h": 38,
+      "colour": "#ffb020",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "phase",
+     "name": "PHASE",
+     "group": "Switches",
+     "type": "button",
+     "note": "Otočí fázi (prohozením vývodů sekundáru výstupního trafa) (manuál).",
+     "verified": false,
+     "x": 600,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        600,
+        110
+       ]
+      ],
+      "w": 50,
+      "h": 38,
+      "colour": "#ffb020",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "pad",
+     "name": "OUTPUT PAD",
+     "group": "Switches",
+     "type": "button",
+     "note": "Sníží úroveň za výstupním trafem asi o 14 dB; účinek závisí na propojce JP1 (manuál).",
+     "verified": false,
+     "x": 685,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        685,
+        110
+       ]
+      ],
+      "w": 50,
+      "h": 38,
+      "colour": "#ffb020",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "hpf",
+     "name": "HIGH PASS",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "HP1 80 Hz",
+      "OFF",
+      "HP2 200 Hz"
+     ],
+     "verified": false,
+     "note": "Horní propust 6 dB/okt: HP1 asi 80 Hz, HP2 asi 200 Hz, střední poloha = filtr vypnutý (manuál). Která krajní poloha je která, neověřeno.",
+     "x": 790,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        790,
+        132
+       ],
+       [
+        790,
+        110
+       ],
+       [
+        790,
+        88
+       ]
+      ],
+      "colour": "#e0e0e0"
+     }
+    },
+    {
+     "id": "air",
+     "name": "AIR",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "3 dB",
+      "OFF",
+      "6 dB"
+     ],
+     "verified": false,
+     "note": "AIR: zdvih výšek 3 nebo 6 dB na 30 kHz, střední poloha = vypnuto (manuál). Která krajní poloha je která, neověřeno.",
+     "x": 870,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        870,
+        132
+       ],
+       [
+        870,
+        110
+       ],
+       [
+        870,
+        88
+       ]
+      ],
+      "colour": "#e0e0e0"
+     }
+    },
+    {
+     "id": "gain",
+     "name": "GAIN",
+     "group": "",
+     "type": "knob",
+     "minLabel": "20",
+     "maxLabel": "80",
+     "verified": false,
+     "note": "Krokový přepínač zisku, v režimu MIC 20–80 dB (v LINE o 30 dB méně) (manuál). Počet a hodnoty kroků manuál neuvádí – ukládá se poloha.",
+     "x": 950,
+     "y": 105,
+     "r": 42,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c03028"
+     }
+    },
+    {
+     "id": "output",
+     "name": "OUTPUT",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Potenciometr výstupní úrovně: jemné dorovnání zisku a možnost přebudit zesilovací stupeň (manuál). Číselný rozsah manuál neuvádí – ukládá se poloha.",
+     "x": 1125,
+     "y": 105,
+     "r": 36,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    }
+   ]
   }
  ]
 }

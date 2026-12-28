@@ -2,6 +2,16 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-28 19:16 – naplánovaný běh
+- **Nové přístroje (jen ruční zadání, z fotky se nečtou – rozmístění neověřené):**
+  - API 550A (`api.550a`, 10 ovladačů): HF 2,5–20 kHz, MF 200 Hz–5 kHz, LF 30–400 Hz (po 7 polohách), krokový zisk ±2/4/6/9/12 dB, PEAK/SHELF u LF a HF, FILTER (band-pass 50 Hz–15 kHz), IN. Zdroj: oficiální stránka apiaudio.com/product/550a-discrete-3-band-eq/ (Specifications) + brožura br550a.pdf. Střed 0 dB odvozen z rozsahu (openQuestions); recall sheet API se nepodařilo přečíst (schválení nepotvrzeno).
+  - Golden Age Project PRE-73 Premier (`goldenage.pre73premier`, 10 ovladačů): MIC/LINE, DI, 48 V, LOW-Z, PHASE, OUTPUT PAD (~14 dB), HIGH PASS (HP1 ~80 Hz / OFF / HP2 ~200 Hz, 6 dB/okt), AIR (3 / 6 dB na 30 kHz, střed OFF), GAIN 20–80 dB, OUTPUT. Zdroj: owner's manual (adorama.com/col/productManuals/GAPRE73PREMR.pdf). Kroky GAIN, rozsah OUTPUT a rozměr panelu manuál neuvádí → ukládá se poloha.
+  - Nápovědy ke všem 20 novým ovladačům; buildery `Tools/build_gear_2026_12_28d.py` a `..._28e.py`; testy zápisu hodnot v Tests.cpp; počet profilů 28 → 30, předzesilovačů 3 → 4.
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0).
+- Celý běh testů: 4625 kontrol OK, 0 selhalo (před: 4356); nápověda 284/284 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: API 550A recall sheet (polohy), elysia mpressor, Lindell 7X-500, Portico II, patchbaye – podle toho, co půjde číst; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-28 17:16 – naplánovaný běh
 - **Nic nového nepřidáno:** čtení oficiálního manuálu Rupert Neve Portico II Master Buss (rupertneve.com) znovu zablokovalo schvalování (žádost o povolení nikdo nepotvrdil). Neobcházel jsem to; bez manuálu nic nevymýšlím.
 - Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0).

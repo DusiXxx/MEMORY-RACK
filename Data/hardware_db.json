@@ -198,9 +198,9 @@
    "model": "550A",
    "kind": "eq",
    "format": "500",
-   "status": "plán",
-   "manual": "https://www.apiaudio.com/docs/brochures/br550a.pdf",
-   "note": "Oficiální brožura neuvádí kmitočty jednotlivých pásem (jen 7 na pásmo, ±12 dB). Najít oficiální list kmitočtů."
+   "status": "profil hotový – běh 28. 12. 19:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "https://apiaudio.com/product/550a-discrete-3-band-eq/ (Specifications); https://www.apiaudio.com/docs/brochures/br550a.pdf",
+   "note": "Kmitočty a kroky zisku z oficiální produktové stránky API. Recall sheet (polohy, potisk) zatím nepřečten."
   },
   {
    "id": "ssl.buscomp500",
@@ -378,9 +378,9 @@
    "model": "GA-73 / GAP Pre-73",
    "kind": "preamp",
    "format": "19\" 1U",
-   "status": "plán",
-   "manual": "",
-   "note": ""
+   "status": "PRE-73 Premier: profil goldenage.pre73premier hotový – běh 28. 12. 19:16 (jen ruční zadání, rozmístění neověřené); ostatní modely Premier plán",
+   "manual": "https://www.adorama.com/col/productManuals/GAPRE73PREMR.pdf",
+   "note": "Manuál neuvádí kroky GAIN, rozsah OUTPUT ani rozměr panelu."
   },
   {
    "id": "lindell.7x500",
