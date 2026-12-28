@@ -2,6 +2,18 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-28 21:14 – naplánovaný běh
+- **Nové přístroje (jen ruční zadání, z fotky se nečtou – rozmístění neověřené):**
+  - Lindell Audio 77X-500 (`lindell.77x500`, stereo, 2 sloty, 10 ovladačů): Input Level, Output Level, Comp Mix, Output Fine Trim, Attack (20–800 µs), Release (50 ms–1,1 s), Ratio 4:1 / 12:1 / 100:1, Side Chain HPF OFF / 100 / 200 Hz, LINK, Comp In. Zdroj: 77X-500 User Manual Rev.1 (2015-05-02), adorama.com/col/productManuals/LN77X500.pdf. Číselné rozsahy knobů a pořadí poloh manuál neuvádí → ukládá se poloha. Mono 7X-500 dál plán.
+  - Rupert Neve Designs Portico II Master Buss Processor (`rupertneve.portico2.mbp`, 34 ovladačů): 2× Threshold (−30…+20 dBu), Ratio (1,1:1…LIMIT), Attack, Release, Gain (−6…+20 dB), Blend (0–100 %), Texture, Limit, Comp In, FF/FB, S/C 250 Hz, RMS, Peak, Silk (OFF/Red/Blue); Width, Depth, Width EQ, Depth EQ, SFE→COMP, LINK. Zdroj: User Guide Rev-H, adorama.com/col/productManuals/RNDP2MB.pdf. Manuál si odporuje (attack 75 vs 80 ms, release 2,2 vs 3 s, ratio 20:1 vs 40:1) → zapsáno v openQuestions, ukládá se poloha.
+  - Nápovědy ke všem 44 novým ovladačům; builder `Tools/build_gear_2026_12_28f.py`; testy zápisu hodnot v Tests.cpp; počet profilů 30 → 32; test hledání „neve“ 3 → 4.
+- **SSL G bus compressor 500 nehotový:** oficiální user guide (solidstatelogic.com) neuvádí polohy ATTACK/RATIO/RELEASE/HPF ani rozsahy; obrázek panelu nešel přečíst (doména z cloudu blokovaná). Hodnoty z e-shopů nebrány.
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0).
+- Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 5985 kontrol OK, 0 selhalo (před: 4625); nápověda 328/328 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: SSL bus comp (potřeba stránka/recall sheet výrobce s polohami), elysia mpressor, Kush, Shadow Hills, patchbaye; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-28 19:16 – naplánovaný běh
 - **Nové přístroje (jen ruční zadání, z fotky se nečtou – rozmístění neověřené):**
   - API 550A (`api.550a`, 10 ovladačů): HF 2,5–20 kHz, MF 200 Hz–5 kHz, LF 30–400 Hz (po 7 polohách), krokový zisk ±2/4/6/9/12 dB, PEAK/SHELF u LF a HF, FILTER (band-pass 50 Hz–15 kHz), IN. Zdroj: oficiální stránka apiaudio.com/product/550a-discrete-3-band-eq/ (Specifications) + brožura br550a.pdf. Střed 0 dB odvozen z rozsahu (openQuestions); recall sheet API se nepodařilo přečíst (schválení nepotvrzeno).

@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 30 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 32 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -341,6 +341,19 @@ int main (int argc, char** argv)
         CHECK (entry ("goldenage.pre73premier", "air", "6 dB", v) && v.pos == 2);
         CHECK (entry ("goldenage.pre73premier", "mic_line", "LINE", v) && v.pos == 1);
         CHECK (! entry ("goldenage.pre73premier", "air", "12 dB", v));      // AIR ma jen 3 a 6 dB
+        // beh 28. 12. 21:14: Lindell Audio 77X-500 a Rupert Neve Portico II Master Buss (jen rucni zadani, layoutVerified = false)
+        {
+            auto* pr = rm::findProfile ("lindell.77x500");
+            CHECK (pr != nullptr && ! pr->layoutVerified && pr->sources.size() > 0 && rm::loadAsset (pr->image).isValid() && pr->controls.size() == 10);
+            auto* pm = rm::findProfile ("rupertneve.portico2.mbp");
+            CHECK (pm != nullptr && ! pm->layoutVerified && pm->sources.size() > 0 && rm::loadAsset (pm->image).isValid() && pm->controls.size() == 34);
+        }
+        CHECK (entry ("lindell.77x500", "ratio", "100:1", v) && v.pos == 2);
+        CHECK (entry ("lindell.77x500", "schpf", "200 Hz", v) && v.pos == 2);
+        CHECK (! entry ("lindell.77x500", "ratio", "20:1", v));               // 77X-500 ma jen 4:1, 12:1, 100:1
+        CHECK (entry ("rupertneve.portico2.mbp", "silk_a", "Silk : Blue", v) && v.pos == 2);
+        CHECK (entry ("rupertneve.portico2.mbp", "silk_b", "OFF", v) && v.pos == 0);
+        CHECK (rm::findProfile ("rupertneve.portico2.mbp")->find ("power") == nullptr);  // POWER se neuklada
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
         rm::ControlValue a; a.known = true; a.pos = 4; CHECK (rm::entryText (*att, a) == "3 ms");
@@ -1612,7 +1625,7 @@ int main (int argc, char** argv)
         e->openBrowser(); pump (20);
         CHECK (e->browser.isVisible() && e->browser.visibleIds().contains ("amsneve.1073lb") && ! e->browser.visibleIds().contains ("elysia.xfilter.500"));
         e->browser.search.setText ("neve", true); pump (10);
-        CHECK (e->browser.visibleIds().size() == 3 && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1084") && e->browser.visibleIds().contains ("amsneve.1073lbeq"));
+        CHECK (e->browser.visibleIds().size() == 4 && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1084") && e->browser.visibleIds().contains ("amsneve.1073lbeq") && e->browser.visibleIds().contains ("rupertneve.portico2.mbp"));
         e->browser.search.setText ("1073", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 2 && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1073lbeq"));
         e->browser.search.setText ("", true);

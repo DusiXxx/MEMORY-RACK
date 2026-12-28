@@ -9973,6 +9973,1082 @@
      }
     }
    ]
+  },
+  {
+   "id": "lindell.77x500",
+   "name": "Lindell Audio 77X-500",
+   "manufacturer": "Lindell Audio",
+   "formFactor": "500 series, 2 sloty (stereo)",
+   "slots500": 2,
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 760,
+   "h": 1334,
+   "image": "lindell77x500.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle manuálu Lindell Audio, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "Lindell Audio 77X-500 User Manual, 2015-05-02 Rev.1 (popis panelu, Features, Specs); adorama.com/col/productManuals/LN77X500.pdf (čteno 28. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Manuál 77X-500 Rev.1 neuvádí číselné rozsahy Input, Output, Comp Mix a Output Fine Trim – ukládá se poloha.",
+    "Attack 20–800 µs a Release 50 ms–1,1 s (Specs), ale potisk stupnice a směr manuál neuvádí – ukládá se poloha.",
+    "Pořadí poloh Ratio (4:1 / 12:1 / 100:1) a SC HPF (OFF / 100 / 200 Hz) na panelu neověřeno.",
+    "Rozmístění na panelu neověřeno (kresba v manuálu se nepřečetla) – pošli fotku zepředu.",
+    "Profil je pro stereo 77X-500; mono 7X-500 (lindell.7x500) zůstává v plánu – jeho manuál se nečetl.",
+    "20LED GR metr se neukládá – jen ukazatel."
+   ],
+   "controls": [
+    {
+     "id": "input",
+     "name": "Input Level",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Vstupní úroveň – určuje míru komprese (manuál). Číselný rozsah manuál neuvádí. Ukládá se poloha.",
+     "x": 200,
+     "y": 220,
+     "r": 70,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "output",
+     "name": "Output Level",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Výstupní úroveň / make-up zisk (manuál). Číselný rozsah manuál neuvádí. Ukládá se poloha.",
+     "x": 560,
+     "y": 220,
+     "r": 70,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "mix",
+     "name": "Comp Mix",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Poměr přímého a komprimovaného signálu – paralelní komprese (manuál). Číselný rozsah manuál neuvádí. Ukládá se poloha.",
+     "x": 200,
+     "y": 480,
+     "r": 70,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "trim",
+     "name": "Output Fine Trim",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Jemné doladění výstupní úrovně (manuál). Číselný rozsah manuál neuvádí. Ukládá se poloha.",
+     "x": 560,
+     "y": 480,
+     "r": 70,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "attack",
+     "name": "Attack",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Náběh 20–800 µs (Specs). Který konec stupnice je rychlý, manuál neuvádí. Ukládá se poloha.",
+     "x": 200,
+     "y": 740,
+     "r": 70,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "release",
+     "name": "Release",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Doběh 50 ms–1,1 s (Specs). Který konec stupnice je rychlý, manuál neuvádí. Ukládá se poloha.",
+     "x": 560,
+     "y": 740,
+     "r": 70,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "ratio",
+     "name": "Ratio",
+     "group": "",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "4:1",
+      "12:1",
+      "100:1"
+     ],
+     "verified": false,
+     "note": "Krokový přepínač poměru: 4:1 (mírná), 12:1 (silná), 100:1 („all-in“) (Features). Pořadí poloh na panelu neověřeno.",
+     "x": 200,
+     "y": 1010,
+     "r": 55,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "schpf",
+     "name": "Side Chain HPF",
+     "group": "",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "OFF",
+      "100 Hz",
+      "200 Hz"
+     ],
+     "verified": false,
+     "note": "Horní propust v sidechainu – tři polohy: vypnuto, 100 Hz, 200 Hz (manuál). Pořadí poloh na panelu neověřeno.",
+     "x": 560,
+     "y": 1010,
+     "r": 55,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "link",
+     "name": "LINK",
+     "group": "Switches",
+     "type": "button",
+     "note": "Zapne vnitřní propojení kanálů (manuál: „internal battery link circuit“).",
+     "verified": false,
+     "x": 200,
+     "y": 1185,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        200,
+        1185
+       ]
+      ],
+      "w": 54,
+      "h": 40,
+      "colour": "#ffb020",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "compin",
+     "name": "Comp In",
+     "group": "Switches",
+     "type": "button",
+     "note": "Zapne kompresor; vypnuto = hardwarový bypass (manuál).",
+     "verified": false,
+     "x": 560,
+     "y": 1185,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        560,
+        1185
+       ]
+      ],
+      "w": 54,
+      "h": 40,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "rupertneve.portico2.mbp",
+   "name": "Rupert Neve Designs Portico II Master Buss Processor",
+   "manufacturer": "Rupert Neve Designs",
+   "formFactor": "19\" 2U",
+   "kind": "compressor",
+   "category": "mastering",
+   "w": 2000,
+   "h": 368,
+   "image": "portico2mbp.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle manuálu RND Rev-H, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "Rupert Neve Designs Portico II Master Buss Processor User Guide, p/n 775-00008 Rev-H (s. 8–15 popis a specifikace, s. 17–18 recall sheet); adorama.com/col/productManuals/RNDP2MB.pdf (čteno 28. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Manuál si odporuje: ATTACK 20–75 ms (spec.) vs. 20–80 ms (recall sheet), RELEASE 0,1–2,2 s vs. 0,1–3,0 s, RATIO max 20:1 vs. popisek 40:1 – ukládá se poloha.",
+    "LIMIT dBu, TEXTURE, WIDTH, DEPTH: číselnou stupnici text manuálu neuvádí – ukládá se poloha.",
+    "WIDTH EQ a DEPTH EQ: počet a pořadí poloh (HF / HM / LM / LF, případně bez EQ) nejasné – ukládá se poloha.",
+    "Rozmístění ovladačů na panelu neověřeno (kresba na s. 9 se nepřečetla) – pošli fotku zepředu.",
+    "GR metr, výstupní LED metr a POWER se neukládají."
+   ],
+   "controls": [
+    {
+     "id": "width",
+     "name": "WIDTH",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Šířka stereo obrazu (Stereo Field Editor): od mona k širšímu obrazu (s. 13). Číselný rozsah manuál neuvádí. Ukládá se poloha.",
+     "x": 90,
+     "y": 140,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "depth",
+     "name": "DEPTH",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Hloubka: úroveň středové (mid) složky (s. 13). Číselný rozsah manuál neuvádí. Ukládá se poloha.",
+     "x": 90,
+     "y": 250,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "width_eq",
+     "name": "WIDTH EQ",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Volič EQ pro šířku (pásma HF / HM / LM / LF podle recall sheetu, s. 17; LF s bodem 250 Hz, s. 13). Počet a pořadí poloh manuál jednoznačně neuvádí – ukládá se poloha.",
+     "x": 230,
+     "y": 140,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "depth_eq",
+     "name": "DEPTH EQ",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Volič EQ pro hloubku (pásma HF / HM / LM / LF podle recall sheetu, s. 17). Počet a pořadí poloh manuál jednoznačně neuvádí – ukládá se poloha.",
+     "x": 330,
+     "y": 140,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "sfe_comp",
+     "name": "SFE→COMP",
+     "group": "Switches",
+     "type": "button",
+     "note": "Pošle Mid do kompresoru kanálu A a Side do kanálu B (s. 14).",
+     "verified": false,
+     "x": 280,
+     "y": 270,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        280,
+        270
+       ]
+      ],
+      "w": 54,
+      "h": 40,
+      "colour": "#ffb020",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "threshold_a",
+     "name": "THRESHOLD A",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-30",
+     "maxLabel": "+20",
+     "verified": false,
+     "note": "Práh komprese −30 až +20 dBu (specifikace s. 15); vpravo naplno = minimální / žádná komprese (s. 8). Ukládá se poloha.",
+     "x": 430,
+     "y": 130,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "ratio_a",
+     "name": "RATIO A",
+     "group": "",
+     "type": "knob",
+     "minLabel": "1.1:1",
+     "maxLabel": "LIMIT",
+     "verified": false,
+     "note": "Poměr komprese plynule 1,1:1 až LIMIT (asi 20:1) (s. 8, s. 15). Ukládá se poloha.",
+     "x": 525,
+     "y": 130,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "attack_a",
+     "name": "ATTACK A",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Náběh 20–75 ms (specifikace s. 15; recall sheet uvádí 20–80 ms), 0,1 ms s FAST. Ukládá se poloha.",
+     "x": 620,
+     "y": 130,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "release_a",
+     "name": "RELEASE A",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Doběh 100 ms–2,2 s (specifikace s. 15; recall sheet uvádí 0,1–3,0 s). Ukládá se poloha.",
+     "x": 715,
+     "y": 130,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "gain_a",
+     "name": "GAIN A",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-6",
+     "maxLabel": "+20",
+     "verified": false,
+     "note": "Make-up zisk −6 až +20 dB (specifikace s. 15). Ukládá se poloha.",
+     "x": 810,
+     "y": 130,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "blend_a",
+     "name": "BLEND A",
+     "group": "",
+     "type": "knob",
+     "minLabel": "0%",
+     "maxLabel": "100%",
+     "verified": false,
+     "note": "Poměr nekomprimovaného a komprimovaného signálu 0–100 % (s. 8, s. 15). Ukládá se poloha.",
+     "x": 905,
+     "y": 130,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "texture_a",
+     "name": "TEXTURE A",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Míra zabarvení Silk – od téměř žádného po zhruba dvojnásobek původního Portica (s. 12). Číselnou stupnici manuál neuvádí. Ukládá se poloha.",
+     "x": 1000,
+     "y": 130,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "limit_a",
+     "name": "LIMIT dBu A",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Práh limiteru a soft clipperu; vpravo naplno = limiter vypnutý (s. 12). Číselný rozsah text manuálu neuvádí. Ukládá se poloha.",
+     "x": 1095,
+     "y": 130,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "compin_a",
+     "name": "COMP IN A",
+     "group": "Switches",
+     "type": "button",
+     "note": "Zapne kompresor-limiter; vypnuto = bypass (s. 8, 10).",
+     "verified": false,
+     "x": 430,
+     "y": 270,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        430,
+        270
+       ]
+      ],
+      "w": 54,
+      "h": 40,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "fffb_a",
+     "name": "FF/FB A",
+     "group": "Switches",
+     "type": "button",
+     "note": "Režim detekce: tlačítko ven = Feed Forward, dovnitř = Feed Back (s. 10).",
+     "verified": false,
+     "x": 525,
+     "y": 270,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        525,
+        270
+       ]
+      ],
+      "w": 54,
+      "h": 40,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "schpf_a",
+     "name": "S/C 250Hz A",
+     "group": "Switches",
+     "type": "button",
+     "note": "Horní propust 250 Hz v sidechainu (s. 11, recall sheet).",
+     "verified": false,
+     "x": 620,
+     "y": 270,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        620,
+        270
+       ]
+      ],
+      "w": 54,
+      "h": 40,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "rms_a",
+     "name": "RMS A",
+     "group": "Switches",
+     "type": "button",
+     "note": "Detektor RMS; s PEAK zároveň = kombinace obou (s. 11).",
+     "verified": false,
+     "x": 715,
+     "y": 270,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        715,
+        270
+       ]
+      ],
+      "w": 54,
+      "h": 40,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "peak_a",
+     "name": "PEAK A",
+     "group": "Switches",
+     "type": "button",
+     "note": "Detektor špiček; s RMS zároveň = kombinace obou (s. 11).",
+     "verified": false,
+     "x": 810,
+     "y": 270,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        810,
+        270
+       ]
+      ],
+      "w": 54,
+      "h": 40,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "silk_a",
+     "name": "SILK A",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "OFF",
+      "Silk+ : Red",
+      "Silk : Blue"
+     ],
+     "verified": false,
+     "note": "Tlačítko SILK: 1. stisk Silk+ (červená), 2. stisk Silk (modrá) (s. 12). Návrat do OFF dalším stiskem manuál výslovně nepopisuje.",
+     "x": 975.0,
+     "y": 270.0,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        945,
+        270
+       ],
+       [
+        1005,
+        270
+       ]
+      ],
+      "w": 26,
+      "h": 26,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0,
+       1
+      ]
+     }
+    },
+    {
+     "id": "threshold_b",
+     "name": "THRESHOLD B",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-30",
+     "maxLabel": "+20",
+     "verified": false,
+     "note": "Práh komprese −30 až +20 dBu (specifikace s. 15); vpravo naplno = minimální / žádná komprese (s. 8). Ukládá se poloha.",
+     "x": 1250,
+     "y": 130,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "ratio_b",
+     "name": "RATIO B",
+     "group": "",
+     "type": "knob",
+     "minLabel": "1.1:1",
+     "maxLabel": "LIMIT",
+     "verified": false,
+     "note": "Poměr komprese plynule 1,1:1 až LIMIT (asi 20:1) (s. 8, s. 15). Ukládá se poloha.",
+     "x": 1345,
+     "y": 130,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "attack_b",
+     "name": "ATTACK B",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Náběh 20–75 ms (specifikace s. 15; recall sheet uvádí 20–80 ms), 0,1 ms s FAST. Ukládá se poloha.",
+     "x": 1440,
+     "y": 130,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "release_b",
+     "name": "RELEASE B",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Doběh 100 ms–2,2 s (specifikace s. 15; recall sheet uvádí 0,1–3,0 s). Ukládá se poloha.",
+     "x": 1535,
+     "y": 130,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "gain_b",
+     "name": "GAIN B",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-6",
+     "maxLabel": "+20",
+     "verified": false,
+     "note": "Make-up zisk −6 až +20 dB (specifikace s. 15). Ukládá se poloha.",
+     "x": 1630,
+     "y": 130,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "blend_b",
+     "name": "BLEND B",
+     "group": "",
+     "type": "knob",
+     "minLabel": "0%",
+     "maxLabel": "100%",
+     "verified": false,
+     "note": "Poměr nekomprimovaného a komprimovaného signálu 0–100 % (s. 8, s. 15). Ukládá se poloha.",
+     "x": 1725,
+     "y": 130,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "texture_b",
+     "name": "TEXTURE B",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Míra zabarvení Silk – od téměř žádného po zhruba dvojnásobek původního Portica (s. 12). Číselnou stupnici manuál neuvádí. Ukládá se poloha.",
+     "x": 1820,
+     "y": 130,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "limit_b",
+     "name": "LIMIT dBu B",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Práh limiteru a soft clipperu; vpravo naplno = limiter vypnutý (s. 12). Číselný rozsah text manuálu neuvádí. Ukládá se poloha.",
+     "x": 1915,
+     "y": 130,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "compin_b",
+     "name": "COMP IN B",
+     "group": "Switches",
+     "type": "button",
+     "note": "Zapne kompresor-limiter; vypnuto = bypass (s. 8, 10).",
+     "verified": false,
+     "x": 1250,
+     "y": 270,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1250,
+        270
+       ]
+      ],
+      "w": 54,
+      "h": 40,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "fffb_b",
+     "name": "FF/FB B",
+     "group": "Switches",
+     "type": "button",
+     "note": "Režim detekce: tlačítko ven = Feed Forward, dovnitř = Feed Back (s. 10).",
+     "verified": false,
+     "x": 1345,
+     "y": 270,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1345,
+        270
+       ]
+      ],
+      "w": 54,
+      "h": 40,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "schpf_b",
+     "name": "S/C 250Hz B",
+     "group": "Switches",
+     "type": "button",
+     "note": "Horní propust 250 Hz v sidechainu (s. 11, recall sheet).",
+     "verified": false,
+     "x": 1440,
+     "y": 270,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1440,
+        270
+       ]
+      ],
+      "w": 54,
+      "h": 40,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "rms_b",
+     "name": "RMS B",
+     "group": "Switches",
+     "type": "button",
+     "note": "Detektor RMS; s PEAK zároveň = kombinace obou (s. 11).",
+     "verified": false,
+     "x": 1535,
+     "y": 270,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1535,
+        270
+       ]
+      ],
+      "w": 54,
+      "h": 40,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "peak_b",
+     "name": "PEAK B",
+     "group": "Switches",
+     "type": "button",
+     "note": "Detektor špiček; s RMS zároveň = kombinace obou (s. 11).",
+     "verified": false,
+     "x": 1630,
+     "y": 270,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1630,
+        270
+       ]
+      ],
+      "w": 54,
+      "h": 40,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "silk_b",
+     "name": "SILK B",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "OFF",
+      "Silk+ : Red",
+      "Silk : Blue"
+     ],
+     "verified": false,
+     "note": "Tlačítko SILK: 1. stisk Silk+ (červená), 2. stisk Silk (modrá) (s. 12). Návrat do OFF dalším stiskem manuál výslovně nepopisuje.",
+     "x": 1795.0,
+     "y": 270.0,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1765,
+        270
+       ],
+       [
+        1825,
+        270
+       ]
+      ],
+      "w": 26,
+      "h": 26,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0,
+       1
+      ]
+     }
+    },
+    {
+     "id": "link",
+     "name": "LINK",
+     "group": "Switches",
+     "type": "button",
+     "note": "Propojí kanál B s A (A řídí); nastavení Silk musí být v obou kanálech stejné (s. 12).",
+     "verified": false,
+     "x": 1172,
+     "y": 270,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1172,
+        270
+       ]
+      ],
+      "w": 54,
+      "h": 40,
+      "colour": "#ffb020",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }

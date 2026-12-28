@@ -424,6 +424,60 @@
     "gain": "GAIN: krokový zisk 20–80 dB v režimu MIC (v LINE o 30 dB méně). Hlavní nastavení úrovně a barvy.",
     "output": "OUTPUT: výstupní úroveň. Pro nejčistší zvuk nech blízko maxima a úroveň nastav GAINem; níž stažený OUTPUT + vyšší GAIN = víc přebuzení."
    }
+  },
+  "lindell.77x500": {
+   "source": "manuál Lindell Audio 77X-500 Rev.1 (2015-05-02), adorama.com/col/productManuals/LN77X500.pdf",
+   "controls": {
+    "input": "INPUT LEVEL: vstupní úroveň – čím víc nahoru, tím víc komprese (kompresor typu FET, pevný práh).",
+    "output": "OUTPUT LEVEL (Gain MakeUp): výstupní úroveň – dorovná hlasitost po kompresi.",
+    "mix": "COMP MIX: poměr přímého a komprimovaného signálu – paralelní komprese přímo v přístroji.",
+    "trim": "OUTPUT FINE TRIM: jemné doladění výstupní úrovně, např. pro přesné srovnání s/bez komprese.",
+    "attack": "ATTACK: náběh 20–800 µs – velmi rychlý FET kompresor; delší náběh propustí víc transientů.",
+    "release": "RELEASE: doběh 50 ms–1,1 s – jak rychle se kompresor po špičce vrátí.",
+    "ratio": "RATIO: 4:1 mírná komprese, 12:1 silná, 100:1 „all-in“ (limitace).",
+    "schpf": "SIDE CHAIN HPF: OFF / 100 Hz / 200 Hz – kompresor méně reaguje na basy, méně pumpuje (např. na bus nebo bicí).",
+    "link": "LINK: zapne propojení řízení obou kanálů (stereo vazba).",
+    "compin": "COMP IN: zapne kompresor; vypnuto = hardwarový bypass. Tip: přepínej pro porovnání s/bez."
+   }
+  },
+  "rupertneve.portico2.mbp": {
+   "source": "manuál Rupert Neve Designs Portico II Master Buss Processor, Rev-H, s. 8–15",
+   "controls": {
+    "width": "WIDTH (Stereo Field Editor): šířka stereo obrazu – od mona k širšímu.",
+    "depth": "DEPTH (Stereo Field Editor): úroveň středové (mid) složky – „hloubka“ obrazu.",
+    "width_eq": "WIDTH EQ: volí, ve kterém pásmu (HF / HM / LM / LF) působí šířka; LF má bod 250 Hz.",
+    "depth_eq": "DEPTH EQ: volí, ve kterém pásmu (HF / HM / LM / LF) působí hloubka.",
+    "sfe_comp": "SFE TO COMP: kompresor pracuje v M/S – Mid jde do kanálu A, Side do kanálu B.",
+    "threshold_a": "THRESHOLD A: práh komprese −30 až +20 dBu. Naplno vpravo = (skoro) žádná komprese.",
+    "ratio_a": "RATIO A: poměr komprese plynule 1,1:1 až LIMIT (asi 20:1).",
+    "attack_a": "ATTACK A: náběh asi 20–75 ms (recall sheet uvádí až 80 ms).",
+    "release_a": "RELEASE A: doběh 100 ms–2,2 s (recall sheet uvádí až 3 s).",
+    "gain_a": "GAIN A: make-up zisk −6 až +20 dB po kompresi.",
+    "blend_a": "BLEND A: paralelní komprese – 0 % jen přímý signál, 100 % jen kompresor.",
+    "texture_a": "TEXTURE A: míra zabarvení Silk (harmonické); funguje se zapnutým SILK.",
+    "limit_a": "LIMIT dBu A: práh limiteru a soft clipperu na výstupu. Naplno vpravo = limiter vypnutý.",
+    "compin_a": "COMP IN A: zapne kompresor-limiter; vypnuto = bypass.",
+    "fffb_a": "FF/FB A: Feed Forward (ven) – moderní, přesnější; Feed Back (dovnitř) – vintage chování.",
+    "schpf_a": "S/C 250 Hz A: horní propust v sidechainu – basy méně stahují kompresi.",
+    "rms_a": "RMS A: detekce podle průměrné hlasitosti; s PEAK zároveň kombinace obou.",
+    "peak_a": "PEAK A: detekce podle špiček; s RMS zároveň kombinace obou.",
+    "silk_a": "SILK A: 1. stisk Silk+ (červená, víc vyšších harmonických), 2. stisk Silk (modrá, spodní pásmo). Míru určuje TEXTURE.",
+    "threshold_b": "THRESHOLD B: práh komprese −30 až +20 dBu. Naplno vpravo = (skoro) žádná komprese.",
+    "ratio_b": "RATIO B: poměr komprese plynule 1,1:1 až LIMIT (asi 20:1).",
+    "attack_b": "ATTACK B: náběh asi 20–75 ms (recall sheet uvádí až 80 ms).",
+    "release_b": "RELEASE B: doběh 100 ms–2,2 s (recall sheet uvádí až 3 s).",
+    "gain_b": "GAIN B: make-up zisk −6 až +20 dB po kompresi.",
+    "blend_b": "BLEND B: paralelní komprese – 0 % jen přímý signál, 100 % jen kompresor.",
+    "texture_b": "TEXTURE B: míra zabarvení Silk (harmonické); funguje se zapnutým SILK.",
+    "limit_b": "LIMIT dBu B: práh limiteru a soft clipperu na výstupu. Naplno vpravo = limiter vypnutý.",
+    "compin_b": "COMP IN B: zapne kompresor-limiter; vypnuto = bypass.",
+    "fffb_b": "FF/FB B: Feed Forward (ven) – moderní, přesnější; Feed Back (dovnitř) – vintage chování.",
+    "schpf_b": "S/C 250 Hz B: horní propust v sidechainu – basy méně stahují kompresi.",
+    "rms_b": "RMS B: detekce podle průměrné hlasitosti; s PEAK zároveň kombinace obou.",
+    "peak_b": "PEAK B: detekce podle špiček; s RMS zároveň kombinace obou.",
+    "silk_b": "SILK B: 1. stisk Silk+ (červená, víc vyšších harmonických), 2. stisk Silk (modrá, spodní pásmo). Míru určuje TEXTURE.",
+    "link": "LINK: kanál B řídí kanál A (stereo vazba). Silk musí být v obou kanálech nastavený stejně."
+   }
   }
  }
 }
