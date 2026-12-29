@@ -17805,6 +17805,301 @@
      }
     }
    ]
+  },
+  {
+   "id": "elysia.xpressor.1u",
+   "name": "elysia xpressor (19\")",
+   "manufacturer": "elysia",
+   "formFactor": "19\" rack (výšku manuál neuvádí)",
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 2400,
+   "h": 221,
+   "image": "xpressor_rack.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle manuálu elysia xpressor v1.2 (2015), rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "elysia xpressor manual Version 1.2 (© 2015 elysia GmbH), EN s. 4–5 Controls, s. 7 Auto Fast, s. 8 Log Release, s. 9 Warm Mode, s. 10 Negative Ratios, s. 11 Gain Reduction Limiter, s. 12 External Sidechain, s. 13 Technical Details; kopie r2.gear4music.com/media/37/374099/download_374099.pdf (čteno 29. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Výšku v U ani šířku manuál v textu neuvádí (jen „appropriate rack“, s. 2) – kresba má 1U, neověřeno.",
+    "Číselné rozsahy a potisk stupnic (Thresh, Attack, Release, Ratio, SCF, GRL, Gain, Mix) text manuálu nepřiřazuje ke knobům (čísla jsou jen v obrázku panelu s. 5) – ukládá se poloha.",
+    "Typ spínače u Log Rel a Auto Fast manuál výslovně neuvádí – v profilu jako tlačítka, ověřit fotkou.",
+    "Stereo: jedna sada ovladačů pro oba kanály (jedno řídicí napětí ze směsi obou signálů, s. 5).",
+    "Externí sidechain se zapíná zasunutím jacku do zadního EXT 1 (s. 12) – neukládá se. GR metr a GRL LED jsou jen ukazatele."
+   ],
+   "controls": [
+    {
+     "id": "threshold",
+     "name": "Thresh",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Pracovní bod kompresoru: když vstup překročí nastavenou úroveň, začne komprese (manuál s. 4). Rozsah a potisk stupnice text manuálu neuvádí – ukládá se poloha.",
+     "x": 360,
+     "y": 110,
+     "r": 50,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "attack",
+     "name": "Attack",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Náběh: čas, za který kompresor dosáhne 10 dB zeslabení (manuál s. 4). Rozsah a potisk stupnice text manuálu neuvádí – ukládá se poloha.",
+     "x": 560,
+     "y": 110,
+     "r": 50,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "release",
+     "name": "Release",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Doběh: čas od poklesu signálu pod práh do návratu na jednotkový zisk (manuál s. 4). Rozsah a potisk stupnice text manuálu neuvádí – ukládá se poloha.",
+     "x": 760,
+     "y": 110,
+     "r": 50,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "ratio",
+     "name": "Ratio",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Poměr vstupní a výstupní úrovně; stejný knob umí i záporné poměry (příklady 1:1, 1:2, 1:∞, manuál s. 4 a 10). Rozsah a potisk stupnice text manuálu neuvádí – ukládá se poloha.",
+     "x": 960,
+     "y": 110,
+     "r": 50,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "hitit",
+     "name": "Hit It!",
+     "group": "Switches",
+     "type": "button",
+     "note": "Zapne kompresor (LED svítí), nebo hardwarový bypass; GR metr zůstává aktivní i v bypassu (manuál s. 4). Typ spínače u Log Rel a Auto Fast text neuvádí; rozmístění neověřeno.",
+     "verified": false,
+     "x": 1180,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1180,
+        110
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "warm",
+     "name": "Warm",
+     "group": "Switches",
+     "type": "button",
+     "note": "Warm Mode: druhá zvuková barva – omezení rychlosti přeběhu (slew rate) výstupního stupně (manuál s. 4 a 9). Typ spínače u Log Rel a Auto Fast text neuvádí; rozmístění neověřeno.",
+     "verified": false,
+     "x": 1290,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1290,
+        110
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "logrel",
+     "name": "Log Rel",
+     "group": "Switches",
+     "type": "button",
+     "note": "Log Release: logaritmická křivka doběhu místo standardní lineární (manuál s. 4 a 8). Typ spínače u Log Rel a Auto Fast text neuvádí; rozmístění neověřeno.",
+     "verified": false,
+     "x": 1400,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1400,
+        110
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "autofast",
+     "name": "Auto Fast",
+     "group": "Switches",
+     "type": "button",
+     "note": "Poloautomatika: při rychlých hlasitých impulzech sama zkrátí attack (manuál s. 4 a 7). Typ spínače u Log Rel a Auto Fast text neuvádí; rozmístění neověřeno.",
+     "verified": false,
+     "x": 1510,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1510,
+        110
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "scf",
+     "name": "SCF",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Sidechain Filter: laditelný low-cut v sidechainu (manuál s. 5). Rozsah a potisk stupnice text manuálu neuvádí – ukládá se poloha.",
+     "x": 1680,
+     "y": 110,
+     "r": 50,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "grl",
+     "name": "GRL",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Gain Reduction Limiter: omezuje řídicí napětí, tedy maximální zeslabení; je vždy aktivní, samostatný spínač nemá (manuál s. 5 a 11). Rozsah a potisk stupnice text manuálu neuvádí – ukládá se poloha.",
+     "x": 1860,
+     "y": 110,
+     "r": 50,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "gain",
+     "name": "Gain",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Make-up zisk (manuál s. 5). Rozsah a potisk stupnice text manuálu neuvádí – ukládá se poloha.",
+     "x": 2040,
+     "y": 110,
+     "r": 50,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    },
+    {
+     "id": "mix",
+     "name": "Mix",
+     "group": "",
+     "type": "knob",
+     "minLabel": "dry",
+     "maxLabel": "wet",
+     "verified": false,
+     "note": "Poměr přímého a komprimovaného signálu – paralelní komprese (manuál s. 5). Rozsah a potisk stupnice text manuálu neuvádí – ukládá se poloha.",
+     "x": 2220,
+     "y": 110,
+     "r": 50,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c8c8c8"
+     }
+    }
+   ]
   }
  ]
 }

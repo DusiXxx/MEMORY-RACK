@@ -812,6 +812,23 @@
     "active": "Active: zapnuto = zpracování, vypnuto = hardwarový bypass (měřiče stažení dál ukazují) – rychlé porovnání.",
     "link": "Channel Link: levý (Mid) kompresor řídí oba kanály – stereo obraz se nehýbe. Filtr, Mix, Gain a limiter se nelinkují, ty nastav na obou."
    }
+  },
+  "elysia.xpressor.1u": {
+   "source": "manuál elysia xpressor Version 1.2 (2015), s. 4–12 (kopie r2.gear4music.com/media/37/374099/download_374099.pdf)",
+   "controls": {
+    "threshold": "THRESH: práh komprese – nad touto úrovní vstupu začne kompresor zeslabovat. Tip: níž = víc komprese.",
+    "attack": "ATTACK: náběh – čas, za který kompresor dosáhne 10 dB zeslabení. Pomalejší náběh propustí transienty.",
+    "release": "RELEASE: doběh – čas od poklesu signálu pod práh do návratu na jednotkový zisk.",
+    "ratio": "RATIO: poměr komprese od 1:1 přes 1:∞ až po záporné poměry (hlasitější vstup = tišší výstup) – specialita xpressoru, manuál s. 10.",
+    "hitit": "HIT IT!: zapne kompresor (LED svítí), nebo ho obejde hardwarovým bypassem. GR metr ukazuje i v bypassu – hodí se k nastavení před zapnutím.",
+    "warm": "WARM: Warm Mode – druhá zvuková barva; omezí rychlost přeběhu výstupního stupně, transienty zní měkčeji.",
+    "logrel": "LOG REL: doběh po logaritmické křivce místo lineární.",
+    "autofast": "AUTO FAST: při rychlých a hlasitých impulzech sám zkrátí attack, jinak platí nastavený attack.",
+    "scf": "SCF (Sidechain Filter): laditelný low-cut v sidechainu – kompresor méně reaguje na basy, méně pumpuje.",
+    "grl": "GRL (Gain Reduction Limiter): omezí maximální zeslabení. Když svítí GRL LED, limit právě zasahuje. Funkce je vždy zapnutá.",
+    "gain": "GAIN: make-up zisk – dorovná hlasitost ztracenou kompresí.",
+    "mix": "MIX: poměr suchého (dry) a komprimovaného (wet) signálu – paralelní komprese přímo v přístroji."
+   }
   }
  }
 }

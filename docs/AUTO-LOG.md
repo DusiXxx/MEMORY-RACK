@@ -2,6 +2,14 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-29 23:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** elysia xpressor 19" (`elysia.xpressor.1u`, stereo kompresor, jedna sada ovladačů pro oba kanály, 12 ovladačů): Thresh, Attack (čas do 10 dB GR), Release, Ratio (i záporné poměry), Hit It! (hardwarový bypass, GR metr aktivní), Warm (slew-rate výstupu), Log Rel, Auto Fast, SCF (low-cut v sidechainu), GRL (vždy aktivní), Gain, Mix (dry/wet). Zdroj: xpressor manual Version 1.2 (© 2015 elysia GmbH), EN s. 4–13, kopie r2.gear4music.com/media/37/374099/download_374099.pdf. Číselné rozsahy (jen v obrázku panelu), výška v U a typ spínačů Log Rel / Auto Fast → openQuestions; externí sidechain = jack v EXT 1 (neukládá se).
+- Builder `Tools/build_gear_2026_12_29m.py`, nápovědy ke všem 12 ovladačům, záznam v Data/hardware_db.json, testy v Tests.cpp (profilů 49 → 50, hledání „xpressor“ = 19" + 500).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: nezkoušeno (předchozí běhy 0 nových, domény blokované).
+- Celý běh testů: 13566 kontrol OK, 0 selhalo (před: 13392); nápověda 599/599 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: 73JR (I) / HA73, Golden Age Premier (další modely), SSL 500 G Comp a Portico II Channel jen s čitelným oficiálním zdrojem; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-29 21:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** elysia alpha compressor (`elysia.alpha`, stereo / M/S, 19" **3U**, 45 ovladačů): na kanál Threshold (rozsah 33 dB), Attack 0,01–150 ms, Release 60 ms – 1k8, Ratio (kalibrováno při 6 dB GR), Auto Fast (Attack), Auto Fast (Release), Feed Forward, Niveau filtr (EQ On, EQ Freq 20 Hz – 2 kHz, x10 → 200 Hz – 20 kHz, EQ Gain Lo/Hi), sidechain filtr (SC On, SC Freq, SC Gain LP/HP), Mix (Dir/Com), Direct, Compressed, Gain 0–12 dB, Transformer, Soft Clip + Soft Clip On; společné M/S Mode, Active (hardwarový bypass), Channel Link. Zdroj: anglický User Manual (© 2006 elysia GmbH), s. 2–30 a 35, kopie manualsdir.com/manuals/674349. Opraveno v Data/hardware_db.json: alpha je 3U (Technical Data s. 35), ne 2U. Pořadí čísel stupnic (textová vrstva), krajní hodnoty Threshold/Ratio/Soft Clip, typ spínačů, titulní strana → openQuestions.
 - Builder `Tools/build_gear_2026_12_29l.py`, nápovědy ke všem 45 ovladačům, testy v Tests.cpp (profilů 48 → 49, hledání „alpha compressor“).

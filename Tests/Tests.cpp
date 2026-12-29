@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 49 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 50 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -505,6 +505,13 @@ int main (int argc, char** argv)
             CHECK (al != nullptr && ! al->layoutVerified && al->sources.size() == 1 && rm::loadAsset (al->image).isValid() && al->controls.size() == 45);
             CHECK (al != nullptr && al->find ("l_feed_forward") != nullptr && al->find ("r_soft_clip_on") != nullptr && al->find ("ms") != nullptr && al->find ("link") != nullptr && al->find ("active") != nullptr);
             CHECK (al != nullptr && al->find ("l_warm") == nullptr && al->find ("l_thdboost") == nullptr);   // Warm ani THD Boost manual alpha neuvadi
+        }
+        // beh 29. 12. 23:16: elysia xpressor 19" (manual Version 1.2, 2015), jen rucni zadani
+        {
+            auto* xp = rm::findProfile ("elysia.xpressor.1u");
+            CHECK (xp != nullptr && ! xp->layoutVerified && xp->sources.size() == 1 && rm::loadAsset (xp->image).isValid() && xp->controls.size() == 12);
+            CHECK (xp != nullptr && xp->find ("grl") != nullptr && xp->find ("hitit") != nullptr && xp->find ("mix") != nullptr && xp->find ("autofast") != nullptr);
+            CHECK (xp != nullptr && xp->find ("l_threshold") == nullptr && xp->find ("link") == nullptr);   // jedna sada ovladacu pro oba kanaly (manual s. 5)
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -1786,6 +1793,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("elysia.museq"));
         e->browser.search.setText ("alpha compressor", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("elysia.alpha"));
+        e->browser.search.setText ("xpressor", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 2 && e->browser.visibleIds().contains ("elysia.xpressor.1u") && e->browser.visibleIds().contains ("elysia.xpressor500"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
         CHECK (e->browser.visibleIds().size() == 7 && e->browser.visibleIds().contains ("heritage.73jr2"));

@@ -591,6 +591,16 @@
    "status": "profil hotový – běh 29. 12. 13:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "ams-neve.com/wp-content/uploads/2021/08/1073n_user_manual_issue_1_4.pdf (Issue 1.4, © 2016)",
    "note": "pořadí poloh voliče zisku, polohy OFF a umístění OUTPUT LEVEL neověřeny"
+  },
+  {
+   "id": "elysia.xpressor.1u",
+   "manufacturer": "elysia",
+   "model": "xpressor (19\")",
+   "kind": "compressor",
+   "format": "19\" (výška v manuálu neuvedena)",
+   "status": "profil hotový – běh 29. 12. 23:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "xpressor manual Version 1.2 (© 2015), kopie r2.gear4music.com/media/37/374099/download_374099.pdf",
+   "note": "rozsahy stupnic, výška v U a typ spínačů Log Rel / Auto Fast neověřeny; 500 verze = elysia.xpressor500"
   }
  ]
 }
