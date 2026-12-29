@@ -554,6 +554,48 @@
     "fade_rate": "RATE: doba automatického stažení / vytažení (AUTOFADE) 1 až 60 s.",
     "autofade": "AUTO FADE: stiskem se signál plynule stáhne za dobu RATE (manuál uvádí stažení i vytažení); při stahování tlačítko svítí."
    }
+  },
+  "api.527a": {
+   "source": "API 527A Operator's Manual v20-07-13, s. 4–11 (apiaudio.com/docs/manuals/527A_user_20-07-13.pdf)",
+   "controls": {
+    "threshold": "THRESHOLD: úroveň, od které kompresor začne stahovat; +10 až −20 dB (31 zarážek pro snadný recall). Níž = víc komprese.",
+    "ratio": "RATIO: poměr komprese 1:1 až ∞:1 (31 zarážek). Od 10:1 výš se to chová jako limiter.",
+    "attack": "ATTACK: jak rychle kompresor zareaguje po překročení prahu, 1–25 ms. Vnější prstenec soustředného knobu (uprostřed je RELEASE).",
+    "release": "RELEASE: jak rychle se zisk vrátí po poklesu pod práh, 0,3–3 s. Vnitřní knob soustředného ovladače.",
+    "output": "OUT: výstupní zisk (make-up) −∞ až +10 dB; 0 = jednotkový zisk.",
+    "type": "TYPE: NEW = moderní feed-forward zapojení, OLD = klasické feed-back (starší API kompresory).",
+    "knee": "KNEE: HARD = komprese nastoupí ostře na prahu, SOFT = zaobleně, nenápadněji.",
+    "thrust": "THRUST: IN zařadí před detektor filtr (−15 dB na 20 Hz, +15 dB na 20 kHz) – basy pak kompresi tolik „netahají“. OUT = bez filtru.",
+    "link": "LINK: IN propojí řídicí napětí s dalšími 527/527A (stereo). Není to master/slave – sčítají se všechny propojené.",
+    "meter": "METER: co ukazuje LED metr – GR = stažení −1 až −24 dB, OUT = výstupní úroveň v dBu.",
+    "comp_in": "IN/BYP: krátký stisk = IN (žlutá, kompresor pracuje) / OUT (bez komprese, výstup na 0 dB). Podržení = BYPass (červená, vstup jde rovnou na výstup)."
+   }
+  },
+  "ssl.fusion": {
+   "source": "SSL Fusion User Guide, January 2021, s. 8–14 (kopie: fullcompass.com/common/files/86617-FUSIONSSLUserGuide.pdf)",
+   "controls": {
+    "input_trim": "INPUT TRIM: vstupní zisk ±12 dB, zarážka uprostřed = 0 dB. Nastav tak, aby nesvítily O/L LED (+27 dBu).",
+    "hpf": "HPF: horní propust 18 dB/okt na 30 / 40 / 50 Hz, nebo OFF. Uklidí sub-basy před dalším zpracováním.",
+    "drive": "DRIVE (Vintage Drive): míra saturace 1 až 11; výstup se dorovnává automaticky, takže porovnáváš barvu, ne hlasitost.",
+    "density": "DENSITY (Vintage Drive): hustota zkreslení MIN až MAX; s vyšší hodnotou roste i celková úroveň.",
+    "vd_in": "IN (Vintage Drive): zapne saturaci, svítí oranžově. Tříbarevná LED ukazuje, jak silně se budí.",
+    "eq_low_freq": "LOW (Violet EQ): kmitočet basového šelfu 30 / 50 / 70 / 90 Hz.",
+    "eq_low_gain": "LOW GAIN (Violet EQ): zdvih/útlum basů ±9 dB, uprostřed 0 dB.",
+    "eq_high_freq": "HIGH (Violet EQ): kmitočet výškového šelfu 8 / 12 / 16 / 20 kHz.",
+    "eq_high_gain": "HIGH GAIN (Violet EQ): zdvih/útlum výšek ±9 dB, uprostřed 0 dB.",
+    "eq_in": "IN (Violet EQ): zapne ekvalizér.",
+    "hfc_threshold": "THRESHOLD (HF Compressor): práh komprese výšek. Attack, release i ratio jsou pevné; pro celý mix guide radí začít kolem +2 dB. Zisk se nedorovnává.",
+    "hfc_xover": "X-OVER (HF Compressor): od jakého kmitočtu nahoru se komprimuje, start kolem 15 kHz. V režimu LMC funguje jako WET/DRY (poměr paralelní komprese).",
+    "hfc_mode": "IN (HF Compressor): stisk zapne kompresi výšek; podržení 5 s přepne na Stereo LMC – paralelní kompresor přes celé pásmo (svítí modře).",
+    "width": "WIDTH (Stereo Image): zesílí nebo zeslabí jen boční (side) signál – stereo širší / užší.",
+    "space": "SPACE (Stereo Image): zdvih/útlum basů v side signálu. Guide radí +2 až +4 dB, víc už může být extrémní.",
+    "si_in": "IN (Stereo Image): zapne úpravu stereo obrazu.",
+    "transformer": "TRANSFORMER: zařadí výstupní transformátor 600 Ω 1:1 – jemné dobarvení.",
+    "insert": "INSERT: zapne insert pro externí přístroj (svítí bíle). Podržení 2 s = Mid-Side režim (svítí modře).",
+    "pre_eq": "PRE EQ: přesune insert před Violet EQ; v M/S režimu před Stereo Image.",
+    "bypass": "BYPASS: červená = úplný bypass. Podržení 2 s = bypass za INPUT TRIM (vstupní zisk dál platí), svítí bíle.",
+    "output_trim": "OUTPUT TRIM: výstupní zisk ±12 dB, uprostřed 0 dB."
+   }
   }
  }
 }

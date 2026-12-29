@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 38 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 40 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -410,6 +410,23 @@ int main (int argc, char** argv)
         CHECK (entry ("ssl.xlogic.gcomp", "release", "AUTO", v) && v.pos == 4);
         CHECK (entry ("ssl.xlogic.gcomp", "ratio", "10:1", v) && v.pos == 2);
         CHECK (! entry ("ssl.xlogic.gcomp", "ratio", "20:1", v));
+        // beh 29. 12. 05:16: API 527A (Operator's Manual v20-07-13) a SSL Fusion (User Guide 01/2021), jen rucni zadani
+        {
+            auto* pr = rm::findProfile ("api.527a");
+            CHECK (pr != nullptr && ! pr->layoutVerified && pr->sources.size() > 0 && rm::loadAsset (pr->image).isValid() && pr->controls.size() == 11);
+            auto* pf = rm::findProfile ("ssl.fusion");
+            CHECK (pf != nullptr && ! pf->layoutVerified && pf->sources.size() > 0 && rm::loadAsset (pf->image).isValid() && pf->controls.size() == 21);
+            CHECK (pf != nullptr && pf->find ("ratio") == nullptr && pf->find ("attack") == nullptr);   // HF Compressor ma pevne attack/release/ratio
+        }
+        CHECK (entry ("api.527a", "type", "OLD", v) && v.pos == 1);
+        CHECK (entry ("api.527a", "comp_in", "BYP", v) && v.pos == 2);
+        CHECK (entry ("api.527a", "meter", "GR", v) && v.pos == 0);
+        CHECK (! entry ("api.527a", "knee", "MEDIUM", v));
+        CHECK (entry ("ssl.fusion", "hpf", "50 Hz", v) && v.pos == 3);
+        CHECK (entry ("ssl.fusion", "eq_high_freq", "20 kHz", v) && v.pos == 3);
+        CHECK (entry ("ssl.fusion", "hfc_mode", "LMC", v) && v.pos == 2);
+        CHECK (entry ("ssl.fusion", "bypass", "POST TRIM", v) && v.pos == 2);
+        CHECK (! entry ("ssl.fusion", "eq_low_freq", "100 Hz", v));
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
         rm::ControlValue a; a.known = true; a.pos = 4; CHECK (rm::entryText (*att, a) == "3 ms");

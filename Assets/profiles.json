@@ -12469,6 +12469,852 @@
      }
     }
    ]
+  },
+  {
+   "id": "api.527a",
+   "name": "API 527A",
+   "manufacturer": "API",
+   "formFactor": "500 series, 1 slot",
+   "slots500": 1,
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 450,
+   "h": 1576,
+   "image": "api527a.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a hodnoty podle Operator's Manual API v20-07-13, rozmístění orientační – z fotky se nečte. ATTACK a RELEASE jsou na skutečném panelu jeden soustředný ovladač; v kresbě zvlášť.",
+   "sources": [
+    "API 527A Compressor/Limiter – Operator's Manual v20-07-13 (Automated Processes Inc.), s. 3–11 ovladače, s. 12 specifikace; apiaudio.com/docs/manuals/527A_user_20-07-13.pdf (čteno 29. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Rozmístění ovladačů manuál neuvádí – kresba je orientační; pošli fotku zepředu.",
+    "Směr stupnic (kde je −20 / +10 u THRESHOLD apod.) a potisk 31 zarážek manuál neuvádí – ukládá se poloha.",
+    "TYPE, KNEE, THRUST, LINK, METER: manuál je nazývá „switch“ (TYPE „toggle“), ale neříká, která poloha je nahoře.",
+    "Metr: s. 11 uvádí výstup +14 až −14 dBu, specifikace s. 12 „14 to +14 dBu“ – metr i LED OV (+21 dBu) se neukládají.",
+    "Šířka modulu (1 slot) ze specifikace jednoznačně neplyne („1.5 x 5.25 x 7“ bez os) – převzato jako 1 slot."
+   ],
+   "controls": [
+    {
+     "id": "threshold",
+     "name": "THRESHOLD",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-20",
+     "maxLabel": "+10",
+     "verified": false,
+     "note": "Práh, kde začíná komprese: +10 až −20 dB, potenciometr s 31 zarážkami (manuál s. 4; ve specifikaci s. 12 jako dBu). Směr stupnice a přesný potisk manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 260,
+     "r": 60,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#2a2a2a"
+     }
+    },
+    {
+     "id": "ratio",
+     "name": "RATIO",
+     "group": "",
+     "type": "knob",
+     "minLabel": "1:1",
+     "maxLabel": "inf:1",
+     "verified": false,
+     "note": "Poměr 1:1 až ∞:1, 31 zarážek; 10:1 a víc se bere jako limiter (manuál s. 4). Jednotlivé hodnoty manuál neuvádí. Směr stupnice a přesný potisk manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 460,
+     "r": 60,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#2a2a2a"
+     }
+    },
+    {
+     "id": "attack",
+     "name": "ATTACK",
+     "group": "",
+     "type": "knob",
+     "minLabel": "1 ms",
+     "maxLabel": "25 ms",
+     "verified": false,
+     "note": "Náběh 1–25 ms, 31 zarážek; vnější prstenec soustředného ovladače ATTACK/RELEASE (manuál s. 4–5). Kresba ho dává zvlášť. Směr stupnice a přesný potisk manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 660,
+     "r": 60,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#2a2a2a"
+     }
+    },
+    {
+     "id": "release",
+     "name": "RELEASE",
+     "group": "",
+     "type": "knob",
+     "minLabel": "0.3 s",
+     "maxLabel": "3 s",
+     "verified": false,
+     "note": "Doběh 0,3–3 s, 31 zarážek; vnitřní (středový) knob soustředného ovladače (manuál s. 5). Směr stupnice a přesný potisk manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 860,
+     "r": 60,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#2a2a2a"
+     }
+    },
+    {
+     "id": "output",
+     "name": "OUT",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-inf",
+     "maxLabel": "+10",
+     "verified": false,
+     "note": "Výstupní zisk (make-up) −∞ až +10 dB, 0 = jednotkový zisk, 31 zarážek (manuál s. 5). Směr stupnice a přesný potisk manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 1060,
+     "r": 60,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#2a2a2a"
+     }
+    },
+    {
+     "id": "type",
+     "name": "TYPE",
+     "group": "Switches",
+     "type": "selector",
+     "options": [
+      "NEW",
+      "OLD"
+     ],
+     "verified": false,
+     "note": "Zapojení kompresoru: NEW = feed-forward, OLD = feed-back (manuál s. 6). Druh přepínače (páčka) a která poloha je nahoře, manuál neuvádí.",
+     "x": 110,
+     "y": 1270,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        110,
+        1240
+       ],
+       [
+        110,
+        1300
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "knee",
+     "name": "KNEE",
+     "group": "Switches",
+     "type": "selector",
+     "options": [
+      "HARD",
+      "SOFT"
+     ],
+     "verified": false,
+     "note": "Koleno: HARD = ostrá charakteristika, SOFT = zaoblená (manuál s. 7). Druh přepínače (páčka) a která poloha je nahoře, manuál neuvádí.",
+     "x": 225,
+     "y": 1270,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        225,
+        1240
+       ],
+       [
+        225,
+        1300
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "thrust",
+     "name": "THRUST",
+     "group": "Switches",
+     "type": "selector",
+     "options": [
+      "OUT",
+      "IN"
+     ],
+     "verified": false,
+     "note": "THRUST® filtr před RMS detektorem (−15 dB na 20 Hz, +15 dB na 20 kHz); OUT = bez filtru (manuál s. 8). Druh přepínače (páčka) a která poloha je nahoře, manuál neuvádí.",
+     "x": 340,
+     "y": 1270,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        340,
+        1240
+       ],
+       [
+        340,
+        1300
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "link",
+     "name": "LINK",
+     "group": "Switches",
+     "type": "selector",
+     "options": [
+      "OUT",
+      "IN"
+     ],
+     "verified": false,
+     "note": "IN = sčítání řídicího napětí s dalšími 527/527A (není master/slave) (manuál s. 10). Druh přepínače a která poloha je nahoře, manuál neuvádí.",
+     "x": 110,
+     "y": 1400,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        110,
+        1370
+       ],
+       [
+        110,
+        1430
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "meter",
+     "name": "METER",
+     "group": "Switches",
+     "type": "selector",
+     "options": [
+      "GR",
+      "OUT"
+     ],
+     "verified": false,
+     "note": "Co ukazuje 10segmentový LED metr: GR = stažení −1 až −24 dB, OUT = výstup v dBu (manuál s. 11). Druh přepínače a která poloha je nahoře, manuál neuvádí.",
+     "x": 225,
+     "y": 1400,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        225,
+        1370
+       ],
+       [
+        225,
+        1430
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "comp_in",
+     "name": "IN/BYP",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "OUT",
+      "IN",
+      "BYP"
+     ],
+     "verified": false,
+     "note": "Krátký stisk přepíná IN (svítí žlutě) / OUT (nesvítí, signál bez komprese, výstup na 0 dB); podržení přepne BYPass (svítí červeně, vstup rovnou na výstup) (manuál s. 9). Kliknutím v kresbě se nastaví IN; BYP vyber ze seznamu hodnot.",
+     "x": 345.0,
+     "y": 1400.0,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        345,
+        1400
+       ]
+      ],
+      "w": 56,
+      "h": 40,
+      "colour": "#ffd21a",
+      "map": [
+       -1,
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "ssl.fusion",
+   "name": "SSL Fusion",
+   "manufacturer": "Solid State Logic",
+   "formFactor": "19\" 2U",
+   "kind": "other",
+   "category": "mastering",
+   "w": 2400,
+   "h": 442,
+   "image": "ssl_fusion.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a hodnoty podle Fusion User Guide (SSL, leden 2021), rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "Solid State Logic – Fusion User Guide (Owner's Manual), January 2021, s. 2 formát 2U, s. 8–15 ovladače, s. 20 rozměry; kopie SSL dokumentu na fullcompass.com/common/files/86617-FUSIONSSLUserGuide.pdf (čteno 29. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Rozmístění zleva doprava guide v textu neuvádí – kresba je orientační; pošli fotku zepředu.",
+    "Rozsahy THRESHOLD a X-OVER (HF Compressor), WIDTH a SPACE (Stereo Image) guide neuvádí – ukládá se poloha. Typ ovladačů DRIVE/DENSITY guide neuvádí.",
+    "HPF: s. 8 „stepped“, s. 19 „rotary encoder“ – v profilu jako volič se 4 polohami.",
+    "Tlačítka se dvěma režimy (HF Comp IN/LMC, INSERT stereo/M-S, BYPASS/POST TRIM) se ukládají jako volba ze seznamu.",
+    "Metr (dBu, +24 nahoře) a LED O/L (+27 dBu) se neukládají; nastavení v Settings Mode (jas, cvakání relé) taky ne."
+   ],
+   "controls": [
+    {
+     "id": "input_trim",
+     "name": "INPUT TRIM",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-12",
+     "maxLabel": "+12",
+     "verified": false,
+     "note": "Vstupní zisk ±12 dB, zarážka na 12 hodinách = 0 dB (guide s. 8). Ukládá se poloha.",
+     "x": 160,
+     "y": 200,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "hpf",
+     "name": "HPF",
+     "group": "",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "OFF",
+      "30 Hz",
+      "40 Hz",
+      "50 Hz"
+     ],
+     "verified": false,
+     "note": "Horní propust 18 dB/okt: OFF / 30 / 40 / 50 Hz (guide s. 8; na s. 19 nazýván „rotary encoder“). Pořadí poloh na panelu neověřeno.",
+     "x": 320,
+     "y": 200,
+     "r": 42,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "drive",
+     "name": "DRIVE",
+     "group": "",
+     "type": "knob",
+     "minLabel": "1",
+     "maxLabel": "11",
+     "verified": false,
+     "note": "Vintage Drive – míra saturace, potisk 1 (nejméně) až 11 (nejvíc); výstup se automaticky dorovnává (guide s. 9–10). Ukládá se poloha.",
+     "x": 520,
+     "y": 200,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "density",
+     "name": "DENSITY",
+     "group": "",
+     "type": "knob",
+     "minLabel": "MIN",
+     "maxLabel": "MAX",
+     "verified": false,
+     "note": "Vintage Drive – hustota (MIN až MAX); s vyšší hodnotou roste i celková úroveň (guide s. 9). Ukládá se poloha.",
+     "x": 680,
+     "y": 200,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "vd_in",
+     "name": "IN",
+     "group": "Switches",
+     "type": "button",
+     "note": "Zapne sekci Vintage Drive (svítí oranžově) (guide s. 9). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 600,
+     "y": 360,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        600,
+        360
+       ]
+      ],
+      "w": 56,
+      "h": 36,
+      "colour": "#ffa020",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "eq_low_freq",
+     "name": "LOW",
+     "group": "",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "30 Hz",
+      "50 Hz",
+      "70 Hz",
+      "90 Hz"
+     ],
+     "verified": false,
+     "note": "Violet EQ – kmitočet basového šelfu 30 / 50 / 70 / 90 Hz (guide s. 11). Pořadí poloh na panelu neověřeno.",
+     "x": 880,
+     "y": 200,
+     "r": 42,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "eq_low_gain",
+     "name": "LOW GAIN",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-9",
+     "maxLabel": "+9",
+     "verified": false,
+     "note": "Violet EQ – zisk basového šelfu ±9 dB, zarážka na 12 hodinách = 0 dB (guide s. 11). Ukládá se poloha.",
+     "x": 1010,
+     "y": 200,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "eq_high_freq",
+     "name": "HIGH",
+     "group": "",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "8 kHz",
+      "12 kHz",
+      "16 kHz",
+      "20 kHz"
+     ],
+     "verified": false,
+     "note": "Violet EQ – kmitočet výškového šelfu 8 / 12 / 16 / 20 kHz (guide s. 11). Pořadí poloh na panelu neověřeno.",
+     "x": 1140,
+     "y": 200,
+     "r": 42,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "eq_high_gain",
+     "name": "HIGH GAIN",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-9",
+     "maxLabel": "+9",
+     "verified": false,
+     "note": "Violet EQ – zisk výškového šelfu ±9 dB, zarážka na 12 hodinách = 0 dB (guide s. 11). Ukládá se poloha.",
+     "x": 1270,
+     "y": 200,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "eq_in",
+     "name": "IN",
+     "group": "Switches",
+     "type": "button",
+     "note": "Zapne Violet EQ (guide s. 11). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 1075,
+     "y": 360,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1075,
+        360
+       ]
+      ],
+      "w": 56,
+      "h": 36,
+      "colour": "#ffa020",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "hfc_threshold",
+     "name": "THRESHOLD",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "HF Compressor – práh; rozsah guide neuvádí (doporučený start pro mix „+2dB“). Attack, release a ratio jsou pevné (guide s. 12). Ukládá se poloha.",
+     "x": 1460,
+     "y": 200,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "hfc_xover",
+     "name": "X-OVER",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "HF Compressor – dělicí kmitočet, od kterého se výšky komprimují; rozsah guide neuvádí (start kolem 15 kHz). V režimu LMC je to WET/DRY (guide s. 12). Ukládá se poloha.",
+     "x": 1600,
+     "y": 200,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "hfc_mode",
+     "name": "IN",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "OUT",
+      "IN",
+      "LMC"
+     ],
+     "verified": false,
+     "note": "HF Compressor: stisk zapne (svítí žlutě/bíle); podržení 5 s přepne na Stereo LMC (svítí modře/bíle) – paralelní kompresor přes celé pásmo (guide s. 12). Kliknutím v kresbě se nastaví první režim, ostatní vyber ze seznamu hodnot. Rozmístění neověřeno.",
+     "x": 1530.0,
+     "y": 360.0,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1530,
+        360
+       ]
+      ],
+      "w": 56,
+      "h": 36,
+      "colour": "#ffd21a",
+      "map": [
+       -1,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "id": "width",
+     "name": "WIDTH",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Stereo Image – zdvih/útlum bočního (side) signálu; rozsah guide neuvádí (guide s. 12). Ukládá se poloha.",
+     "x": 1780,
+     "y": 200,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "space",
+     "name": "SPACE",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Stereo Image – široký zdvih/útlum basů v side signálu; guide varuje, že nad „+4dB“ může být extrémní (doporučuje +2 až +4 dB) (guide s. 12). Ukládá se poloha.",
+     "x": 1920,
+     "y": 200,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "si_in",
+     "name": "IN",
+     "group": "Switches",
+     "type": "button",
+     "note": "Zapne Stereo Image (guide s. 12). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 1850,
+     "y": 360,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1850,
+        360
+       ]
+      ],
+      "w": 56,
+      "h": 36,
+      "colour": "#ffa020",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "transformer",
+     "name": "TRANSF",
+     "group": "Switches",
+     "type": "button",
+     "note": "Zapne obvod s výstupním transformátorem 600 Ω, 1:1 (guide s. 13). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 2060,
+     "y": 360,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2060,
+        360
+       ]
+      ],
+      "w": 56,
+      "h": 36,
+      "colour": "#ffa020",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "insert",
+     "name": "INSERT",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "OUT",
+      "STEREO",
+      "M/S"
+     ],
+     "verified": false,
+     "note": "Zapne insert: standardně stereo (svítí jasně bíle); podržení 2 s = Mid-Side (svítí modře) (guide s. 14). Kliknutím v kresbě se nastaví první režim, ostatní vyber ze seznamu hodnot. Rozmístění neověřeno.",
+     "x": 1700.0,
+     "y": 360.0,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1700,
+        360
+       ]
+      ],
+      "w": 56,
+      "h": 36,
+      "colour": "#ffffff",
+      "map": [
+       -1,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "id": "pre_eq",
+     "name": "PRE EQ",
+     "group": "Switches",
+     "type": "button",
+     "note": "Přesune insert před Violet EQ (stereo režim), v M/S režimu před Stereo Image (guide s. 14). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 1370,
+     "y": 360,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1370,
+        360
+       ]
+      ],
+      "w": 56,
+      "h": 36,
+      "colour": "#ffffff",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "bypass",
+     "name": "BYPASS",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "OFF",
+      "BYPASS",
+      "POST TRIM"
+     ],
+     "verified": false,
+     "note": "Úplný bypass (svítí červeně); podržení 2 s = bypass za INPUT TRIM (svítí jasně bíle, vstupní zisk dál platí) (guide s. 14). Kliknutím v kresbě se nastaví první režim, ostatní vyber ze seznamu hodnot. Rozmístění neověřeno.",
+     "x": 2160.0,
+     "y": 360.0,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2160,
+        360
+       ]
+      ],
+      "w": 56,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "id": "output_trim",
+     "name": "OUTPUT TRIM",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-12",
+     "maxLabel": "+12",
+     "verified": false,
+     "note": "Výstupní zisk ±12 dB, zarážka na 12 hodinách = 0 dB (guide s. 14). Ukládá se poloha.",
+     "x": 2280,
+     "y": 200,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    }
+   ]
   }
  ]
 }

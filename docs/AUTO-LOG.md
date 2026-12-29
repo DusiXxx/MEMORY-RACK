@@ -2,6 +2,16 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-29 05:16 – naplánovaný běh
+- **Nové přístroje (jen ruční zadání, z fotky se nečtou – rozmístění neověřené):**
+  - API 527A (`api.527a`, 500 series, 11 ovladačů): THRESHOLD +10…−20 dB, RATIO 1:1…∞:1, ATTACK 1–25 ms, RELEASE 0,3–3 s (soustředně s ATTACK), OUT −∞…+10 dB (vše 31 zarážek), TYPE NEW/OLD, KNEE HARD/SOFT, THRUST IN/OUT, LINK, METER GR/OUT, IN/BYP (OUT/IN/BYP). Zdroj: Operator's Manual v20-07-13, apiaudio.com/docs/manuals/527A_user_20-07-13.pdf. Směr stupnic, poloha páček a rozmístění → openQuestions.
+  - SSL Fusion (`ssl.fusion`, 19" 2U, 21 ovladačů): INPUT/OUTPUT TRIM ±12 dB, HPF OFF/30/40/50 Hz, Vintage Drive (DRIVE 1–11, DENSITY MIN–MAX, IN), Violet EQ (LOW 30/50/70/90 Hz ±9 dB, HIGH 8/12/16/20 kHz ±9 dB, IN), HF Compressor (THRESHOLD, X-OVER/WET-DRY, OUT/IN/LMC), Stereo Image (WIDTH, SPACE, IN), TRANSFORMER, INSERT (OUT/STEREO/M-S), PRE EQ, BYPASS (OFF/BYPASS/POST TRIM). Zdroj: SSL Fusion User Guide (leden 2021), kopie fullcompass.com/common/files/86617-FUSIONSSLUserGuide.pdf. Rozsahy THRESHOLD, X-OVER, WIDTH, SPACE guide neuvádí → ukládá se poloha.
+  - Builder `Tools/build_gear_2026_12_29d.py`, nápovědy ke všem 32 novým ovladačům, testy v Tests.cpp; profilů 38 → 40.
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 7382 kontrol OK, 0 selhalo (před: 6728); nápověda 411/411 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: API 529 / 525, Pultec BANDWIDTH/IN-OUT, Kush/Shadow Hills jen s hardwarovým manuálem; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-29 03:16 – naplánovaný běh
 - **Nové přístroje (jen ruční zadání, z fotky se nečtou – rozmístění neověřené):**
   - AMS Neve 1073SPX (`amsneve.1073spx`, 1U, 17 ovladačů): FRONT, +48V, Lo-Z, DI −20, LIFT, GAIN (LINE −20…+10, OFF, MIC −20…−80 po 5 dB, 2× OFF), EQ, HF 12 kHz ±16 dB, MID 0,36–7,2 kHz/OFF ±18 dB, LOW 35–220 Hz/OFF ±16 dB, HPF 50/80/160/300 Hz/OFF, Ø, PRE, INS, O/P LEVEL −∞…+5 dB. Zdroj: User Manual Issue 1.2, ams-neve.com/wp-content/uploads/2026/06/1073SPX_1.2_User_Manual.pdf. Pořadí druhého OFF, soustředné ovladače a rozpor rozsahů zisku (s. 8 × s. 15) → openQuestions.
