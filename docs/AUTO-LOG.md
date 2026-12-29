@@ -2,6 +2,14 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-29 21:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** elysia alpha compressor (`elysia.alpha`, stereo / M/S, 19" **3U**, 45 ovladačů): na kanál Threshold (rozsah 33 dB), Attack 0,01–150 ms, Release 60 ms – 1k8, Ratio (kalibrováno při 6 dB GR), Auto Fast (Attack), Auto Fast (Release), Feed Forward, Niveau filtr (EQ On, EQ Freq 20 Hz – 2 kHz, x10 → 200 Hz – 20 kHz, EQ Gain Lo/Hi), sidechain filtr (SC On, SC Freq, SC Gain LP/HP), Mix (Dir/Com), Direct, Compressed, Gain 0–12 dB, Transformer, Soft Clip + Soft Clip On; společné M/S Mode, Active (hardwarový bypass), Channel Link. Zdroj: anglický User Manual (© 2006 elysia GmbH), s. 2–30 a 35, kopie manualsdir.com/manuals/674349. Opraveno v Data/hardware_db.json: alpha je 3U (Technical Data s. 35), ne 2U. Pořadí čísel stupnic (textová vrstva), krajní hodnoty Threshold/Ratio/Soft Clip, typ spínačů, titulní strana → openQuestions.
+- Builder `Tools/build_gear_2026_12_29l.py`, nápovědy ke všem 45 ovladačům, testy v Tests.cpp (profilů 48 → 49, hledání „alpha compressor“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 13392 kontrol OK, 0 selhalo (před: 11271); nápověda 587/587 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: 73JR (I) / HA73, Golden Age Premier (další modely), SSL 500 G Comp a Portico II Channel jen s čitelným oficiálním zdrojem; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-29 19:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** elysia museq (`elysia.museq`, stereo EQ, 19" 2U, 44 ovladačů): na kanál 5 pásem – Low (shelf / Low Cut s rezonancí, 9–200 Hz), Bottom (peak 18–400 Hz), Middle (peak 150 Hz – 3,5 kHz), Top (peak 700 Hz – 16 kHz), High (shelf / High Cut s rezonancí, 1,8–35 kHz); Gain každého pásma 0–15 dB (zdvih, s Cut Gain útlum), Narrow Q (Q 0,5 / 1,3) u peak pásem, Low Cut / High Cut, Left / Right (hardwarový bypass), Warm. Potenciometry 23 kroků. Zdroj: museq User Manual (© 2009 elysia GmbH), s. 6–14, kopie barryrudolph.com/recall/manuals/elysiamuseq.pdf. Pořadí hodnot na stupnicích, Warm 1× nebo 2×, rozsah rezonance, typ spínačů → openQuestions. Link manuál neuvádí → v profilu není.
 - Builder `Tools/build_gear_2026_12_29k.py`, nápovědy ke všem 44 ovladačům, Data/hardware_db.json (elysia.museq: plán → hotovo), testy v Tests.cpp (profilů 47 → 48, hledání „museq“).

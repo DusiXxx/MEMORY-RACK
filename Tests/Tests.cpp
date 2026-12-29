@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 48 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 49 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -498,6 +498,13 @@ int main (int argc, char** argv)
             CHECK (mq != nullptr && mq->find ("l_low_low_cut") != nullptr && mq->find ("r_high_high_cut") != nullptr && mq->find ("r_middle_narrow_q") != nullptr);
             CHECK (mq != nullptr && mq->find ("l_warm") != nullptr && mq->find ("r_on") != nullptr && mq->find ("link") == nullptr);   // Link manual neuvadi
             CHECK (mq != nullptr && mq->find ("l_low_narrow_q") == nullptr);   // Low ma Low Cut, ne Narrow Q
+        }
+        // beh 29. 12. 21:16: elysia alpha compressor 19" 3U (User Manual 2006, anglicky), jen rucni zadani
+        {
+            auto* al = rm::findProfile ("elysia.alpha");
+            CHECK (al != nullptr && ! al->layoutVerified && al->sources.size() == 1 && rm::loadAsset (al->image).isValid() && al->controls.size() == 45);
+            CHECK (al != nullptr && al->find ("l_feed_forward") != nullptr && al->find ("r_soft_clip_on") != nullptr && al->find ("ms") != nullptr && al->find ("link") != nullptr && al->find ("active") != nullptr);
+            CHECK (al != nullptr && al->find ("l_warm") == nullptr && al->find ("l_thdboost") == nullptr);   // Warm ani THD Boost manual alpha neuvadi
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -1777,6 +1784,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().contains ("elysia.mpressor.2u") && e->browser.visibleIds().contains ("elysia.mpressor500") && ! e->browser.visibleIds().contains ("elysia.karacter.1u"));
         e->browser.search.setText ("museq", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("elysia.museq"));
+        e->browser.search.setText ("alpha compressor", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("elysia.alpha"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
         CHECK (e->browser.visibleIds().size() == 7 && e->browser.visibleIds().contains ("heritage.73jr2"));

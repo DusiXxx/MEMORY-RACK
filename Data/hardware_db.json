@@ -337,10 +337,10 @@
    "manufacturer": "elysia",
    "model": "alpha compressor",
    "kind": "compressor",
-   "format": "19\" 2U",
-   "status": "plán",
-   "manual": "",
-   "note": ""
+   "format": "19\" 3U",
+   "status": "profil hotový – běh 29. 12. 21:16 (elysia.alpha, jen ruční zadání, rozmístění neověřené)",
+   "manual": "anglický User Manual © 2006 elysia GmbH, kopie manualsdir.com/manuals/674349 (s. 2–30, 35)",
+   "note": "stereo / M/S, 3U (opraveno z 2U podle Technical Data s. 35); stupnice z textové vrstvy, pořadí nespolehlivé"
   },
   {
    "id": "elysia.museq",

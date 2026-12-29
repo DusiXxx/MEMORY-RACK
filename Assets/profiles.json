@@ -16716,6 +16716,1095 @@
      }
     }
    ]
+  },
+  {
+   "id": "elysia.alpha",
+   "name": "elysia alpha compressor",
+   "manufacturer": "elysia",
+   "formFactor": "19\" rack, 3U",
+   "kind": "compressor",
+   "category": "mastering",
+   "w": 2400,
+   "h": 660,
+   "image": "alpha_rack.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle manuálu elysia alpha compressor (2006), rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "elysia alpha compressor – User Manual, anglicky (© 2006 elysia GmbH, CE prohlášení Nettetal 01.06.2006; číslo verze na s. 2 neuvedeno), s. 6–7 (Controls), s. 9 (stupnice), s. 10–11 (M/S, Active, Link), s. 12–19 (Threshold, Auto Fast, Feed Forward, Transformer, SC filtr, Niveau filtr, Mix, Soft Clip), s. 26–33 (Reference), s. 35 (Technical Data, 3 U); kopie manualsdir.com/manuals/674349/elysia-alpha-compressor.html (čteny s. 2–30 a 35, čteno 29. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Rozmístění na panelu manuál slovy neuvádí (levý a pravý panel jsou stejné, s. 6) – polohy orientační; pošli fotku zepředu.",
+    "Počet zarážek potenciometrů manuál neuvádí; čísla stupnic (s. 9) jsou z textové vrstvy a pořadí je nespolehlivé – ukládá se poloha. Krajní hodnoty Threshold, Ratio a Soft Clip neuvedeny.",
+    "Ratio 1:2,5 zmiňuje text (s. 14, 29), ve stupnici s. 9 není. SC Freq 500 a 800 Hz (s. 20–23) ve stupnici s. 9 nejsou.",
+    "Co udává stupnice Soft Clip (dB), manuál nedefinuje.",
+    "Typ spínačů (tlačítko / páčka) neuveden. LED Soft Clip a měřiče stažení se neukládají (jen indikace). Trimr THRESHOLD OFFSET uvnitř (s. 26) se neukládá.",
+    "Titulní stránka manuálu nepřečtena – revize manuálu neověřena."
+   ],
+   "controls": [
+    {
+     "id": "l_thresh",
+     "name": "Threshold",
+     "group": "Left / Mid",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Pracovní bod kompresoru: komprese začne, když vstup překročí práh. Celý rozsah 33 dB; doprava méně, doleva více stažení (s. 6, 12, 26). Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 150,
+     "y": 150,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "l_attack",
+     "name": "Attack",
+     "group": "Left / Mid",
+     "type": "knob",
+     "minLabel": "0.01 ms",
+     "maxLabel": "150 ms",
+     "verified": false,
+     "note": "Náběh: čas do dosažení 10 dB stažení; stupnice 0,01–150 ms (s. 9, 27). Ve Feed Forward zhruba dvojnásobný (s. 14). Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 310,
+     "y": 150,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "l_release",
+     "name": "Release",
+     "group": "Left / Mid",
+     "type": "knob",
+     "minLabel": "60 ms",
+     "maxLabel": "1k8",
+     "verified": false,
+     "note": "Doběh: čas od poklesu vstupu pod práh do návratu na jednotkový zisk; stupnice 60 ms – 1k8 (s. 9, 28). Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 470,
+     "y": 150,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "l_ratio",
+     "name": "Ratio",
+     "group": "Left / Mid",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Poměr komprese 1:X; stupnice kalibrovaná při 6 dB stažení, při větším stažení je skutečný poměr vyšší (s. 9, 29). V režimu Feedback nejvýše asi 1:2,5, ve Feed Forward vyšší včetně limiteru a záporných poměrů (s. 14). Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 630,
+     "y": 150,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "l_eq_freq",
+     "name": "EQ Freq",
+     "group": "Left / Mid",
+     "type": "knob",
+     "minLabel": "20 Hz",
+     "maxLabel": "2 kHz",
+     "verified": false,
+     "note": "Středový kmitočet Niveau filtru, 20 Hz – 2 kHz; s x10 200 Hz – 20 kHz (s. 7, 17). Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 150,
+     "y": 345,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "l_eq_gain",
+     "name": "EQ Gain",
+     "group": "Left / Mid",
+     "type": "knob",
+     "minLabel": "Lo",
+     "maxLabel": "Hi",
+     "verified": false,
+     "note": "Niveau filtr (Lo ↔ Hi): naklápí zvuk kolem středového kmitočtu. Vpravo: nad středem +3 dB, pod ním útlum asi 5 dB; vlevo opačně (s. 17, 30). Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 310,
+     "y": 345,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "l_sc_freq",
+     "name": "SC Freq",
+     "group": "Left / Mid",
+     "type": "knob",
+     "minLabel": "30 Hz",
+     "maxLabel": "3k3",
+     "verified": false,
+     "note": "Mezní kmitočet sidechain filtru (podle SC Gain nejvyšší nebo nejnižší kmitočet) (s. 7, 16). Krajní hodnoty ze stupnice s. 9. Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 470,
+     "y": 345,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "l_sc_gain",
+     "name": "SC Gain",
+     "group": "Left / Mid",
+     "type": "knob",
+     "minLabel": "LP",
+     "maxLabel": "HP",
+     "verified": false,
+     "note": "Charakter sidechain filtru: LP = dolní propust 6 dB, HP = horní propust 6 dB, mezi tím prolnutí (s. 7, 16). Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 630,
+     "y": 345,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "l_mix",
+     "name": "Mix",
+     "group": "Left / Mid",
+     "type": "knob",
+     "minLabel": "Dir",
+     "maxLabel": "Com",
+     "verified": false,
+     "note": "Paralelní komprese: prolíná Direct a Compressed, když jsou obě tlačítka zapnutá (s. 7, 18). Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 150,
+     "y": 540,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "l_gain",
+     "name": "Gain",
+     "group": "Left / Mid",
+     "type": "knob",
+     "minLabel": "0 dB",
+     "maxLabel": "12 dB",
+     "verified": false,
+     "note": "Výstupní (make-up) zisk 0 až +12 dB (s. 7, 9). Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 310,
+     "y": 540,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "l_soft_clip",
+     "name": "Soft Clip",
+     "group": "Left / Mid",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Nastavení limiteru Soft Clip – přizpůsobení převodníku (s. 7, 19). Co přesně udává dB stupnice, manuál nedefinuje. Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 470,
+     "y": 540,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "l_auto_fast_att",
+     "name": "Auto Fast (Attack)",
+     "group": "Left / Mid",
+     "type": "button",
+     "note": "Auto Fast u Attack: na rychlých hlasitých špičkách zkrátí náběh, pak se vrátí na nastavenou hodnotu; působí od −3 dB stažení (s. 6, 13, 27). Typ spínače a rozmístění neověřeny. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "verified": false,
+     "x": 810,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        810,
+        110
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_auto_fast_rel",
+     "name": "Auto Fast (Release)",
+     "group": "Left / Mid",
+     "type": "button",
+     "note": "Auto Fast u Release: po špičce zkrátí doběh (např. 400 ms → asi 20 ms), pak se vrátí na nastavenou hodnotu (s. 6, 13, 28). Typ spínače a rozmístění neověřeny. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "verified": false,
+     "x": 930,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        930,
+        110
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_feed_forward",
+     "name": "Feed Forward",
+     "group": "Left / Mid",
+     "type": "button",
+     "note": "Feed Forward On: sidechain se bere před zesilovačem (jinak Feedback za ním) – jiný charakter a rozsah poměru (s. 6, 14). Typ spínače a rozmístění neověřeny. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "verified": false,
+     "x": 810,
+     "y": 200,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        810,
+        200
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_eq_on",
+     "name": "EQ On",
+     "group": "Left / Mid",
+     "type": "button",
+     "note": "Zapne Niveau filtr; filtr je za kompresorem, kompresi neovlivní (s. 7, 17). Typ spínače a rozmístění neověřeny. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "verified": false,
+     "x": 810,
+     "y": 305,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        810,
+        305
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_x10",
+     "name": "x10",
+     "group": "Left / Mid",
+     "type": "button",
+     "note": "Vynásobí rozsah EQ Freq deseti: 200 Hz – 20 kHz (s. 7, 17). Typ spínače a rozmístění neověřeny. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "verified": false,
+     "x": 930,
+     "y": 305,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        930,
+        305
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_sc_on",
+     "name": "SC On",
+     "group": "Left / Mid",
+     "type": "button",
+     "note": "Zapne sidechain filtr – detekce závislá na kmitočtu (s. 7, 16). Typ spínače a rozmístění neověřeny. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "verified": false,
+     "x": 810,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        810,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_direct",
+     "name": "Direct",
+     "group": "Left / Mid",
+     "type": "button",
+     "note": "Pustí na výstup signál před kompresorem; vypnuto = přímá cesta ztlumena (s. 7, 18). Typ spínače a rozmístění neověřeny. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "verified": false,
+     "x": 810,
+     "y": 500,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        810,
+        500
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_compressed",
+     "name": "Compressed",
+     "group": "Left / Mid",
+     "type": "button",
+     "note": "Pustí na výstup komprimovaný/filtrovaný signál; vypnuto = ztlumen (s. 7, 18). Typ spínače a rozmístění neověřeny. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "verified": false,
+     "x": 930,
+     "y": 500,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        930,
+        500
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_transformer",
+     "name": "Transformer",
+     "group": "Left / Mid",
+     "type": "button",
+     "note": "Zapne výstupní transformátor za mixem – „železné“ zabarvení (s. 7, 14). Typ spínače a rozmístění neověřeny. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "verified": false,
+     "x": 810,
+     "y": 590,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        810,
+        590
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_soft_clip_on",
+     "name": "Soft Clip On",
+     "group": "Left / Mid",
+     "type": "button",
+     "note": "Zapne limiter Soft Clip; na obou kanálech má být stejně (limitery běží vždy stereo) (s. 7, 11, 19). Typ spínače a rozmístění neověřeny. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "verified": false,
+     "x": 930,
+     "y": 590,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        930,
+        590
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_thresh",
+     "name": "Threshold",
+     "group": "Right / Side",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Pracovní bod kompresoru: komprese začne, když vstup překročí práh. Celý rozsah 33 dB; doprava méně, doleva více stažení (s. 6, 12, 26). Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 1340,
+     "y": 150,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "r_attack",
+     "name": "Attack",
+     "group": "Right / Side",
+     "type": "knob",
+     "minLabel": "0.01 ms",
+     "maxLabel": "150 ms",
+     "verified": false,
+     "note": "Náběh: čas do dosažení 10 dB stažení; stupnice 0,01–150 ms (s. 9, 27). Ve Feed Forward zhruba dvojnásobný (s. 14). Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 1500,
+     "y": 150,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "r_release",
+     "name": "Release",
+     "group": "Right / Side",
+     "type": "knob",
+     "minLabel": "60 ms",
+     "maxLabel": "1k8",
+     "verified": false,
+     "note": "Doběh: čas od poklesu vstupu pod práh do návratu na jednotkový zisk; stupnice 60 ms – 1k8 (s. 9, 28). Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 1660,
+     "y": 150,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "r_ratio",
+     "name": "Ratio",
+     "group": "Right / Side",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Poměr komprese 1:X; stupnice kalibrovaná při 6 dB stažení, při větším stažení je skutečný poměr vyšší (s. 9, 29). V režimu Feedback nejvýše asi 1:2,5, ve Feed Forward vyšší včetně limiteru a záporných poměrů (s. 14). Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 1820,
+     "y": 150,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "r_eq_freq",
+     "name": "EQ Freq",
+     "group": "Right / Side",
+     "type": "knob",
+     "minLabel": "20 Hz",
+     "maxLabel": "2 kHz",
+     "verified": false,
+     "note": "Středový kmitočet Niveau filtru, 20 Hz – 2 kHz; s x10 200 Hz – 20 kHz (s. 7, 17). Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 1340,
+     "y": 345,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "r_eq_gain",
+     "name": "EQ Gain",
+     "group": "Right / Side",
+     "type": "knob",
+     "minLabel": "Lo",
+     "maxLabel": "Hi",
+     "verified": false,
+     "note": "Niveau filtr (Lo ↔ Hi): naklápí zvuk kolem středového kmitočtu. Vpravo: nad středem +3 dB, pod ním útlum asi 5 dB; vlevo opačně (s. 17, 30). Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 1500,
+     "y": 345,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "r_sc_freq",
+     "name": "SC Freq",
+     "group": "Right / Side",
+     "type": "knob",
+     "minLabel": "30 Hz",
+     "maxLabel": "3k3",
+     "verified": false,
+     "note": "Mezní kmitočet sidechain filtru (podle SC Gain nejvyšší nebo nejnižší kmitočet) (s. 7, 16). Krajní hodnoty ze stupnice s. 9. Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 1660,
+     "y": 345,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "r_sc_gain",
+     "name": "SC Gain",
+     "group": "Right / Side",
+     "type": "knob",
+     "minLabel": "LP",
+     "maxLabel": "HP",
+     "verified": false,
+     "note": "Charakter sidechain filtru: LP = dolní propust 6 dB, HP = horní propust 6 dB, mezi tím prolnutí (s. 7, 16). Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 1820,
+     "y": 345,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "r_mix",
+     "name": "Mix",
+     "group": "Right / Side",
+     "type": "knob",
+     "minLabel": "Dir",
+     "maxLabel": "Com",
+     "verified": false,
+     "note": "Paralelní komprese: prolíná Direct a Compressed, když jsou obě tlačítka zapnutá (s. 7, 18). Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 1340,
+     "y": 540,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "r_gain",
+     "name": "Gain",
+     "group": "Right / Side",
+     "type": "knob",
+     "minLabel": "0 dB",
+     "maxLabel": "12 dB",
+     "verified": false,
+     "note": "Výstupní (make-up) zisk 0 až +12 dB (s. 7, 9). Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 1500,
+     "y": 540,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "r_soft_clip",
+     "name": "Soft Clip",
+     "group": "Right / Side",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Nastavení limiteru Soft Clip – přizpůsobení převodníku (s. 7, 19). Co přesně udává dB stupnice, manuál nedefinuje. Pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "x": 1660,
+     "y": 540,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#e8e8e8"
+     }
+    },
+    {
+     "id": "r_auto_fast_att",
+     "name": "Auto Fast (Attack)",
+     "group": "Right / Side",
+     "type": "button",
+     "note": "Auto Fast u Attack: na rychlých hlasitých špičkách zkrátí náběh, pak se vrátí na nastavenou hodnotu; působí od −3 dB stažení (s. 6, 13, 27). Typ spínače a rozmístění neověřeny. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "verified": false,
+     "x": 2000,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2000,
+        110
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_auto_fast_rel",
+     "name": "Auto Fast (Release)",
+     "group": "Right / Side",
+     "type": "button",
+     "note": "Auto Fast u Release: po špičce zkrátí doběh (např. 400 ms → asi 20 ms), pak se vrátí na nastavenou hodnotu (s. 6, 13, 28). Typ spínače a rozmístění neověřeny. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "verified": false,
+     "x": 2120,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2120,
+        110
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_feed_forward",
+     "name": "Feed Forward",
+     "group": "Right / Side",
+     "type": "button",
+     "note": "Feed Forward On: sidechain se bere před zesilovačem (jinak Feedback za ním) – jiný charakter a rozsah poměru (s. 6, 14). Typ spínače a rozmístění neověřeny. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "verified": false,
+     "x": 2000,
+     "y": 200,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2000,
+        200
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_eq_on",
+     "name": "EQ On",
+     "group": "Right / Side",
+     "type": "button",
+     "note": "Zapne Niveau filtr; filtr je za kompresorem, kompresi neovlivní (s. 7, 17). Typ spínače a rozmístění neověřeny. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "verified": false,
+     "x": 2000,
+     "y": 305,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2000,
+        305
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_x10",
+     "name": "x10",
+     "group": "Right / Side",
+     "type": "button",
+     "note": "Vynásobí rozsah EQ Freq deseti: 200 Hz – 20 kHz (s. 7, 17). Typ spínače a rozmístění neověřeny. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "verified": false,
+     "x": 2120,
+     "y": 305,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2120,
+        305
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_sc_on",
+     "name": "SC On",
+     "group": "Right / Side",
+     "type": "button",
+     "note": "Zapne sidechain filtr – detekce závislá na kmitočtu (s. 7, 16). Typ spínače a rozmístění neověřeny. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "verified": false,
+     "x": 2000,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2000,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_direct",
+     "name": "Direct",
+     "group": "Right / Side",
+     "type": "button",
+     "note": "Pustí na výstup signál před kompresorem; vypnuto = přímá cesta ztlumena (s. 7, 18). Typ spínače a rozmístění neověřeny. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "verified": false,
+     "x": 2000,
+     "y": 500,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2000,
+        500
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_compressed",
+     "name": "Compressed",
+     "group": "Right / Side",
+     "type": "button",
+     "note": "Pustí na výstup komprimovaný/filtrovaný signál; vypnuto = ztlumen (s. 7, 18). Typ spínače a rozmístění neověřeny. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "verified": false,
+     "x": 2120,
+     "y": 500,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2120,
+        500
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_transformer",
+     "name": "Transformer",
+     "group": "Right / Side",
+     "type": "button",
+     "note": "Zapne výstupní transformátor za mixem – „železné“ zabarvení (s. 7, 14). Typ spínače a rozmístění neověřeny. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "verified": false,
+     "x": 2000,
+     "y": 590,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2000,
+        590
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_soft_clip_on",
+     "name": "Soft Clip On",
+     "group": "Right / Side",
+     "type": "button",
+     "note": "Zapne limiter Soft Clip; na obou kanálech má být stejně (limitery běží vždy stereo) (s. 7, 11, 19). Typ spínače a rozmístění neověřeny. V režimu M/S ovládá levý panel kanál Mid, pravý Side (s. 10).",
+     "verified": false,
+     "x": 2120,
+     "y": 590,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2120,
+        590
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ms",
+     "name": "M/S",
+     "group": "Common",
+     "type": "button",
+     "note": "M/S Mode: stisknuto = Mid/Side, jinak stereo L/R (s. 10). Typ spínače a rozmístění neověřeny.",
+     "verified": false,
+     "x": 1200,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1200,
+        330
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "active",
+     "name": "Active",
+     "group": "Common",
+     "type": "button",
+     "note": "Active: zapnuto = zpracování; vypnuto = hardwarový bypass, měřiče stažení dál ukazují (s. 7, 10). Typ spínače a rozmístění neověřeny.",
+     "verified": false,
+     "x": 1200,
+     "y": 420,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1200,
+        420
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "link",
+     "name": "Channel Link",
+     "group": "Common",
+     "type": "button",
+     "note": "Channel Link: kompresor levého (Mid) kanálu řídí oba kanály; filtr, mix, gain a limiter se nelinkují (s. 10–11). Typ spínače a rozmístění neověřeny.",
+     "verified": false,
+     "x": 1200,
+     "y": 510,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1200,
+        510
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }
