@@ -14221,6 +14221,674 @@
      }
     }
    ]
+  },
+  {
+   "id": "elysia.karacter.1u",
+   "name": "elysia karacter (19\")",
+   "manufacturer": "elysia",
+   "formFactor": "19\" rack (výšku manuál neuvádí)",
+   "kind": "other",
+   "category": "mixing",
+   "w": 2400,
+   "h": 221,
+   "image": "karacter_rack.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle manuálu elysia karacter v1.0 (2016), rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "elysia karacter – User Manual Version 1.0 (© 2016 elysia GmbH, CE 01.04.2016), EN s. 4–5 (ovladače), s. 6 (konektory), s. 7 (řídicí napětí Drive/Mix), s. 13 (technické údaje); kopie dokumentu elysia na r2.gear4music.com/media/37/375503/download_375503.pdf (čteno 29. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Výšku v U manuál neuvádí (jen „place it in an appropriate rack“) – kresba má 1U, neověřeno.",
+    "Kresba panelu v manuálu jde z textu přečíst jen neuspořádaně – pořadí knobů a spínačů je orientační; pošli fotku zepředu.",
+    "Potisk stupnice Gain (v kresbě čísla −11 … 11) a Mix (0–100) není v textu přiřazen jednoznačně – ukládá se poloha.",
+    "Typ ovladačů Turbo Boost, Stereo Link a LED u nich manuál neuvádí (LED výslovně jen u FET Shred).",
+    "Vypínač napájení (zadní panel) se neukládá. Profil 500 verze: elysia.karacter.500."
+   ],
+   "controls": [
+    {
+     "id": "l_drive",
+     "name": "Drive",
+     "group": "Left / Mid",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "11",
+     "verified": false,
+     "note": "Celková intenzita saturace / zkreslení / „destrukce“, po směru hodinových ručiček víc (manuál s. 4). Stupnice „Warp“ 0–11 (s. 7: 0 V = Warp 0, 5 V = Warp 11). Typ knobu (plynulý / s aretací) manuál neuvádí – ukládá se poloha.",
+     "x": 220,
+     "y": 105,
+     "r": 48,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "l_color",
+     "name": "Color",
+     "group": "Left / Mid",
+     "type": "knob",
+     "minLabel": "dub",
+     "maxLabel": "shred",
+     "verified": false,
+     "note": "Poměr harmonických a kmitočtů; střed = rovně, vlevo víc „dub“, vpravo víc „shred“ (manuál s. 4). Typ knobu (plynulý / s aretací) manuál neuvádí – ukládá se poloha.",
+     "x": 420,
+     "y": 105,
+     "r": 48,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     },
+     "centreLabel": "flat"
+    },
+    {
+     "id": "l_gain",
+     "name": "Gain",
+     "group": "Left / Mid",
+     "type": "knob",
+     "minLabel": "-",
+     "maxLabel": "+",
+     "verified": false,
+     "note": "Výstupní zisk; střed = beze změny, vlevo ubírá, vpravo přidává (manuál s. 4). Rozsah v dB text manuálu neuvádí. Typ knobu (plynulý / s aretací) manuál neuvádí – ukládá se poloha.",
+     "x": 620,
+     "y": 105,
+     "r": 48,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "l_mix",
+     "name": "Mix",
+     "group": "Left / Mid",
+     "type": "knob",
+     "minLabel": "dry",
+     "maxLabel": "wet",
+     "verified": false,
+     "note": "Poměr suchý / zpracovaný signál: vlevo 100 % dry, vpravo 100 % wet (manuál s. 4, s. 7). Typ knobu (plynulý / s aretací) manuál neuvádí – ukládá se poloha.",
+     "x": 820,
+     "y": 105,
+     "r": 48,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "l_fet",
+     "name": "FET Shred",
+     "group": "Left / Mid",
+     "type": "button",
+     "note": "Saturace v kvalitě masteringu (LED nesvítí) / zkreslení inspirované elektronkou (LED svítí) (manuál s. 4).",
+     "verified": false,
+     "x": 1040,
+     "y": 75,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1040,
+        75
+       ]
+      ],
+      "w": 50,
+      "h": 34,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_turbo",
+     "name": "Turbo Boost",
+     "group": "Left / Mid",
+     "type": "button",
+     "note": "Další „kopanec“ pro opravdu divoké zkreslení – jen v režimu FET Shred (manuál s. 4).",
+     "verified": false,
+     "x": 1150,
+     "y": 75,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1150,
+        75
+       ]
+      ],
+      "w": 50,
+      "h": 34,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_on",
+     "name": "On",
+     "group": "Left / Mid",
+     "type": "button",
+     "note": "Zapne kanál, nebo přepne na hardwarový bypass (manuál s. 4). V režimu link a M/S přepíná Left On oba kanály (s. 11).",
+     "verified": false,
+     "x": 1040,
+     "y": 145,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1040,
+        145
+       ]
+      ],
+      "w": 50,
+      "h": 34,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_drive",
+     "name": "Drive",
+     "group": "Right / Side",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "11",
+     "verified": false,
+     "note": "Celková intenzita saturace / zkreslení / „destrukce“, po směru hodinových ručiček víc (manuál s. 4). Stupnice „Warp“ 0–11 (s. 7: 0 V = Warp 0, 5 V = Warp 11). Typ knobu (plynulý / s aretací) manuál neuvádí – ukládá se poloha.",
+     "x": 1320,
+     "y": 105,
+     "r": 48,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "r_color",
+     "name": "Color",
+     "group": "Right / Side",
+     "type": "knob",
+     "minLabel": "dub",
+     "maxLabel": "shred",
+     "verified": false,
+     "note": "Poměr harmonických a kmitočtů; střed = rovně, vlevo víc „dub“, vpravo víc „shred“ (manuál s. 4). Typ knobu (plynulý / s aretací) manuál neuvádí – ukládá se poloha.",
+     "x": 1520,
+     "y": 105,
+     "r": 48,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     },
+     "centreLabel": "flat"
+    },
+    {
+     "id": "r_gain",
+     "name": "Gain",
+     "group": "Right / Side",
+     "type": "knob",
+     "minLabel": "-",
+     "maxLabel": "+",
+     "verified": false,
+     "note": "Výstupní zisk; střed = beze změny, vlevo ubírá, vpravo přidává (manuál s. 4). Rozsah v dB text manuálu neuvádí. Typ knobu (plynulý / s aretací) manuál neuvádí – ukládá se poloha.",
+     "x": 1720,
+     "y": 105,
+     "r": 48,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "r_mix",
+     "name": "Mix",
+     "group": "Right / Side",
+     "type": "knob",
+     "minLabel": "dry",
+     "maxLabel": "wet",
+     "verified": false,
+     "note": "Poměr suchý / zpracovaný signál: vlevo 100 % dry, vpravo 100 % wet (manuál s. 4, s. 7). Typ knobu (plynulý / s aretací) manuál neuvádí – ukládá se poloha.",
+     "x": 1920,
+     "y": 105,
+     "r": 48,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "r_fet",
+     "name": "FET Shred",
+     "group": "Right / Side",
+     "type": "button",
+     "note": "Saturace v kvalitě masteringu (LED nesvítí) / zkreslení inspirované elektronkou (LED svítí) (manuál s. 4).",
+     "verified": false,
+     "x": 2140,
+     "y": 75,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2140,
+        75
+       ]
+      ],
+      "w": 50,
+      "h": 34,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_turbo",
+     "name": "Turbo Boost",
+     "group": "Right / Side",
+     "type": "button",
+     "note": "Další „kopanec“ pro opravdu divoké zkreslení – jen v režimu FET Shred (manuál s. 4).",
+     "verified": false,
+     "x": 2250,
+     "y": 75,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2250,
+        75
+       ]
+      ],
+      "w": 50,
+      "h": 34,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_on",
+     "name": "On",
+     "group": "Right / Side",
+     "type": "button",
+     "note": "Zapne kanál, nebo přepne na hardwarový bypass (manuál s. 4). V režimu link a M/S přepíná Left On oba kanály (s. 11).",
+     "verified": false,
+     "x": 2140,
+     "y": 145,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2140,
+        145
+       ]
+      ],
+      "w": 50,
+      "h": 34,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "link",
+     "name": "Stereo Link",
+     "group": "Left / Mid",
+     "type": "button",
+     "note": "Spojí oba kanály pro stereo zdroj; levé ovladače a spínače řídí oba kanály (manuál s. 5).",
+     "verified": false,
+     "x": 1150,
+     "y": 145,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1150,
+        145
+       ]
+      ],
+      "w": 50,
+      "h": 34,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ms",
+     "name": "M/S Mode",
+     "group": "Right / Side",
+     "type": "button",
+     "note": "Přepne ze stereo na M/S: levé ovladače a spínače zpracují Mid, pravé Side (manuál s. 5).",
+     "verified": false,
+     "x": 2250,
+     "y": 145,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2250,
+        145
+       ]
+      ],
+      "w": 50,
+      "h": 34,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "heritage.73jr2",
+   "name": "Heritage Audio 73 JR II",
+   "manufacturer": "Heritage Audio",
+   "formFactor": "500 series, 1 slot",
+   "kind": "preamp",
+   "category": "mixing",
+   "w": 450,
+   "h": 2300,
+   "image": "heritage_73jr2.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a hodnoty podle manuálu 73 JR II Rev. 1.0 (2022), rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "Heritage Audio 73 JR II – Mono Mic/Line Preamp & D.I. 500 Series Module, manuál Rev. 1.0 (August 2022), s. 3 (popis), s. 4 (Getting Started – ovladače), s. 7 (specifikace), s. 8 (Trouble Shooting); kopie dokumentu Heritage Audio na manuals.plus/m/1898cf00cca7e830d0be4bfdfaed6cee4db73c0294032465e7ff2fce07a91d99.pdf (čteno 29. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Manuál (kopie manuals.plus) má panel jen jako číslovaný obrázek – rozmístění a pořadí je orientační; pošli fotku zepředu a ověř proti oficiálnímu PDF heritageaudio.com.",
+    "Volič GAIN: manuál uvádí 30–80 dB po 5 dB a zmiňuje polohu „Off“, ale ne kde je – v profilu jen 30–80 dB.",
+    "HPF FREQ: manuál si odporuje (20–220 Hz plynule × −3 dB na 82 Hz) – ukládá se poloha.",
+    "OUTPUT ATTENUATOR: směr stupnice a potisk neuvedeny; LED manuál nepopisuje.",
+    "D.I. vstup (jack) se neukládá – přepíná automaticky z MIC na DI. Předchozí 73JR (bez II) zatím bez profilu."
+   ],
+   "controls": [
+    {
+     "id": "gain",
+     "name": "INPUT GAIN",
+     "group": "",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "30 dB",
+      "35 dB",
+      "40 dB",
+      "45 dB",
+      "50 dB",
+      "55 dB",
+      "60 dB",
+      "65 dB",
+      "70 dB",
+      "75 dB",
+      "80 dB"
+     ],
+     "verified": false,
+     "note": "Volič zisku po 5 dB od 30 do 80 dB (manuál s. 4). Manuál zmiňuje i polohu „Off“ (s. 8), ale neuvádí, kde na voliči je – v profilu chybí. Rozmístění neověřeno.",
+     "x": 225.0,
+     "y": 330,
+     "r": 90,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#b3261e"
+     }
+    },
+    {
+     "id": "hpf_freq",
+     "name": "HIGH PASS FILTER FREQ",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Kmitočet horní propusti. Manuál si odporuje: popis (s. 3) „sweepable from 20 to 220 Hz“, ovládací prvky (s. 4) „−3 dB at 82 Hz“ – ukládá se jen poloha. Rozmístění neověřeno.",
+     "x": 225.0,
+     "y": 1450,
+     "r": 55,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "small",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "output",
+     "name": "OUTPUT ATTENUATOR",
+     "group": "",
+     "type": "knob",
+     "minLabel": "∞",
+     "maxLabel": "0",
+     "verified": false,
+     "note": "Výstupní útlum „from 0 to Infinity“ (manuál s. 4); úplně stažený = ticho (s. 8). Směr stupnice manuál neuvádí slovy – ukládá se poloha. Rozmístění neověřeno.",
+     "x": 225.0,
+     "y": 1900,
+     "r": 55,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "small",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "phantom",
+     "name": "+48V",
+     "group": "Switches",
+     "type": "button",
+     "note": "Phantom power: zapíná 48 V pro mikrofon (manuál s. 4; s. 8 „red +48 V button“). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 120,
+     "y": 640,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        120,
+        640
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "pad",
+     "name": "PAD",
+     "group": "Switches",
+     "type": "button",
+     "note": "Mic pad: útlum 20 dB před vstupním transformátorem (manuál s. 4). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 225,
+     "y": 640,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        225,
+        640
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "z",
+     "name": "300Ω",
+     "group": "Switches",
+     "type": "button",
+     "note": "Mic input impedance: 1200 Ω, stisknuto 300 Ω (manuál s. 4). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 330,
+     "y": 640,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        330,
+        640
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "line",
+     "name": "LINE",
+     "group": "Switches",
+     "type": "button",
+     "note": "Přepne vstup z MIC/D.I. na LINE (manuál s. 4). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 120,
+     "y": 810,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        120,
+        810
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "phase",
+     "name": "Ø",
+     "group": "Switches",
+     "type": "button",
+     "note": "Phase: otočí fázi o 180° (manuál s. 4). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 225,
+     "y": 810,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        225,
+        810
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "hpf",
+     "name": "HPF",
+     "group": "Switches",
+     "type": "button",
+     "note": "Zapíná horní propust (manuál s. 4: „High Pass Filter On Switch“). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 330,
+     "y": 810,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        330,
+        810
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }

@@ -642,6 +642,41 @@
     "phase": "Ø: otočí fázi o 180° na symetrickém výstupu. Hodí se při více mikrofonech na jednom zdroji.",
     "output": "OUTPUT LEVEL: výstupní úroveň za EQ. Úplně doprava = jednotkový zisk (0 dB), uprostřed asi −20 dB. Tip: zisk nastav voličem GAIN a hlasitost doladíš tady."
    }
+  },
+  "elysia.karacter.1u": {
+   "source": "manuál elysia karacter v1.0 (2016), EN s. 4–5 a 7 (kopie r2.gear4music.com/media/37/375503/download_375503.pdf)",
+   "controls": {
+    "l_drive": "Drive – levý kanál (v M/S Mid): celková intenzita saturace / zkreslení, stupnice Warp 0–11. Doprava víc.",
+    "l_color": "Color – levý kanál (v M/S Mid): mění vztah harmonických a kmitočtů. Střed = rovně, doleva víc „dub“, doprava víc „shred“.",
+    "l_gain": "Gain – levý kanál (v M/S Mid): výstupní úroveň. Střed = beze změny, doleva ubírá, doprava přidává. Tip: srovnej hlasitost se suchým signálem.",
+    "l_mix": "Mix – levý kanál (v M/S Mid): poměr suchého a zpracovaného signálu. Zcela vlevo 100 % dry, zcela vpravo 100 % wet – paralelní saturace.",
+    "l_fet": "FET Shred – levý kanál (v M/S Mid): LED nesvítí = saturace v kvalitě masteringu, LED svítí = zkreslení inspirované elektronkou.",
+    "l_turbo": "Turbo Boost – levý kanál (v M/S Mid): přidá „kopanec“ pro opravdu divoké zkreslení. Funguje jen v režimu FET Shred.",
+    "l_on": "On – levý kanál (v M/S Mid): zapne kanál, vypnutý = hardwarový bypass. V režimu link a M/S přepíná levé On oba kanály.",
+    "r_drive": "Drive – pravý kanál (v M/S Side): celková intenzita saturace / zkreslení, stupnice Warp 0–11. Doprava víc.",
+    "r_color": "Color – pravý kanál (v M/S Side): mění vztah harmonických a kmitočtů. Střed = rovně, doleva víc „dub“, doprava víc „shred“.",
+    "r_gain": "Gain – pravý kanál (v M/S Side): výstupní úroveň. Střed = beze změny, doleva ubírá, doprava přidává. Tip: srovnej hlasitost se suchým signálem.",
+    "r_mix": "Mix – pravý kanál (v M/S Side): poměr suchého a zpracovaného signálu. Zcela vlevo 100 % dry, zcela vpravo 100 % wet – paralelní saturace.",
+    "r_fet": "FET Shred – pravý kanál (v M/S Side): LED nesvítí = saturace v kvalitě masteringu, LED svítí = zkreslení inspirované elektronkou.",
+    "r_turbo": "Turbo Boost – pravý kanál (v M/S Side): přidá „kopanec“ pro opravdu divoké zkreslení. Funguje jen v režimu FET Shred.",
+    "r_on": "On – pravý kanál (v M/S Side): zapne kanál, vypnutý = hardwarový bypass. V režimu link a M/S přepíná levé On oba kanály.",
+    "ms": "M/S Mode: přepne ze stereo na Mid/Side. Levé ovladače a spínače řídí Mid, pravé Side.",
+    "link": "Stereo Link: spojí kanály pro stereo zdroj – levé ovladače a spínače pak řídí oba kanály."
+   }
+  },
+  "heritage.73jr2": {
+   "source": "manuál Heritage Audio 73 JR II Rev. 1.0 (2022), s. 3, 4 a 8 (kopie manuals.plus)",
+   "controls": {
+    "gain": "INPUT GAIN: zisk předzesilovače po 5 dB od 30 do 80 dB. Manuál zmiňuje i polohu Off – když není slyšet nic, zkontroluj, že na ní volič není.",
+    "hpf_freq": "HPF FREQ: kmitočet horní propusti (ořízne basy pod ním). Manuál uvádí jednou plynule 20–220 Hz, jinde −3 dB na 82 Hz. Působí jen se zapnutým HPF.",
+    "output": "OUTPUT ATTENUATOR: výstupní útlum od 0 (bez útlumu) do nekonečna (ticho). Tip: víc zisku a stažený výstup = víc „barvy“ transformátoru.",
+    "phantom": "+48V: zapne fantomové napájení 48 V pro kondenzátorové mikrofony. Pásky a dynamické mikrofony ho nepotřebují.",
+    "pad": "PAD: útlum 20 dB před vstupním transformátorem – pro hlasité zdroje, když zkresluje i na nejmenším zisku.",
+    "z": "300Ω: vstupní impedance mikrofonu – nestisknuto 1200 Ω, stisknuto 300 Ω. Mění charakter, hlavně u dynamických a páskových mikrofonů.",
+    "line": "LINE: přepne vstup z mikrofonu / D.I. na linkový vstup (např. pro re-amping nebo průchod linkového signálu).",
+    "phase": "Ø: otočí fázi o 180°. Hodí se při více mikrofonech na jednom zdroji.",
+    "hpf": "HPF: zapíná horní propust; kmitočet se nastaví knobem HPF FREQ."
+   }
   }
  }
 }

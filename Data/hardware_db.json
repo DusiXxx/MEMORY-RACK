@@ -305,12 +305,12 @@
   {
    "id": "elysia.karacter",
    "manufacturer": "elysia",
-   "model": "karacter (500 / 1U)",
+   "model": "karacter (500 / 19\")",
    "kind": "saturation",
-   "format": "500 / 19\" 1U",
-   "status": "profil hotový (500) – běh 28. 12. 10:54 (jen ruční zadání, rozmístění neověřené); 1U verze zatím ne",
-   "manual": "images.equipboard.com/uploads/item/manual/35045/elysia-karacter-500-manual.pdf",
-   "note": "profil elysia.karacter.500"
+   "format": "500 / 19\"",
+   "status": "profil hotový: 500 (elysia.karacter.500, běh 28. 12. 10:54) a 19\" verze (elysia.karacter.1u, běh 29. 12. 15:16) – jen ruční zadání, rozmístění neověřené",
+   "manual": "500: images.equipboard.com/uploads/item/manual/35045/elysia-karacter-500-manual.pdf; 19\": r2.gear4music.com/media/37/375503/download_375503.pdf (v1.0, 2016)",
+   "note": "profily elysia.karacter.500 a elysia.karacter.1u; výšku 19\" verze manuál neuvádí"
   },
   {
    "id": "elysia.mpressor",
@@ -365,12 +365,12 @@
   {
    "id": "heritage.73jr",
    "manufacturer": "Heritage Audio",
-   "model": "73JR / HA73",
+   "model": "73JR / 73 JR II / HA73",
    "kind": "preamp",
    "format": "500 / 19\"",
-   "status": "plán",
-   "manual": "",
-   "note": "Předzesilovač 73JR zatím nemá profil; hotový je modul 73 EQ JR (heritage.73eqjr)."
+   "status": "73 JR II: profil heritage.73jr2 hotový – běh 29. 12. 15:16 (jen ruční zadání, rozmístění neověřené); 73JR (I) a HA73 plán",
+   "manual": "73 JR II: manuál Rev. 1.0 (2022), kopie manuals.plus/m/1898cf00cca7e830d0be4bfdfaed6cee4db73c0294032465e7ff2fce07a91d99.pdf",
+   "note": "poloha OFF na voliči zisku a rozsah HPF (rozpor v manuálu) neověřeny; EQ modul = heritage.73eqjr"
   },
   {
    "id": "goldenage.premier",

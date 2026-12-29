@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 44 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 46 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -471,6 +471,19 @@ int main (int argc, char** argv)
         CHECK (entry ("amsneve.1073n", "mid_freq", "4.8 kHz", v) && v.pos == 4);
         CHECK (entry ("amsneve.1073n", "hpf", "300 Hz", v) && v.pos == 3);
         CHECK (! entry ("amsneve.1073n", "hpf", "45 Hz", v));               // 45 Hz ma 1084, ne 1073N
+        // beh 29. 12. 15:16: elysia karacter 19" (User Manual v1.0, 2016) a Heritage Audio 73 JR II (manual Rev. 1.0, 2022), jen rucni zadani
+        {
+            auto* pr = rm::findProfile ("elysia.karacter.1u");
+            CHECK (pr != nullptr && ! pr->layoutVerified && pr->sources.size() == 1 && rm::loadAsset (pr->image).isValid() && pr->controls.size() == 16);
+            CHECK (pr != nullptr && pr->find ("l_drive") != nullptr && pr->find ("r_turbo") != nullptr && pr->find ("power") == nullptr);
+            auto* jr = rm::findProfile ("heritage.73jr2");
+            CHECK (jr != nullptr && ! jr->layoutVerified && jr->sources.size() == 1 && rm::loadAsset (jr->image).isValid() && jr->controls.size() == 9);
+            CHECK (jr != nullptr && jr->find ("di") == nullptr);           // D.I. je jen jack, neuklada se
+        }
+        CHECK (entry ("heritage.73jr2", "gain", "30 dB", v) && v.pos == 0);
+        CHECK (entry ("heritage.73jr2", "gain", "80 dB", v) && v.pos == 10);
+        CHECK (entry ("heritage.73jr2", "gain", "55 dB", v) && v.pos == 5);
+        CHECK (! entry ("heritage.73jr2", "gain", "20 dB", v));            // pod 30 dB manual neuvadi
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
         rm::ControlValue a; a.known = true; a.pos = 4; CHECK (rm::entryText (*att, a) == "3 ms");
@@ -1747,7 +1760,7 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 4 && e->browser.visibleIds().contains ("amsneve.1073n") && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1073lbeq") && e->browser.visibleIds().contains ("amsneve.1073spx"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
-        CHECK (e->browser.visibleIds().size() == 6);
+        CHECK (e->browser.visibleIds().size() == 7 && e->browser.visibleIds().contains ("heritage.73jr2"));
         e->browser.kindBox.setSelectedId (1, juce::sendNotificationSync);
         e->browser.formatBox.setSelectedId (4, juce::sendNotificationSync);     // patchbaye (Samson, Neutrik, dbx PB-48, Behringer PX3000)
         CHECK (e->browser.visibleIds().size() == 4 && e->browser.visibleIds().contains ("dbx.pb48") && e->browser.visibleIds().contains ("behringer.px3000"));
