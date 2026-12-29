@@ -15641,6 +15641,1081 @@
      }
     }
    ]
+  },
+  {
+   "id": "elysia.museq",
+   "name": "elysia museq",
+   "manufacturer": "elysia",
+   "formFactor": "19\" rack, 2U",
+   "kind": "eq",
+   "category": "mixing",
+   "w": 2400,
+   "h": 442,
+   "image": "museq_rack.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle manuálu elysia museq (2009), rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "elysia museq – User Manual (© 2009 elysia GmbH, CE prohlášení Nettetal 01.07.2009; číslo verze neuvedeno), s. 6 (Controls), s. 8 (konektory, Brightness trimmer), s. 9 (LED), s. 10–13 (Reference: Low/High, Bottom/Middle/Top, Warm), s. 14 (Technical Data, 2 U); kopie dokumentu elysia na barryrudolph.com/recall/manuals/elysiamuseq.pdf (čteno 29. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Rozmístění na panelu manuál slovy neuvádí – pořadí pásem Low, Bottom, Middle, Top, High podle s. 6, polohy orientační; pošli fotku zepředu.",
+    "Potenciometry mají 23 kroků, ale pořadí hodnot na stupnicích a směr nejde z textu manuálu spolehlivě přečíst – ukládá se poloha (krajní hodnoty podle rozsahů).",
+    "Je Warm jeden spínač, nebo jeden na kanál? Přehled na s. 6 zní „Left Warm Warm Right“ – bráno 2×.",
+    "Rozsah rezonance (Gain v režimu Low Cut / High Cut) manuál neuvádí.",
+    "Typ spínačů (tlačítko / páčka) neuveden. Link manuál nezmiňuje – v profilu není. Trimr jasu loga se neukládá."
+   ],
+   "controls": [
+    {
+     "id": "l_low_gain",
+     "name": "Low Gain",
+     "group": "Left",
+     "type": "knob",
+     "minLabel": "0 dB",
+     "maxLabel": "15 dB",
+     "verified": false,
+     "note": "Low Shelf: zdvih až 15 dB, s Cut Gain útlum až 15 dB; v režimu Low Cut nastavuje míru rezonance (s. 10–11). Manuál: každý potenciometr má 23 kroků (s. 6); pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha.",
+     "x": 170,
+     "y": 120,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "l_low_freq",
+     "name": "Low Frequency",
+     "group": "Left",
+     "type": "knob",
+     "minLabel": "9 Hz",
+     "maxLabel": "200 Hz",
+     "verified": false,
+     "note": "Kmitočet Low Shelf / Low Cut, 9–200 Hz (s. 10). Manuál: každý potenciometr má 23 kroků (s. 6); pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha.",
+     "x": 170,
+     "y": 280,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "l_low_low_cut",
+     "name": "Low Low Cut",
+     "group": "Left",
+     "type": "button",
+     "note": "Přepne Low Shelf na Low Cut s rezonanční špičkou; LED svítí = Low Cut (s. 9, s. 11). Typ spínače (tlačítko / páčka) a rozmístění neověřeny.",
+     "verified": false,
+     "x": 136,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        136,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_low_cut_gain",
+     "name": "Low Cut Gain",
+     "group": "Left",
+     "type": "button",
+     "note": "Přepne knob Gain pásma ze zdvihu na útlum; LED svítí = útlum (s. 9–12). Typ spínače (tlačítko / páčka) a rozmístění neověřeny.",
+     "verified": false,
+     "x": 204,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        204,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_bottom_gain",
+     "name": "Bottom Gain",
+     "group": "Left",
+     "type": "knob",
+     "minLabel": "0 dB",
+     "maxLabel": "15 dB",
+     "verified": false,
+     "note": "Parametrický peak filtr: zdvih nebo s Cut Gain útlum až 15 dB (s. 11). Manuál: každý potenciometr má 23 kroků (s. 6); pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha.",
+     "x": 360,
+     "y": 120,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "l_bottom_freq",
+     "name": "Bottom Frequency",
+     "group": "Left",
+     "type": "knob",
+     "minLabel": "18 Hz",
+     "maxLabel": "400 Hz",
+     "verified": false,
+     "note": "Kmitočet parametrického peak filtru, 18–400 Hz (s. 11). Manuál: každý potenciometr má 23 kroků (s. 6); pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha.",
+     "x": 360,
+     "y": 280,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "l_bottom_narrow_q",
+     "name": "Bottom Narrow Q",
+     "group": "Left",
+     "type": "button",
+     "note": "Přepne Q z nízkého (široká křivka, Q 0,5) na vysoké (úzká, Q 1,3); LED svítí = vysoké Q (s. 9, s. 11, s. 14). Typ spínače (tlačítko / páčka) a rozmístění neověřeny.",
+     "verified": false,
+     "x": 326,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        326,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_bottom_cut_gain",
+     "name": "Bottom Cut Gain",
+     "group": "Left",
+     "type": "button",
+     "note": "Přepne knob Gain pásma ze zdvihu na útlum; LED svítí = útlum (s. 9–12). Typ spínače (tlačítko / páčka) a rozmístění neověřeny.",
+     "verified": false,
+     "x": 394,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        394,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_middle_gain",
+     "name": "Middle Gain",
+     "group": "Left",
+     "type": "knob",
+     "minLabel": "0 dB",
+     "maxLabel": "15 dB",
+     "verified": false,
+     "note": "Parametrický peak filtr: zdvih nebo s Cut Gain útlum až 15 dB (s. 12). Manuál: každý potenciometr má 23 kroků (s. 6); pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha.",
+     "x": 550,
+     "y": 120,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "l_middle_freq",
+     "name": "Middle Frequency",
+     "group": "Left",
+     "type": "knob",
+     "minLabel": "150 Hz",
+     "maxLabel": "3.5 kHz",
+     "verified": false,
+     "note": "Kmitočet parametrického peak filtru, 150 Hz – 3,5 kHz (s. 12). Manuál: každý potenciometr má 23 kroků (s. 6); pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha.",
+     "x": 550,
+     "y": 280,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "l_middle_narrow_q",
+     "name": "Middle Narrow Q",
+     "group": "Left",
+     "type": "button",
+     "note": "Přepne Q z nízkého (široká křivka) na vysoké (úzká); LED svítí = vysoké Q (s. 9, s. 12). Typ spínače (tlačítko / páčka) a rozmístění neověřeny.",
+     "verified": false,
+     "x": 516,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        516,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_middle_cut_gain",
+     "name": "Middle Cut Gain",
+     "group": "Left",
+     "type": "button",
+     "note": "Přepne knob Gain pásma ze zdvihu na útlum; LED svítí = útlum (s. 9–12). Typ spínače (tlačítko / páčka) a rozmístění neověřeny.",
+     "verified": false,
+     "x": 584,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        584,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_top_gain",
+     "name": "Top Gain",
+     "group": "Left",
+     "type": "knob",
+     "minLabel": "0 dB",
+     "maxLabel": "15 dB",
+     "verified": false,
+     "note": "Parametrický peak filtr: zdvih nebo s Cut Gain útlum až 15 dB (s. 12). Manuál: každý potenciometr má 23 kroků (s. 6); pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha.",
+     "x": 740,
+     "y": 120,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "l_top_freq",
+     "name": "Top Frequency",
+     "group": "Left",
+     "type": "knob",
+     "minLabel": "700 Hz",
+     "maxLabel": "16 kHz",
+     "verified": false,
+     "note": "Kmitočet parametrického peak filtru, 700 Hz – 16 kHz (s. 12). Manuál: každý potenciometr má 23 kroků (s. 6); pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha.",
+     "x": 740,
+     "y": 280,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "l_top_narrow_q",
+     "name": "Top Narrow Q",
+     "group": "Left",
+     "type": "button",
+     "note": "Přepne Q z nízkého (široká křivka) na vysoké (úzká); LED svítí = vysoké Q (s. 9, s. 12). Typ spínače (tlačítko / páčka) a rozmístění neověřeny.",
+     "verified": false,
+     "x": 706,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        706,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_top_cut_gain",
+     "name": "Top Cut Gain",
+     "group": "Left",
+     "type": "button",
+     "note": "Přepne knob Gain pásma ze zdvihu na útlum; LED svítí = útlum (s. 9–12). Typ spínače (tlačítko / páčka) a rozmístění neověřeny.",
+     "verified": false,
+     "x": 774,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        774,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_high_gain",
+     "name": "High Gain",
+     "group": "Left",
+     "type": "knob",
+     "minLabel": "0 dB",
+     "maxLabel": "15 dB",
+     "verified": false,
+     "note": "High Shelf: zdvih až 15 dB, s Cut Gain útlum až 15 dB; v režimu High Cut nastavuje míru rezonance (s. 10–11). Manuál: každý potenciometr má 23 kroků (s. 6); pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha.",
+     "x": 930,
+     "y": 120,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "l_high_freq",
+     "name": "High Frequency",
+     "group": "Left",
+     "type": "knob",
+     "minLabel": "1.8 kHz",
+     "maxLabel": "35 kHz",
+     "verified": false,
+     "note": "Kmitočet High Shelf / High Cut, 1,8–35 kHz (s. 10). Manuál: každý potenciometr má 23 kroků (s. 6); pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha.",
+     "x": 930,
+     "y": 280,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "l_high_high_cut",
+     "name": "High High Cut",
+     "group": "Left",
+     "type": "button",
+     "note": "Přepne High Shelf na High Cut s rezonanční špičkou; LED svítí = High Cut (s. 9, s. 11). Typ spínače (tlačítko / páčka) a rozmístění neověřeny.",
+     "verified": false,
+     "x": 896,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        896,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_high_cut_gain",
+     "name": "High Cut Gain",
+     "group": "Left",
+     "type": "button",
+     "note": "Přepne knob Gain pásma ze zdvihu na útlum; LED svítí = útlum (s. 9–12). Typ spínače (tlačítko / páčka) a rozmístění neověřeny.",
+     "verified": false,
+     "x": 964,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        964,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_low_gain",
+     "name": "Low Gain",
+     "group": "Right",
+     "type": "knob",
+     "minLabel": "0 dB",
+     "maxLabel": "15 dB",
+     "verified": false,
+     "note": "Low Shelf: zdvih až 15 dB, s Cut Gain útlum až 15 dB; v režimu Low Cut nastavuje míru rezonance (s. 10–11). Manuál: každý potenciometr má 23 kroků (s. 6); pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha.",
+     "x": 1400,
+     "y": 120,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "r_low_freq",
+     "name": "Low Frequency",
+     "group": "Right",
+     "type": "knob",
+     "minLabel": "9 Hz",
+     "maxLabel": "200 Hz",
+     "verified": false,
+     "note": "Kmitočet Low Shelf / Low Cut, 9–200 Hz (s. 10). Manuál: každý potenciometr má 23 kroků (s. 6); pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha.",
+     "x": 1400,
+     "y": 280,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "r_low_low_cut",
+     "name": "Low Low Cut",
+     "group": "Right",
+     "type": "button",
+     "note": "Přepne Low Shelf na Low Cut s rezonanční špičkou; LED svítí = Low Cut (s. 9, s. 11). Typ spínače (tlačítko / páčka) a rozmístění neověřeny.",
+     "verified": false,
+     "x": 1366,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1366,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_low_cut_gain",
+     "name": "Low Cut Gain",
+     "group": "Right",
+     "type": "button",
+     "note": "Přepne knob Gain pásma ze zdvihu na útlum; LED svítí = útlum (s. 9–12). Typ spínače (tlačítko / páčka) a rozmístění neověřeny.",
+     "verified": false,
+     "x": 1434,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1434,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_bottom_gain",
+     "name": "Bottom Gain",
+     "group": "Right",
+     "type": "knob",
+     "minLabel": "0 dB",
+     "maxLabel": "15 dB",
+     "verified": false,
+     "note": "Parametrický peak filtr: zdvih nebo s Cut Gain útlum až 15 dB (s. 11). Manuál: každý potenciometr má 23 kroků (s. 6); pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha.",
+     "x": 1590,
+     "y": 120,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "r_bottom_freq",
+     "name": "Bottom Frequency",
+     "group": "Right",
+     "type": "knob",
+     "minLabel": "18 Hz",
+     "maxLabel": "400 Hz",
+     "verified": false,
+     "note": "Kmitočet parametrického peak filtru, 18–400 Hz (s. 11). Manuál: každý potenciometr má 23 kroků (s. 6); pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha.",
+     "x": 1590,
+     "y": 280,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "r_bottom_narrow_q",
+     "name": "Bottom Narrow Q",
+     "group": "Right",
+     "type": "button",
+     "note": "Přepne Q z nízkého (široká křivka, Q 0,5) na vysoké (úzká, Q 1,3); LED svítí = vysoké Q (s. 9, s. 11, s. 14). Typ spínače (tlačítko / páčka) a rozmístění neověřeny.",
+     "verified": false,
+     "x": 1556,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1556,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_bottom_cut_gain",
+     "name": "Bottom Cut Gain",
+     "group": "Right",
+     "type": "button",
+     "note": "Přepne knob Gain pásma ze zdvihu na útlum; LED svítí = útlum (s. 9–12). Typ spínače (tlačítko / páčka) a rozmístění neověřeny.",
+     "verified": false,
+     "x": 1624,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1624,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_middle_gain",
+     "name": "Middle Gain",
+     "group": "Right",
+     "type": "knob",
+     "minLabel": "0 dB",
+     "maxLabel": "15 dB",
+     "verified": false,
+     "note": "Parametrický peak filtr: zdvih nebo s Cut Gain útlum až 15 dB (s. 12). Manuál: každý potenciometr má 23 kroků (s. 6); pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha.",
+     "x": 1780,
+     "y": 120,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "r_middle_freq",
+     "name": "Middle Frequency",
+     "group": "Right",
+     "type": "knob",
+     "minLabel": "150 Hz",
+     "maxLabel": "3.5 kHz",
+     "verified": false,
+     "note": "Kmitočet parametrického peak filtru, 150 Hz – 3,5 kHz (s. 12). Manuál: každý potenciometr má 23 kroků (s. 6); pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha.",
+     "x": 1780,
+     "y": 280,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "r_middle_narrow_q",
+     "name": "Middle Narrow Q",
+     "group": "Right",
+     "type": "button",
+     "note": "Přepne Q z nízkého (široká křivka) na vysoké (úzká); LED svítí = vysoké Q (s. 9, s. 12). Typ spínače (tlačítko / páčka) a rozmístění neověřeny.",
+     "verified": false,
+     "x": 1746,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1746,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_middle_cut_gain",
+     "name": "Middle Cut Gain",
+     "group": "Right",
+     "type": "button",
+     "note": "Přepne knob Gain pásma ze zdvihu na útlum; LED svítí = útlum (s. 9–12). Typ spínače (tlačítko / páčka) a rozmístění neověřeny.",
+     "verified": false,
+     "x": 1814,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1814,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_top_gain",
+     "name": "Top Gain",
+     "group": "Right",
+     "type": "knob",
+     "minLabel": "0 dB",
+     "maxLabel": "15 dB",
+     "verified": false,
+     "note": "Parametrický peak filtr: zdvih nebo s Cut Gain útlum až 15 dB (s. 12). Manuál: každý potenciometr má 23 kroků (s. 6); pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha.",
+     "x": 1970,
+     "y": 120,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "r_top_freq",
+     "name": "Top Frequency",
+     "group": "Right",
+     "type": "knob",
+     "minLabel": "700 Hz",
+     "maxLabel": "16 kHz",
+     "verified": false,
+     "note": "Kmitočet parametrického peak filtru, 700 Hz – 16 kHz (s. 12). Manuál: každý potenciometr má 23 kroků (s. 6); pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha.",
+     "x": 1970,
+     "y": 280,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "r_top_narrow_q",
+     "name": "Top Narrow Q",
+     "group": "Right",
+     "type": "button",
+     "note": "Přepne Q z nízkého (široká křivka) na vysoké (úzká); LED svítí = vysoké Q (s. 9, s. 12). Typ spínače (tlačítko / páčka) a rozmístění neověřeny.",
+     "verified": false,
+     "x": 1936,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1936,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_top_cut_gain",
+     "name": "Top Cut Gain",
+     "group": "Right",
+     "type": "button",
+     "note": "Přepne knob Gain pásma ze zdvihu na útlum; LED svítí = útlum (s. 9–12). Typ spínače (tlačítko / páčka) a rozmístění neověřeny.",
+     "verified": false,
+     "x": 2004,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2004,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_high_gain",
+     "name": "High Gain",
+     "group": "Right",
+     "type": "knob",
+     "minLabel": "0 dB",
+     "maxLabel": "15 dB",
+     "verified": false,
+     "note": "High Shelf: zdvih až 15 dB, s Cut Gain útlum až 15 dB; v režimu High Cut nastavuje míru rezonance (s. 10–11). Manuál: každý potenciometr má 23 kroků (s. 6); pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha.",
+     "x": 2160,
+     "y": 120,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "r_high_freq",
+     "name": "High Frequency",
+     "group": "Right",
+     "type": "knob",
+     "minLabel": "1.8 kHz",
+     "maxLabel": "35 kHz",
+     "verified": false,
+     "note": "Kmitočet High Shelf / High Cut, 1,8–35 kHz (s. 10). Manuál: každý potenciometr má 23 kroků (s. 6); pořadí hodnot na stupnici a rozmístění neověřeny – ukládá se poloha.",
+     "x": 2160,
+     "y": 280,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#d0d0d0"
+     }
+    },
+    {
+     "id": "r_high_high_cut",
+     "name": "High High Cut",
+     "group": "Right",
+     "type": "button",
+     "note": "Přepne High Shelf na High Cut s rezonanční špičkou; LED svítí = High Cut (s. 9, s. 11). Typ spínače (tlačítko / páčka) a rozmístění neověřeny.",
+     "verified": false,
+     "x": 2126,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2126,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_high_cut_gain",
+     "name": "High Cut Gain",
+     "group": "Right",
+     "type": "button",
+     "note": "Přepne knob Gain pásma ze zdvihu na útlum; LED svítí = útlum (s. 9–12). Typ spínače (tlačítko / páčka) a rozmístění neověřeny.",
+     "verified": false,
+     "x": 2194,
+     "y": 395,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2194,
+        395
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_on",
+     "name": "Left",
+     "group": "Left",
+     "type": "button",
+     "note": "Zapne kanál; vypnutý = hardwarový bypass, vstup jde přímo na výstup (s. 6). Typ spínače (tlačítko / páčka) a rozmístění neověřeny. Manuál uvádí v přehledu „Left Warm Warm Right“ – Warm bráno po kanálech.",
+     "verified": false,
+     "x": 1110,
+     "y": 300,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1110,
+        300
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "l_warm",
+     "name": "Warm",
+     "group": "Left",
+     "type": "button",
+     "note": "Warm: sníží rychlost přeběhu (slew rate) výstupních zesilovačů, přidá harmonické – „vintage“ teplý zvuk (s. 6, s. 13). Typ spínače (tlačítko / páčka) a rozmístění neověřeny. Manuál uvádí v přehledu „Left Warm Warm Right“ – Warm bráno po kanálech.",
+     "verified": false,
+     "x": 1165,
+     "y": 300,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1165,
+        300
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_warm",
+     "name": "Warm",
+     "group": "Right",
+     "type": "button",
+     "note": "Warm: sníží rychlost přeběhu (slew rate) výstupních zesilovačů, přidá harmonické – „vintage“ teplý zvuk (s. 6, s. 13). Typ spínače (tlačítko / páčka) a rozmístění neověřeny. Manuál uvádí v přehledu „Left Warm Warm Right“ – Warm bráno po kanálech.",
+     "verified": false,
+     "x": 1235,
+     "y": 300,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1235,
+        300
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_on",
+     "name": "Right",
+     "group": "Right",
+     "type": "button",
+     "note": "Zapne kanál; vypnutý = hardwarový bypass, vstup jde přímo na výstup (s. 6). Typ spínače (tlačítko / páčka) a rozmístění neověřeny. Manuál uvádí v přehledu „Left Warm Warm Right“ – Warm bráno po kanálech.",
+     "verified": false,
+     "x": 1290,
+     "y": 300,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1290,
+        300
+       ]
+      ],
+      "w": 40,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }

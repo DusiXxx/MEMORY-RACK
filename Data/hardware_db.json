@@ -348,9 +348,9 @@
    "model": "museq",
    "kind": "eq",
    "format": "19\" 2U",
-   "status": "plán",
-   "manual": "",
-   "note": ""
+   "status": "profil hotový – běh 29. 12. 19:16 (elysia.museq, jen ruční zadání, rozmístění neověřené)",
+   "manual": "barryrudolph.com/recall/manuals/elysiamuseq.pdf (© 2009 elysia GmbH)",
+   "note": "stereo, 5 pásem na kanál (Low, Bottom, Middle, Top, High), 23 kroků na potenciometr; Link manuál neuvádí"
   },
   {
    "id": "heritage.73eqjr",
