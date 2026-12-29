@@ -581,6 +581,16 @@
    "status": "profil hotový – běh 29. 12. 03:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "solidstatelogic.com/assets/uploads/downloads/g-series-stereo-compressor/XLogic_G-Comp.pdf (82S6XL051A Rev. 0A, 2005)",
    "note": "pořadí poloh ATTACK/RATIO/RELEASE/RATE neověřeno; verze 2005 bez HPF"
+  },
+  {
+   "id": "amsneve.1073n",
+   "manufacturer": "AMS Neve",
+   "model": "1073N",
+   "kind": "preamp/eq",
+   "format": "modul 45 × 222 mm (rack 3U / 5U nebo samostatně)",
+   "status": "profil hotový – běh 29. 12. 13:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "ams-neve.com/wp-content/uploads/2021/08/1073n_user_manual_issue_1_4.pdf (Issue 1.4, © 2016)",
+   "note": "pořadí poloh voliče zisku, polohy OFF a umístění OUTPUT LEVEL neověřeny"
   }
  ]
 }

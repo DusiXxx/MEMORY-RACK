@@ -627,6 +627,21 @@
     "meter_cal": "METER CAL: kalibrace ručky – v režimu METER = COMPRESSION jí nastavíš klidovou polohu přesně na 0 dB.",
     "bypass": "ON / BYPASS: ON = signál jde přes kompresor, BYPASS = true bypass (signál jde mimo obvod). Dobré pro porovnání A/B."
    }
+  },
+  "amsneve.1073n": {
+   "source": "AMS Neve 1073N User Manual Issue 1.4, s. 5, 7, 12 (ams-neve.com/wp-content/uploads/2021/08/1073n_user_manual_issue_1_4.pdf)",
+   "controls": {
+    "gain": "MIC / LINE GAIN: zisk po 5 dB – mikrofon +20 až +80 dB, linka −10 až +20 dB. Mic nebo line se volí konektorem (XLR = mikrofon, jack = linka); DI vstup používá mikrofonní stranu voliče.",
+    "hf_gain": "HF: výškový šelf na pevných 12 kHz, plynule ±16 dB.",
+    "mid_freq": "MF kHz: kmitočet středů 0,36 / 0,7 / 1,6 / 3,2 / 4,8 / 7,2 kHz (peak s pevným Q).",
+    "mid_gain": "MF dB: zdvih / útlum středů na zvoleném kmitočtu, plynule ±18 dB.",
+    "lf_freq": "LF Hz: kmitočet basového šelfu 35 / 60 / 110 / 220 Hz.",
+    "lf_gain": "LF dB: zdvih / útlum basů (šelf), plynule ±16 dB.",
+    "hpf": "HPF: horní propust 18 dB/okt na 50 / 80 / 160 / 300 Hz – ořízne hučení a dunění pod zvoleným kmitočtem.",
+    "eql": "EQL: zapne / vypne ekvalizér v cestě signálu. Hodí se na rychlé porovnání s EQ a bez EQ.",
+    "phase": "Ø: otočí fázi o 180° na symetrickém výstupu. Hodí se při více mikrofonech na jednom zdroji.",
+    "output": "OUTPUT LEVEL: výstupní úroveň za EQ. Úplně doprava = jednotkový zisk (0 dB), uprostřed asi −20 dB. Tip: zisk nastav voličem GAIN a hlasitost doladíš tady."
+   }
   }
  }
 }

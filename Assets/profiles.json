@@ -13942,6 +13942,285 @@
     "note": "Normal: zadní jacky A a B jsou spojené, zástrčka v předním A nebo B spojení přeruší. Half Normal: zástrčka v A spojení nepřeruší (jen odbočí), v B ano. Thru: každý zadní jack je spojený jen se svým předním (Behringer)."
    },
    "controls": []
+  },
+  {
+   "id": "amsneve.1073n",
+   "name": "AMS Neve 1073N",
+   "manufacturer": "AMS Neve",
+   "formFactor": "modul 45 × 222 mm (do racku 3U / 5U)",
+   "kind": "preamp",
+   "category": "mixing",
+   "w": 450,
+   "h": 2300,
+   "image": "amsneve_1073n.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a hodnoty podle 1073N User Manual Issue 1.4, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "AMS Neve 1073N Channel Amplifier User Manual, part no. 527-404, Issue 1.4 (© 2016), s. 5 (výstupní úroveň), s. 7–8 (vstupy, zisk), s. 9 (rozměry), s. 12 (ovladače modulu a specifikace); ams-neve.com/wp-content/uploads/2021/08/1073n_user_manual_issue_1_4.pdf (čteno 29. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Manuál Issue 1.4 nepopisuje rozmístění ovladačů, typ ovladačů ani soustředné knoby (recall sheet s. 13–14 je jen obrázek) – pošli fotku zepředu.",
+    "Volič zisku: manuál uvádí MIC +20…+80 dB a LINE −10…+20 dB po 5 dB, ale ne pořadí poloh na panelu ani polohu OFF – v profilu LINE −10 → MIC +80 (neověřeno).",
+    "MF, LF a HPF: manuál uvádí jen kmitočty, polohu OFF neuvádí – v profilu OFF chybí.",
+    "OUTPUT LEVEL: manuál uvádí jen jednotkový zisk úplně vpravo a −20 dB uprostřed, minimum ne; zda je knob na modulu, neuvádí výslovně.",
+    "Zadní přepínače (MIC I/P Z Hi/Lo, DI PAD, EARTH LIFT, 5k1 TERMINATION, EXT LVL CTRL, PHANTOM) a fantom na racku se zatím neukládají."
+   ],
+   "controls": [
+    {
+     "id": "gain",
+     "name": "MIC / LINE GAIN",
+     "group": "",
+     "type": "stepped",
+     "steps": 20,
+     "options": [
+      "LINE -10",
+      "LINE -5",
+      "LINE +0",
+      "LINE +5",
+      "LINE +10",
+      "LINE +15",
+      "LINE +20",
+      "MIC +20",
+      "MIC +25",
+      "MIC +30",
+      "MIC +35",
+      "MIC +40",
+      "MIC +45",
+      "MIC +50",
+      "MIC +55",
+      "MIC +60",
+      "MIC +65",
+      "MIC +70",
+      "MIC +75",
+      "MIC +80"
+     ],
+     "verified": false,
+     "note": "Volič zisku po 5 dB: MIC +20 až +80 dB (13 poloh), LINE −10 až +20 dB (7 poloh) (manuál s. 12). Mic / line se volí konektorem (XLR = mic, jack = line), DI používá mic stranu voliče (s. 7). Pořadí poloh na panelu a případnou polohu OFF manuál neuvádí – ověřit na kusu.",
+     "x": 225.0,
+     "y": 290,
+     "r": 85,
+     "angleMin": -160,
+     "angleMax": 160,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#b3261e"
+     }
+    },
+    {
+     "id": "hf_gain",
+     "name": "HF 12 kHz",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-16",
+     "maxLabel": "+16",
+     "verified": false,
+     "note": "Výškový šelf s pevným kmitočtem 12 kHz, plynule ±16 dB (manuál s. 12). Potisk stupnice manuál neuvádí – ukládá se poloha.",
+     "x": 225.0,
+     "y": 600,
+     "r": 52,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "small",
+      "colour": "#2a5ea8"
+     }
+    },
+    {
+     "id": "mid_freq",
+     "name": "MF kHz",
+     "group": "",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "0.36 kHz",
+      "0.7 kHz",
+      "1.6 kHz",
+      "3.2 kHz",
+      "4.8 kHz",
+      "7.2 kHz"
+     ],
+     "verified": false,
+     "note": "Kmitočet středů (peak, pevné Q): 0,36 / 0,7 / 1,6 / 3,2 / 4,8 / 7,2 kHz (manuál s. 12). Pořadí poloh na panelu a případnou polohu OFF manuál neuvádí – ověřit na kusu.",
+     "x": 225.0,
+     "y": 860,
+     "r": 50,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#b3261e"
+     }
+    },
+    {
+     "id": "lf_freq",
+     "name": "LF Hz",
+     "group": "",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "35 Hz",
+      "60 Hz",
+      "110 Hz",
+      "220 Hz"
+     ],
+     "verified": false,
+     "note": "Kmitočet basového šelfu: 35 / 60 / 110 / 220 Hz (manuál s. 12). Pořadí poloh na panelu a případnou polohu OFF manuál neuvádí – ověřit na kusu.",
+     "x": 225.0,
+     "y": 1330,
+     "r": 50,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#b3261e"
+     }
+    },
+    {
+     "id": "mid_gain",
+     "name": "MF dB",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-18",
+     "maxLabel": "+18",
+     "verified": false,
+     "note": "Středy – peak s pevným Q, plynule ±18 dB (manuál s. 12). Zda je soustředně s voličem kmitočtu, manuál neříká. Ukládá se poloha.",
+     "x": 225.0,
+     "y": 1090,
+     "r": 52,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "small",
+      "colour": "#2a5ea8"
+     }
+    },
+    {
+     "id": "lf_gain",
+     "name": "LF dB",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-16",
+     "maxLabel": "+16",
+     "verified": false,
+     "note": "Basy – šelf, plynule ±16 dB (manuál s. 12). Zda je soustředně s voličem kmitočtu, manuál neříká. Ukládá se poloha.",
+     "x": 225.0,
+     "y": 1560,
+     "r": 52,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "small",
+      "colour": "#2a5ea8"
+     }
+    },
+    {
+     "id": "hpf",
+     "name": "HPF Hz",
+     "group": "",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "50 Hz",
+      "80 Hz",
+      "160 Hz",
+      "300 Hz"
+     ],
+     "verified": false,
+     "note": "Horní propust 18 dB/okt: 50 / 80 / 160 / 300 Hz (manuál s. 12). Pořadí poloh na panelu a případnou polohu OFF manuál neuvádí – ověřit na kusu.",
+     "x": 225.0,
+     "y": 1790,
+     "r": 44,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "eql",
+     "name": "EQL",
+     "group": "Switches",
+     "type": "button",
+     "note": "EQL: zapíná / vypíná ekvalizér (manuál s. 12: „Switches the equaliser in or out of circuit“). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 140,
+     "y": 1965,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        140,
+        1965
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "phase",
+     "name": "Ø",
+     "group": "Switches",
+     "type": "button",
+     "note": "Phase: otočení fáze o 180° na symetrickém výstupu (manuál s. 12). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 310,
+     "y": 1965,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        310,
+        1965
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "output",
+     "name": "OUTPUT LEVEL",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "0",
+     "verified": false,
+     "note": "Výstupní úroveň (post-EQ, před výstupem): úplně doprava = jednotkový zisk, uprostřed −20 dB (manuál s. 5). Minimum manuál neuvádí; umístění na modulu neověřeno.",
+     "x": 225.0,
+     "y": 2075,
+     "r": 36,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    }
+   ]
   }
  ]
 }

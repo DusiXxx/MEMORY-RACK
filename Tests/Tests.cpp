@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 43 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 44 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -460,6 +460,17 @@ int main (int argc, char** argv)
         CHECK (entry ("warmaudio.wa1b", "sidechain", "BUS 2", v) && v.pos == 2);
         CHECK (entry ("warmaudio.wa1b", "bypass", "BYPASS", v) && v.pos == 1);
         CHECK (! entry ("warmaudio.wa1b", "sidechain", "BUS 3", v));
+        // beh 29. 12. 13:16: AMS Neve 1073N (User Manual Issue 1.4), jen rucni zadani
+        {
+            auto* pr = rm::findProfile ("amsneve.1073n");
+            CHECK (pr != nullptr && ! pr->layoutVerified && pr->sources.size() == 1 && rm::loadAsset (pr->image).isValid() && pr->controls.size() == 10);
+            CHECK (pr != nullptr && pr->find ("hf_freq") == nullptr && pr->find ("lpf") == nullptr);   // 1073: HF pevne 12 kHz, LPF nema (na rozdil od 1084)
+        }
+        CHECK (entry ("amsneve.1073n", "gain", "LINE +20", v) && v.pos == 6);
+        CHECK (entry ("amsneve.1073n", "gain", "MIC +80", v) && v.pos == 19);
+        CHECK (entry ("amsneve.1073n", "mid_freq", "4.8 kHz", v) && v.pos == 4);
+        CHECK (entry ("amsneve.1073n", "hpf", "300 Hz", v) && v.pos == 3);
+        CHECK (! entry ("amsneve.1073n", "hpf", "45 Hz", v));               // 45 Hz ma 1084, ne 1073N
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
         rm::ControlValue a; a.known = true; a.pos = 4; CHECK (rm::entryText (*att, a) == "3 ms");
@@ -1731,12 +1742,12 @@ int main (int argc, char** argv)
         e->openBrowser(); pump (20);
         CHECK (e->browser.isVisible() && e->browser.visibleIds().contains ("amsneve.1073lb") && ! e->browser.visibleIds().contains ("elysia.xfilter.500"));
         e->browser.search.setText ("neve", true); pump (10);
-        CHECK (e->browser.visibleIds().size() == 5 && e->browser.visibleIds().contains ("amsneve.1073spx") && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1084") && e->browser.visibleIds().contains ("amsneve.1073lbeq") && e->browser.visibleIds().contains ("rupertneve.portico2.mbp"));
+        CHECK (e->browser.visibleIds().size() == 6 && e->browser.visibleIds().contains ("amsneve.1073n") && e->browser.visibleIds().contains ("amsneve.1073spx") && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1084") && e->browser.visibleIds().contains ("amsneve.1073lbeq") && e->browser.visibleIds().contains ("rupertneve.portico2.mbp"));
         e->browser.search.setText ("1073", true); pump (10);
-        CHECK (e->browser.visibleIds().size() == 3 && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1073lbeq") && e->browser.visibleIds().contains ("amsneve.1073spx"));
+        CHECK (e->browser.visibleIds().size() == 4 && e->browser.visibleIds().contains ("amsneve.1073n") && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1073lbeq") && e->browser.visibleIds().contains ("amsneve.1073spx"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
-        CHECK (e->browser.visibleIds().size() == 5);
+        CHECK (e->browser.visibleIds().size() == 6);
         e->browser.kindBox.setSelectedId (1, juce::sendNotificationSync);
         e->browser.formatBox.setSelectedId (4, juce::sendNotificationSync);     // patchbaye (Samson, Neutrik, dbx PB-48, Behringer PX3000)
         CHECK (e->browser.visibleIds().size() == 4 && e->browser.visibleIds().contains ("dbx.pb48") && e->browser.visibleIds().contains ("behringer.px3000"));

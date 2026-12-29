@@ -2,6 +2,14 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-29 13:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** AMS Neve 1073N (`amsneve.1073n`, modul 45 × 222 mm do racku 3U / 5U, 10 ovladačů): MIC / LINE GAIN (MIC +20…+80 dB, LINE −10…+20 dB po 5 dB), HF 12 kHz ±16 dB, MF 0,36 / 0,7 / 1,6 / 3,2 / 4,8 / 7,2 kHz ±18 dB, LF 35 / 60 / 110 / 220 Hz ±16 dB, HPF 50 / 80 / 160 / 300 Hz (18 dB/okt), EQL, Ø, OUTPUT LEVEL (vpravo = jednotkový zisk, uprostřed −20 dB). Zdroj: 1073N Channel Amplifier User Manual 527-404 Issue 1.4 (© 2016), ams-neve.com/wp-content/uploads/2021/08/1073n_user_manual_issue_1_4.pdf. Pořadí poloh voliče zisku, polohy OFF (manuál je neuvádí) a umístění OUTPUT LEVEL → openQuestions. Builder `Tools/build_gear_2026_12_29h.py`, nápovědy ke všem 10 ovladačům, záznam v Data/hardware_db.json, testy v Tests.cpp (hledání „neve“ 5 → 6, „1073“ 3 → 4, předzesilovačů 5 → 6); profilů 43 → 44.
+- **Odloženo:** Kush Clariphonic – oficiální manuál thehouseofkush.com popisuje plugin, ne hardware → nebráno. Shadow Hills Mastering Compressor – hardwarový manuál nenalezen (media.uaudio.com = plugin UAD; „compressor-manual-v7.pdf“ na vintageking.com je ve skutečnosti Dangerous Music COMPRESSOR) → nebráno.
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových (api.openverse.org 403 od proxy).
+- Celý běh testů: 7811 kontrol OK, 0 selhalo (před: 7678); nápověda 442/442 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: SSL 500 G Comp a Portico II Channel s čitelným oficiálním PDF, Shadow Hills jen s hardwarovým manuálem; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-29 11:16 – naplánovaný běh
 - **Nový patchbay:** Behringer ULTRAPATCH PRO PX3000 (`behringer.px3000`, 48 jacků TRS, 24 kanálů A/B), režimy Normal / Half Normal / Thru přepínačem každého kanálu na horní straně. Zdroj: Behringer Product Information Document (© MUSIC Group 2016, kopie fullcompass.com/common/files/40151-PX3000DataSheet.pdf) + Quick Start Guide (kopie manuals.plus). Která řada je A/B a výška v U → openQuestions. Builder `Tools/build_gear_2026_12_29g.py`, testy v Tests.cpp (uložení/obnova režimů a popisků, prohlížeč: 4 patchbaye); profilů 42 → 43. Ovladače nemá (jen režimy kanálů), nápověda tedy beze změny.
 - **Odloženo:** SSL 500 G Series Bus Compressor – oficiální User Guide V2.0 (červen 2020) má hodnoty jen v obrázku panelu, text bez rozsahů a poloh → nebráno. Rupert Neve Portico II Channel – rupertneve.com přesměrovává na squarespace, fetch neschválen.
