@@ -2,6 +2,14 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-29 09:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Warm Audio WA-1B (`warmaudio.wa1b`, tube-opto kompresor, 10 ovladačů): THRESHOLD Off…−40 dBu, RATIO 2:1…10:1, ATTACK 0,5–300 ms, RELEASE 0,05–10 s, GAIN Off…+30 dBu, ATTACK/RELEASE FIXED (1 ms / 50 ms) / MANUAL / COMBINED, METER INPUT/COMPRESSION/OUTPUT, SIDECHAIN BUS OFF/BUS 1/BUS 2 (polohy ze stránky výrobce), METER CAL, ON/BYPASS. Zdroj: WA-1B User Manual (Warm Audio, © 2023), s. 4–7, kopie cf3.zzounds.com/media/WA-1B-Manual-2023_Web-1-….pdf + warmaudio.com/wa-1b. Výška v U, typ voličů, směr stupnic a novější manuál (June 2025, nepřečten) → openQuestions. Builder `Tools/build_gear_2026_12_29f.py`, nápovědy ke všem 10 ovladačům, testy v Tests.cpp; profilů 41 → 42.
+- **Odloženo:** RND Portico 543 – manuál Rev B2 (kopie adorama.com) má poškozenou textovou vrstvu, čísla rozsahů nečitelná. RND Portico 5043 – oficiální PDF na rupertneve.com přesměrovává na squarespace, fetch odmítnut (chybí schválení).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 7673 kontrol OK, 0 selhalo (před: 7540); nápověda 432/432 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: Portico 543/5043 s čitelným oficiálním PDF, Kush/Shadow Hills jen s hardwarovým manuálem, WA-1B ověřit proti manuálu 2025; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-29 07:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** API 529 Stereo Compressor (`api.529`, 500 series, 2 sloty, 11 ovladačů): THRESHOLD +10…−20 dB, RATIO 1,5:1…∞:1, ATTACK 1–50 ms, RELEASE 0,05–4 s, GAIN 0…+24 dB (vše 31 zarážek), MAKE UP MANUAL/AUTO, TYPE NEW/OLD, KNEE HARD/MED/SOFT, THRUST LOUD/MED/NORM, METER OUTPUT/INPUT, IN/BYP. Zdroj: Operator's Manual V1.5 (API, 2018), kopie bhphotovideo.com/lit_files/1233875.pdf. Směr stupnic, poloha páček, rozpor THRUST (s. 8 × s. 9) → openQuestions. Builder `Tools/build_gear_2026_12_29e.py`, nápovědy ke všem 11 ovladačům, testy v Tests.cpp; profilů 40 → 41.
 - **Odloženo:** API 525 – oficiální brožura br525.pdf nemá polohy ani rozsahy (jen 2:1/20:1 a 4 doběhy bez přiřazení k přepínačům). Pultec BANDWIDTH/IN-OUT – nalezen jen manuál Manley Enhanced EQP1-A (jiný výrobce), nebrán.

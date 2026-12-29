@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 41 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 42 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -438,6 +438,17 @@ int main (int argc, char** argv)
         CHECK (entry ("api.529", "makeup", "AUTO", v) && v.pos == 1);
         CHECK (entry ("api.529", "out", "IN", v) && v.pos == 1);
         CHECK (! entry ("api.529", "meter", "GR", v));
+        // beh 29. 12. 09:16: Warm Audio WA-1B (User Manual 2023 + warmaudio.com), jen rucni zadani
+        {
+            auto* pr = rm::findProfile ("warmaudio.wa1b");
+            CHECK (pr != nullptr && ! pr->layoutVerified && pr->sources.size() == 2 && rm::loadAsset (pr->image).isValid() && pr->controls.size() == 10);
+            CHECK (pr != nullptr && pr->find ("power") == nullptr);            // vypinac se neuklada
+        }
+        CHECK (entry ("warmaudio.wa1b", "ar_mode", "COMBINED", v) && v.pos == 2);
+        CHECK (entry ("warmaudio.wa1b", "meter", "COMPRESSION", v) && v.pos == 1);
+        CHECK (entry ("warmaudio.wa1b", "sidechain", "BUS 2", v) && v.pos == 2);
+        CHECK (entry ("warmaudio.wa1b", "bypass", "BYPASS", v) && v.pos == 1);
+        CHECK (! entry ("warmaudio.wa1b", "sidechain", "BUS 3", v));
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
         rm::ControlValue a; a.known = true; a.pos = 4; CHECK (rm::entryText (*att, a) == "3 ms");

@@ -13644,6 +13644,256 @@
      }
     }
    ]
+  },
+  {
+   "id": "warmaudio.wa1b",
+   "name": "Warm Audio WA-1B",
+   "manufacturer": "Warm Audio",
+   "formFactor": "19\" rack (výšku manuál neuvádí)",
+   "category": "mixing",
+   "kind": "compressor",
+   "w": 2400,
+   "h": 442,
+   "image": "wa1b.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a hodnoty podle WA-1B User Manual (Warm Audio, 2023) a warmaudio.com, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "Warm Audio WA-1B Tube-Optical Compressor – User Manual (Warm Audio LLC, © 2023), anglická část s. 4–7 (vlastnosti, popis panelu 1–11, specifikace); kopie dokumentu Warm Audio na cf3.zzounds.com/media/WA-1B-Manual-2023_Web-1-…pdf (čteno 29. 12. 2026)",
+    "warmaudio.com/wa-1b – stránka výrobce (Sidechain Bus: Off, Bus 1, Bus 2; přední ovladač Meter Cal) (čteno 29. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Rozmístění ovladačů manuál v textu neuvádí (jen číslovaný obrázek) – kresba je orientační; pošli fotku zepředu.",
+    "Výšku v U manuál ani stránka výrobce neuvádí – kresba má výšku 2U, neověřeno.",
+    "Typ ovladačů (plynulý/krokový, otočný volič/páčka) manuál neuvádí; pořadí poloh voličů je orientační.",
+    "Směr stupnice THRESHOLD (Off … −40 dBu) a GAIN (Off … +30 dBu) manuál neuvádí.",
+    "Na stránce výrobce je novější manuál (Update June 2025), který se nepodařilo přečíst – hodnoty jsou z verze 2023.",
+    "Vypínač napájení a VU metr se neukládají."
+   ],
+   "controls": [
+    {
+     "id": "threshold",
+     "name": "THRESHOLD",
+     "group": "",
+     "type": "knob",
+     "minLabel": "OFF",
+     "maxLabel": "-40",
+     "verified": false,
+     "note": "Práh komprese: Off až −40 dBu (manuál s. 5, 7). Směr stupnice manuál neuvádí. Typ potenciometru (plynulý/krokový) a potisk stupnice manuál neuvádí – ukládá se poloha.",
+     "x": 560,
+     "y": 200,
+     "r": 80,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "ratio",
+     "name": "RATIO",
+     "group": "",
+     "type": "knob",
+     "minLabel": "2:1",
+     "maxLabel": "10:1",
+     "verified": false,
+     "note": "Poměr komprese plynule 2:1 až 10:1 (manuál s. 4–5). Typ potenciometru (plynulý/krokový) a potisk stupnice manuál neuvádí – ukládá se poloha.",
+     "x": 820,
+     "y": 200,
+     "r": 80,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "attack",
+     "name": "ATTACK",
+     "group": "",
+     "type": "knob",
+     "minLabel": ".5 ms",
+     "maxLabel": "300 ms",
+     "verified": false,
+     "note": "Náběh 0,5–300 ms v režimu MANUAL; platí i v COMBINED (manuál s. 5, 7). Typ potenciometru (plynulý/krokový) a potisk stupnice manuál neuvádí – ukládá se poloha.",
+     "x": 1500,
+     "y": 200,
+     "r": 80,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "release",
+     "name": "RELEASE",
+     "group": "",
+     "type": "knob",
+     "minLabel": ".05 s",
+     "maxLabel": "10 s",
+     "verified": false,
+     "note": "Doběh 0,05–10 s v režimu MANUAL; platí i v COMBINED (manuál s. 5, 7). Typ potenciometru (plynulý/krokový) a potisk stupnice manuál neuvádí – ukládá se poloha.",
+     "x": 1780,
+     "y": 200,
+     "r": 80,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "gain",
+     "name": "GAIN",
+     "group": "",
+     "type": "knob",
+     "minLabel": "OFF",
+     "maxLabel": "+30",
+     "verified": false,
+     "note": "Make-up zisk po kompresi: Off až +30 dBu (manuál s. 5, 7). Typ potenciometru (plynulý/krokový) a potisk stupnice manuál neuvádí – ukládá se poloha.",
+     "x": 2060,
+     "y": 200,
+     "r": 80,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "ar_mode",
+     "name": "ATTACK/RELEASE",
+     "group": "",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "FIXED",
+      "MANUAL",
+      "COMBINED"
+     ],
+     "verified": false,
+     "note": "Režim časových konstant: FIXED (attack 1 ms, release 50 ms), MANUAL (knoby ATTACK/RELEASE), COMBINED (manuál s. 4–5, 7). Typ ovladače a pořadí poloh manuál neuvádí (orientační). Rozmístění neověřeno.",
+     "x": 1640,
+     "y": 375,
+     "r": 26,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "meter",
+     "name": "METER",
+     "group": "",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "INPUT",
+      "COMPRESSION",
+      "OUTPUT"
+     ],
+     "verified": false,
+     "note": "Co ukazuje VU metr: INPUT = úroveň na vstupním konektoru, COMPRESSION = stažení (klid na 0), OUTPUT = výstup (manuál s. 4–5). Typ ovladače a pořadí poloh manuál neuvádí (orientační). Rozmístění neověřeno.",
+     "x": 1040,
+     "y": 380,
+     "r": 26,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "sidechain",
+     "name": "SIDECHAIN BUS",
+     "group": "",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "OFF",
+      "BUS 1",
+      "BUS 2"
+     ],
+     "verified": false,
+     "note": "Která sběrnice sidechainu je připojená (manuál s. 5); polohy Off / Bus 1 / Bus 2 podle stránky výrobce. Typ ovladače a pořadí poloh manuál neuvádí (orientační). Rozmístění neověřeno.",
+     "x": 2280,
+     "y": 200,
+     "r": 26,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "meter_cal",
+     "name": "METER CAL",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Kalibrace ručky VU metru: v režimu METER = COMPRESSION nastaví klidovou polohu na 0 dB (manuál s. 5). Rozsah manuál neuvádí – ukládá se poloha.",
+     "x": 1260,
+     "y": 380,
+     "r": 22,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "bypass",
+     "name": "ON / BYPASS",
+     "group": "Switches",
+     "type": "selector",
+     "options": [
+      "ON",
+      "BYPASS"
+     ],
+     "verified": false,
+     "note": "ON = signál jde přes kompresor, BYPASS = true bypass (manuál s. 4–5). Typ přepínače a která poloha je nahoře, manuál neuvádí.",
+     "x": 380,
+     "y": 210,
+     "r": 34,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        380,
+        176
+       ],
+       [
+        380,
+        244
+       ]
+      ],
+      "colour": "#e8e8e8"
+     }
+    }
+   ]
   }
  ]
 }

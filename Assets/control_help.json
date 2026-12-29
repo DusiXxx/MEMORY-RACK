@@ -612,6 +612,21 @@
     "meter": "METER: co ukazuje stereo LED VU metr – OUTPUT (žlutá) = výstup, INPUT (zelená) = vstup.",
     "out": "IN/BYP: krátký stisk = IN (zelená, kompresor pracuje). Podržení = BYPass (žlutá). Po zapnutí napájení je v BYPass."
    }
+  },
+  "warmaudio.wa1b": {
+   "source": "Warm Audio WA-1B User Manual (© 2023), s. 4–7; warmaudio.com/wa-1b",
+   "controls": {
+    "threshold": "THRESHOLD: úroveň, od které začne kompresor stahovat; Off až −40 dBu. Čím níž práh, tím víc komprese.",
+    "ratio": "RATIO: jak silně se stahuje signál nad prahem, plynule 2:1 až 10:1.",
+    "attack": "ATTACK: jak rychle kompresor zareaguje, 0,5–300 ms. Platí v režimu MANUAL a COMBINED, ve FIXED je pevně 1 ms.",
+    "release": "RELEASE: jak rychle se kompresor vrátí po poklesu signálu pod práh, 0,05–10 s. Platí v MANUAL a COMBINED, ve FIXED je pevně 50 ms.",
+    "gain": "GAIN: make-up zisk – dorovná hlasitost po kompresi, Off až +30 dBu.",
+    "ar_mode": "ATTACK/RELEASE: FIXED = pevný náběh 1 ms a doběh 50 ms, MANUAL = podle knobů ATTACK a RELEASE, COMBINED = kombinovaný režim.",
+    "meter": "METER: co ukazuje VU metr – INPUT (úroveň na vstupu), COMPRESSION (stažení, v klidu 0) nebo OUTPUT (výstup).",
+    "sidechain": "SIDECHAIN BUS: připojí sidechain na sběrnici Bus 1 nebo Bus 2 (např. pro propojení dvou kusů), Off = vypnuto.",
+    "meter_cal": "METER CAL: kalibrace ručky – v režimu METER = COMPRESSION jí nastavíš klidovou polohu přesně na 0 dB.",
+    "bypass": "ON / BYPASS: ON = signál jde přes kompresor, BYPASS = true bypass (signál jde mimo obvod). Dobré pro porovnání A/B."
+   }
   }
  }
 }
