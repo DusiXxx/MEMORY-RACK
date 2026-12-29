@@ -1,6 +1,6 @@
 {
  "note": "Databáze hardwaru Rack Memory: co máme, co se dělá a co je v plánu. Stav: „profil hotový“ = je v Assets/profiles.json; „rozpracováno – …“ = někdo na tom právě dělá (nebrat); „plán“ = volné. Hodnoty profilů jen podle oficiálních manuálů (pole manual).",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "devices": [
   {
    "id": "elysia.xmax.500",
@@ -109,8 +109,8 @@
    "kind": "patchbay",
    "format": "patchbay",
    "status": "profil hotový",
-   "manual": "NEUTRIK NYS-SPP-L1 – popis produktu (markertek.com): 48 bodů, 2 řady, 24 desek, half-normal ve výrobě, otočením desky se mění",
-   "note": "ruční zadání (rozmístění orientační)"
+   "manual": "neutrik.com/en/product/nys-spp-l1.pdf",
+   "note": "ruční zadání (rozmístění orientační); 29. 12.: přidán oficiální list Neutrik, režim po otočení desky výrobce slovy neuvádí"
   },
   {
    "id": "api.512c",
@@ -561,6 +561,26 @@
    "status": "profil hotový – běh 28. 12. 13:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "ams-neve.com/wp-content/uploads/2021/08/1073lbequsermanualiss3.1.pdf",
    "note": ""
+  },
+  {
+   "id": "amsneve.1073spx",
+   "manufacturer": "AMS Neve",
+   "model": "1073SPX",
+   "kind": "preamp/eq",
+   "format": "19\" 1U",
+   "status": "profil hotový – běh 29. 12. 03:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "ams-neve.com/wp-content/uploads/2026/06/1073SPX_1.2_User_Manual.pdf (Issue 1.2)",
+   "note": "pořadí poloh voliče zisku (2× OFF) a soustředné ovladače neověřeny"
+  },
+  {
+   "id": "ssl.xlogic.gcomp",
+   "manufacturer": "Solid State Logic",
+   "model": "XLogic G Series Compressor",
+   "kind": "compressor",
+   "format": "19\" 1U",
+   "status": "profil hotový – běh 29. 12. 03:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "solidstatelogic.com/assets/uploads/downloads/g-series-stereo-compressor/XLogic_G-Comp.pdf (82S6XL051A Rev. 0A, 2005)",
+   "note": "pořadí poloh ATTACK/RATIO/RELEASE/RATE neověřeno; verze 2005 bez HPF"
   }
  ]
 }

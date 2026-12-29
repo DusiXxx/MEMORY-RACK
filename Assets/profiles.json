@@ -4401,11 +4401,12 @@
    "anchor": "",
    "imageNote": "Vlastní kresba (černý panel, popisové proužky), ne fotografie výrobce.",
    "sources": [
-    "NEUTRIK NYS-SPP-L1 – popis produktu (markertek.com): 48 bodů, 2 řady, 24 desek, half-normal ve výrobě, otočením desky se mění"
+    "NEUTRIK NYS-SPP-L1 – popis produktu (markertek.com): 48 bodů, 2 řady, 24 desek, half-normal ve výrobě, otočením desky se mění",
+    "Neutrik NYS-SPP-L1 – produktový list, neutrik.com/en/product/nys-spp-l1.pdf (čteno 29. 12. 2026): „Standard configuration, when delivered, is Half Normalled bottom row“, mění se otočením desky."
    ],
    "openQuestions": [
-    "Režim po otočení desky není v dostupném popisu jednoznačně uveden – ověřit v návodu Neutrik.",
-    "Která řada je „šedá“ (normalizační) – kresba předpokládá dolní."
+    "Produktový list Neutrik uvádí výrobní nastavení „Half Normalled bottom row“ a otočení desky (obrázky „Standard“ / „Turned“), ale slovy neříká, jaký režim po otočení vznikne – ověřit na kusu.",
+    "Neutrik: „Inserting a plug into the grey jack will always isolate the top against the bottom row“ – šedé jacky jsou normalizační; kresba je dává do dolní řady (neověřeno)."
    ],
    "patchbay": {
     "channels": 24,
@@ -4420,8 +4421,8 @@
      "FLIP"
     ],
     "modeNames": [
-     "Half-normal (výrobní nastavení)",
-     "Deska otočená (ověřit)"
+     "Half-normal, dolní řada (výrobní nastavení)",
+     "Deska otočená – „Turned“ (režim neověřen)"
     ],
     "modeHow": "Mění se otočením desky kanálu (žádný přepínač vpředu).",
     "topLabel": "horní řada 1–24",
@@ -11743,6 +11744,731 @@
     "note": "Half-Normalled: zástrčka v horním předním jacku signál jen odbočí, zástrčka v dolním spojení přeruší. De-Normalled: každý přední jack vede jen na svůj zadní (návod dbx)."
    },
    "controls": []
+  },
+  {
+   "id": "amsneve.1073spx",
+   "name": "AMS Neve 1073SPX",
+   "manufacturer": "AMS Neve",
+   "formFactor": "19\" 1U",
+   "category": "mixing",
+   "kind": "preamp",
+   "w": 2400,
+   "h": 221,
+   "image": "amsneve_1073spx.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a hodnoty podle User Manual Issue 1.2, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "AMS Neve 1073SPX Single Microphone Preamplifier & EQ – User Manual Issue 1.2 (© 2026), s. 6–11 ovladače, s. 14 rozměry, s. 15 specifikace; ams-neve.com/wp-content/uploads/2026/06/1073SPX_1.2_User_Manual.pdf (čteno 29. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Volič zisku: manuál uvádí 7 poloh LINE, 13 poloh MIC a dvě polohy OFF, ale ne jejich přesné pořadí – druhé OFF je v profilu orientačně mezi MIC −50 a −55.",
+    "Manuál si odporuje v rozsahu zisku (s. 8: line −20…+10, mic −20…−80; s. 15: mic 20–80 dB, line −10…+20 dB) – v profilu potisk podle s. 8.",
+    "Soustředné ovladače MID a LOW (volič kmitočtu + knob zisku): manuál neříká, který je vnitřní a který vnější; kresba je rozkládá vedle sebe.",
+    "Pořadí poloh voličů a místo polohy OFF neověřeno; rozmístění na panelu neověřeno – pošli fotku zepředu.",
+    "POWER, LED metr (−30 až +24 dBu) a výběr zdroje metru (stiskem O/P LEVEL) se neukládají. DIGI a LED vzorkovací frekvence 1073SPX nepoužívá (manuál s. 9, 11)."
+   ],
+   "controls": [
+    {
+     "id": "front",
+     "name": "FRONT",
+     "group": "Switches",
+     "type": "button",
+     "note": "Zapne přední combo vstup (mic XLR / line jack) a odpojí zadní XLR (manuál s. 7). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 120,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        120,
+        120
+       ]
+      ],
+      "w": 48,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "phantom",
+     "name": "+48V",
+     "group": "Switches",
+     "type": "button",
+     "note": "Fantomové napájení +48 V pro přední i zadní mic vstup, svítí červená LED (manuál s. 8). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 200,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        200,
+        120
+       ]
+      ],
+      "w": 48,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "loz",
+     "name": "Lo-Z",
+     "group": "Switches",
+     "type": "button",
+     "note": "Impedance mic vstupu: výchozí 1,2 kΩ, stisknuto 300 Ω (manuál s. 9). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 280,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        280,
+        120
+       ]
+      ],
+      "w": 48,
+      "h": 36,
+      "colour": "#ffd21a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "di_pad",
+     "name": "-20",
+     "group": "Switches",
+     "type": "button",
+     "note": "Útlum 20 dB na DI vstupu; impedance DI ~1 MΩ, stisknuto ~10 kΩ (manuál s. 9). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 360,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        360,
+        120
+       ]
+      ],
+      "w": 48,
+      "h": 36,
+      "colour": "#ffd21a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "lift",
+     "name": "LIFT",
+     "group": "Switches",
+     "type": "button",
+     "note": "Zemní lift DI vstupu (manuál s. 9). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 440,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        440,
+        120
+       ]
+      ],
+      "w": 48,
+      "h": 36,
+      "colour": "#ffd21a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "gain",
+     "name": "GAIN",
+     "group": "",
+     "type": "stepped",
+     "steps": 22,
+     "options": [
+      "LINE -20",
+      "LINE -15",
+      "LINE -10",
+      "LINE -5",
+      "LINE 0",
+      "LINE +5",
+      "LINE +10",
+      "OFF",
+      "MIC -20",
+      "MIC -25",
+      "MIC -30",
+      "MIC -35",
+      "MIC -40",
+      "MIC -45",
+      "MIC -50",
+      "OFF 2",
+      "MIC -55",
+      "MIC -60",
+      "MIC -65",
+      "MIC -70",
+      "MIC -75",
+      "MIC -80"
+     ],
+     "verified": false,
+     "note": "Volič zisku po 5 dB: LINE −20 až +10 (7 poloh), OFF, MIC −20 až −80 (13 poloh); manuál uvádí dvě polohy OFF (s. 8). Kde přesně leží druhé OFF, manuál neříká – v profilu orientačně mezi MIC −50 a −55.",
+     "x": 620,
+     "y": 120,
+     "r": 48,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#c0272d"
+     }
+    },
+    {
+     "id": "eq",
+     "name": "EQ",
+     "group": "Switches",
+     "type": "button",
+     "note": "Zapne EQ a HPF; bez něj jsou EQ i HPF úplně mimo cestu (manuál s. 10).",
+     "verified": false,
+     "x": 820,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        820,
+        120
+       ]
+      ],
+      "w": 48,
+      "h": 36,
+      "colour": "#36c24a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "hf_gain",
+     "name": "HIGH FREQ",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-16",
+     "maxLabel": "+16",
+     "verified": false,
+     "note": "Výškový šelf s pevným kmitočtem 12 kHz, plynule ±16 dB (manuál s. 10). Potisk stupnice manuál neuvádí – ukládá se poloha.",
+     "x": 950,
+     "y": 120,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#5a5f66"
+     }
+    },
+    {
+     "id": "mid_freq",
+     "name": "MID FREQ",
+     "group": "",
+     "type": "stepped",
+     "steps": 7,
+     "options": [
+      "OFF",
+      "0.36 kHz",
+      "0.7 kHz",
+      "1.6 kHz",
+      "3.2 kHz",
+      "4.8 kHz",
+      "7.2 kHz"
+     ],
+     "verified": false,
+     "note": "Volič kmitočtu středů (druhý prstenec soustředného ovladače): 0,36 / 0,7 / 1,6 / 3,2 / 4,8 / 7,2 kHz, v poloze OFF je pásmo mimo (manuál s. 10). Pořadí poloh a místo OFF na panelu neověřeno.",
+     "x": 1100,
+     "y": 120,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#2a5db0"
+     }
+    },
+    {
+     "id": "lf_freq",
+     "name": "LOW FREQ",
+     "group": "",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "OFF",
+      "35 Hz",
+      "60 Hz",
+      "110 Hz",
+      "220 Hz"
+     ],
+     "verified": false,
+     "note": "Volič kmitočtu basů (druhý prstenec soustředného ovladače): 35 / 60 / 110 / 220 Hz, v poloze OFF je pásmo mimo (manuál s. 10). Pořadí poloh a místo OFF na panelu neověřeno.",
+     "x": 1400,
+     "y": 120,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#2a5db0"
+     }
+    },
+    {
+     "id": "hpf",
+     "name": "HPF",
+     "group": "",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "OFF",
+      "50 Hz",
+      "80 Hz",
+      "160 Hz",
+      "300 Hz"
+     ],
+     "verified": false,
+     "note": "Horní propust 18 dB/okt: 50 / 80 / 160 / 300 Hz, v poloze OFF mimo (manuál s. 10). Pořadí poloh a místo OFF na panelu neověřeno.",
+     "x": 1650,
+     "y": 120,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#2a5db0"
+     }
+    },
+    {
+     "id": "mid_gain",
+     "name": "MID GAIN",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-18",
+     "maxLabel": "+18",
+     "verified": false,
+     "note": "Středy – peak s pevným Q, plynule ±18 dB (manuál s. 10). Na panelu soustředně s voličem MID FREQ (kresba rozkládá vedle sebe). Potisk stupnice manuál neuvádí – ukládá se poloha.",
+     "x": 1230,
+     "y": 120,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#5a5f66"
+     }
+    },
+    {
+     "id": "lf_gain",
+     "name": "LOW GAIN",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-16",
+     "maxLabel": "+16",
+     "verified": false,
+     "note": "Basy – šelf, plynule ±16 dB (manuál s. 10). Na panelu soustředně s voličem LOW FREQ (kresba rozkládá vedle sebe). Potisk stupnice manuál neuvádí – ukládá se poloha.",
+     "x": 1520,
+     "y": 120,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#5a5f66"
+     }
+    },
+    {
+     "id": "phase",
+     "name": "Ø",
+     "group": "Switches",
+     "type": "button",
+     "note": "Otočí polaritu výstupu o 180°; výchozí = fáze zachována (manuál s. 11). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 1780,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1780,
+        120
+       ]
+      ],
+      "w": 48,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "pre",
+     "name": "PRE",
+     "group": "Switches",
+     "type": "button",
+     "note": "Insert před EQ (pre-EQ); výchozí je za EQ (manuál s. 11). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 1860,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1860,
+        120
+       ]
+      ],
+      "w": 48,
+      "h": 36,
+      "colour": "#ffd21a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ins",
+     "name": "INS",
+     "group": "Switches",
+     "type": "button",
+     "note": "Zapne zadní insert (TRS send/return, +4 dBu) (manuál s. 11). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 1940,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1940,
+        120
+       ]
+      ],
+      "w": 48,
+      "h": 36,
+      "colour": "#ffd21a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "output",
+     "name": "O/P LEVEL",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-inf",
+     "maxLabel": "+5",
+     "verified": false,
+     "note": "Výstupní úroveň −∞ až +5 dB, silná čára na stupnici = jednotkový zisk (manuál s. 11). Stisk knobu přepíná zdroj LED metru (I/P, EQ, O/P) – to se neukládá.",
+     "x": 2130,
+     "y": 120,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ssl.xlogic.gcomp",
+   "name": "SSL XLogic G Series Compressor",
+   "manufacturer": "Solid State Logic",
+   "formFactor": "19\" 1U",
+   "category": "mixing",
+   "kind": "compressor",
+   "w": 2400,
+   "h": 221,
+   "image": "ssl_xlogic_gcomp.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a hodnoty podle Owner's Manual SSL 82S6XL051A, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "Solid State Logic – XLogic Stereo Compressor Owner's Manual, 82S6XL051A, Initial Release Rev. 0A (June 2005), s. 3 a 8 (panel, oddíl 4.1–4.3); solidstatelogic.com/assets/uploads/downloads/g-series-stereo-compressor/XLogic_G-Comp.pdf (čteno 29. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Pořadí poloh ATTACK, RATIO, RELEASE a RATE na panelu z manuálu (jen text potisku) nejde ověřit – v profilu vzestupně; pošli fotku zepředu.",
+    "Jednotku THRESHOLD manuál slovy neuvádí (potisk −15 … +15). Co dělá RELEASE Auto, manuál nevysvětluje.",
+    "Horní propust v sidechainu ani vypínač na předním panelu manuál XLogic (2005) nepopisuje – v profilu chybí. Novější verze (MkII, 500 G Comp) mohou mít jiné ovladače.",
+    "Měřák „dB COMPRESSION“ (0–20 dB) se neukládá – jen ukazatel."
+   ],
+   "controls": [
+    {
+     "id": "threshold",
+     "name": "THRESHOLD",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-15",
+     "maxLabel": "+15",
+     "verified": false,
+     "note": "Práh – plynulý potenciometr, potisk −15 … 0 … +15 (manuál s. 3, 8; jednotku manuál slovy neuvádí). Ukládá se poloha.",
+     "x": 650,
+     "y": 120,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "makeup",
+     "name": "MAKE-UP",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-5",
+     "maxLabel": "+15",
+     "verified": false,
+     "note": "Dorovnání zisku – plynulý potenciometr, potisk −5, 0, 5, 10, +15 (manuál s. 3, 8; v dB podle přílohy C). Ukládá se poloha.",
+     "x": 1250,
+     "y": 120,
+     "r": 46,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "attack",
+     "name": "ATTACK mS",
+     "group": "",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "0.1 ms",
+      "0.3 ms",
+      "1 ms",
+      "3 ms",
+      "10 ms",
+      "30 ms"
+     ],
+     "verified": false,
+     "note": "Náběh – vícepolohový přepínač: .1 / .3 / 1 / 3 / 10 / 30 ms (manuál s. 3, 8). Pořadí poloh na panelu z textu manuálu nejde ověřit – v profilu vzestupně.",
+     "x": 850,
+     "y": 120,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ratio",
+     "name": "RATIO",
+     "group": "",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "2:1",
+      "4:1",
+      "10:1"
+     ],
+     "verified": false,
+     "note": "Poměr – vícepolohový přepínač: 2 / 4 / 10 (manuál s. 3, 8). Pořadí poloh na panelu z textu manuálu nejde ověřit – v profilu vzestupně.",
+     "x": 1050,
+     "y": 120,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "release",
+     "name": "RELEASE S",
+     "group": "",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "0.1 s",
+      "0.3 s",
+      "0.6 s",
+      "1.2 s",
+      "AUTO"
+     ],
+     "verified": false,
+     "note": "Doběh – vícepolohový přepínač: .1 / .3 / .6 / 1.2 s / Auto (manuál s. 3, 8; Auto manuál nevysvětluje). Pořadí poloh na panelu z textu manuálu nejde ověřit – v profilu vzestupně.",
+     "x": 1450,
+     "y": 120,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "fade_rate",
+     "name": "RATE S",
+     "group": "",
+     "type": "stepped",
+     "steps": 7,
+     "options": [
+      "1 s",
+      "3 s",
+      "6 s",
+      "10 s",
+      "20 s",
+      "40 s",
+      "60 s"
+     ],
+     "verified": false,
+     "note": "Délka automatického stažení/vytažení (AUTOFADE) 1 až 60 s; polohy 1 / 3 / 6 / 10 / 20 / 40 / 60 z potisku (manuál s. 3, 8, oddíl 4.3). Pořadí poloh na panelu z textu manuálu nejde ověřit – v profilu vzestupně.",
+     "x": 1900,
+     "y": 120,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "comp_in",
+     "name": "IN",
+     "group": "Switches",
+     "type": "button",
+     "note": "Zapne kompresor („Compressor IN switch“, manuál přílohy A a D). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 1650,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1650,
+        120
+       ]
+      ],
+      "w": 48,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ext_sc",
+     "name": "EXT S/C",
+     "group": "Switches",
+     "type": "button",
+     "note": "Kompresor řídí externí signál ze zadního XLR KEY místo vlastního vstupu (manuál oddíl 4.2). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 1760,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1760,
+        120
+       ]
+      ],
+      "w": 48,
+      "h": 36,
+      "colour": "#ffd21a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "autofade",
+     "name": "AUTO FADE",
+     "group": "Switches",
+     "type": "button",
+     "note": "Stisk spustí plynulé stažení signálu za dobu RATE (manuál: „fade down or up“); během stahování svítí (manuál oddíl 4.3). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 2120,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2120,
+        120
+       ]
+      ],
+      "w": 48,
+      "h": 36,
+      "colour": "#ffd21a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }

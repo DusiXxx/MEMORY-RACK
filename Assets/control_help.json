@@ -518,6 +518,42 @@
     "high_cut_freq": "ATTEN SEL: kmitočet výškového útlumu (šelf) 5 / 10 / 20 KCS (kHz).",
     "high_cut": "HIGH ATTEN: útlum výšek (šelf) 0 až 16 dB od zvoleného kmitočtu."
    }
+  },
+  "amsneve.1073spx": {
+   "source": "AMS Neve 1073SPX User Manual Issue 1.2, s. 7–11 (ams-neve.com/wp-content/uploads/2026/06/1073SPX_1.2_User_Manual.pdf)",
+   "controls": {
+    "front": "FRONT: přepne na přední combo vstup (mikrofon XLR / linka jack 6,35 mm) a odpojí zadní XLR vstupy.",
+    "phantom": "+48V: fantomové napájení pro přední i zadní mic vstup (svítí červeně). Jen pro kondenzátorové mikrofony; před zapnutím stáhni odposlech (manuál).",
+    "loz": "Lo-Z: sníží vstupní impedanci mikrofonu z 1,2 kΩ na 300 Ω – mění barvu a citlivost podle mikrofonu.",
+    "di_pad": "-20: útlum 20 dB na DI vstupu (přední jack); s ním je impedance DI asi 10 kΩ místo 1 MΩ.",
+    "lift": "LIFT: odpojí zem DI vstupu – zkus, když z nástroje do DI brumí.",
+    "gain": "GAIN: zisk po 5 dB. Linka −20 až +10 dB (7 poloh), pak OFF, mikrofon −20 až −80 dB (13 poloh); manuál uvádí dvě polohy OFF. Tip: nastav zisk a hlasitost doladíš O/P LEVEL.",
+    "eq": "EQ: zapne tříbandový EQ i horní propust. Bez něj jsou EQ a HPF úplně mimo cestu signálu.",
+    "hf_gain": "HIGH FREQ: výškový šelf na pevných 12 kHz, plynule ±16 dB.",
+    "mid_freq": "MID FREQ: kmitočet středů 0,36 / 0,7 / 1,6 / 3,2 / 4,8 / 7,2 kHz; v poloze OFF je pásmo vypnuté.",
+    "mid_gain": "MID GAIN: zdvih/útlum středů (peak s pevným Q), plynule ±18 dB na zvoleném kmitočtu.",
+    "lf_freq": "LOW FREQ: kmitočet basového šelfu 35 / 60 / 110 / 220 Hz; v poloze OFF je pásmo vypnuté.",
+    "lf_gain": "LOW GAIN: zdvih/útlum basů (šelf), plynule ±16 dB.",
+    "hpf": "HPF: horní propust 18 dB/okt na 50 / 80 / 160 / 300 Hz; v poloze OFF vypnutá. Funguje jen se zapnutým EQ.",
+    "phase": "Ø: otočí polaritu výstupu o 180°. Hodí se při více mikrofonech na jednom zdroji.",
+    "pre": "PRE: přesune insert před EQ (pre-EQ). Bez něj je insert za EQ.",
+    "ins": "INS: zapne zadní insert (send/return TRS, +4 dBu) – např. kompresor do cesty.",
+    "output": "O/P LEVEL: výstupní úroveň −∞ až +5 dB; silná čára na stupnici = jednotkový zisk. Stiskem se přepíná, co ukazuje LED metr (I/P, EQ, O/P)."
+   }
+  },
+  "ssl.xlogic.gcomp": {
+   "source": "SSL XLogic Stereo Compressor Owner's Manual 82S6XL051A Rev. 0A (2005), s. 3 a 8 (solidstatelogic.com/assets/uploads/downloads/g-series-stereo-compressor/XLogic_G-Comp.pdf)",
+   "controls": {
+    "threshold": "THRESHOLD: práh komprese, plynule −15 až +15 (potisk). Čím níž, tím víc komprese – sleduj měřák dB COMPRESSION.",
+    "attack": "ATTACK: náběh 0,1 / 0,3 / 1 / 3 / 10 / 30 ms. Delší náběh nechá projít údery (transienty).",
+    "ratio": "RATIO: poměr komprese 2:1 / 4:1 / 10:1.",
+    "release": "RELEASE: doběh 0,1 / 0,3 / 0,6 / 1,2 s nebo Auto.",
+    "makeup": "MAKE-UP: dorovnání hlasitosti po kompresi, potisk −5 až +15 (dB).",
+    "comp_in": "IN: zapne kompresor do cesty signálu; vypnuto = obejito.",
+    "ext_sc": "EXTERNAL SIDE-CHAIN: kompresor reaguje na signál ze zadního vstupu KEY (např. kopák) místo na vlastní vstup.",
+    "fade_rate": "RATE: doba automatického stažení / vytažení (AUTOFADE) 1 až 60 s.",
+    "autofade": "AUTO FADE: stiskem se signál plynule stáhne za dobu RATE (manuál uvádí stažení i vytažení); při stahování tlačítko svítí."
+   }
   }
  }
 }

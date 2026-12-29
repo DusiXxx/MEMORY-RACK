@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 36 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 38 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -388,6 +388,28 @@ int main (int argc, char** argv)
         CHECK (entry ("pultec.eqp1a", "high_cut_freq", "20 KCS", v) && v.pos == 2);
         CHECK (! entry ("pultec.eqp1a", "low_freq", "200 CPS", v));        // 200 Hz ma EQP-WA, ne EQP-1A
         CHECK (! entry ("pultec.eqp1a", "high_cut_freq", "3 KCS", v));
+        // beh 29. 12. 03:16: AMS Neve 1073SPX (manual Issue 1.2, jen rucni zadani)
+        {
+            auto* pr = rm::findProfile ("amsneve.1073spx");
+            CHECK (pr != nullptr && ! pr->layoutVerified && pr->sources.size() > 0 && rm::loadAsset (pr->image).isValid() && pr->controls.size() == 17);
+            CHECK (pr != nullptr && pr->find ("trim") == nullptr);            // 1073SPX nema TRIM (na rozdil od 1073LB)
+        }
+        CHECK (entry ("amsneve.1073spx", "gain", "LINE +10", v) && v.pos == 6);
+        CHECK (entry ("amsneve.1073spx", "gain", "MIC -20", v) && v.pos == 8);
+        CHECK (entry ("amsneve.1073spx", "gain", "MIC -80", v) && v.pos == 21);
+        CHECK (entry ("amsneve.1073spx", "mid_freq", "7.2 kHz", v) && v.pos == 6);
+        CHECK (entry ("amsneve.1073spx", "hpf", "300 Hz", v) && v.pos == 4);
+        CHECK (! entry ("amsneve.1073spx", "lf_freq", "100 Hz", v));
+        // SSL XLogic G Series Compressor (Owner's Manual 82S6XL051A, jen rucni zadani)
+        {
+            auto* pr = rm::findProfile ("ssl.xlogic.gcomp");
+            CHECK (pr != nullptr && ! pr->layoutVerified && pr->sources.size() > 0 && rm::loadAsset (pr->image).isValid() && pr->controls.size() == 9);
+            CHECK (pr != nullptr && pr->find ("hpf") == nullptr);              // manual XLogic 2005 HPF nepopisuje
+        }
+        CHECK (entry ("ssl.xlogic.gcomp", "attack", "30 ms", v) && v.pos == 5);
+        CHECK (entry ("ssl.xlogic.gcomp", "release", "AUTO", v) && v.pos == 4);
+        CHECK (entry ("ssl.xlogic.gcomp", "ratio", "10:1", v) && v.pos == 2);
+        CHECK (! entry ("ssl.xlogic.gcomp", "ratio", "20:1", v));
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
         rm::ControlValue a; a.known = true; a.pos = 4; CHECK (rm::entryText (*att, a) == "3 ms");
@@ -1659,12 +1681,12 @@ int main (int argc, char** argv)
         e->openBrowser(); pump (20);
         CHECK (e->browser.isVisible() && e->browser.visibleIds().contains ("amsneve.1073lb") && ! e->browser.visibleIds().contains ("elysia.xfilter.500"));
         e->browser.search.setText ("neve", true); pump (10);
-        CHECK (e->browser.visibleIds().size() == 4 && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1084") && e->browser.visibleIds().contains ("amsneve.1073lbeq") && e->browser.visibleIds().contains ("rupertneve.portico2.mbp"));
+        CHECK (e->browser.visibleIds().size() == 5 && e->browser.visibleIds().contains ("amsneve.1073spx") && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1084") && e->browser.visibleIds().contains ("amsneve.1073lbeq") && e->browser.visibleIds().contains ("rupertneve.portico2.mbp"));
         e->browser.search.setText ("1073", true); pump (10);
-        CHECK (e->browser.visibleIds().size() == 2 && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1073lbeq"));
+        CHECK (e->browser.visibleIds().size() == 3 && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1073lbeq") && e->browser.visibleIds().contains ("amsneve.1073spx"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
-        CHECK (e->browser.visibleIds().size() == 4);
+        CHECK (e->browser.visibleIds().size() == 5);
         e->browser.kindBox.setSelectedId (1, juce::sendNotificationSync);
         e->browser.formatBox.setSelectedId (4, juce::sendNotificationSync);     // patchbaye (Samson, Neutrik, dbx PB-48)
         CHECK (e->browser.visibleIds().size() == 3 && e->browser.visibleIds().contains ("dbx.pb48"));

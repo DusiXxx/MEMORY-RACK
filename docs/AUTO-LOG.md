@@ -2,6 +2,17 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-29 03:16 – naplánovaný běh
+- **Nové přístroje (jen ruční zadání, z fotky se nečtou – rozmístění neověřené):**
+  - AMS Neve 1073SPX (`amsneve.1073spx`, 1U, 17 ovladačů): FRONT, +48V, Lo-Z, DI −20, LIFT, GAIN (LINE −20…+10, OFF, MIC −20…−80 po 5 dB, 2× OFF), EQ, HF 12 kHz ±16 dB, MID 0,36–7,2 kHz/OFF ±18 dB, LOW 35–220 Hz/OFF ±16 dB, HPF 50/80/160/300 Hz/OFF, Ø, PRE, INS, O/P LEVEL −∞…+5 dB. Zdroj: User Manual Issue 1.2, ams-neve.com/wp-content/uploads/2026/06/1073SPX_1.2_User_Manual.pdf. Pořadí druhého OFF, soustředné ovladače a rozpor rozsahů zisku (s. 8 × s. 15) → openQuestions.
+  - SSL XLogic G Series Compressor (`ssl.xlogic.gcomp`, 1U, 9 ovladačů): THRESHOLD −15…+15, ATTACK .1–30 ms, RATIO 2/4/10, RELEASE .1–1.2 s/Auto, MAKE-UP −5…+15, IN, EXT SIDE-CHAIN, AUTOFADE + RATE 1–60 s. Zdroj: Owner's Manual 82S6XL051A Rev. 0A (2005), solidstatelogic.com/…/XLogic_G-Comp.pdf. Pořadí poloh přepínačů z textu nejde ověřit (v profilu vzestupně); HPF manuál nemá.
+  - Builder `Tools/build_gear_2026_12_29c.py`, nápovědy ke všem 26 novým ovladačům, testy v Tests.cpp; profilů 36 → 38, hledání „neve“ 4 → 5, předzesilovačů 4 → 5.
+- Neutrik NYS-SPP-L1: doplněn oficiální list neutrik.com (výrobně „Half Normalled bottom row“, mění se otočením desky; jaký režim vznikne otočením, výrobce slovy neuvádí). Samson S-patch Plus a patchbaye: ovladače = režimy kanálů (už v profilu), nic dalšího k doplnění.
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 6728 kontrol OK, 0 selhalo (před: 6280); nápověda 379/379 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: SSL Fusion, Pultec BANDWIDTH/IN-OUT, Kush/Shadow Hills jen s hardwarovým manuálem; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-29 01:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Pultec EQP-1A (`pultec.eqp1a`, 7 ovladačů): LOW FREQUENCY 20/30/60/100 CPS, LOW BOOST 0–13,5 dB, LOW ATTEN 0–17,5 dB, HIGH FREQUENCY 3/4/5/8/10/12/16 KCS, HIGH BOOST 0–18 dB, ATTEN SEL 5/10/20 KCS, HIGH ATTEN 0–16 dB. Zdroj: Pulse Techniques, pulsetechniques.com/products/eqp-1a (Specifications). BANDWIDTH, IN/OUT a vypínač zdroj nepopisuje → v profilu chybí (openQuestions). Manuál Manley Enhanced EQP1-A (jiný výrobce, jiné rozsahy) nebrán.
 - **Nový patchbay:** dbx PB-48 (`dbx.pb48`, 2 × 24 jacků, režimy Half-Normalled (z výroby) / De-Normalled – otočením desky uvnitř, bez přepínače). Zdroj: návod dbx 18-2128-B (1996), kopie ccslightsound.com.au/assets/brochures/DBX-PB48.pdf. Farnell „PB48“ datasheet je ve skutečnosti ART P48 – nebrán.
