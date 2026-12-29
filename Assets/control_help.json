@@ -506,6 +506,18 @@
     "schpf": "SC HPF: horní propust v sidechainu Off / 100 Hz / 300 Hz – kompresor méně reaguje na basy, méně pumpuje.",
     "compin": "COMP IN: zapne kompresor. Tip: přepínej pro porovnání s kompresí a bez ní."
    }
+  },
+  "pultec.eqp1a": {
+   "source": "Pulse Techniques, pulsetechniques.com/products/eqp-1a (Specifications)",
+   "controls": {
+    "low_freq": "LOW FREQUENCY: kmitočet dolního šelfu 20 / 30 / 60 / 100 CPS (Hz). Platí pro BOOST i ATTEN basů zároveň.",
+    "low_boost": "LOW BOOST: zdvih basů (šelf) 0 až 13,5 dB na zvoleném kmitočtu.",
+    "low_cut": "LOW ATTEN: útlum basů (šelf) 0 až 17,5 dB na stejném kmitočtu. Tip: zdvih i útlum naráz = známý „Pultec trik“ (Pulse Techniques).",
+    "high_freq": "HIGH FREQUENCY: kmitočet výškového zdvihu (peak) 3 / 4 / 5 / 8 / 10 / 12 / 16 KCS (kHz).",
+    "high_boost": "HIGH BOOST: zdvih výšek (peak) 0 až 18 dB na zvoleném kmitočtu.",
+    "high_cut_freq": "ATTEN SEL: kmitočet výškového útlumu (šelf) 5 / 10 / 20 KCS (kHz).",
+    "high_cut": "HIGH ATTEN: útlum výšek (šelf) 0 až 16 dB od zvoleného kmitočtu."
+   }
   }
  }
 }

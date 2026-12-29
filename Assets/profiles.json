@@ -11516,6 +11516,233 @@
      }
     }
    ]
+  },
+  {
+   "id": "pultec.eqp1a",
+   "name": "Pultec EQP-1A",
+   "manufacturer": "Pulse Techniques (Pultec)",
+   "formFactor": "19\" 3U",
+   "category": "mixing",
+   "kind": "eq",
+   "w": 2400,
+   "h": 663,
+   "image": "pultec_eqp1a.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a hodnoty podle stránky Pulse Techniques, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "Pulse Techniques – stránka produktu EQP-1A, oddíl Specifications: pulsetechniques.com/products/eqp-1a (čteno 29. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Stránka Pulse Techniques uvádí jen kmitočty a rozsahy v dB, ne čísla potisku stupnic BOOST/ATTEN – ukládá se poloha.",
+    "Ovladač šířky pásma (BANDWIDTH), přepínač IN/OUT a vypínač zdroj Pulse Techniques nepopisuje – v profilu chybí, doplnit z návodu výrobce.",
+    "Rozmístění a pořadí poloh přepínačů neověřeno – pošli fotku zepředu.",
+    "Manuál Manley Enhanced Pultec EQP1-A má jiné rozsahy (jiný výrobce) – nebrán. Pro Warm Audio EQP-WA je samostatný profil."
+   ],
+   "controls": [
+    {
+     "id": "low_freq",
+     "name": "LOW FREQUENCY",
+     "group": "",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "20 CPS",
+      "30 CPS",
+      "60 CPS",
+      "100 CPS"
+     ],
+     "verified": false,
+     "note": "Kmitočet dolního šelfu (zdvih i útlum): 20, 30, 60, 100 CPS (Hz) (Pulse Techniques). Pořadí poloh na panelu neověřeno.",
+     "x": 1200,
+     "y": 330,
+     "r": 70,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "high_freq",
+     "name": "HIGH FREQUENCY",
+     "group": "",
+     "type": "stepped",
+     "steps": 7,
+     "options": [
+      "3 KCS",
+      "4 KCS",
+      "5 KCS",
+      "8 KCS",
+      "10 KCS",
+      "12 KCS",
+      "16 KCS"
+     ],
+     "verified": false,
+     "note": "Kmitočet výškového zdvihu (peak): 3, 4, 5, 8, 10, 12, 16 KCS (kHz) (Pulse Techniques). Pořadí poloh na panelu neověřeno.",
+     "x": 300,
+     "y": 330,
+     "r": 70,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "high_cut_freq",
+     "name": "ATTEN SEL",
+     "group": "",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "5 KCS",
+      "10 KCS",
+      "20 KCS"
+     ],
+     "verified": false,
+     "note": "Kmitočet výškového útlumu (šelf): 5, 10, 20 KCS (kHz) (Pulse Techniques). Pořadí poloh na panelu neověřeno.",
+     "x": 2100,
+     "y": 330,
+     "r": 70,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "high_boost",
+     "name": "BOOST",
+     "group": "",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "18 dB",
+     "verified": false,
+     "note": "Výškový zdvih (peak) 0 až 18 dB (Pulse Techniques). Čísla potisku stupnice zdroj neuvádí – ukládá se poloha.",
+     "x": 650,
+     "y": 330,
+     "r": 80,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1d1d1d"
+     }
+    },
+    {
+     "id": "low_boost",
+     "name": "BOOST",
+     "group": "",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "13.5 dB",
+     "verified": false,
+     "note": "Basový zdvih (šelf) 0 až 13,5 dB (Pulse Techniques). Čísla potisku stupnice zdroj neuvádí – ukládá se poloha.",
+     "x": 950,
+     "y": 330,
+     "r": 80,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1d1d1d"
+     }
+    },
+    {
+     "id": "low_cut",
+     "name": "ATTEN",
+     "group": "",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "17.5 dB",
+     "verified": false,
+     "note": "Basový útlum (šelf) 0 až 17,5 dB (Pulse Techniques). Čísla potisku stupnice zdroj neuvádí – ukládá se poloha.",
+     "x": 1450,
+     "y": 330,
+     "r": 80,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1d1d1d"
+     }
+    },
+    {
+     "id": "high_cut",
+     "name": "ATTEN",
+     "group": "",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "16 dB",
+     "verified": false,
+     "note": "Výškový útlum (šelf) 0 až 16 dB (Pulse Techniques). Čísla potisku stupnice zdroj neuvádí – ukládá se poloha.",
+     "x": 1800,
+     "y": 330,
+     "r": 80,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1d1d1d"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dbx.pb48",
+   "name": "dbx PB-48",
+   "manufacturer": "dbx",
+   "formFactor": "patchbay",
+   "category": "",
+   "kind": "patchbay",
+   "w": 2400,
+   "h": 221,
+   "image": "dbxpb48.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba, ne fotografie výrobce. 2 řady po 24 jackách (návod dbx), rozteče orientační.",
+   "sources": [
+    "dbx PB-48 Patchbay – návod dbx Professional Products, díl 18-2128-B, © 1996 (kopie: ccslightsound.com.au/assets/brochures/DBX-PB48.pdf, čteno 29. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Rozteče jacků a číslování na panelu orientační – návod uvádí jen „48 (2 rows of 24)“.",
+    "Návod nepopisuje plnou normalizaci (full-normalled) ani Thru – jen Half-Normalled a De-Normalled."
+   ],
+   "patchbay": {
+    "channels": 24,
+    "topY": 74,
+    "bottomY": 150,
+    "x0": 300,
+    "dx": 83.91304347826087,
+    "jackR": 25,
+    "bottomContinues": false,
+    "modes": [
+     "HN",
+     "D"
+    ],
+    "modeNames": [
+     "Half-Normalled (z výroby)",
+     "De-Normalled"
+    ],
+    "modeHow": "Mění se otočením desky kanálu o 180° uvnitř (bez pájení); pod logem dbx na desce je vidět „N“ nebo „D“. Žádný přepínač vpředu.",
+    "topLabel": "horní řada 1–24 (obvykle výstupy zařízení)",
+    "bottomLabel": "dolní řada 1–24 (obvykle vstupy zařízení)",
+    "note": "Half-Normalled: zástrčka v horním předním jacku signál jen odbočí, zástrčka v dolním spojení přeruší. De-Normalled: každý přední jack vede jen na svůj zadní (návod dbx)."
+   },
+   "controls": []
   }
  ]
 }

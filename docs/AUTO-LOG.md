@@ -2,6 +2,15 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-29 01:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Pultec EQP-1A (`pultec.eqp1a`, 7 ovladačů): LOW FREQUENCY 20/30/60/100 CPS, LOW BOOST 0–13,5 dB, LOW ATTEN 0–17,5 dB, HIGH FREQUENCY 3/4/5/8/10/12/16 KCS, HIGH BOOST 0–18 dB, ATTEN SEL 5/10/20 KCS, HIGH ATTEN 0–16 dB. Zdroj: Pulse Techniques, pulsetechniques.com/products/eqp-1a (Specifications). BANDWIDTH, IN/OUT a vypínač zdroj nepopisuje → v profilu chybí (openQuestions). Manuál Manley Enhanced EQP1-A (jiný výrobce, jiné rozsahy) nebrán.
+- **Nový patchbay:** dbx PB-48 (`dbx.pb48`, 2 × 24 jacků, režimy Half-Normalled (z výroby) / De-Normalled – otočením desky uvnitř, bez přepínače). Zdroj: návod dbx 18-2128-B (1996), kopie ccslightsound.com.au/assets/brochures/DBX-PB48.pdf. Farnell „PB48“ datasheet je ve skutečnosti ART P48 – nebrán.
+- Builder `Tools/build_gear_2026_12_29b.py`, nápovědy ke všem 7 novým ovladačům, testy v Tests.cpp (zápis hodnot, uložení/obnova režimu patchbaye, prohlížeč: 3 patchbaye); profilů 34 → 36.
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 6280 kontrol OK, 0 selhalo (před: 6201); nápověda 353/353 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: Neve 1073 (rack), Pultec BANDWIDTH/IN-OUT z návodu Pulse Techniques (pokud se najde), Manley Vari-Mu doplnit?, Samson S-patch Plus ovladače; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-28 23:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Lindell Audio 7X-500 mono (`lindell.7x500`, 8 ovladačů): Input Level, Comp Mix, Output Level (Gain MakeUp), Attack 2 ms / 0,5 ms / 20 µs, Release 0,7 s / 80 ms / 50 ms, Ratio 100:1 / 12:1 / 4:1, SC HPF 300 Hz / 100 Hz / Off, Comp In. Zdroj: 7X-500 User Manual Rev.1 (2012-07-05), r2.gear4music.com/media/24/243539/download_243539.pdf. Číselné rozsahy knobů a typ/pořadí poloh přepínačů manuál neuvádí → openQuestions, ukládá se poloha. Neoficiální kopie (manuals.plus) se s manuálem rozchází – nebrána. Builder `Tools/build_gear_2026_12_29.py`, nápovědy ke všem 8 ovladačům, testy v Tests.cpp; profilů 33 → 34.
 - **Odloženo:** Kush Clariphonic – oficiální stránka thehouseofkush.com popisuje jen plugin Mk3, ne hardware. Shadow Hills Mastering Compressor – nalezen jen manuál pluginu (UA) a cizí PDF (Dangerous Music Compressor), hardwarový manuál ne.

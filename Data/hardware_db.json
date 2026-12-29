@@ -268,9 +268,9 @@
    "model": "EQP-1A",
    "kind": "eq",
    "format": "19\" 3U",
-   "status": "plán",
-   "manual": "",
-   "note": "28. 12.: dostupné manuály (Manley EQP1-A, přepis originálu) neuvádějí polohy přepínačů CPS/KCS – čeká na oficiální zdroj"
+   "status": "profil hotový",
+   "manual": "Pulse Techniques – pulsetechniques.com/products/eqp-1a (Specifications)",
+   "note": "ruční zadání (rozmístění orientační); BANDWIDTH a IN/OUT zdroj nepopisuje – chybí"
   },
   {
    "id": "manley.varimu",
@@ -518,9 +518,9 @@
    "model": "PB48",
    "kind": "patchbay",
    "format": "19\" 1U",
-   "status": "plán",
-   "manual": "",
-   "note": ""
+   "status": "profil hotový",
+   "manual": "dbx PB-48 návod 18-2128-B (1996), kopie ccslightsound.com.au/assets/brochures/DBX-PB48.pdf",
+   "note": "ruční zadání (rozmístění orientační); režim HN/D otočením desky"
   },
   {
    "id": "behringer.px3000",
