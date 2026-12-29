@@ -315,12 +315,12 @@
   {
    "id": "elysia.mpressor",
    "manufacturer": "elysia",
-   "model": "mpressor",
+   "model": "mpressor (500 / 19\")",
    "kind": "compressor",
-   "format": "19\" 1U",
-   "status": "mpressor 500: profil elysia.mpressor500 hotový – běh 28. 12. 21:16 (jen ruční zadání, rozmístění neověřené); 1U verze plán",
-   "manual": "https://www.fullcompass.com/common/files/62573-Mpressor500UserManual.pdf (mpressor 500 v1.1)",
-   "note": "Manuál v textu neuvádí rozsahy; čísla stupnic jen v kresbě panelu bez přiřazení ke knobům."
+   "format": "500 / 19\" 2U",
+   "status": "profil hotový: 500 (elysia.mpressor500) a 19\" 2U verze (elysia.mpressor.2u, běh 29. 12. 17:16) – jen ruční zadání, rozmístění neověřené",
+   "manual": "500: fullcompass.com/common/files/62573-Mpressor500UserManual.pdf; 19\": cdn.shopify.com/s/files/1/2422/2859/files/manual_mpressor_v1.3.pdf (v1.3, 2007)",
+   "note": "19\" verze má navíc Niveau Filter (EQ Gain/Freq, x10), SC Extern a Link; THD Boost má jen 500"
   },
   {
    "id": "elysia.xpressor500",

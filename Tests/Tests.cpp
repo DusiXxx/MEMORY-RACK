@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 46 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 47 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -484,6 +484,13 @@ int main (int argc, char** argv)
         CHECK (entry ("heritage.73jr2", "gain", "80 dB", v) && v.pos == 10);
         CHECK (entry ("heritage.73jr2", "gain", "55 dB", v) && v.pos == 5);
         CHECK (! entry ("heritage.73jr2", "gain", "20 dB", v));            // pod 30 dB manual neuvadi
+        // beh 29. 12. 17:16: elysia mpressor 19" 2U (User Manual v1.3, 2007), jen rucni zadani
+        {
+            auto* mp = rm::findProfile ("elysia.mpressor.2u");
+            CHECK (mp != nullptr && ! mp->layoutVerified && mp->sources.size() == 1 && rm::loadAsset (mp->image).isValid() && mp->controls.size() == 31);
+            CHECK (mp != nullptr && mp->find ("l_eq_freq") != nullptr && mp->find ("r_x10") != nullptr && mp->find ("link") != nullptr);
+            CHECK (mp != nullptr && mp->find ("l_thdboost") == nullptr);   // THD Boost ma jen 500 verze
+        }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
         rm::ControlValue a; a.known = true; a.pos = 4; CHECK (rm::entryText (*att, a) == "3 ms");
@@ -1758,6 +1765,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 6 && e->browser.visibleIds().contains ("amsneve.1073n") && e->browser.visibleIds().contains ("amsneve.1073spx") && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1084") && e->browser.visibleIds().contains ("amsneve.1073lbeq") && e->browser.visibleIds().contains ("rupertneve.portico2.mbp"));
         e->browser.search.setText ("1073", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 4 && e->browser.visibleIds().contains ("amsneve.1073n") && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1073lbeq") && e->browser.visibleIds().contains ("amsneve.1073spx"));
+        e->browser.search.setText ("elysia mpressor", true); pump (10);      // "mpressor" je i v druhu "compressor" -> jen kompresory elysia
+        CHECK (e->browser.visibleIds().contains ("elysia.mpressor.2u") && e->browser.visibleIds().contains ("elysia.mpressor500") && ! e->browser.visibleIds().contains ("elysia.karacter.1u"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
         CHECK (e->browser.visibleIds().size() == 7 && e->browser.visibleIds().contains ("heritage.73jr2"));

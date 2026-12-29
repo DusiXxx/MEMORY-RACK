@@ -677,6 +677,42 @@
     "phase": "Ø: otočí fázi o 180°. Hodí se při více mikrofonech na jednom zdroji.",
     "hpf": "HPF: zapíná horní propust; kmitočet se nastaví knobem HPF FREQ."
    }
+  },
+  "elysia.mpressor.2u": {
+   "source": "manuál elysia mpressor v1.3 (2007), s. 6–23 (kopie cdn.shopify.com/s/files/1/2422/2859/files/manual_mpressor_v1.3.pdf)",
+   "controls": {
+    "l_threshold": "Threshold – levý kanál (v Link řídí oba): pracovní bod kompresoru, rozsah celkem 34 dB (stupnice +16 … −18 dB). Níž = víc komprese.",
+    "l_attack": "Attack – levý kanál (v Link řídí oba): čas do 10 dB zeslabení, 0,01–150 ms. Pomalejší propustí transienty.",
+    "l_release": "Release – levý kanál (v Link řídí oba): jak rychle se kompresor vrací, nejrychlejší 5 ms. S Anti Log se mění tvar doběhu.",
+    "l_ratio": "Ratio – levý kanál (v Link řídí oba): poměr komprese; jde nastavit i záporný poměr – hlasitější místa pak zeslabí víc než tišší.",
+    "l_eq_gain": "EQ Gain – levý kanál (v Link řídí oba): Niveau Filter, „houpačka“ – od středu doleva víc basů a méně výšek, doprava naopak, až 6 dB. Působí jen se zapnutým On (EQ).",
+    "l_eq_freq": "EQ Freq – levý kanál (v Link řídí oba): střední kmitočet Niveau Filtru, 26 Hz – 2,2 kHz; s x10 260 Hz – 22 kHz.",
+    "l_grl": "GR Limit – levý kanál (v Link řídí oba): omezí maximální zeslabení (0–21 dB na stupnici) – „druhý threshold“. Působí se zapnutým On (GRL), zásah ukáže GRL LED.",
+    "l_gain": "Gain – levý kanál (v Link řídí oba): make-up zisk 0–20 dB, dorovná hlasitost ztracenou kompresí. V Link se nespojuje.",
+    "l_sc_ext": "SC Extern – levý kanál (v Link řídí oba): kompresor reaguje na signál z externího sidechain vstupu na zadním panelu.",
+    "l_autofast": "Auto Fast – levý kanál (v Link řídí oba): při rychlých hlasitých impulzech sám zkrátí attack (začíná asi od −3 dB zeslabení).",
+    "l_antilog": "Anti Log – levý kanál (v Link řídí oba): jiná křivka doběhu – na začátku delší, přirozenější návrat.",
+    "l_eq_on": "On (EQ) – levý kanál (v Link řídí oba): zapne Niveau Filter (EQ Gain + EQ Freq).",
+    "l_x10": "x10 – levý kanál (v Link řídí oba): vynásobí kmitočet EQ Freq deseti (260 Hz – 22 kHz) – pro práci s výškami.",
+    "l_grl_on": "On (GRL) – levý kanál (v Link řídí oba): zapne Gain Reduction Limiter (knob GR Limit).",
+    "l_on": "Left – levý kanál (v Link řídí oba): zapne kanál; vypnutý = hardwarový bypass (vstup rovnou na výstup).",
+    "r_threshold": "Threshold – pravý kanál: pracovní bod kompresoru, rozsah celkem 34 dB (stupnice +16 … −18 dB). Níž = víc komprese.",
+    "r_attack": "Attack – pravý kanál: čas do 10 dB zeslabení, 0,01–150 ms. Pomalejší propustí transienty.",
+    "r_release": "Release – pravý kanál: jak rychle se kompresor vrací, nejrychlejší 5 ms. S Anti Log se mění tvar doběhu.",
+    "r_ratio": "Ratio – pravý kanál: poměr komprese; jde nastavit i záporný poměr – hlasitější místa pak zeslabí víc než tišší.",
+    "r_eq_gain": "EQ Gain – pravý kanál: Niveau Filter, „houpačka“ – od středu doleva víc basů a méně výšek, doprava naopak, až 6 dB. Působí jen se zapnutým On (EQ).",
+    "r_eq_freq": "EQ Freq – pravý kanál: střední kmitočet Niveau Filtru, 26 Hz – 2,2 kHz; s x10 260 Hz – 22 kHz.",
+    "r_grl": "GR Limit – pravý kanál: omezí maximální zeslabení (0–21 dB na stupnici) – „druhý threshold“. Působí se zapnutým On (GRL), zásah ukáže GRL LED.",
+    "r_gain": "Gain – pravý kanál: make-up zisk 0–20 dB, dorovná hlasitost ztracenou kompresí. V Link se nespojuje.",
+    "r_sc_ext": "SC Extern – pravý kanál: kompresor reaguje na signál z externího sidechain vstupu na zadním panelu.",
+    "r_autofast": "Auto Fast – pravý kanál: při rychlých hlasitých impulzech sám zkrátí attack (začíná asi od −3 dB zeslabení).",
+    "r_antilog": "Anti Log – pravý kanál: jiná křivka doběhu – na začátku delší, přirozenější návrat.",
+    "r_eq_on": "On (EQ) – pravý kanál: zapne Niveau Filter (EQ Gain + EQ Freq).",
+    "r_x10": "x10 – pravý kanál: vynásobí kmitočet EQ Freq deseti (260 Hz – 22 kHz) – pro práci s výškami.",
+    "r_grl_on": "On (GRL) – pravý kanál: zapne Gain Reduction Limiter (knob GR Limit).",
+    "r_on": "Right – pravý kanál: zapne kanál; vypnutý = hardwarový bypass (vstup rovnou na výstup).",
+    "link": "Link: spojí kanály pro stereo – levý panel řídí oba. EQ a Gain zůstávají pro každý kanál zvlášť; GRL LED obou kanálů pak svítí spolu."
+   }
   }
  }
 }

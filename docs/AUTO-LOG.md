@@ -2,6 +2,14 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-29 17:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** elysia mpressor 19" (`elysia.mpressor.2u`, stereo, 2U, 31 ovladačů): na kanál Threshold (rozsah 34 dB, stupnice +16 … −18 dB), Attack 0,01–150 ms, Release od 5 ms, Ratio (i záporné), Niveau Filter (EQ Gain ±6 dB Lo/Hi, EQ Freq 26 Hz – 2,2 kHz, x10 → 260 Hz – 22 kHz, On), GR Limit 0–21 dB + On, Gain 0–20 dB, SC Extern, Auto Fast, Anti Log, Left/Right (hardwarový bypass); společný Link. Zdroj: mpressor User Manual Version 1.3 (© 2007 elysia GmbH), s. 6–24, kopie cdn.shopify.com/s/files/1/2422/2859/files/manual_mpressor_v1.3.pdf. Směr stupnic, jednotky Release nad 930 ms, typ spínačů a rozpor „500 kHz“ (s. 23) → openQuestions. Opraveno v Data/hardware_db.json: 19" verze je 2U (ne 1U).
+- Builder `Tools/build_gear_2026_12_29j.py`, nápovědy ke všem 31 ovladačům, testy v Tests.cpp (profilů 46 → 47, hledání „elysia mpressor“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 9240 kontrol OK, 0 selhalo (před: 8211); nápověda 498/498 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: 73JR (I) / HA73, elysia alpha compressor, museq; SSL 500 G Comp a Portico II Channel jen s čitelným oficiálním zdrojem; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-29 15:16 – naplánovaný běh
 - **Nové přístroje (jen ruční zadání, z fotky se nečtou – rozmístění neověřené):**
   - elysia karacter 19" (`elysia.karacter.1u`, stereo, 16 ovladačů): 2× Drive (Warp 0–11), Color (dub / flat / shred), Gain (střed = 0), Mix (dry–wet), FET Shred (LED), Turbo Boost, On; Stereo Link, M/S Mode. Zdroj: karacter User Manual Version 1.0 (© 2016 elysia GmbH), EN s. 4–5, 7, 13, kopie r2.gear4music.com/media/37/375503/download_375503.pdf. Výšku v U manuál neuvádí (kresba 1U), potisk Gain/Mix nejasný → openQuestions.
