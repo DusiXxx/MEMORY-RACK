@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 40 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 41 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -427,6 +427,17 @@ int main (int argc, char** argv)
         CHECK (entry ("ssl.fusion", "hfc_mode", "LMC", v) && v.pos == 2);
         CHECK (entry ("ssl.fusion", "bypass", "POST TRIM", v) && v.pos == 2);
         CHECK (! entry ("ssl.fusion", "eq_low_freq", "100 Hz", v));
+        // beh 29. 12. 07:16: API 529 (Operator's Manual V1.5, 2018), jen rucni zadani
+        {
+            auto* pr = rm::findProfile ("api.529");
+            CHECK (pr != nullptr && ! pr->layoutVerified && pr->sources.size() > 0 && rm::loadAsset (pr->image).isValid() && pr->controls.size() == 11);
+            CHECK (pr != nullptr && pr->find ("gain") != nullptr && pr->find ("link") == nullptr);   // 529 je stereo modul, LINK nema
+        }
+        CHECK (entry ("api.529", "knee", "MED", v) && v.pos == 1);
+        CHECK (entry ("api.529", "thrust", "NORM", v) && v.pos == 2);
+        CHECK (entry ("api.529", "makeup", "AUTO", v) && v.pos == 1);
+        CHECK (entry ("api.529", "out", "IN", v) && v.pos == 1);
+        CHECK (! entry ("api.529", "meter", "GR", v));
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
         rm::ControlValue a; a.known = true; a.pos = 4; CHECK (rm::entryText (*att, a) == "3 ms");

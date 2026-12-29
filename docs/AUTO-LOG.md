@@ -2,6 +2,14 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-29 07:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** API 529 Stereo Compressor (`api.529`, 500 series, 2 sloty, 11 ovladačů): THRESHOLD +10…−20 dB, RATIO 1,5:1…∞:1, ATTACK 1–50 ms, RELEASE 0,05–4 s, GAIN 0…+24 dB (vše 31 zarážek), MAKE UP MANUAL/AUTO, TYPE NEW/OLD, KNEE HARD/MED/SOFT, THRUST LOUD/MED/NORM, METER OUTPUT/INPUT, IN/BYP. Zdroj: Operator's Manual V1.5 (API, 2018), kopie bhphotovideo.com/lit_files/1233875.pdf. Směr stupnic, poloha páček, rozpor THRUST (s. 8 × s. 9) → openQuestions. Builder `Tools/build_gear_2026_12_29e.py`, nápovědy ke všem 11 ovladačům, testy v Tests.cpp; profilů 40 → 41.
+- **Odloženo:** API 525 – oficiální brožura br525.pdf nemá polohy ani rozsahy (jen 2:1/20:1 a 4 doběhy bez přiřazení k přepínačům). Pultec BANDWIDTH/IN-OUT – nalezen jen manuál Manley Enhanced EQP1-A (jiný výrobce), nebrán.
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 7540 kontrol OK, 0 selhalo (před: 7382); nápověda 422/422 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: API 525 jen s operator's manualem, Kush/Shadow Hills jen s hardwarovým manuálem; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-29 05:16 – naplánovaný běh
 - **Nové přístroje (jen ruční zadání, z fotky se nečtou – rozmístění neověřené):**
   - API 527A (`api.527a`, 500 series, 11 ovladačů): THRESHOLD +10…−20 dB, RATIO 1:1…∞:1, ATTACK 1–25 ms, RELEASE 0,3–3 s (soustředně s ATTACK), OUT −∞…+10 dB (vše 31 zarážek), TYPE NEW/OLD, KNEE HARD/SOFT, THRUST IN/OUT, LINK, METER GR/OUT, IN/BYP (OUT/IN/BYP). Zdroj: Operator's Manual v20-07-13, apiaudio.com/docs/manuals/527A_user_20-07-13.pdf. Směr stupnic, poloha páček a rozmístění → openQuestions.

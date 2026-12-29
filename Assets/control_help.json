@@ -596,6 +596,22 @@
     "bypass": "BYPASS: červená = úplný bypass. Podržení 2 s = bypass za INPUT TRIM (vstupní zisk dál platí), svítí bíle.",
     "output_trim": "OUTPUT TRIM: výstupní zisk ±12 dB, uprostřed 0 dB."
    }
+  },
+  "api.529": {
+   "source": "API 529 Stereo Compressor Operator's Manual V1.5 (2018), s. 3–10 (kopie: bhphotovideo.com/lit_files/1233875.pdf)",
+   "controls": {
+    "threshold": "THRESHOLD: úroveň, od které kompresor začne stahovat; +10 až −20 dB (31 zarážek pro snadný recall). Při překročení svítí červená LED Threshold.",
+    "ratio": "RATIO: poměr komprese nad prahem 1,5:1 až ∞:1.",
+    "attack": "ATTACK: jak rychle kompresor zareaguje po překročení prahu, 1–50 ms.",
+    "release": "RELEASE: jak rychle se zisk vrátí na jednotkový po poklesu pod práh, 0,05–4 s.",
+    "gain": "GAIN: ruční make-up zisk 0 až +24 dB. Funguje jen, když je MAKE UP na MANUAL.",
+    "makeup": "MAKE UP: MANUAL (červená) = dorovnání hlasitosti knobem GAIN, AUTO (žlutá) = dorovnává se automaticky.",
+    "type": "TYPE: NEW (žlutá) = moderní feed-forward zapojení, OLD (zelená) = klasické feed-back.",
+    "knee": "KNEE: HARD (červená) = komprese nastoupí ostře na prahu, MED (žlutá) = střední, SOFT (zelená) = zaobleně, nenápadně.",
+    "thrust": "THRUST: filtr před detektorem – LOUD (červená) a MED (žlutá) ubírají basům vliv na kompresi, NORM (zelená) = bez filtru.",
+    "meter": "METER: co ukazuje stereo LED VU metr – OUTPUT (žlutá) = výstup, INPUT (zelená) = vstup.",
+    "out": "IN/BYP: krátký stisk = IN (zelená, kompresor pracuje). Podržení = BYPass (žlutá). Po zapnutí napájení je v BYPass."
+   }
   }
  }
 }

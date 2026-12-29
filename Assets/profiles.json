@@ -13315,6 +13315,335 @@
      "centreLabel": "0"
     }
    ]
+  },
+  {
+   "id": "api.529",
+   "name": "API 529",
+   "manufacturer": "API",
+   "formFactor": "500 series, 2 sloty (stereo)",
+   "slots500": 2,
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 760,
+   "h": 1334,
+   "image": "api529.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a hodnoty podle Operator's Manual API 529 V1.5, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "API 529 Stereo Compressor – Operator's Manual V1.5 (Automated Processes Inc., napsal Daniel Pfeifer, 2018), s. 2 vlastnosti a formát, s. 3–11 ovladače a metry; kopie dokumentu API na bhphotovideo.com/lit_files/1233875.pdf (čteno 29. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Rozmístění ovladačů manuál neuvádí – kresba je orientační; pošli fotku zepředu.",
+    "Směr stupnic a potisk 31 zarážek manuál neuvádí – ukládá se poloha.",
+    "MAKE UP, TYPE, METER: manuál je nazývá „toggle“, ale neříká, která poloha je nahoře.",
+    "THRUST: s. 8 „switched in or out“, s. 9 třípolohový LOUD/MED/NORM; u MEDium text zmiňuje i „LOUD (red LED)“ – nejasné, zda svítí dvě LED.",
+    "LED Threshold (s. 3), stereo VU metr (+18 až −15 dBu) a GR metr (−1,5 až −23 dB) se neukládají.",
+    "Kopie manuálu z bax-shop.nl nešla přečíst – nelze ověřit, že kopie B&H je poslední revize."
+   ],
+   "controls": [
+    {
+     "id": "threshold",
+     "name": "THRESHOLD",
+     "group": "",
+     "type": "knob",
+     "minLabel": "+10",
+     "maxLabel": "-20",
+     "verified": false,
+     "note": "Práh, kde začíná komprese: +10 dB až −20 dB (manuál s. 3). Potenciometr s 31 zarážkami (manuál s. 2). Směr stupnice a potisk manuál neuvádí – ukládá se poloha.",
+     "x": 200,
+     "y": 230,
+     "r": 66,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#2a2a2a"
+     }
+    },
+    {
+     "id": "ratio",
+     "name": "RATIO",
+     "group": "",
+     "type": "knob",
+     "minLabel": "1.5:1",
+     "maxLabel": "inf:1",
+     "verified": false,
+     "note": "Poměr komprese nad prahem 1,5:1 až ∞:1 (manuál s. 4). Potenciometr s 31 zarážkami (manuál s. 2). Směr stupnice a potisk manuál neuvádí – ukládá se poloha.",
+     "x": 560,
+     "y": 230,
+     "r": 66,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#2a2a2a"
+     }
+    },
+    {
+     "id": "attack",
+     "name": "ATTACK",
+     "group": "",
+     "type": "knob",
+     "minLabel": "1 ms",
+     "maxLabel": "50 ms",
+     "verified": false,
+     "note": "Náběh 1–50 ms (manuál s. 4). Potenciometr s 31 zarážkami (manuál s. 2). Směr stupnice a potisk manuál neuvádí – ukládá se poloha.",
+     "x": 200,
+     "y": 500,
+     "r": 66,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#2a2a2a"
+     }
+    },
+    {
+     "id": "release",
+     "name": "RELEASE",
+     "group": "",
+     "type": "knob",
+     "minLabel": "0.05 s",
+     "maxLabel": "4 s",
+     "verified": false,
+     "note": "Doběh .05–4 s (manuál s. 4). Potenciometr s 31 zarážkami (manuál s. 2). Směr stupnice a potisk manuál neuvádí – ukládá se poloha.",
+     "x": 560,
+     "y": 500,
+     "r": 66,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#2a2a2a"
+     }
+    },
+    {
+     "id": "gain",
+     "name": "GAIN",
+     "group": "",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "+24",
+     "verified": false,
+     "note": "Ruční make-up zisk 0 až +24 dB; platí jen při MAKE UP = MANUAL (manuál s. 3–4). Potenciometr s 31 zarážkami (manuál s. 2). Směr stupnice a potisk manuál neuvádí – ukládá se poloha.",
+     "x": 380,
+     "y": 760,
+     "r": 66,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#2a2a2a"
+     }
+    },
+    {
+     "id": "makeup",
+     "name": "MAKE UP",
+     "group": "Switches",
+     "type": "selector",
+     "options": [
+      "MANUAL",
+      "AUTO"
+     ],
+     "verified": false,
+     "note": "MANUAL (červená LED) = zisk podle knobu GAIN, AUTO (žlutá LED) = automatický make-up (manuál s. 4). Páčka (manuál: „toggle“); která poloha je nahoře, manuál neuvádí.",
+     "x": 160,
+     "y": 1000,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        160,
+        970
+       ],
+       [
+        160,
+        1030
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "type",
+     "name": "TYPE",
+     "group": "Switches",
+     "type": "selector",
+     "options": [
+      "NEW",
+      "OLD"
+     ],
+     "verified": false,
+     "note": "NEW (žlutá LED) = feed-forward, OLD (zelená LED) = feed-back (manuál s. 6). Páčka (manuál: „toggle“); která poloha je nahoře, manuál neuvádí.",
+     "x": 380,
+     "y": 1000,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        380,
+        970
+       ],
+       [
+        380,
+        1030
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "meter",
+     "name": "METER",
+     "group": "Switches",
+     "type": "selector",
+     "options": [
+      "OUTPUT",
+      "INPUT"
+     ],
+     "verified": false,
+     "note": "Co ukazuje stereo LED VU metr: OUTPUT (žlutá LED) nebo INPUT (zelená LED) (manuál s. 10). Páčka (manuál: „toggle“); která poloha je nahoře, manuál neuvádí.",
+     "x": 600,
+     "y": 1000,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        600,
+        970
+       ],
+       [
+        600,
+        1030
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "knee",
+     "name": "KNEE",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "HARD",
+      "MED",
+      "SOFT"
+     ],
+     "verified": false,
+     "note": "Třípolohový přepínač „Cycle“: HARD (červená LED), MEDium (žlutá), SOFT (zelená) (manuál s. 7). Kliknutím na LED se vybere poloha. Rozmístění LED neověřeno.",
+     "x": 170.0,
+     "y": 1180.0,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        110,
+        1180
+       ],
+       [
+        170,
+        1180
+       ],
+       [
+        230,
+        1180
+       ]
+      ],
+      "w": 34,
+      "h": 28,
+      "colour": "#ffd21a",
+      "map": [
+       0,
+       1,
+       2
+      ]
+     }
+    },
+    {
+     "id": "thrust",
+     "name": "THRUST",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "LOUD",
+      "MED",
+      "NORM"
+     ],
+     "verified": false,
+     "note": "Třípolohový přepínač „Cycle“ filtru před RMS detektorem: LOUD (červená LED), MEDium (žlutá), NORMal (zelená) = bez filtru (manuál s. 8–9). Kliknutím na LED se vybere poloha. Rozmístění LED neověřeno.",
+     "x": 470.0,
+     "y": 1180.0,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        410,
+        1180
+       ],
+       [
+        470,
+        1180
+       ],
+       [
+        530,
+        1180
+       ]
+      ],
+      "w": 34,
+      "h": 28,
+      "colour": "#ffd21a",
+      "map": [
+       0,
+       1,
+       2
+      ]
+     }
+    },
+    {
+     "id": "out",
+     "name": "IN/BYP",
+     "group": "",
+     "type": "selector",
+     "options": [
+      "BYP",
+      "IN"
+     ],
+     "verified": false,
+     "note": "Krátký stisk přepíná IN (zelená LED, kompresor pracuje); podržení přepne BYPass (žlutá LED BYP). Po zapnutí napájení je přístroj v BYPass (manuál s. 10). Kliknutím v kresbě se nastaví IN. Rozmístění neověřeno.",
+     "x": 660.0,
+     "y": 1180.0,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        660,
+        1180
+       ]
+      ],
+      "w": 56,
+      "h": 40,
+      "colour": "#3bd23b",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }
