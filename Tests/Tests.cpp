@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 42 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 43 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -383,6 +383,17 @@ int main (int argc, char** argv)
             rm::Studio st2; juce::String err;
             CHECK (rm::Studio::fromVar (st.toVar(), st2, err) && st2.findPatchbay (pid) != nullptr
                    && st2.findPatchbay (pid)->modes[5] == "D" && st2.findPatchbay (pid)->labels["T5"] == "1176 OUT");
+        }
+        // beh 29. 12. 11:16: Behringer ULTRAPATCH PRO PX3000 (patchbay, 3 rezimy prepinacem nahore)
+        {
+            auto* pb = rm::findProfile ("behringer.px3000");
+            CHECK (pb != nullptr && pb->controls.size() == 0 && ! pb->layoutVerified && pb->sources.size() > 0 && rm::loadAsset (pb->image).isValid());
+            rm::Studio st; const auto pid = st.addPatchbay ("behringer.px3000");
+            CHECK (pid == "behringer.px3000" && st.findPatchbay (pid) != nullptr);
+            st.findPatchbay (pid)->modes[3] = "T"; st.findPatchbay (pid)->modes[4] = "N"; st.findPatchbay (pid)->labels["B4"] = "WA76 IN";
+            rm::Studio st2; juce::String err;
+            CHECK (rm::Studio::fromVar (st.toVar(), st2, err) && st2.findPatchbay (pid) != nullptr
+                   && st2.findPatchbay (pid)->modes[3] == "T" && st2.findPatchbay (pid)->modes[4] == "N" && st2.findPatchbay (pid)->labels["B4"] == "WA76 IN");
         }
         CHECK (entry ("pultec.eqp1a", "low_freq", "60 CPS", v) && v.pos == 2);
         CHECK (entry ("pultec.eqp1a", "high_cut_freq", "20 KCS", v) && v.pos == 2);
@@ -1727,8 +1738,8 @@ int main (int argc, char** argv)
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
         CHECK (e->browser.visibleIds().size() == 5);
         e->browser.kindBox.setSelectedId (1, juce::sendNotificationSync);
-        e->browser.formatBox.setSelectedId (4, juce::sendNotificationSync);     // patchbaye (Samson, Neutrik, dbx PB-48)
-        CHECK (e->browser.visibleIds().size() == 3 && e->browser.visibleIds().contains ("dbx.pb48"));
+        e->browser.formatBox.setSelectedId (4, juce::sendNotificationSync);     // patchbaye (Samson, Neutrik, dbx PB-48, Behringer PX3000)
+        CHECK (e->browser.visibleIds().size() == 4 && e->browser.visibleIds().contains ("dbx.pb48") && e->browser.visibleIds().contains ("behringer.px3000"));
         e->browser.formatBox.setSelectedId (1, juce::sendNotificationSync);
         if (pngDir != juce::File()) { e->browser.select ("cranborne.camden500"); pump (20); savePng (*ed, pngDir.getChildFile ("browser.png")); }
         e->addHardware ("api.512c"); pump (20);

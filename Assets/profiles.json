@@ -13894,6 +13894,54 @@
      }
     }
    ]
+  },
+  {
+   "id": "behringer.px3000",
+   "name": "Behringer ULTRAPATCH PRO PX3000",
+   "manufacturer": "Behringer",
+   "formFactor": "patchbay",
+   "category": "",
+   "kind": "patchbay",
+   "w": 2400,
+   "h": 221,
+   "image": "behringer_px3000.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba, ne fotografie výrobce. 48 jacků TRS (Behringer), 24 kanálů A/B podle příkladů v Quick Start Guide; rozteče orientační.",
+   "sources": [
+    "Behringer ULTRAPATCH PRO PX3000 – Product Information Document „Multi-Functional 48-Point 3-Mode Balanced Patchbay“, © MUSIC Group IP Ltd. 2016, s. 1–2 (kopie: fullcompass.com/common/files/40151-PX3000DataSheet.pdf, čteno 29. 12. 2026)",
+    "Behringer PX3000 Quick Start Guide – oddíly NORMAL / HALF-NORMAL / THRU MODE (kopie třetí strany: manuals.plus/behringer/ultrapatch-pro-px3000-multi-functional-48-point-3-mode-balanced-patchbay-manual, čteno 29. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Zdroj neříká, která přední řada je jack A a která B – v profilu A = horní, B = dolní (neověřeno, pošli fotku zepředu).",
+    "Počet řad a výška v U nejsou v datasheetu uvedeny; rozměry v Quick Start Guide (kopie třetí strany) mají nejasné pořadí H × W × D.",
+    "Typ a poloha přepínačů režimu („top-side switches“, na každý kanál zvlášť) nejsou blíž popsány."
+   ],
+   "patchbay": {
+    "channels": 24,
+    "topY": 74,
+    "bottomY": 150,
+    "x0": 300,
+    "dx": 83.91304347826087,
+    "jackR": 25,
+    "bottomContinues": false,
+    "modes": [
+     "N",
+     "HN",
+     "T"
+    ],
+    "modeNames": [
+     "Normal",
+     "Half Normal",
+     "Thru"
+    ],
+    "modeHow": "Přepínač každého kanálu na horní straně přístroje („top-side switches“, Behringer) – zepředu není vidět.",
+    "topLabel": "horní řada 1–24 (jack A – přiřazení neověřeno)",
+    "bottomLabel": "dolní řada 1–24 (jack B – přiřazení neověřeno)",
+    "note": "Normal: zadní jacky A a B jsou spojené, zástrčka v předním A nebo B spojení přeruší. Half Normal: zástrčka v A spojení nepřeruší (jen odbočí), v B ano. Thru: každý zadní jack je spojený jen se svým předním (Behringer)."
+   },
+   "controls": []
   }
  ]
 }

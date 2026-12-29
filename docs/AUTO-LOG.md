@@ -2,6 +2,14 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-29 11:16 – naplánovaný běh
+- **Nový patchbay:** Behringer ULTRAPATCH PRO PX3000 (`behringer.px3000`, 48 jacků TRS, 24 kanálů A/B), režimy Normal / Half Normal / Thru přepínačem každého kanálu na horní straně. Zdroj: Behringer Product Information Document (© MUSIC Group 2016, kopie fullcompass.com/common/files/40151-PX3000DataSheet.pdf) + Quick Start Guide (kopie manuals.plus). Která řada je A/B a výška v U → openQuestions. Builder `Tools/build_gear_2026_12_29g.py`, testy v Tests.cpp (uložení/obnova režimů a popisků, prohlížeč: 4 patchbaye); profilů 42 → 43. Ovladače nemá (jen režimy kanálů), nápověda tedy beze změny.
+- **Odloženo:** SSL 500 G Series Bus Compressor – oficiální User Guide V2.0 (červen 2020) má hodnoty jen v obrázku panelu, text bez rozsahů a poloh → nebráno. Rupert Neve Portico II Channel – rupertneve.com přesměrovává na squarespace, fetch neschválen.
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 7678 kontrol OK, 0 selhalo (před: 7673); nápověda 432/432 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: SSL 500 G Comp jen s čitelnými hodnotami (jiný oficiální zdroj), Portico II Channel/543/5043 s dostupným PDF; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-29 09:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Warm Audio WA-1B (`warmaudio.wa1b`, tube-opto kompresor, 10 ovladačů): THRESHOLD Off…−40 dBu, RATIO 2:1…10:1, ATTACK 0,5–300 ms, RELEASE 0,05–10 s, GAIN Off…+30 dBu, ATTACK/RELEASE FIXED (1 ms / 50 ms) / MANUAL / COMBINED, METER INPUT/COMPRESSION/OUTPUT, SIDECHAIN BUS OFF/BUS 1/BUS 2 (polohy ze stránky výrobce), METER CAL, ON/BYPASS. Zdroj: WA-1B User Manual (Warm Audio, © 2023), s. 4–7, kopie cf3.zzounds.com/media/WA-1B-Manual-2023_Web-1-….pdf + warmaudio.com/wa-1b. Výška v U, typ voličů, směr stupnic a novější manuál (June 2025, nepřečten) → openQuestions. Builder `Tools/build_gear_2026_12_29f.py`, nápovědy ke všem 10 ovladačům, testy v Tests.cpp; profilů 41 → 42.
 - **Odloženo:** RND Portico 543 – manuál Rev B2 (kopie adorama.com) má poškozenou textovou vrstvu, čísla rozsahů nečitelná. RND Portico 5043 – oficiální PDF na rupertneve.com přesměrovává na squarespace, fetch odmítnut (chybí schválení).
