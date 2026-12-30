@@ -2,6 +2,15 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-30 08:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** SPL Iron (`spl.iron`, Model 1520 / 1524, stereo elektronkový mastering kompresor, 19" **4U**, 27 ovladačů): na kanál Input (6 kroků po 2 dB) + přepínač −/0/+, Threshold (aretace, 41 kroků), Tube Bias Low/Mid/High, Attack a Release (6 kroků Fast → Slow), Rectifier (GE 1mF, GE 2mF, LED 3.3mF, Si 330nF, Ge 220nF, Ge/Si 100nF), Side Chain EQ (Off, 1–4, EXT), Output + přepínač −/0/+, VU Switch (GR / VU 0 / VU +10), oranžový spínač kanálu; společné Auto Bypass Interval, AirBass / Bypass / Tape Roll-Off, Link. Zdroj: IRON Manual Version 1.2 – 11/2015 (SPL electronics GmbH), s. 12–20, kopie r2.gear4music.com/media/26/263670/download_263670.pdf. Opraveno v Data/hardware_db.json: Iron je 4U (Specifications s. 20), ne 2U. Popisky stupnic jen v obrázku, počet kroků Output, „Position 3-5“ u SC EQ, společné/oddělené Interval a AirBass, typ přepínačů → openQuestions.
+- **Zkoumáno a odloženo:** Dangerous BAX EQ – manuál v4 (duben 2013) i stránka výrobce mají kmitočty a rozsahy jen v obrázku panelu → bez čitelných hodnot nebráno (příště „BAX EQ Front Panel (PDF)“ z dangerousmusic.com/bax-eq-downloads, pokud půjde přečíst).
+- Builder `Tools/build_gear_2026_12_30d.py`, nápovědy ke všem 27 ovladačům, testy v Tests.cpp (profilů 53 → 54, Rectifier/SC EQ texty, hledání „iron“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: nezkoušeno (domény blokované, předchozí běhy 0 nových).
+- Celý běh testů: 16505 kontrol OK, 0 selhalo (před: 15695); nápověda 696/696 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: UA 2-610 / SOLO/610 (ua.610b), Behringer PX3000 ovladače, BAX EQ (jen s čitelným Front Panel PDF); ladění čtení, až bude Mac připojený.
+
 ## 2026-12-30 06:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Warm Audio WA273-EQ (`warmaudio.wa273eq`, 2kanálový předzesilovač + EQ ve stylu 1073, 32 ovladačů): na kanál +48V, Polarity, Tone (transformátor 1:2 → 1:4, 1200 / 300 Ω), Line, Insert, Instrument, Input (červený, 22 poloh, celkem 80 dB), HI Pass 50/80/160/300 Hz (18 dB/okt), Low 35/60/110/220 Hz ±16 dB, Mid 360/700/1600/3200/4800/7200 Hz ±18 dB (pevné Q), High 10/12/16 kHz ±16 dB, EQ (in), Output. Zdroj: manuál WA273-EQ (© 2018 Warm Audio LLC), Technical Specs s. 3–5, Specifications s. 9, kopie www.musicalstore2005.com/strumenti_accessori/warm-audio-wa273eq.pdf. dB kroků zisku, rozsah Output, výška v U, poloha OFF voličů, soustřednost knobů EQ, rozpor impedance (600/150 × 300/1200 Ω) → openQuestions.
 - Jednokanálový WA73-EQ: oficiální manuál se nepodařilo najít (odkaz gear4music byl EQP-WA) → zůstává v plánu.

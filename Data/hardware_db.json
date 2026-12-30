@@ -413,16 +413,6 @@
    "note": ""
   },
   {
-   "id": "spl.iron",
-   "manufacturer": "SPL",
-   "model": "Iron",
-   "kind": "compressor",
-   "format": "19\" 2U",
-   "status": "plán",
-   "manual": "",
-   "note": ""
-  },
-  {
    "id": "dangerous.bax",
    "manufacturer": "Dangerous Music",
    "model": "BAX EQ",
@@ -611,6 +601,16 @@
    "status": "profil hotový – běh 30. 12. 06:16 (warmaudio.wa273eq, jen ruční zadání, rozmístění neověřené)",
    "manual": "Warm Audio WA273-EQ manual (© 2018), kopie www.musicalstore2005.com/strumenti_accessori/warm-audio-wa273eq.pdf",
    "note": "2 kanály × 16 ovladačů; dB kroků zisku, rozsah Output, výška v U a soustřednost knobů EQ neověřeny. Jednokanálový WA73-EQ = plán (warmaudio.wa73eq)"
+  },
+  {
+   "id": "spl.iron",
+   "manufacturer": "SPL",
+   "model": "Iron",
+   "kind": "compressor",
+   "format": "19\" 4U",
+   "status": "profil hotový – běh 30. 12. 08:16 (spl.iron, jen ruční zadání, rozmístění neověřené)",
+   "manual": "SPL IRON Manual Version 1.2 – 11/2015, kopie r2.gear4music.com/media/26/263670/download_263670.pdf",
+   "note": "2 × 12 ovladačů + 3 společné; opraveno: 4U (Specifications s. 20), ne 2U. Popisky stupnic jen v obrázku."
   }
  ]
 }

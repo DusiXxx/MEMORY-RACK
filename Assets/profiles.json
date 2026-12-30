@@ -19929,6 +19929,701 @@
      }
     }
    ]
+  },
+  {
+   "id": "spl.iron",
+   "name": "SPL Iron",
+   "manufacturer": "SPL",
+   "formFactor": "19\" 4U",
+   "kind": "compressor",
+   "category": "mastering",
+   "w": 2400,
+   "h": 884,
+   "image": "iron_rack.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle manuálu SPL IRON Version 1.2, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "SPL IRON Mastering Compressor – Manual, Version 1.2 – 11/2015 (SPL electronics GmbH; Black = Model 1520, Red = Model 1524), Control Elements s. 12–18, Time Values s. 19, Specifications s. 20 (19\" 4U); kopie r2.gear4music.com/media/26/263670/download_263670.pdf (čteno 30. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Popisky stupnic (Input 2–12, Threshold, Output 1–12, Interval, VU) jsou v manuálu jen v obrázku panelu – ukládá se poloha.",
+    "Počet kroků knobu Output text neuvádí (jen „stejně jako vstup“); v profilu spojitý knob.",
+    "Side Chain EQ: text říká „Off, four presets, EXT“, ale i „Position 3-5“ – přiřazení křivek neověřeno.",
+    "Zda jsou Interval a přepínač AirBass / Tape Roll-Off společné pro oba kanály, text neuvádí (panel v obrázku má jeden Interval).",
+    "Typ přepínačů −/0/+, Tube Bias, VU a Link (páčka / tlačítko) text neuvádí.",
+    "Trimr CAL (kalibrace GR metru) se neukládá. Zadní On/Off, GND LIFT a volič napětí se neukládají."
+   ],
+   "controls": [
+    {
+     "id": "l_input",
+     "name": "Input",
+     "group": "Left",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "verified": false,
+     "note": "Input: šestikrokový otočný ovladač, mění vstupní úroveň v krocích po 2 dB; směr (zesílení / zeslabení) volí přepínač −/0/+ (s. 13; levý kanál). Popisky stupnice jsou v manuálu jen v obrázku panelu – ukládá se poloha.",
+     "x": 260,
+     "y": 230,
+     "r": 44,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "l_input_sw",
+     "name": "Input −/0/+",
+     "group": "Left",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "−",
+      "0",
+      "+"
+     ],
+     "verified": false,
+     "note": "Třípolohový přepínač vstupu: − zeslabí, střed = neaktivní (výchozí), + zesílí o hodnotu knobu Input (s. 13; levý kanál). Typ přepínače (páčka) neověřen.",
+     "x": 380,
+     "y": 230,
+     "r": 22,
+     "angleMin": -45,
+     "angleMax": 45,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "l_threshold",
+     "name": "Threshold",
+     "group": "Left",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Threshold: potenciometr s aretací, 41 kroků (s. 13; levý kanál). Při Link se použije Threshold levého kanálu i pro pravý (s. 18). Popisky stupnice jsou v manuálu jen v obrázku panelu – ukládá se poloha.",
+     "x": 560,
+     "y": 230,
+     "r": 62,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "l_bias",
+     "name": "Tube Bias",
+     "group": "Left",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Low",
+      "Mid",
+      "High"
+     ],
+     "verified": false,
+     "note": "Tube Bias: tři nastavení předpětí elektronek Low, Mid, High; vyšší Bias = víc gain reduction (s. 14; levý kanál). Typ přepínače neověřen.",
+     "x": 780,
+     "y": 230,
+     "r": 30,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "l_attack",
+     "name": "Attack",
+     "group": "Left",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "1 (Fast)",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6 (Slow)"
+     ],
+     "verified": false,
+     "note": "Attack: šest kroků od Fast po Slow (s. 14; levý kanál). Skutečný čas závisí na voliči Rectifier – tabulka Time Values s. 19, hodnoty „nejsou absolutní“.",
+     "x": 960,
+     "y": 230,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "l_release",
+     "name": "Release",
+     "group": "Left",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "1 (Fast)",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6 (Slow)"
+     ],
+     "verified": false,
+     "note": "Release: šest kroků od Fast po Slow (s. 15; levý kanál). Skutečný čas závisí na voliči Rectifier – tabulka Time Values s. 19, hodnoty „nejsou absolutní“.",
+     "x": 1150,
+     "y": 230,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "l_rectifier",
+     "name": "Rectifier",
+     "group": "Left",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "GE 1mF",
+      "GE 2mF",
+      "LED 3.3mF",
+      "Si 330nF",
+      "Ge 220nF",
+      "Ge/Si 100nF"
+     ],
+     "verified": false,
+     "note": "Rectifier: šest charakteristik usměrňovače v sidechainu (germanium, křemík, LED) – mění časy Attack/Release (s. 15 a 19; levý kanál).",
+     "x": 1340,
+     "y": 230,
+     "r": 44,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "l_sceq",
+     "name": "Side Chain EQ",
+     "group": "Left",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "Off",
+      "1",
+      "2",
+      "3",
+      "4",
+      "EXT"
+     ],
+     "verified": false,
+     "note": "Side Chain EQ: Off, čtyři předvolby filtru v sidechainu, EXT = externí sidechain ze zadního konektoru (s. 16; levý kanál). Text uvádí jednou „Position 3-5“ – přiřazení předvoleb ke křivkám neověřeno.",
+     "x": 1580,
+     "y": 230,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "l_output",
+     "name": "Output",
+     "group": "Left",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Output: výstupní úroveň, ovládá se stejně jako vstup (s. 13; levý kanál). Počet kroků a hodnoty text neuvádí (jen diagram s. 8). Popisky stupnice jsou v manuálu jen v obrázku panelu – ukládá se poloha.",
+     "x": 1800,
+     "y": 230,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "l_output_sw",
+     "name": "Output −/0/+",
+     "group": "Left",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "−",
+      "0",
+      "+"
+     ],
+     "verified": false,
+     "note": "Třípolohový přepínač výstupu: − zeslabí, střed = neaktivní (výchozí), + zesílí (s. 13; levý kanál). Typ přepínače neověřen.",
+     "x": 1910,
+     "y": 230,
+     "r": 22,
+     "angleMin": -45,
+     "angleMax": 45,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "l_vu",
+     "name": "VU Switch",
+     "group": "Left",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "GR",
+      "VU 0 dB",
+      "VU +10 dB"
+     ],
+     "verified": false,
+     "note": "VU Switch: třípolohový, přepne VU-metr mezi Gain Reduction a výstupní úrovní (0 dB / +10 dB); pro každý metr zvlášť (s. 18; levý kanál).",
+     "x": 2060,
+     "y": 230,
+     "r": 24,
+     "angleMin": -45,
+     "angleMax": 45,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "l_on",
+     "name": "Channel Left",
+     "group": "Left",
+     "type": "button",
+     "note": "Oranžově podsvícený spínač, zapne/vypne levý kanál (s. 18). Umístění „uprostřed panelu“ – v kresbě neověřeno.",
+     "verified": false,
+     "x": 2230,
+     "y": 230,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2230,
+        230
+       ]
+      ],
+      "w": 56,
+      "h": 40,
+      "colour": "#ff9a1a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_input",
+     "name": "Input",
+     "group": "Right",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "verified": false,
+     "note": "Input: šestikrokový otočný ovladač, mění vstupní úroveň v krocích po 2 dB; směr (zesílení / zeslabení) volí přepínač −/0/+ (s. 13; pravý kanál). Popisky stupnice jsou v manuálu jen v obrázku panelu – ukládá se poloha.",
+     "x": 260,
+     "y": 650,
+     "r": 44,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "r_input_sw",
+     "name": "Input −/0/+",
+     "group": "Right",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "−",
+      "0",
+      "+"
+     ],
+     "verified": false,
+     "note": "Třípolohový přepínač vstupu: − zeslabí, střed = neaktivní (výchozí), + zesílí o hodnotu knobu Input (s. 13; pravý kanál). Typ přepínače (páčka) neověřen.",
+     "x": 380,
+     "y": 650,
+     "r": 22,
+     "angleMin": -45,
+     "angleMax": 45,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "r_threshold",
+     "name": "Threshold",
+     "group": "Right",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Threshold: potenciometr s aretací, 41 kroků (s. 13; pravý kanál). Při Link se použije Threshold levého kanálu i pro pravý (s. 18). Popisky stupnice jsou v manuálu jen v obrázku panelu – ukládá se poloha.",
+     "x": 560,
+     "y": 650,
+     "r": 62,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "r_bias",
+     "name": "Tube Bias",
+     "group": "Right",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Low",
+      "Mid",
+      "High"
+     ],
+     "verified": false,
+     "note": "Tube Bias: tři nastavení předpětí elektronek Low, Mid, High; vyšší Bias = víc gain reduction (s. 14; pravý kanál). Typ přepínače neověřen.",
+     "x": 780,
+     "y": 650,
+     "r": 30,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "r_attack",
+     "name": "Attack",
+     "group": "Right",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "1 (Fast)",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6 (Slow)"
+     ],
+     "verified": false,
+     "note": "Attack: šest kroků od Fast po Slow (s. 14; pravý kanál). Skutečný čas závisí na voliči Rectifier – tabulka Time Values s. 19, hodnoty „nejsou absolutní“.",
+     "x": 960,
+     "y": 650,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "r_release",
+     "name": "Release",
+     "group": "Right",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "1 (Fast)",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6 (Slow)"
+     ],
+     "verified": false,
+     "note": "Release: šest kroků od Fast po Slow (s. 15; pravý kanál). Skutečný čas závisí na voliči Rectifier – tabulka Time Values s. 19, hodnoty „nejsou absolutní“.",
+     "x": 1150,
+     "y": 650,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "r_rectifier",
+     "name": "Rectifier",
+     "group": "Right",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "GE 1mF",
+      "GE 2mF",
+      "LED 3.3mF",
+      "Si 330nF",
+      "Ge 220nF",
+      "Ge/Si 100nF"
+     ],
+     "verified": false,
+     "note": "Rectifier: šest charakteristik usměrňovače v sidechainu (germanium, křemík, LED) – mění časy Attack/Release (s. 15 a 19; pravý kanál).",
+     "x": 1340,
+     "y": 650,
+     "r": 44,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "r_sceq",
+     "name": "Side Chain EQ",
+     "group": "Right",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "Off",
+      "1",
+      "2",
+      "3",
+      "4",
+      "EXT"
+     ],
+     "verified": false,
+     "note": "Side Chain EQ: Off, čtyři předvolby filtru v sidechainu, EXT = externí sidechain ze zadního konektoru (s. 16; pravý kanál). Text uvádí jednou „Position 3-5“ – přiřazení předvoleb ke křivkám neověřeno.",
+     "x": 1580,
+     "y": 650,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "r_output",
+     "name": "Output",
+     "group": "Right",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Output: výstupní úroveň, ovládá se stejně jako vstup (s. 13; pravý kanál). Počet kroků a hodnoty text neuvádí (jen diagram s. 8). Popisky stupnice jsou v manuálu jen v obrázku panelu – ukládá se poloha.",
+     "x": 1800,
+     "y": 650,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "r_output_sw",
+     "name": "Output −/0/+",
+     "group": "Right",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "−",
+      "0",
+      "+"
+     ],
+     "verified": false,
+     "note": "Třípolohový přepínač výstupu: − zeslabí, střed = neaktivní (výchozí), + zesílí (s. 13; pravý kanál). Typ přepínače neověřen.",
+     "x": 1910,
+     "y": 650,
+     "r": 22,
+     "angleMin": -45,
+     "angleMax": 45,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "r_vu",
+     "name": "VU Switch",
+     "group": "Right",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "GR",
+      "VU 0 dB",
+      "VU +10 dB"
+     ],
+     "verified": false,
+     "note": "VU Switch: třípolohový, přepne VU-metr mezi Gain Reduction a výstupní úrovní (0 dB / +10 dB); pro každý metr zvlášť (s. 18; pravý kanál).",
+     "x": 2060,
+     "y": 650,
+     "r": 24,
+     "angleMin": -45,
+     "angleMax": 45,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "r_on",
+     "name": "Channel Right",
+     "group": "Right",
+     "type": "button",
+     "note": "Oranžově podsvícený spínač, zapne/vypne pravý kanál (s. 18). Umístění „uprostřed panelu“ – v kresbě neověřeno.",
+     "verified": false,
+     "x": 2230,
+     "y": 650,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2230,
+        650
+       ]
+      ],
+      "w": 56,
+      "h": 40,
+      "colour": "#ff9a1a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "interval",
+     "name": "Auto Bypass Interval",
+     "group": "Common",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Interval automatického bypassu (porovnání se zpracovaným signálem): úplně vlevo nejkratší, po směru hodin delší (s. 17). Zda je společný pro oba kanály, text neuvádí. Popisky stupnice jsou v manuálu jen v obrázku panelu – ukládá se poloha.",
+     "x": 900,
+     "y": 440,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "airbass",
+     "name": "AirBass / Bypass / Tape Roll-Off",
+     "group": "Common",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Bypass",
+      "AirBass",
+      "Tape Roll-Off"
+     ],
+     "verified": false,
+     "note": "Přepínač dvou pasivních filtrů: Bypass, AirBass nebo Tape Roll-Off (s. 17). Pořadí poloh a typ přepínače text neuvádí; zda je společný, neověřeno.",
+     "x": 1200,
+     "y": 440,
+     "r": 28,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "link",
+     "name": "Link",
+     "group": "Common",
+     "type": "button",
+     "note": "Link: nastavení levého kanálu (Threshold, Attack, Release, Bias, Side Chain EQ, Rectifier) se použije i pro pravý (s. 18). Typ spínače neověřen.",
+     "verified": false,
+     "x": 1500,
+     "y": 440,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1500,
+        440
+       ]
+      ],
+      "w": 56,
+      "h": 40,
+      "colour": "#ff9a1a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }

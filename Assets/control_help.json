@@ -914,6 +914,38 @@
     "c2_eq": "EQ (kanál 2): zařadí ekvalizér do cesty; vypnuto = EQ se neuplatní (jen předzesilovač).",
     "c2_output": "Output (kanál 2): výstupní úroveň kanálu. Tip: s vyšším ziskem Input a staženým Output dostaneš víc „barvy“ předzesilovače."
    }
+  },
+  "spl.iron": {
+   "source": "manuál SPL IRON Mastering Compressor, Version 1.2 – 11/2015, s. 12–19 (kopie r2.gear4music.com/media/26/263670/download_263670.pdf)",
+   "controls": {
+    "l_input": "Input (levý): mění vstupní úroveň v 6 krocích po 2 dB. Jestli přidává, nebo ubírá, určuje přepínač −/0/+ vedle. Tip: vstupem nastavíš, jak tvrdě signál narazí na elektronky.",
+    "l_input_sw": "Input −/0/+ (levý): − = zeslabit, 0 = vstupní knob neaktivní (výchozí), + = zesílit o hodnotu knobu Input.",
+    "l_threshold": "Threshold (levý): práh komprese, potenciometr s aretací ve 41 krocích – přesný recall. Iron nemá pevný Ratio, poměr roste s hloubkou komprese.",
+    "l_bias": "Tube Bias (levý): předpětí elektronek Low / Mid / High. Vyšší Bias = víc gain reduction při stejném prahu.",
+    "l_attack": "Attack (levý): 6 kroků od Fast po Slow. Skutečný čas v ms závisí na voliči Rectifier (tabulka v manuálu s. 19, orientační hodnoty).",
+    "l_release": "Release (levý): 6 kroků od Fast po Slow; skutečný čas závisí na voliči Rectifier (s. 19).",
+    "l_rectifier": "Rectifier (levý): 6 typů usměrňovače v sidechainu (GE 1mF, GE 2mF, LED 3.3mF, Si 330nF, Ge 220nF, Ge/Si 100nF). Mění charakter i rozsah časů Attack/Release – např. LED 3.3mF je nejpomalejší.",
+    "l_sceq": "Side Chain EQ (levý): Off, 4 předvolby filtru v sidechainu nebo EXT (externí sidechain ze zadního jacku). Filtr mění, na co kompresor reaguje (např. méně na basy).",
+    "l_output": "Output (levý): výstupní úroveň (make-up), ovládá se stejně jako vstup spolu s přepínačem −/0/+.",
+    "l_output_sw": "Output −/0/+ (levý): − = zeslabit, 0 = výstupní knob neaktivní (výchozí), + = zesílit.",
+    "l_vu": "VU Switch (levý): co ukazuje VU-metr – GR (gain reduction), nebo výstupní úroveň s referencí 0 dB či +10 dB.",
+    "l_on": "Channel (levý): oranžově podsvícený spínač – zapne nebo vypne zpracování kanálu.",
+    "r_input": "Input (pravý): mění vstupní úroveň v 6 krocích po 2 dB. Jestli přidává, nebo ubírá, určuje přepínač −/0/+ vedle. Tip: vstupem nastavíš, jak tvrdě signál narazí na elektronky.",
+    "r_input_sw": "Input −/0/+ (pravý): − = zeslabit, 0 = vstupní knob neaktivní (výchozí), + = zesílit o hodnotu knobu Input.",
+    "r_threshold": "Threshold (pravý): práh komprese, potenciometr s aretací ve 41 krocích – přesný recall. Iron nemá pevný Ratio, poměr roste s hloubkou komprese.",
+    "r_bias": "Tube Bias (pravý): předpětí elektronek Low / Mid / High. Vyšší Bias = víc gain reduction při stejném prahu.",
+    "r_attack": "Attack (pravý): 6 kroků od Fast po Slow. Skutečný čas v ms závisí na voliči Rectifier (tabulka v manuálu s. 19, orientační hodnoty).",
+    "r_release": "Release (pravý): 6 kroků od Fast po Slow; skutečný čas závisí na voliči Rectifier (s. 19).",
+    "r_rectifier": "Rectifier (pravý): 6 typů usměrňovače v sidechainu (GE 1mF, GE 2mF, LED 3.3mF, Si 330nF, Ge 220nF, Ge/Si 100nF). Mění charakter i rozsah časů Attack/Release – např. LED 3.3mF je nejpomalejší.",
+    "r_sceq": "Side Chain EQ (pravý): Off, 4 předvolby filtru v sidechainu nebo EXT (externí sidechain ze zadního jacku). Filtr mění, na co kompresor reaguje (např. méně na basy).",
+    "r_output": "Output (pravý): výstupní úroveň (make-up), ovládá se stejně jako vstup spolu s přepínačem −/0/+.",
+    "r_output_sw": "Output −/0/+ (pravý): − = zeslabit, 0 = výstupní knob neaktivní (výchozí), + = zesílit.",
+    "r_vu": "VU Switch (pravý): co ukazuje VU-metr – GR (gain reduction), nebo výstupní úroveň s referencí 0 dB či +10 dB.",
+    "r_on": "Channel (pravý): oranžově podsvícený spínač – zapne nebo vypne zpracování kanálu.",
+    "interval": "Auto Bypass Interval: jak dlouho se střídá zpracovaný a nezpracovaný signál při automatickém bypassu (pro porovnání). Úplně vlevo nejkratší.",
+    "airbass": "AirBass / Bypass / Tape Roll-Off: dva pasivní filtry na výstupu – AirBass, nebo Tape Roll-Off (útlum výšek jako u pásku); Bypass = bez filtru.",
+    "link": "Link: pravý kanál převezme nastavení levého (Threshold, Attack, Release, Bias, Side Chain EQ, Rectifier) – pro stereo bus."
+   }
   }
  }
 }

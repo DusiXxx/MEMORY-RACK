@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 53 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 54 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -539,6 +539,16 @@ int main (int argc, char** argv)
             rm::ControlValue v; v.known = true; v.pos = 5;
             CHECK (wa != nullptr && rm::entryText (*wa->find ("c1_mf_freq"), v) == "7200 Hz");
             v.pos = 2; CHECK (wa != nullptr && rm::entryText (*wa->find ("c2_hf_freq"), v) == "16 kHz");
+        }
+        // beh 30. 12. 08:16: SPL Iron (manual Version 1.2 - 11/2015), jen rucni zadani
+        {
+            auto* ir = rm::findProfile ("spl.iron");
+            CHECK (ir != nullptr && ! ir->layoutVerified && ir->sources.size() == 1 && rm::loadAsset (ir->image).isValid() && ir->controls.size() == 27);
+            CHECK (ir != nullptr && ir->find ("l_rectifier") != nullptr && ir->find ("l_rectifier")->steps == 6 && ir->find ("r_attack") != nullptr && ir->find ("r_attack")->steps == 6);
+            CHECK (ir != nullptr && ir->find ("r_bias") != nullptr && ir->find ("r_bias")->steps == 3 && ir->find ("link") != nullptr && ir->find ("l_ratio") == nullptr);   // pevny Ratio nema (s. 16)
+            rm::ControlValue v; v.known = true; v.pos = 2;
+            CHECK (ir != nullptr && rm::entryText (*ir->find ("l_rectifier"), v) == "LED 3.3mF");
+            v.pos = 5; CHECK (ir != nullptr && rm::entryText (*ir->find ("r_sceq"), v) == "EXT");
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -1828,6 +1838,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("spl.passeq"));
         e->browser.search.setText ("wa273", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
+        e->browser.search.setText ("iron", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("spl.iron"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
         CHECK (e->browser.visibleIds().size() == 8 && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
