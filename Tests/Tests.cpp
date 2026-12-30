@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 57 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 58 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -581,6 +581,16 @@ int main (int argc, char** argv)
             CHECK (fi != nullptr && rm::entryText (*fi->find ("c1_z_in"), v) == juce::String::fromUTF8 ("ISA 110 1.4 kΩ"));
             v.pos = 2; CHECK (fi != nullptr && rm::entryText (*fi->find ("c2_input"), v) == "Instrument");
             v.pos = 3; CHECK (fi != nullptr && rm::entryText (*fi->find ("c1_gain"), v) == "30 / 60 dB");
+        }
+        // beh 30. 12. 15:16: Kush Audio Clariphonic (puvodni manual (c) 2010), jen rucni zadani
+        {
+            auto* ku = rm::findProfile ("kush.clariphonic");
+            CHECK (ku != nullptr && ! ku->layoutVerified && ku->sources.size() == 1 && rm::loadAsset (ku->image).isValid() && ku->controls.size() == 10);
+            CHECK (ku != nullptr && ku->find ("c1_focus") != nullptr && ku->find ("c1_focus")->steps == 5 && ku->find ("c2_clarity")->steps == 5 && ku->find ("c2_ff") != nullptr);
+            rm::ControlValue v; v.known = true; v.pos = 2;
+            CHECK (ku != nullptr && rm::entryText (*ku->find ("c1_focus"), v) == "Tight");
+            CHECK (ku != nullptr && rm::entryText (*ku->find ("c2_clarity"), v) == "Out");
+            v.pos = 4; CHECK (ku != nullptr && rm::entryText (*ku->find ("c1_clarity"), v) == "Silk");
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -1878,6 +1888,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("neve.33609n"));
         e->browser.search.setText ("isa two", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("focusrite.isatwo"));
+        e->browser.search.setText ("clariphonic", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("kush.clariphonic"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
         CHECK (e->browser.visibleIds().size() == 10 && e->browser.visibleIds().contains ("focusrite.isatwo") && e->browser.visibleIds().contains ("ua.2610") && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));

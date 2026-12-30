@@ -398,9 +398,9 @@
    "model": "Clariphonic",
    "kind": "eq",
    "format": "19\" 1U",
-   "status": "plán",
-   "manual": "",
-   "note": ""
+   "status": "profil kush.clariphonic hotový – běh 30. 12. 15:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "The Clariphonic User Manual © 2010 Kush Audio, kopie manualmachine.com/kushaudio/theclariphonic/20987259-user-manual",
+   "note": "10 ovladačů; rozdělení poloh Focus/Clarity na páčky a stupnice knobů v openQuestions. Mk3 = plugin, nebráno."
   },
   {
    "id": "shadowhills.mastering",
@@ -480,7 +480,7 @@
    "format": "19\"",
    "status": "ISA Two: profil focusrite.isatwo hotový – běh 30. 12. 13:16 (jen ruční zadání, rozmístění neověřené); ISA One / ISA 428 plán",
    "manual": "Focusrite ISA Two User Guide v2.0, fael-downloads-prod.focusrite.com/customer/prod/downloads/isa_two_user_guide_v2_en.pdf",
-   "note": "20 ovladačů; rozpor výšky 1U (s. 8) × 88 mm (s. 13) v openQuestions."
+   "note": "20 ovladačů; rozpor výšky 1U (s. 8) × 88 mm (s. 13) v openQuestions. Běh 30. 12. 15:16: ISA One (User Guide v1.2, FA0187-04, s. 11) je volně stojící skříňka 220 mm šířky s madlem, bez 19\" montáže → nebráno (stejně jako UA SOLO/610)."
   },
   {
    "id": "dbx.pb48",

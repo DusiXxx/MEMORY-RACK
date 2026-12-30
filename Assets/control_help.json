@@ -1025,6 +1025,21 @@
     "c2_p48": "+48V (kanál 2): fantomové napájení pro kondenzátorové mikrofony na XLR vstupu. Line ani Instrument neovlivní.",
     "c2_phase": "Phase (kanál 2): otočí polaritu zvoleného vstupu – např. při dvou mikrofonech na jednom zdroji."
    }
+  },
+  "kush.clariphonic": {
+   "source": "Kush Audio The Clariphonic User Manual (© 2010), s. 2, 4–8 (manualmachine.com/kushaudio/theclariphonic/20987259-user-manual)",
+   "controls": {
+    "c1_focus_gain": "Focus gain (kanál 1): kolik ekvalizovaného signálu Focus enginu se přimíchá k suchému (FF) signálu. Clariphonic je paralelní EQ – jen přidává, neubírá.",
+    "c1_focus": "Focus (kanál 1): Lift = nejnižší shelf (~800 Hz a výš, středy), Open = vyšší středy (~3 kHz a výš), Tight = tvar zvonu (kolem 14 kHz zase klesá), Diffuse = shelf, který stoupá až za slyšitelné pásmo, Out = Focus engine vypnutý ze sběrnice.",
+    "c1_clarity_gain": "Clarity gain (kanál 1): kolik ekvalizovaného signálu Clarity enginu se přimíchá k suchému (FF) signálu.",
+    "c1_clarity": "Clarity (kanál 1): Presence (~5 kHz, „kousnutí“), Sheen (~9 kHz, klasické výšky), Shimmer (~19 kHz), Silk (~39 kHz, čistý vzduch), Out = Clarity engine vypnutý.",
+    "c1_ff": "FF (kanál 1): stisknutím ztlumí suchý signál (Full Frequency) ve sběrnici – uslyšíš jen to, co přidávají enginy. Tip: dobré pro poslech, co EQ přesně dělá.",
+    "c2_focus_gain": "Focus gain (kanál 2): kolik ekvalizovaného signálu Focus enginu se přimíchá k suchému (FF) signálu. Clariphonic je paralelní EQ – jen přidává, neubírá.",
+    "c2_focus": "Focus (kanál 2): Lift = nejnižší shelf (~800 Hz a výš, středy), Open = vyšší středy (~3 kHz a výš), Tight = tvar zvonu (kolem 14 kHz zase klesá), Diffuse = shelf, který stoupá až za slyšitelné pásmo, Out = Focus engine vypnutý ze sběrnice.",
+    "c2_clarity_gain": "Clarity gain (kanál 2): kolik ekvalizovaného signálu Clarity enginu se přimíchá k suchému (FF) signálu.",
+    "c2_clarity": "Clarity (kanál 2): Presence (~5 kHz, „kousnutí“), Sheen (~9 kHz, klasické výšky), Shimmer (~19 kHz), Silk (~39 kHz, čistý vzduch), Out = Clarity engine vypnutý.",
+    "c2_ff": "FF (kanál 2): stisknutím ztlumí suchý signál (Full Frequency) ve sběrnici – uslyšíš jen to, co přidávají enginy. Tip: dobré pro poslech, co EQ přesně dělá."
+   }
   }
  }
 }

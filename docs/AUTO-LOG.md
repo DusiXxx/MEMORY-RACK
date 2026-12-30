@@ -2,6 +2,15 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-30 15:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Kush Audio Clariphonic (`kush.clariphonic`, původní hardware, 2kanálový paralelní „high-shelving“ EQ, 10 ovladačů): na kanál Focus gain, Focus (Lift ~800 Hz, Open ~3 kHz, Tight = zvon, Out = bypass, Diffuse = plató shelf), Clarity gain, Clarity (Presence ~5 kHz, Sheen ~9 kHz, Out, Shimmer ~19 kHz, Silk ~39 kHz), FF (ztlumí suchý signál). Zdroj: The Clariphonic User Manual (12 s., © 2010 Kush Audio, LLC), s. 1, 2, 4–8, kopie manualmachine.com/kushaudio/theclariphonic/20987259-user-manual. Výška 1U jen z recenze Sound On Sound (2011); rozdělení poloh Focus/Clarity na páčky, stupnice knobů, rozpor 38k × 39k → openQuestions. Mk3 (thehouseofkush.com) je plugin → nebráno; zadní Bal/Unbal se neukládá.
+- **Zkoumáno a odloženo:** Focusrite ISA One – User Guide (titul v1.2, FA0187-04, mcgill.ca, s. 11) popisuje volně stojící skříňku 220 mm s madlem, bez 19" montáže → nebráno (jako UA SOLO/610), poznámka v Data/hardware_db.json.
+- Builder `Tools/build_gear_2026_12_30h.py`, nápovědy ke všem 10 ovladačům, Data/hardware_db.json (kush.clariphonic: plán → hotovo), testy v Tests.cpp (profilů 57 → 58, polohy Focus/Clarity, hledání „clariphonic“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 18195 kontrol OK, 0 selhalo (před: 18063); nápověda 770/770 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: SSL Fusion (doplnit db), Cranborne 500R8, ISA 428; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-30 13:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Focusrite ISA Two (`focusrite.isatwo`, 2kanálový mikrofonní předzesilovač, 20 ovladačů): na kanál Input (Mic / Line / Instrument), Z In (Low 600 Ω, ISA 110 1.4 kΩ, Med 2.4 kΩ, High 6.8 kΩ), 30–60 (rozsah zisku), Gain po 10 dB (Mic 0–30 / 30–60 dB, Line −20 až +10 dB), Input Trim (Mic/Line 0 až +20 dB, Instrument +10 až +40 dB), Filter Frequency 16–420 Hz (18 dB/okt) + Filter, Insert, +48V, Phase. Zdroj: ISA Two User Guide Version 2.0 (Focusrite), s. 4–6, 8, 13, fael-downloads-prod.focusrite.com/customer/prod/downloads/isa_two_user_guide_v2_en.pdf. Rozpor výšky (s. 8 „1U“ × s. 13 88 mm ≈ 2U; v profilu 2U), typ prvků Input/Gain, rozmístění → openQuestions; Power, Instrument jacky a LED metry se neukládají.
 - **Zkoumáno a odloženo:** Chandler TG1 Limiter – samostatný manuál nenalezen (gear4music PDF je TG Microphone Cassette, B&H 790219 je TG2) → nebráno, poznámka v Data/hardware_db.json. Shadow Hills – nalezené manuály jsou UAD pluginu, ne hardwaru.

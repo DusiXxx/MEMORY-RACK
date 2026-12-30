@@ -22252,6 +22252,271 @@
      }
     }
    ]
+  },
+  {
+   "id": "kush.clariphonic",
+   "name": "Kush Audio Clariphonic",
+   "manufacturer": "Kush Audio",
+   "formFactor": "19\" 1U",
+   "kind": "eq",
+   "category": "mixing",
+   "w": 2400,
+   "h": 221,
+   "image": "clariphonic_rack.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle původního manuálu (© 2010), rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "Kush Audio „The Clariphonic“ User Manual (12 s., © 2010 Kush Audio, LLC), s. 1, 2, 4–8; kopie manualmachine.com/kushaudio/theclariphonic/20987259-user-manual (čteno 30. 12. 2026). Výška 1U a typ knobů jen z recenze Sound On Sound (září 2011), www.soundonsound.com/reviews/kush-audio-clariphonic"
+   ],
+   "openQuestions": [
+    "Výška 1U jen z recenze Sound On Sound (2011), manuál výšku neuvádí – ověřit.",
+    "Manuál řadí polohy Focus (Lift, Open, Tight, Out, Diffuse; „two switches and a knob“, s. 4) a Clarity (Presence, Sheen, Out, Shimmer, Silk, s. 8) do mapy, ale neříká, jak jsou rozdělené na fyzické páčky (recenze: „three-way toggle switches“) – v profilu zatím jeden volič na engine.",
+    "Stupnice knobů Focus/Clarity gain manuál ani recenze neuvádějí (recenze: „chicken-head“).",
+    "Rozpor nejvyššího kmitočtu: s. 1 „800hz – 38k“ × s. 8 Silk ~39k.",
+    "Zadní přepínače Bal/Unbal (jeden na kanál) se neukládají; verze Mk3 je plugin (Boost/Cut, Skew) a do profilu nepatří."
+   ],
+   "controls": [
+    {
+     "id": "c1_focus_gain",
+     "name": "Focus Gain",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": true,
+     "note": "Focus gain: přimíchá ekvalizovaný signál Focus enginu k suchému FF signálu (s. 2; kanál 1). Stupnici manuál neuvádí.",
+     "x": 380,
+     "y": 125,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c1_focus",
+     "name": "Focus",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "Lift",
+      "Open",
+      "Tight",
+      "Out",
+      "Diffuse"
+     ],
+     "verified": false,
+     "note": "Focus: Lift (~800 Hz a výš), Open (~3 kHz a výš), Tight (zvon), Out (bypass enginu), Diffuse (plató shelf) – mapa ovladačů s. 4; kanál 1. Rozdělení poloh na fyzické přepínače manuál neuvádí.",
+     "x": 530,
+     "y": 125,
+     "r": 18,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c1_clarity_gain",
+     "name": "Clarity Gain",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": true,
+     "note": "Clarity gain: přimíchá ekvalizovaný signál Clarity enginu k suchému FF signálu (s. 2; kanál 1). Stupnici manuál neuvádí.",
+     "x": 700,
+     "y": 125,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c1_clarity",
+     "name": "Clarity",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "Presence",
+      "Sheen",
+      "Out",
+      "Shimmer",
+      "Silk"
+     ],
+     "verified": false,
+     "note": "Clarity: Presence (~5 kHz), Sheen (~9 kHz), Out (bypass enginu), Shimmer (~19 kHz), Silk (~39 kHz) – mapa ovladačů s. 8; kanál 1. Rozdělení poloh na fyzické přepínače manuál neuvádí.",
+     "x": 850,
+     "y": 125,
+     "r": 18,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c1_ff",
+     "name": "FF",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "FF: stisknutím ztlumí suchý Full Frequency signál ve sběrnici – slyšet jsou jen enginy (s. 2; kanál 1).",
+     "verified": true,
+     "x": 1000,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1000,
+        125
+       ]
+      ],
+      "w": 36,
+      "h": 28,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c2_focus_gain",
+     "name": "Focus Gain",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": true,
+     "note": "Focus gain: přimíchá ekvalizovaný signál Focus enginu k suchému FF signálu (s. 2; kanál 2). Stupnici manuál neuvádí.",
+     "x": 1380,
+     "y": 125,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c2_focus",
+     "name": "Focus",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "Lift",
+      "Open",
+      "Tight",
+      "Out",
+      "Diffuse"
+     ],
+     "verified": false,
+     "note": "Focus: Lift (~800 Hz a výš), Open (~3 kHz a výš), Tight (zvon), Out (bypass enginu), Diffuse (plató shelf) – mapa ovladačů s. 4; kanál 2. Rozdělení poloh na fyzické přepínače manuál neuvádí.",
+     "x": 1530,
+     "y": 125,
+     "r": 18,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c2_clarity_gain",
+     "name": "Clarity Gain",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": true,
+     "note": "Clarity gain: přimíchá ekvalizovaný signál Clarity enginu k suchému FF signálu (s. 2; kanál 2). Stupnici manuál neuvádí.",
+     "x": 1700,
+     "y": 125,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c2_clarity",
+     "name": "Clarity",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "Presence",
+      "Sheen",
+      "Out",
+      "Shimmer",
+      "Silk"
+     ],
+     "verified": false,
+     "note": "Clarity: Presence (~5 kHz), Sheen (~9 kHz), Out (bypass enginu), Shimmer (~19 kHz), Silk (~39 kHz) – mapa ovladačů s. 8; kanál 2. Rozdělení poloh na fyzické přepínače manuál neuvádí.",
+     "x": 1850,
+     "y": 125,
+     "r": 18,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c2_ff",
+     "name": "FF",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "FF: stisknutím ztlumí suchý Full Frequency signál ve sběrnici – slyšet jsou jen enginy (s. 2; kanál 2).",
+     "verified": true,
+     "x": 2000,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2000,
+        125
+       ]
+      ],
+      "w": 36,
+      "h": 28,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }
