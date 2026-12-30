@@ -971,6 +971,35 @@
     "c2_high_gain": "High EQ Boost/Cut (kanál 2): zdvih/útlum výšek v krocích −9 … +9 dB (11 poloh). 0 = bez zásahu.",
     "c2_48v": "+48 V (kanál 2): páčka nahoře = fantomové napájení 48 V na mikrofonní vstup (pro kondenzátorové mikrofony). Páskové mikrofony raději bez phantomu."
    }
+  },
+  "neve.33609n": {
+   "source": "manuál AMS Neve 33609/N User Manual, doc. 527-409, Issue 1.0 (© 2015), s. 4–6 a 9 (www.ams-neve.com/wp-content/uploads/2022/01/33609N1.0usermanual.pdf)",
+   "controls": {
+    "ext_int": "External / Internal: přepíná interní a externí řízení (konektor Tandem Control Voltage & External Control Signals vzadu). Internal = LED červeně, External = zeleně. Normálně Internal.",
+    "mono_stereo": "Mono / Stereo: ve Stereo se postranní řetězce obou kanálů propojí – oba kanály se stahují stejně a stereo obraz neuhýbá. Mono = každý kanál samostatně (dva mono kompresory).",
+    "c1_bypass": "Bypass / In (kanál 1): Bypass = signál jde přímo (tvrdý bypass), In = přes kompresor/limiter. Tip: přepínej pro porovnání se zpracovaným zvukem.",
+    "c1_lim_in": "Limit In (kanál 1): zapne limiter do cesty. Limiter i kompresor můžou běžet zároveň.",
+    "c1_lim_attack": "Limit Attack (kanál 1): náběh limiteru Fast ≈ 2 ms nebo Slow ≈ 4 ms.",
+    "c1_lim_threshold": "Limit Threshold (kanál 1): práh limiteru 4 až 15 dBu – nad touto úrovní limiter nepustí signál výš.",
+    "c1_lim_recovery": "Limit Recovery (kanál 1): jak rychle se limiter po špičce vrací – 50 až 800 ms, nebo automaticky a1 (100 ms / 2 s) a a2 (50 ms / 5 s) podle signálu.",
+    "c1_comp_in": "Compress In (kanál 1): zapne kompresor do cesty.",
+    "c1_comp_attack": "Compress Attack (kanál 1): náběh kompresoru Fast ≈ 3 ms nebo Slow ≈ 6 ms; Slow je méně citlivý na basy pod 100 Hz (filtr v postranním řetězci).",
+    "c1_comp_threshold": "Compress Threshold (kanál 1): práh, od kterého kompresor začne stahovat. Rozsah manuál v textu neuvádí.",
+    "c1_comp_ratio": "Compress Ratio (kanál 1): poměr komprese 1.5:1 (jemně) až 6:1 (silně). Např. 3:1 = co je 3 dB nad prahem, vyjde jen 1 dB nad prahem.",
+    "c1_comp_recovery": "Compress Recovery (kanál 1): doba návratu kompresoru 100 až 1500 ms, nebo automaticky a1 (100 ms / 2 s) a a2 (50 ms / 5 s).",
+    "c1_comp_gain": "Gain (kanál 1): dorovnání úrovně (make-up) po kompresi – vrátí hlasitost, kterou komprese ubrala.",
+    "c2_bypass": "Bypass / In (kanál 2): Bypass = signál jde přímo (tvrdý bypass), In = přes kompresor/limiter. Tip: přepínej pro porovnání se zpracovaným zvukem.",
+    "c2_lim_in": "Limit In (kanál 2): zapne limiter do cesty. Limiter i kompresor můžou běžet zároveň.",
+    "c2_lim_attack": "Limit Attack (kanál 2): náběh limiteru Fast ≈ 2 ms nebo Slow ≈ 4 ms.",
+    "c2_lim_threshold": "Limit Threshold (kanál 2): práh limiteru 4 až 15 dBu – nad touto úrovní limiter nepustí signál výš.",
+    "c2_lim_recovery": "Limit Recovery (kanál 2): jak rychle se limiter po špičce vrací – 50 až 800 ms, nebo automaticky a1 (100 ms / 2 s) a a2 (50 ms / 5 s) podle signálu.",
+    "c2_comp_in": "Compress In (kanál 2): zapne kompresor do cesty.",
+    "c2_comp_attack": "Compress Attack (kanál 2): náběh kompresoru Fast ≈ 3 ms nebo Slow ≈ 6 ms; Slow je méně citlivý na basy pod 100 Hz (filtr v postranním řetězci).",
+    "c2_comp_threshold": "Compress Threshold (kanál 2): práh, od kterého kompresor začne stahovat. Rozsah manuál v textu neuvádí.",
+    "c2_comp_ratio": "Compress Ratio (kanál 2): poměr komprese 1.5:1 (jemně) až 6:1 (silně). Např. 3:1 = co je 3 dB nad prahem, vyjde jen 1 dB nad prahem.",
+    "c2_comp_recovery": "Compress Recovery (kanál 2): doba návratu kompresoru 100 až 1500 ms, nebo automaticky a1 (100 ms / 2 s) a a2 (50 ms / 5 s).",
+    "c2_comp_gain": "Gain (kanál 2): dorovnání úrovně (make-up) po kompresi – vrátí hlasitost, kterou komprese ubrala."
+   }
   }
  }
 }

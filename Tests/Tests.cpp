@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 55 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 56 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -560,6 +560,16 @@ int main (int argc, char** argv)
             CHECK (ua != nullptr && rm::entryText (*ua->find ("c2_low_gain"), v) == juce::String::fromUTF8 ("+9"));
             v.pos = 0; CHECK (ua != nullptr && rm::entryText (*ua->find ("c1_low_freq"), v) == "70");
             v.pos = 2; CHECK (ua != nullptr && rm::entryText (*ua->find ("c2_high_freq"), v) == "10K");
+        }
+        // beh 30. 12. 11:16: AMS Neve 33609/N (manual 527-409 Issue 1.0, (c) 2015), jen rucni zadani
+        {
+            auto* nv = rm::findProfile ("neve.33609n");
+            CHECK (nv != nullptr && ! nv->layoutVerified && nv->sources.size() == 1 && rm::loadAsset (nv->image).isValid() && nv->controls.size() == 24);
+            CHECK (nv != nullptr && nv->find ("c1_lim_attack") != nullptr && nv->find ("c1_lim_attack")->steps == 2 && nv->find ("mono_stereo") != nullptr && nv->find ("power") == nullptr);
+            CHECK (nv != nullptr && nv->find ("c2_comp_ratio") != nullptr && nv->find ("c2_comp_ratio")->maxLabel == "6:1" && nv->find ("c1_lim_threshold")->minLabel == "4 dBu");
+            rm::ControlValue v; v.known = true; v.pos = 1;
+            CHECK (nv != nullptr && rm::entryText (*nv->find ("c2_comp_attack"), v) == "Slow");
+            v.pos = 0; CHECK (nv != nullptr && rm::entryText (*nv->find ("c1_bypass"), v) == "Bypass");
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -1832,7 +1842,7 @@ int main (int argc, char** argv)
         e->openBrowser(); pump (20);
         CHECK (e->browser.isVisible() && e->browser.visibleIds().contains ("amsneve.1073lb") && ! e->browser.visibleIds().contains ("elysia.xfilter.500"));
         e->browser.search.setText ("neve", true); pump (10);
-        CHECK (e->browser.visibleIds().size() == 6 && e->browser.visibleIds().contains ("amsneve.1073n") && e->browser.visibleIds().contains ("amsneve.1073spx") && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1084") && e->browser.visibleIds().contains ("amsneve.1073lbeq") && e->browser.visibleIds().contains ("rupertneve.portico2.mbp"));
+        CHECK (e->browser.visibleIds().size() == 7 && e->browser.visibleIds().contains ("neve.33609n") && e->browser.visibleIds().contains ("amsneve.1073n") && e->browser.visibleIds().contains ("amsneve.1073spx") && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1084") && e->browser.visibleIds().contains ("amsneve.1073lbeq") && e->browser.visibleIds().contains ("rupertneve.portico2.mbp"));
         e->browser.search.setText ("1073", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 4 && e->browser.visibleIds().contains ("amsneve.1073n") && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1073lbeq") && e->browser.visibleIds().contains ("amsneve.1073spx"));
         e->browser.search.setText ("elysia mpressor", true); pump (10);      // "mpressor" je i v druhu "compressor" -> jen kompresory elysia
@@ -1853,6 +1863,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("spl.iron"));
         e->browser.search.setText ("2-610", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("ua.2610"));
+        e->browser.search.setText ("33609", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("neve.33609n"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
         CHECK (e->browser.visibleIds().size() == 9 && e->browser.visibleIds().contains ("ua.2610") && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));

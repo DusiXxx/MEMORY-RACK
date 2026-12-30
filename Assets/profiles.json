@@ -21169,6 +21169,565 @@
      }
     }
    ]
+  },
+  {
+   "id": "neve.33609n",
+   "name": "AMS Neve 33609/N",
+   "manufacturer": "AMS Neve",
+   "formFactor": "19\" 2U",
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 2400,
+   "h": 442,
+   "image": "neve33609_rack.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle manuálu 33609/N Issue 1.0, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "AMS Neve 33609/N Dual Compressor / Limiter User Manual, document 527-409, Issue 1.0 (© 2015 AMS Neve Ltd), Introduction s. 4 (2U rack-mount), Front Panel Description s. 5–6, Specification s. 9; www.ams-neve.com/wp-content/uploads/2022/01/33609N1.0usermanual.pdf (čteno 30. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Typ ovladačů (otočný přepínač / potenciometr) a počet poloh u Limit/Compress Threshold, Recovery, Ratio a Gain text neuvádí – v profilu spojité knoby.",
+    "Rozsah Compress Threshold a Compress Gain text neuvádí (jen testovací hodnoty −18 dBu a 20 dB, s. 9).",
+    "Recovery: pevné hodnoty v ms a pořadí poloh a1 / a2 text nevyjmenovává – na knobu jen 50 ms (100 ms) … a2 orientačně.",
+    "Pořadí ovladačů zleva doprava text neuvádí (popis s. 5–6 jde: Power, metry, External/Internal, Bypass/In, Mono/Stereo, LIMIT, COMPRESS).",
+    "Power a metry GR se neukládají."
+   ],
+   "controls": [
+    {
+     "id": "ext_int",
+     "name": "External / Internal",
+     "group": "Global",
+     "type": "stepped",
+     "steps": 2,
+     "options": [
+      "Internal",
+      "External"
+     ],
+     "verified": false,
+     "note": "External / Internal: volí interní nebo externí řízení (s. 5). Internal = LED svítí červeně, External = zeleně. Typ přepínače text neuvádí.",
+     "x": 170,
+     "y": 340,
+     "r": 20,
+     "angleMin": -40,
+     "angleMax": 40,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "mono_stereo",
+     "name": "Mono / Stereo",
+     "group": "Global",
+     "type": "stepped",
+     "steps": 2,
+     "options": [
+      "Mono",
+      "Stereo"
+     ],
+     "verified": true,
+     "note": "Mono / Stereo: páčkový přepínač; ve Stereo jsou postranní řetězce obou kanálů propojené (s. 5).",
+     "x": 1200,
+     "y": 360,
+     "r": 20,
+     "angleMin": -40,
+     "angleMax": 40,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c1_bypass",
+     "name": "Bypass / In",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 2,
+     "options": [
+      "Bypass",
+      "In"
+     ],
+     "verified": true,
+     "note": "Bypass / In: páčkový přepínač – Bypass = signál jde přímo, In = přes kompresor/limiter (s. 5; kanál 1).",
+     "x": 320,
+     "y": 300,
+     "r": 20,
+     "angleMin": -40,
+     "angleMax": 40,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c1_lim_in",
+     "name": "Limit In",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "Limit In: zapne limiter do signálové cesty (s. 5; kanál 1). Typ spínače text neuvádí.",
+     "verified": false,
+     "x": 460,
+     "y": 180,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        460,
+        180
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#c8c8c8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c1_lim_attack",
+     "name": "Limit Attack",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 2,
+     "options": [
+      "Fast",
+      "Slow"
+     ],
+     "verified": false,
+     "note": "Limit Attack: Fast ≈ 2 ms, Slow ≈ 4 ms (s. 5, s. 9; kanál 1). Typ přepínače text neuvádí.",
+     "x": 460,
+     "y": 320,
+     "r": 18,
+     "angleMin": -40,
+     "angleMax": 40,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c1_lim_threshold",
+     "name": "Limit Threshold",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "4 dBu",
+     "maxLabel": "15 dBu",
+     "verified": false,
+     "note": "Limit Threshold (dBu): práh limiteru, rozsah 4 až 15 dBu (Specification s. 9); kanál 1. Typ ovladače a aretace text neuvádí.",
+     "x": 560,
+     "y": 270,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "c1_lim_recovery",
+     "name": "Limit Recovery",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "50 ms",
+     "maxLabel": "a2",
+     "verified": false,
+     "note": "Limit Recovery (ms): doba návratu 50 ms až 800 ms + automatické polohy a1 (100 ms / 2000 ms) a a2 (50 ms / 5000 ms) (s. 5, s. 9); kanál 1. Typ ovladače a aretace text neuvádí.",
+     "x": 680,
+     "y": 270,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "c1_comp_in",
+     "name": "Compress In",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "Compress In: zapne kompresor do signálové cesty (s. 5; kanál 1). Typ spínače text neuvádí.",
+     "verified": false,
+     "x": 780,
+     "y": 180,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        780,
+        180
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#c8c8c8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c1_comp_attack",
+     "name": "Compress Attack",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 2,
+     "options": [
+      "Fast",
+      "Slow"
+     ],
+     "verified": false,
+     "note": "Compress Attack: Fast ≈ 3 ms, Slow ≈ 6 ms se sníženou citlivostí pod 100 Hz (s. 5, s. 9; kanál 1). Typ přepínače text neuvádí.",
+     "x": 780,
+     "y": 320,
+     "r": 18,
+     "angleMin": -40,
+     "angleMax": 40,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c1_comp_threshold",
+     "name": "Compress Threshold",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Compress Threshold (dBu): práh kompresoru (s. 5) – rozsah text neuvádí; kanál 1. Typ ovladače a aretace text neuvádí.",
+     "x": 880,
+     "y": 270,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "c1_comp_ratio",
+     "name": "Compress Ratio",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "1.5:1",
+     "maxLabel": "6:1",
+     "verified": false,
+     "note": "Compress Ratio: poměr komprese 1.5:1 až 6:1 (Specification s. 9); kanál 1. Typ ovladače a aretace text neuvádí.",
+     "x": 995,
+     "y": 270,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "c1_comp_recovery",
+     "name": "Compress Recovery",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "100 ms",
+     "maxLabel": "a2",
+     "verified": false,
+     "note": "Compress Recovery (ms): doba návratu 100 ms až 1500 ms + automatické polohy a1 (100 ms / 2000 ms) a a2 (50 ms / 5000 ms) (s. 6, s. 9); kanál 1. Typ ovladače a aretace text neuvádí.",
+     "x": 1110,
+     "y": 270,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "c1_comp_gain",
+     "name": "Compress Gain",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Gain: dorovnání úrovně (make-up) po kompresi (s. 6) – rozsah text neuvádí; kanál 1. Typ ovladače a aretace text neuvádí.",
+     "x": 1225,
+     "y": 270,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "c2_bypass",
+     "name": "Bypass / In",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 2,
+     "options": [
+      "Bypass",
+      "In"
+     ],
+     "verified": true,
+     "note": "Bypass / In: páčkový přepínač – Bypass = signál jde přímo, In = přes kompresor/limiter (s. 5; kanál 2).",
+     "x": 1360,
+     "y": 300,
+     "r": 20,
+     "angleMin": -40,
+     "angleMax": 40,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c2_lim_in",
+     "name": "Limit In",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "Limit In: zapne limiter do signálové cesty (s. 5; kanál 2). Typ spínače text neuvádí.",
+     "verified": false,
+     "x": 1500,
+     "y": 180,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1500,
+        180
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#c8c8c8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c2_lim_attack",
+     "name": "Limit Attack",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 2,
+     "options": [
+      "Fast",
+      "Slow"
+     ],
+     "verified": false,
+     "note": "Limit Attack: Fast ≈ 2 ms, Slow ≈ 4 ms (s. 5, s. 9; kanál 2). Typ přepínače text neuvádí.",
+     "x": 1500,
+     "y": 320,
+     "r": 18,
+     "angleMin": -40,
+     "angleMax": 40,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c2_lim_threshold",
+     "name": "Limit Threshold",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "4 dBu",
+     "maxLabel": "15 dBu",
+     "verified": false,
+     "note": "Limit Threshold (dBu): práh limiteru, rozsah 4 až 15 dBu (Specification s. 9); kanál 2. Typ ovladače a aretace text neuvádí.",
+     "x": 1600,
+     "y": 270,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "c2_lim_recovery",
+     "name": "Limit Recovery",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "50 ms",
+     "maxLabel": "a2",
+     "verified": false,
+     "note": "Limit Recovery (ms): doba návratu 50 ms až 800 ms + automatické polohy a1 (100 ms / 2000 ms) a a2 (50 ms / 5000 ms) (s. 5, s. 9); kanál 2. Typ ovladače a aretace text neuvádí.",
+     "x": 1720,
+     "y": 270,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "c2_comp_in",
+     "name": "Compress In",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "Compress In: zapne kompresor do signálové cesty (s. 5; kanál 2). Typ spínače text neuvádí.",
+     "verified": false,
+     "x": 1820,
+     "y": 180,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1820,
+        180
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#c8c8c8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c2_comp_attack",
+     "name": "Compress Attack",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 2,
+     "options": [
+      "Fast",
+      "Slow"
+     ],
+     "verified": false,
+     "note": "Compress Attack: Fast ≈ 3 ms, Slow ≈ 6 ms se sníženou citlivostí pod 100 Hz (s. 5, s. 9; kanál 2). Typ přepínače text neuvádí.",
+     "x": 1820,
+     "y": 320,
+     "r": 18,
+     "angleMin": -40,
+     "angleMax": 40,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c2_comp_threshold",
+     "name": "Compress Threshold",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Compress Threshold (dBu): práh kompresoru (s. 5) – rozsah text neuvádí; kanál 2. Typ ovladače a aretace text neuvádí.",
+     "x": 1920,
+     "y": 270,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "c2_comp_ratio",
+     "name": "Compress Ratio",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "1.5:1",
+     "maxLabel": "6:1",
+     "verified": false,
+     "note": "Compress Ratio: poměr komprese 1.5:1 až 6:1 (Specification s. 9); kanál 2. Typ ovladače a aretace text neuvádí.",
+     "x": 2035,
+     "y": 270,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "c2_comp_recovery",
+     "name": "Compress Recovery",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "100 ms",
+     "maxLabel": "a2",
+     "verified": false,
+     "note": "Compress Recovery (ms): doba návratu 100 ms až 1500 ms + automatické polohy a1 (100 ms / 2000 ms) a a2 (50 ms / 5000 ms) (s. 6, s. 9); kanál 2. Typ ovladače a aretace text neuvádí.",
+     "x": 2150,
+     "y": 270,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "c2_comp_gain",
+     "name": "Compress Gain",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Gain: dorovnání úrovně (make-up) po kompresi (s. 6) – rozsah text neuvádí; kanál 2. Typ ovladače a aretace text neuvádí.",
+     "x": 2265,
+     "y": 270,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    }
+   ]
   }
  ]
 }

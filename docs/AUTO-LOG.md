@@ -2,6 +2,15 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-30 11:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** AMS Neve 33609/N (`neve.33609n`, 2kanálový kompresor / limiter, 19" 2U, 24 ovladačů): na kanál Bypass / In, Limit In, Limit Attack (Fast ≈ 2 ms / Slow ≈ 4 ms), Limit Threshold 4–15 dBu, Limit Recovery 50–800 ms + a1 / a2, Compress In, Compress Attack (Fast ≈ 3 ms / Slow ≈ 6 ms, méně citlivý pod 100 Hz), Compress Threshold, Ratio 1.5:1–6:1, Compress Recovery 100–1500 ms + a1 / a2, Gain (make-up); společné External / Internal a Mono / Stereo. Zdroj: 33609/N User Manual, doc. 527-409, Issue 1.0 (© 2015 AMS Neve Ltd), s. 4–6 a 9, www.ams-neve.com/wp-content/uploads/2022/01/33609N1.0usermanual.pdf. Typ a aretace Threshold/Recovery/Ratio/Gain, rozsah Compress Threshold a Gain, pořadí na panelu → openQuestions; Power a GR metry se neukládají.
+- **Zkoumáno a odloženo:** UA SOLO/610 – manuál (Part 65-00055 Rev. B, © 2011, mcgill.ca) je kompletní, ale jde o stolní „lunchbox“ 5¾" šířky (do racku jen na polici, 3 kusy = 3U) → 19" panel by nebyl pravdivý, nebráno. SSL 500 G Comp – user guide V2.0 (červen 2020) nemá v textu hodnoty Attack/Release/Ratio; recall sheet se nepodařilo načíst.
+- Builder `Tools/build_gear_2026_12_30f.py`, nápovědy ke všem 24 ovladačům, Data/hardware_db.json (neve.33609: plán → hotovo), testy v Tests.cpp (profilů 55 → 56, hledání „33609“ a „neve“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: nezkoušeno (domény blokované, předchozí běhy 0 nových).
+- Celý běh testů: 17608 kontrol OK, 0 selhalo (před: 16968); nápověda 740/740 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: Chandler TG1, Focusrite ISA (19" verze), Kush Clariphonic, Shadow Hills; SSL 500 G Comp jen s čitelným recall sheetem; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-30 10:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Universal Audio 2-610 (`ua.2610`, 2kanálový elektronkový předzesilovač, 19" 2U, 20 ovladačů): na kanál Input Select (Mic / Line / Hi-Z), Gain (po 5 dB), Level (čísla nejsou dB), −15 dB Pad, Polarity (IN ø / OUT ø), Low EQ Frequency 70 / 100 / 200, Low EQ Boost/Cut a High EQ Boost/Cut (11 poloh −9 … +9 dB), High EQ Frequency 4.5K / 7K / 10K, +48 V. Zdroj: manuál Model 2-610 Rev. 1.2/WS (© 2007 Universal Audio), s. 1–5, kopie cf3.zzounds.com/media/2-610-manual-4274585670d809dcc49c7026bda3c532.pdf. Polohy Gain (−10 … +10) a stupnice Level jen z textové vrstvy obrázku, volba impedance Mic/Hi-Z, typy přepínačů → openQuestions; Power se neukládá.
 - **Behringer PX3000:** oficiální Quick Start Guide V 6.0 (cdn.mediavalet.com, Music Tribe) popisuje jen režimy NORMAL / HALF-NORMAL / THRU, žádný přepínač ani jiný ovladač → bez ovladačů, poznámka v Data/hardware_db.json.

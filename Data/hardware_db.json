@@ -438,9 +438,9 @@
    "model": "33609/N",
    "kind": "compressor",
    "format": "19\" 2U",
-   "status": "plán",
-   "manual": "",
-   "note": ""
+   "status": "profil hotový – běh 30. 12. 11:16 (neve.33609n, jen ruční zadání, rozmístění neověřené)",
+   "manual": "AMS Neve 33609/N User Manual, doc. 527-409, Issue 1.0 (© 2015), www.ams-neve.com/wp-content/uploads/2022/01/33609N1.0usermanual.pdf",
+   "note": "24 ovladačů; polohy Threshold/Recovery/Ratio/Gain text neuvádí (spojité knoby s rozsahem ze Specification)."
   },
   {
    "id": "ssl.fusion",
@@ -470,7 +470,7 @@
    "format": "19\" 2U",
    "status": "plán",
    "manual": "",
-   "note": ""
+   "note": "SOLO/610 (manuál Part 65-00055 Rev. B, © 2011, mcgill.ca) je stolní „lunchbox“ 5¾\" šířky, do racku jen na polici (3 kusy = 3U) → zatím nebráno, panel 19\" by nebyl pravdivý (běh 30. 12. 11:16). SSL 500 G Comp: user guide V2.0 (2020) nemá hodnoty Attack/Release/Ratio v textu, recall sheet nepřečten."
   },
   {
    "id": "focusrite.isa",
