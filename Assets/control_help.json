@@ -1000,6 +1000,31 @@
     "c2_comp_recovery": "Compress Recovery (kanál 2): doba návratu kompresoru 100 až 1500 ms, nebo automaticky a1 (100 ms / 2 s) a a2 (50 ms / 5 s).",
     "c2_comp_gain": "Gain (kanál 2): dorovnání úrovně (make-up) po kompresi – vrátí hlasitost, kterou komprese ubrala."
    }
+  },
+  "focusrite.isatwo": {
+   "source": "Focusrite ISA Two User Guide, Version 2.0, s. 4–6 a 13 (fael-downloads-prod.focusrite.com/customer/prod/downloads/isa_two_user_guide_v2_en.pdf)",
+   "controls": {
+    "c1_input": "Input (kanál 1): volba zdroje – Mic (XLR vzadu), Line (jack vzadu, pevně 10 kΩ) nebo Instrument (jack vpředu, DI, > 2 MΩ).",
+    "c1_z_in": "Z In (kanál 1): vstupní impedance mikrofonu – Low 600 Ω, ISA 110 1.4 kΩ, Med 2.4 kΩ, High 6.8 kΩ. Mění barvu a charakter mikrofonu; Line ani Instrument neovlivní.",
+    "c1_range": "30–60 (kanál 1): přepne mikrofonní zisk z rozsahu 0–30 dB na 30–60 dB. Tip: před přepnutím stáhni Gain na minimum, ať nedostaneš ránu.",
+    "c1_gain": "Gain (kanál 1): hrubý zisk po 10 dB. Mic: 0–30 dB, se 30–60 pak 30–60 dB. Line: −20 až +10 dB. Jemně se dorovná knobem Trim.",
+    "c1_trim": "Input Trim (kanál 1): plynulé doladění zisku – Mic a Line 0 až +20 dB navíc k Gain, Instrument +10 až +40 dB (u nástroje se zisk nastavuje jen tímto knobem).",
+    "c1_hpf_freq": "Filter (kanál 1): kmitočet horní propusti 16 Hz až 420 Hz (18 dB/okt). Účinkuje jen se zapnutým tlačítkem Filter. Tip: ořízne hukot a dunění pod zvoleným kmitočtem.",
+    "c1_filter": "Filter (kanál 1): zapne horní propust 18 dB/okt (kmitočet knobem Filter) pro zvolený vstup.",
+    "c1_insert": "Insert (kanál 1): zařadí signál z Insert Return (jack vzadu) do cesty před výstup. Insert Send je k dispozici vždy (za ziskem a filtrem).",
+    "c1_p48": "+48V (kanál 1): fantomové napájení pro kondenzátorové mikrofony na XLR vstupu. Line ani Instrument neovlivní.",
+    "c1_phase": "Phase (kanál 1): otočí polaritu zvoleného vstupu – např. při dvou mikrofonech na jednom zdroji.",
+    "c2_input": "Input (kanál 2): volba zdroje – Mic (XLR vzadu), Line (jack vzadu, pevně 10 kΩ) nebo Instrument (jack vpředu, DI, > 2 MΩ).",
+    "c2_z_in": "Z In (kanál 2): vstupní impedance mikrofonu – Low 600 Ω, ISA 110 1.4 kΩ, Med 2.4 kΩ, High 6.8 kΩ. Mění barvu a charakter mikrofonu; Line ani Instrument neovlivní.",
+    "c2_range": "30–60 (kanál 2): přepne mikrofonní zisk z rozsahu 0–30 dB na 30–60 dB. Tip: před přepnutím stáhni Gain na minimum, ať nedostaneš ránu.",
+    "c2_gain": "Gain (kanál 2): hrubý zisk po 10 dB. Mic: 0–30 dB, se 30–60 pak 30–60 dB. Line: −20 až +10 dB. Jemně se dorovná knobem Trim.",
+    "c2_trim": "Input Trim (kanál 2): plynulé doladění zisku – Mic a Line 0 až +20 dB navíc k Gain, Instrument +10 až +40 dB (u nástroje se zisk nastavuje jen tímto knobem).",
+    "c2_hpf_freq": "Filter (kanál 2): kmitočet horní propusti 16 Hz až 420 Hz (18 dB/okt). Účinkuje jen se zapnutým tlačítkem Filter. Tip: ořízne hukot a dunění pod zvoleným kmitočtem.",
+    "c2_filter": "Filter (kanál 2): zapne horní propust 18 dB/okt (kmitočet knobem Filter) pro zvolený vstup.",
+    "c2_insert": "Insert (kanál 2): zařadí signál z Insert Return (jack vzadu) do cesty před výstup. Insert Send je k dispozici vždy (za ziskem a filtrem).",
+    "c2_p48": "+48V (kanál 2): fantomové napájení pro kondenzátorové mikrofony na XLR vstupu. Line ani Instrument neovlivní.",
+    "c2_phase": "Phase (kanál 2): otočí polaritu zvoleného vstupu – např. při dvou mikrofonech na jednom zdroji."
+   }
   }
  }
 }

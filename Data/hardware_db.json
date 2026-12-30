@@ -430,7 +430,7 @@
    "format": "19\" 2U",
    "status": "plán",
    "manual": "",
-   "note": ""
+   "note": "Běh 30. 12. 13:16: samostatný manuál TG1 Limiter nenalezen (gear4music PDF = TG Microphone Cassette, B&H 790219 = TG2) → nebráno."
   },
   {
    "id": "neve.33609",
@@ -478,9 +478,9 @@
    "model": "ISA One / ISA 428",
    "kind": "preamp",
    "format": "19\"",
-   "status": "plán",
-   "manual": "",
-   "note": ""
+   "status": "ISA Two: profil focusrite.isatwo hotový – běh 30. 12. 13:16 (jen ruční zadání, rozmístění neověřené); ISA One / ISA 428 plán",
+   "manual": "Focusrite ISA Two User Guide v2.0, fael-downloads-prod.focusrite.com/customer/prod/downloads/isa_two_user_guide_v2_en.pdf",
+   "note": "20 ovladačů; rozpor výšky 1U (s. 8) × 88 mm (s. 13) v openQuestions."
   },
   {
    "id": "dbx.pb48",

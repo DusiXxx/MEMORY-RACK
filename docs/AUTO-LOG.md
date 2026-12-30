@@ -2,6 +2,15 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-30 13:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Focusrite ISA Two (`focusrite.isatwo`, 2kanálový mikrofonní předzesilovač, 20 ovladačů): na kanál Input (Mic / Line / Instrument), Z In (Low 600 Ω, ISA 110 1.4 kΩ, Med 2.4 kΩ, High 6.8 kΩ), 30–60 (rozsah zisku), Gain po 10 dB (Mic 0–30 / 30–60 dB, Line −20 až +10 dB), Input Trim (Mic/Line 0 až +20 dB, Instrument +10 až +40 dB), Filter Frequency 16–420 Hz (18 dB/okt) + Filter, Insert, +48V, Phase. Zdroj: ISA Two User Guide Version 2.0 (Focusrite), s. 4–6, 8, 13, fael-downloads-prod.focusrite.com/customer/prod/downloads/isa_two_user_guide_v2_en.pdf. Rozpor výšky (s. 8 „1U“ × s. 13 88 mm ≈ 2U; v profilu 2U), typ prvků Input/Gain, rozmístění → openQuestions; Power, Instrument jacky a LED metry se neukládají.
+- **Zkoumáno a odloženo:** Chandler TG1 Limiter – samostatný manuál nenalezen (gear4music PDF je TG Microphone Cassette, B&H 790219 je TG2) → nebráno, poznámka v Data/hardware_db.json. Shadow Hills – nalezené manuály jsou UAD pluginu, ne hardwaru.
+- Builder `Tools/build_gear_2026_12_30g.py`, nápovědy ke všem 20 ovladačům, Data/hardware_db.json (focusrite.isa: ISA Two hotovo, ISA One / 428 plán), testy v Tests.cpp (profilů 56 → 57, předzesilovačů 9 → 10, Z In/Gain/Input texty, hledání „isa two“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 18063 kontrol OK, 0 selhalo (před: 17608); nápověda 760/760 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: Focusrite ISA One (manuál v1.3, mcgill.ca), Kush Clariphonic, SSL Fusion, Cranborne 500R8; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-30 11:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** AMS Neve 33609/N (`neve.33609n`, 2kanálový kompresor / limiter, 19" 2U, 24 ovladačů): na kanál Bypass / In, Limit In, Limit Attack (Fast ≈ 2 ms / Slow ≈ 4 ms), Limit Threshold 4–15 dBu, Limit Recovery 50–800 ms + a1 / a2, Compress In, Compress Attack (Fast ≈ 3 ms / Slow ≈ 6 ms, méně citlivý pod 100 Hz), Compress Threshold, Ratio 1.5:1–6:1, Compress Recovery 100–1500 ms + a1 / a2, Gain (make-up); společné External / Internal a Mono / Stereo. Zdroj: 33609/N User Manual, doc. 527-409, Issue 1.0 (© 2015 AMS Neve Ltd), s. 4–6 a 9, www.ams-neve.com/wp-content/uploads/2022/01/33609N1.0usermanual.pdf. Typ a aretace Threshold/Recovery/Ratio/Gain, rozsah Compress Threshold a Gain, pořadí na panelu → openQuestions; Power a GR metry se neukládají.
 - **Zkoumáno a odloženo:** UA SOLO/610 – manuál (Part 65-00055 Rev. B, © 2011, mcgill.ca) je kompletní, ale jde o stolní „lunchbox“ 5¾" šířky (do racku jen na polici, 3 kusy = 3U) → 19" panel by nebyl pravdivý, nebráno. SSL 500 G Comp – user guide V2.0 (červen 2020) nemá v textu hodnoty Attack/Release/Ratio; recall sheet se nepodařilo načíst.
