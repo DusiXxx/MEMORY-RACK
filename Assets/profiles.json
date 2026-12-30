@@ -22517,6 +22517,756 @@
      }
     }
    ]
+  },
+  {
+   "id": "rupertneve.portico2.ch",
+   "name": "Rupert Neve Designs Portico II Channel",
+   "manufacturer": "Rupert Neve Designs",
+   "formFactor": "19\" 2U",
+   "kind": "preamp",
+   "category": "mixing",
+   "w": 2000,
+   "h": 368,
+   "image": "portico2ch.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle Portico II Channel User Guide, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "Rupert Neve Designs „Portico II Channel User Guide“ (titul „Operations Manual“, revize ani rok neuvedeny), s. 4, 6, 10–15; rupertneve.com/s/porticoII-manual-print.pdf (čteno 30. 12. 2026). Kompresor za BLEND (s. 16–19) nečten doslovně → v profilu chybí."
+   ],
+   "openQuestions": [
+    "Kompresor: COMP IN, FF/FB, GAIN (make-up), ATTACK, RELEASE, FAST, SILK / SILK+ a TEXTURE jsou v manuálu za ovladačem BLEND (s. 16–19), tu část se nepodařilo přečíst doslovně → v profilu zatím chybí, doplnit z manuálu.",
+    "MIC GAIN: manuál píše „12-way“ switch, ale vyjmenuje Line + Mic 0–66 dB po 6 dB = 13 poloh; LINE je zároveň popsán jako tlačítko (s. 10–11).",
+    "Typ ovladačů MUTE a S/C HPF manuál výslovně neuvádí (bráno jako tlačítka).",
+    "Stupnici DE-ESS manuál neuvádí (jen vypnuto úplně vlevo).",
+    "Rozmístění ovladačů na panelu neověřeno – pošli fotku zepředu. SP LED, GR a výstupní metr ani POWER se neukládají."
+   ],
+   "controls": [
+    {
+     "id": "mic_gain",
+     "name": "MIC GAIN",
+     "group": "Mic Pre",
+     "type": "stepped",
+     "steps": 13,
+     "options": [
+      "Line",
+      "0 dB",
+      "6 dB",
+      "12 dB",
+      "18 dB",
+      "24 dB",
+      "30 dB",
+      "36 dB",
+      "42 dB",
+      "48 dB",
+      "54 dB",
+      "60 dB",
+      "66 dB"
+     ],
+     "verified": false,
+     "note": "MIC GAIN: rotační přepínač zisku – Line (0) a Mic 0 až 66 dB po 6 dB (s. 10). Manuál ho nazývá „12-way“, poloh je ale 13.",
+     "x": 140,
+     "y": 130,
+     "r": 22,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "trim",
+     "name": "TRIM",
+     "group": "Mic Pre",
+     "type": "knob",
+     "minLabel": "-6 dB",
+     "maxLabel": "+6 dB",
+     "verified": true,
+     "note": "TRIM: jemné doladění zisku ±6 dB (s. 10).",
+     "x": 140,
+     "y": 270,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#9a9a9a"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "line",
+     "name": "LINE",
+     "group": "Mic Pre",
+     "type": "button",
+     "note": "LINE: přepne na linkový vstup XLR, MIC GAIN je mimo, TRIM funguje (s. 10–11).",
+     "verified": true,
+     "x": 250,
+     "y": 100,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        250,
+        100
+       ]
+      ],
+      "w": 40,
+      "h": 26,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "phantom",
+     "name": "+48V",
+     "group": "Mic Pre",
+     "type": "button",
+     "note": "+48V: fantomové napájení mikrofonního vstupu (s. 10–11).",
+     "verified": true,
+     "x": 250,
+     "y": 170,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        250,
+        170
+       ]
+      ],
+      "w": 40,
+      "h": 26,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "phase",
+     "name": "PHASE",
+     "group": "Mic Pre",
+     "type": "button",
+     "note": "PHASE: otočení polarity (s. 11).",
+     "verified": true,
+     "x": 250,
+     "y": 240,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        250,
+        240
+       ]
+      ],
+      "w": 40,
+      "h": 26,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "mute",
+     "name": "MUTE",
+     "group": "Mic Pre",
+     "type": "button",
+     "note": "MUTE: ztlumí kanál (s. 11).",
+     "verified": true,
+     "x": 250,
+     "y": 310,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        250,
+        310
+       ]
+      ],
+      "w": 40,
+      "h": 26,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "hpf_freq",
+     "name": "HPF",
+     "group": "Filter",
+     "type": "knob",
+     "minLabel": "20 Hz",
+     "maxLabel": "250 Hz",
+     "verified": true,
+     "note": "HIGH PASS FILTER: kmitočet −3 dB bodu 20–250 Hz, 12 dB/okt, Bessel (s. 4, 11).",
+     "x": 380,
+     "y": 130,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#9a9a9a"
+     }
+    },
+    {
+     "id": "hpf_in",
+     "name": "HPF IN",
+     "group": "Filter",
+     "type": "button",
+     "note": "HPF IN: zapne horní propust (s. 11).",
+     "verified": true,
+     "x": 380,
+     "y": 250,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        380,
+        250
+       ]
+      ],
+      "w": 40,
+      "h": 26,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "sc_hpf",
+     "name": "S/C HPF",
+     "group": "Filter",
+     "type": "button",
+     "note": "S/C HPF: horní propust jen do postranního řetězce kompresoru; má přednost před HPF IN (s. 11).",
+     "verified": true,
+     "x": 380,
+     "y": 310,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        380,
+        310
+       ]
+      ],
+      "w": 40,
+      "h": 26,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "all_eq_in",
+     "name": "ALL EQ IN",
+     "group": "EQ",
+     "type": "button",
+     "note": "ALL EQ IN: zapne celý EQ kromě HPF (s. 11).",
+     "verified": true,
+     "x": 500,
+     "y": 250,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        500,
+        250
+       ]
+      ],
+      "w": 40,
+      "h": 26,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "post_comp",
+     "name": "POST COMP",
+     "group": "EQ",
+     "type": "button",
+     "note": "POST COMP: prohodí pořadí EQ a kompresoru (s. 12).",
+     "verified": true,
+     "x": 500,
+     "y": 310,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        500,
+        310
+       ]
+      ],
+      "w": 40,
+      "h": 26,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "lf_gain",
+     "name": "LF",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "-15",
+     "maxLabel": "+15",
+     "verified": true,
+     "note": "LF: zisk ±15 dB, rovně nahoru = 0 (s. 12).",
+     "x": 620,
+     "y": 130,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#9a9a9a"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "lf_freq",
+     "name": "LF HZ",
+     "group": "EQ",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "35 Hz",
+      "60 Hz",
+      "100 Hz",
+      "220 Hz"
+     ],
+     "verified": true,
+     "note": "LF HZ: přepínač 35 / 60 / 100 / 220 Hz (s. 4, 12).",
+     "x": 620,
+     "y": 260,
+     "r": 22,
+     "angleMin": -90,
+     "angleMax": 90,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "lf_in",
+     "name": "LF IN",
+     "group": "EQ",
+     "type": "button",
+     "note": "LF IN: zapne pásmo LF (s. 12).",
+     "verified": true,
+     "x": 720,
+     "y": 100,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        720,
+        100
+       ]
+      ],
+      "w": 40,
+      "h": 26,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "lf_peak",
+     "name": "PEAK",
+     "group": "EQ",
+     "type": "button",
+     "note": "PEAK (LF): stisknuto = zvon, Q asi 2,5; vypnuto = shelf se strmějším sklonem (s. 12).",
+     "verified": true,
+     "x": 720,
+     "y": 170,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        720,
+        170
+       ]
+      ],
+      "w": 40,
+      "h": 26,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "lmf_gain",
+     "name": "LMF",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "-15",
+     "maxLabel": "+15",
+     "verified": true,
+     "note": "LMF: zisk ±15 dB (s. 12).",
+     "x": 840,
+     "y": 130,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#9a9a9a"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "lmf_q",
+     "name": "Q",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": ".7",
+     "maxLabel": "5",
+     "verified": true,
+     "note": "Q (LMF): šířka pásma 0,7 (vlevo) až 5 (vpravo), střed 2 (s. 12).",
+     "x": 840,
+     "y": 270,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#9a9a9a"
+     },
+     "centreLabel": "2"
+    },
+    {
+     "id": "lmf_freq",
+     "name": "LMF HZ",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "70 Hz",
+     "maxLabel": "1400 Hz",
+     "verified": true,
+     "note": "LMF HZ: plynule 70–1400 Hz, střed asi 500 Hz (s. 12).",
+     "x": 960,
+     "y": 130,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#9a9a9a"
+     },
+     "centreLabel": "500"
+    },
+    {
+     "id": "lmf_hmf_in",
+     "name": "LMF/HMF IN",
+     "group": "EQ",
+     "type": "button",
+     "note": "LMF/HMF IN: zapne obě střední pásma (s. 13).",
+     "verified": true,
+     "x": 960,
+     "y": 270,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        960,
+        270
+       ]
+      ],
+      "w": 40,
+      "h": 26,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "hmf_gain",
+     "name": "HMF",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "-15",
+     "maxLabel": "+15",
+     "verified": true,
+     "note": "HMF: zisk ±15 dB (s. 13).",
+     "x": 1080,
+     "y": 130,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#9a9a9a"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "hmf_q",
+     "name": "Q",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": ".7",
+     "maxLabel": "5",
+     "verified": true,
+     "note": "Q (HMF): šířka pásma 0,7–5 (s. 4, 13).",
+     "x": 1080,
+     "y": 270,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#9a9a9a"
+     }
+    },
+    {
+     "id": "hmf_freq",
+     "name": "HMF HZ",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "0.7 kHz",
+     "maxLabel": "14 kHz",
+     "verified": true,
+     "note": "HMF HZ: plynule 0,7–14 kHz, střed asi 5 kHz (s. 13).",
+     "x": 1200,
+     "y": 130,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#9a9a9a"
+     },
+     "centreLabel": "5k"
+    },
+    {
+     "id": "de_ess",
+     "name": "DE-ESS",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "OFF",
+     "maxLabel": "",
+     "verified": true,
+     "note": "DE-ESS: tlumí hlasité složky v pásmu HMF; úplně vlevo = vypnuto (s. 13). Stupnici manuál neuvádí.",
+     "x": 1200,
+     "y": 270,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#9a9a9a"
+     }
+    },
+    {
+     "id": "hf_gain",
+     "name": "HF",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "-15",
+     "maxLabel": "+15",
+     "verified": true,
+     "note": "HF: zisk ±15 dB (s. 14).",
+     "x": 1320,
+     "y": 130,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#9a9a9a"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "hf_freq",
+     "name": "HF HZ",
+     "group": "EQ",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "4.7 kHz",
+      "6.8 kHz",
+      "12 kHz",
+      "25 kHz"
+     ],
+     "verified": true,
+     "note": "HF HZ: přepínač 4,7 / 6,8 / 12 / 25 kHz (s. 4, 15).",
+     "x": 1320,
+     "y": 260,
+     "r": 22,
+     "angleMin": -90,
+     "angleMax": 90,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "hf_in",
+     "name": "HF IN",
+     "group": "EQ",
+     "type": "button",
+     "note": "HF IN: zapne pásmo HF (s. 14).",
+     "verified": true,
+     "x": 1420,
+     "y": 100,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1420,
+        100
+       ]
+      ],
+      "w": 40,
+      "h": 26,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "hf_peak",
+     "name": "PEAK",
+     "group": "EQ",
+     "type": "button",
+     "note": "PEAK (HF): stisknuto = zvon, Q asi 2,5; vypnuto = shelf se strmějším sklonem (s. 15).",
+     "verified": true,
+     "x": 1420,
+     "y": 170,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1420,
+        170
+       ]
+      ],
+      "w": 40,
+      "h": 26,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "threshold",
+     "name": "THRESHOLD",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "-30",
+     "maxLabel": "+20",
+     "verified": true,
+     "note": "THRESHOLD: −30 až +20 dB, úplně vpravo = minimum komprese (s. 15).",
+     "x": 1560,
+     "y": 130,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#9a9a9a"
+     }
+    },
+    {
+     "id": "ratio",
+     "name": "RATIO",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "1.1:1",
+     "maxLabel": "LIMIT",
+     "verified": true,
+     "note": "RATIO: 1,1:1 až LIMIT (asi 20:1) (s. 15).",
+     "x": 1700,
+     "y": 130,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#9a9a9a"
+     }
+    },
+    {
+     "id": "blend",
+     "name": "BLEND",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "100%",
+     "verified": true,
+     "note": "BLEND: 0 = nekomprimovaný signál, úplně vpravo = 100 % kompresoru (s. 15–16).",
+     "x": 1840,
+     "y": 130,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#9a9a9a"
+     }
+    }
+   ]
   }
  ]
 }

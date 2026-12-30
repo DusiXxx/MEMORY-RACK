@@ -298,9 +298,9 @@
    "model": "Portico II Channel",
    "kind": "channel strip",
    "format": "19\" 2U",
-   "status": "plán",
-   "manual": "",
-   "note": ""
+   "status": "profil rupertneve.portico2.ch částečně hotový – běh 30. 12. 17:16 (jen ruční zadání, rozmístění neověřené; kompresor bez Attack/Release/Gain/FF-FB/Fast/Silk/Texture)",
+   "manual": "Portico II Channel User Guide, rupertneve.com/s/porticoII-manual-print.pdf",
+   "note": "30 ovladačů (předzesilovač, filtr, EQ, Threshold/Ratio/Blend); zbytek kompresoru (s. 16–19) nečten doslovně → doplnit."
   },
   {
    "id": "elysia.karacter",

@@ -1040,6 +1040,41 @@
     "c2_clarity": "Clarity (kanál 2): Presence (~5 kHz, „kousnutí“), Sheen (~9 kHz, klasické výšky), Shimmer (~19 kHz), Silk (~39 kHz, čistý vzduch), Out = Clarity engine vypnutý.",
     "c2_ff": "FF (kanál 2): stisknutím ztlumí suchý signál (Full Frequency) ve sběrnici – uslyšíš jen to, co přidávají enginy. Tip: dobré pro poslech, co EQ přesně dělá."
    }
+  },
+  "rupertneve.portico2.ch": {
+   "source": "Rupert Neve Designs Portico II Channel User Guide, s. 4, 10–15 (rupertneve.com/s/porticoII-manual-print.pdf)",
+   "controls": {
+    "mic_gain": "MIC GAIN: hrubý zisk mikrofonního předzesilovače po 6 dB (0 až 66 dB), poloha Line = linkový vstup. Tip: nastav tak, aby SP LED svítila zeleně a jen výjimečně červeně.",
+    "trim": "TRIM: jemné doladění zisku ±6 dB, funguje i pro linkový vstup.",
+    "line": "LINE: vybere linkový vstup (XLR Line). MIC GAIN pak nepůsobí, TRIM ano.",
+    "phantom": "+48V: fantomové napájení pro kondenzátorové mikrofony.",
+    "phase": "PHASE: otočí polaritu signálu – hodí se při více mikrofonech na jednom zdroji.",
+    "mute": "MUTE: ztlumí celý kanál.",
+    "hpf_freq": "HPF: kmitočet horní propusti 20–250 Hz (12 dB/okt). Ořízne hukot a basy pod nastaveným kmitočtem.",
+    "hpf_in": "HPF IN: zapne horní propust v signálové cestě.",
+    "sc_hpf": "S/C HPF: horní propust nepůsobí na signál, ale jen na postranní řetězec kompresoru – kompresor pak méně reaguje na basy. Má přednost před HPF IN.",
+    "all_eq_in": "ALL EQ IN: hlavní vypínač ekvalizéru (kromě HPF). Tip: rychlé porovnání s EQ a bez.",
+    "post_comp": "POST COMP: dá EQ až za kompresor (jinak je EQ před ním).",
+    "lf_gain": "LF: zdvih / útlum basů ±15 dB, střed = 0.",
+    "lf_freq": "LF HZ: kmitočet basového pásma 35, 60, 100 nebo 220 Hz.",
+    "lf_in": "LF IN: zapne basové pásmo.",
+    "lf_peak": "PEAK (LF): stisknuto = zvonová křivka (Q asi 2,5), vypnuto = shelf.",
+    "lmf_gain": "LMF: zdvih / útlum nižších středů ±15 dB.",
+    "lmf_q": "Q (LMF): šířka pásma 0,7 (široké) až 5 (úzké), střed 2.",
+    "lmf_freq": "LMF HZ: kmitočet nižších středů 70–1400 Hz (střed knobu asi 500 Hz).",
+    "lmf_hmf_in": "LMF/HMF IN: zapne obě střední pásma najednou.",
+    "hmf_gain": "HMF: zdvih / útlum vyšších středů ±15 dB.",
+    "hmf_q": "Q (HMF): šířka pásma 0,7–5.",
+    "hmf_freq": "HMF HZ: kmitočet vyšších středů 0,7–14 kHz (střed knobu asi 5 kHz).",
+    "de_ess": "DE-ESS: de-esser v pásmu HMF – tlumí sykavky a ostré špičky na kmitočtu a šířce HMF. Úplně vlevo = vypnuto.",
+    "hf_gain": "HF: zdvih / útlum výšek ±15 dB.",
+    "hf_freq": "HF HZ: kmitočet výškového pásma 4,7, 6,8, 12 nebo 25 kHz.",
+    "hf_in": "HF IN: zapne výškové pásmo.",
+    "hf_peak": "PEAK (HF): stisknuto = zvonová křivka (Q asi 2,5), vypnuto = shelf.",
+    "threshold": "THRESHOLD: práh kompresoru −30 až +20 dB. Čím víc doleva, tím víc komprese; úplně vpravo skoro žádná.",
+    "ratio": "RATIO: poměr komprese od 1,1:1 (jemně) po LIMIT (asi 20:1).",
+    "blend": "BLEND: paralelní komprese – 0 = jen nekomprimovaný signál, úplně vpravo = 100 % kompresoru."
+   }
   }
  }
 }

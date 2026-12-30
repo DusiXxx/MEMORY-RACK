@@ -2,6 +2,15 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-30 17:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené), částečný:** Rupert Neve Designs Portico II Channel (`rupertneve.portico2.ch`, 19" 2U, 30 ovladačů): Mic Pre (MIC GAIN Line + 0–66 dB po 6 dB, TRIM ±6 dB, LINE, +48V, PHASE, MUTE), Filter (HPF 20–250 Hz 12 dB/okt, HPF IN, S/C HPF), EQ (ALL EQ IN, POST COMP; LF ±15 dB 35/60/100/220 Hz + IN + PEAK; LMF ±15 dB, Q 0,7–5, 70–1400 Hz; LMF/HMF IN; HMF ±15 dB, Q 0,7–5, 0,7–14 kHz; DE-ESS; HF ±15 dB 4,7/6,8/12/25 kHz + IN + PEAK), kompresor jen THRESHOLD −30 až +20 dB, RATIO 1,1:1–LIMIT, BLEND 0–100 %. Zdroj: Portico II Channel User Guide (titul „Operations Manual“), s. 4, 6, 10–15, rupertneve.com/s/porticoII-manual-print.pdf.
+- **Nedoděláno:** zbytek kompresoru (COMP IN, FF/FB, GAIN, ATTACK, RELEASE, FAST, SILK/SILK+, TEXTURE, s. 16–19) se z PDF nepodařilo přečíst doslovně (načtení skončilo u BLEND, kopie manuals.online neobsahuje) → v profilu chybí, v openQuestions; nevymýšleno. Rozpor „12-way“ × 13 poloh MIC GAIN a LINE jako tlačítko → openQuestions.
+- Builder `Tools/build_gear_2026_12_30i.py`, nápovědy ke všem 30 ovladačům, Data/hardware_db.json (rupertneve.portico2.ch: plán → částečně hotovo), testy v Tests.cpp (profilů 58 → 59, předzesilovačů 10 → 11, „neve“ 7 → 8, polohy MIC GAIN/LF/HF, hledání „portico ii channel“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 19169 kontrol OK, 0 selhalo (před: 18195); nápověda 800/800 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: doplnit kompresor Portico II Channel (jiná kopie manuálu, s. 16–19), Cranborne 500R8, ISA 428; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-30 15:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Kush Audio Clariphonic (`kush.clariphonic`, původní hardware, 2kanálový paralelní „high-shelving“ EQ, 10 ovladačů): na kanál Focus gain, Focus (Lift ~800 Hz, Open ~3 kHz, Tight = zvon, Out = bypass, Diffuse = plató shelf), Clarity gain, Clarity (Presence ~5 kHz, Sheen ~9 kHz, Out, Shimmer ~19 kHz, Silk ~39 kHz), FF (ztlumí suchý signál). Zdroj: The Clariphonic User Manual (12 s., © 2010 Kush Audio, LLC), s. 1, 2, 4–8, kopie manualmachine.com/kushaudio/theclariphonic/20987259-user-manual. Výška 1U jen z recenze Sound On Sound (2011); rozdělení poloh Focus/Clarity na páčky, stupnice knobů, rozpor 38k × 39k → openQuestions. Mk3 (thehouseofkush.com) je plugin → nebráno; zadní Bal/Unbal se neukládá.
 - **Zkoumáno a odloženo:** Focusrite ISA One – User Guide (titul v1.2, FA0187-04, mcgill.ca, s. 11) popisuje volně stojící skříňku 220 mm s madlem, bez 19" montáže → nebráno (jako UA SOLO/610), poznámka v Data/hardware_db.json.

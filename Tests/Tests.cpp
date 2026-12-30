@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 58 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 59 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -591,6 +591,19 @@ int main (int argc, char** argv)
             CHECK (ku != nullptr && rm::entryText (*ku->find ("c1_focus"), v) == "Tight");
             CHECK (ku != nullptr && rm::entryText (*ku->find ("c2_clarity"), v) == "Out");
             v.pos = 4; CHECK (ku != nullptr && rm::entryText (*ku->find ("c1_clarity"), v) == "Silk");
+        }
+        // beh 30. 12. 17:16: Rupert Neve Designs Portico II Channel (User Guide s. 4, 10-15), jen rucni zadani, kompresor zatim bez Attack/Release
+        {
+            auto* pc = rm::findProfile ("rupertneve.portico2.ch");
+            CHECK (pc != nullptr && ! pc->layoutVerified && pc->sources.size() == 1 && rm::loadAsset (pc->image).isValid() && pc->controls.size() == 30);
+            CHECK (pc != nullptr && pc->find ("mic_gain") != nullptr && pc->find ("mic_gain")->steps == 13 && pc->find ("lf_freq")->steps == 4 && pc->find ("hf_freq")->steps == 4);
+            CHECK (pc != nullptr && pc->find ("hpf_freq")->minLabel == "20 Hz" && pc->find ("hpf_freq")->maxLabel == "250 Hz" && pc->find ("ratio")->maxLabel == "LIMIT");
+            CHECK (pc != nullptr && pc->find ("attack") == nullptr && pc->find ("power") == nullptr);
+            rm::ControlValue v; v.known = true; v.pos = 0;
+            CHECK (pc != nullptr && rm::entryText (*pc->find ("mic_gain"), v) == "Line");
+            v.pos = 12; CHECK (pc != nullptr && rm::entryText (*pc->find ("mic_gain"), v) == "66 dB");
+            v.pos = 3;  CHECK (pc != nullptr && rm::entryText (*pc->find ("hf_freq"), v) == "25 kHz");
+            v.pos = 1;  CHECK (pc != nullptr && rm::entryText (*pc->find ("lf_freq"), v) == "60 Hz");
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -1863,7 +1876,7 @@ int main (int argc, char** argv)
         e->openBrowser(); pump (20);
         CHECK (e->browser.isVisible() && e->browser.visibleIds().contains ("amsneve.1073lb") && ! e->browser.visibleIds().contains ("elysia.xfilter.500"));
         e->browser.search.setText ("neve", true); pump (10);
-        CHECK (e->browser.visibleIds().size() == 7 && e->browser.visibleIds().contains ("neve.33609n") && e->browser.visibleIds().contains ("amsneve.1073n") && e->browser.visibleIds().contains ("amsneve.1073spx") && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1084") && e->browser.visibleIds().contains ("amsneve.1073lbeq") && e->browser.visibleIds().contains ("rupertneve.portico2.mbp"));
+        CHECK (e->browser.visibleIds().size() == 8 && e->browser.visibleIds().contains ("rupertneve.portico2.ch") && e->browser.visibleIds().contains ("neve.33609n") && e->browser.visibleIds().contains ("amsneve.1073n") && e->browser.visibleIds().contains ("amsneve.1073spx") && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1084") && e->browser.visibleIds().contains ("amsneve.1073lbeq") && e->browser.visibleIds().contains ("rupertneve.portico2.mbp"));
         e->browser.search.setText ("1073", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 4 && e->browser.visibleIds().contains ("amsneve.1073n") && e->browser.visibleIds().contains ("amsneve.1073lb") && e->browser.visibleIds().contains ("amsneve.1073lbeq") && e->browser.visibleIds().contains ("amsneve.1073spx"));
         e->browser.search.setText ("elysia mpressor", true); pump (10);      // "mpressor" je i v druhu "compressor" -> jen kompresory elysia
@@ -1890,9 +1903,11 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("focusrite.isatwo"));
         e->browser.search.setText ("clariphonic", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("kush.clariphonic"));
+        e->browser.search.setText ("portico ii channel", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("rupertneve.portico2.ch"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
-        CHECK (e->browser.visibleIds().size() == 10 && e->browser.visibleIds().contains ("focusrite.isatwo") && e->browser.visibleIds().contains ("ua.2610") && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
+        CHECK (e->browser.visibleIds().size() == 11 && e->browser.visibleIds().contains ("rupertneve.portico2.ch") && e->browser.visibleIds().contains ("focusrite.isatwo") && e->browser.visibleIds().contains ("ua.2610") && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
         e->browser.kindBox.setSelectedId (1, juce::sendNotificationSync);
         e->browser.formatBox.setSelectedId (4, juce::sendNotificationSync);     // patchbaye (Samson, Neutrik, dbx PB-48, Behringer PX3000)
         CHECK (e->browser.visibleIds().size() == 4 && e->browser.visibleIds().contains ("dbx.pb48") && e->browser.visibleIds().contains ("behringer.px3000"));
