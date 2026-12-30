@@ -2,6 +2,15 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-30 10:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Universal Audio 2-610 (`ua.2610`, 2kanálový elektronkový předzesilovač, 19" 2U, 20 ovladačů): na kanál Input Select (Mic / Line / Hi-Z), Gain (po 5 dB), Level (čísla nejsou dB), −15 dB Pad, Polarity (IN ø / OUT ø), Low EQ Frequency 70 / 100 / 200, Low EQ Boost/Cut a High EQ Boost/Cut (11 poloh −9 … +9 dB), High EQ Frequency 4.5K / 7K / 10K, +48 V. Zdroj: manuál Model 2-610 Rev. 1.2/WS (© 2007 Universal Audio), s. 1–5, kopie cf3.zzounds.com/media/2-610-manual-4274585670d809dcc49c7026bda3c532.pdf. Polohy Gain (−10 … +10) a stupnice Level jen z textové vrstvy obrázku, volba impedance Mic/Hi-Z, typy přepínačů → openQuestions; Power se neukládá.
+- **Behringer PX3000:** oficiální Quick Start Guide V 6.0 (cdn.mediavalet.com, Music Tribe) popisuje jen režimy NORMAL / HALF-NORMAL / THRU, žádný přepínač ani jiný ovladač → bez ovladačů, poznámka v Data/hardware_db.json.
+- Builder `Tools/build_gear_2026_12_30e.py`, nápovědy ke všem 20 ovladačům, testy v Tests.cpp (profilů 54 → 55, předzesilovačů 8 → 9, EQ polohy, hledání „2-610“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: nezkoušeno (domény blokované, předchozí běhy 0 nových).
+- Celý běh testů: 16968 kontrol OK, 0 selhalo (před: 16505); nápověda 716/716 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: UA SOLO/610 (manuál mcgill.ca / gear4music), BAX EQ (jen s čitelným Front Panel PDF), SSL 500 G Comp; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-30 08:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** SPL Iron (`spl.iron`, Model 1520 / 1524, stereo elektronkový mastering kompresor, 19" **4U**, 27 ovladačů): na kanál Input (6 kroků po 2 dB) + přepínač −/0/+, Threshold (aretace, 41 kroků), Tube Bias Low/Mid/High, Attack a Release (6 kroků Fast → Slow), Rectifier (GE 1mF, GE 2mF, LED 3.3mF, Si 330nF, Ge 220nF, Ge/Si 100nF), Side Chain EQ (Off, 1–4, EXT), Output + přepínač −/0/+, VU Switch (GR / VU 0 / VU +10), oranžový spínač kanálu; společné Auto Bypass Interval, AirBass / Bypass / Tape Roll-Off, Link. Zdroj: IRON Manual Version 1.2 – 11/2015 (SPL electronics GmbH), s. 12–20, kopie r2.gear4music.com/media/26/263670/download_263670.pdf. Opraveno v Data/hardware_db.json: Iron je 4U (Specifications s. 20), ne 2U. Popisky stupnic jen v obrázku, počet kroků Output, „Position 3-5“ u SC EQ, společné/oddělené Interval a AirBass, typ přepínačů → openQuestions.
 - **Zkoumáno a odloženo:** Dangerous BAX EQ – manuál v4 (duben 2013) i stránka výrobce mají kmitočty a rozsahy jen v obrázku panelu → bez čitelných hodnot nebráno (příště „BAX EQ Front Panel (PDF)“ z dangerousmusic.com/bax-eq-downloads, pokud půjde přečíst).

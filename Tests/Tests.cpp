@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 54 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 55 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -549,6 +549,17 @@ int main (int argc, char** argv)
             rm::ControlValue v; v.known = true; v.pos = 2;
             CHECK (ir != nullptr && rm::entryText (*ir->find ("l_rectifier"), v) == "LED 3.3mF");
             v.pos = 5; CHECK (ir != nullptr && rm::entryText (*ir->find ("r_sceq"), v) == "EXT");
+        }
+        // beh 30. 12. 10:16: Universal Audio 2-610 (manual Rev. 1.2/WS, (c) 2007), jen rucni zadani
+        {
+            auto* ua = rm::findProfile ("ua.2610");
+            CHECK (ua != nullptr && ! ua->layoutVerified && ua->sources.size() == 1 && rm::loadAsset (ua->image).isValid() && ua->controls.size() == 20);
+            CHECK (ua != nullptr && ua->find ("c1_low_gain") != nullptr && ua->find ("c1_low_gain")->steps == 11 && ua->find ("c2_high_freq") != nullptr && ua->find ("c2_high_freq")->steps == 3);
+            CHECK (ua != nullptr && ua->find ("c1_polarity") != nullptr && ua->find ("c2_48v") != nullptr && ua->find ("c1_pad") != nullptr && ua->find ("power") == nullptr);   // Power se neuklada
+            rm::ControlValue v; v.known = true; v.pos = 10;
+            CHECK (ua != nullptr && rm::entryText (*ua->find ("c2_low_gain"), v) == juce::String::fromUTF8 ("+9"));
+            v.pos = 0; CHECK (ua != nullptr && rm::entryText (*ua->find ("c1_low_freq"), v) == "70");
+            v.pos = 2; CHECK (ua != nullptr && rm::entryText (*ua->find ("c2_high_freq"), v) == "10K");
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -1840,9 +1851,11 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
         e->browser.search.setText ("iron", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("spl.iron"));
+        e->browser.search.setText ("2-610", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("ua.2610"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
-        CHECK (e->browser.visibleIds().size() == 8 && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
+        CHECK (e->browser.visibleIds().size() == 9 && e->browser.visibleIds().contains ("ua.2610") && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
         e->browser.kindBox.setSelectedId (1, juce::sendNotificationSync);
         e->browser.formatBox.setSelectedId (4, juce::sendNotificationSync);     // patchbaye (Samson, Neutrik, dbx PB-48, Behringer PX3000)
         CHECK (e->browser.visibleIds().size() == 4 && e->browser.visibleIds().contains ("dbx.pb48") && e->browser.visibleIds().contains ("behringer.px3000"));

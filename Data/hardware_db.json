@@ -500,7 +500,7 @@
    "format": "19\" 1U",
    "status": "plán",
    "manual": "",
-   "note": ""
+   "note": "Oficiální Quick Start Guide V 6.0 (Music Tribe CDN) popisuje jen režimy NORMAL / HALF-NORMAL / THRU, žádný přepínač režimu ani jiný ovladač → zatím bez ovladačů (běh 30. 12. 10:16)."
   },
   {
    "id": "cranborne.500r8",
@@ -611,6 +611,16 @@
    "status": "profil hotový – běh 30. 12. 08:16 (spl.iron, jen ruční zadání, rozmístění neověřené)",
    "manual": "SPL IRON Manual Version 1.2 – 11/2015, kopie r2.gear4music.com/media/26/263670/download_263670.pdf",
    "note": "2 × 12 ovladačů + 3 společné; opraveno: 4U (Specifications s. 20), ne 2U. Popisky stupnic jen v obrázku."
+  },
+  {
+   "id": "ua.2610",
+   "manufacturer": "Universal Audio",
+   "model": "2-610",
+   "kind": "preamp",
+   "format": "19\" 2U",
+   "status": "profil hotový – běh 30. 12. 10:16 (ua.2610, jen ruční zadání, rozmístění neověřené)",
+   "manual": "UA Model 2-610 manual Rev. 1.2/WS (© 2007), kopie cf3.zzounds.com/media/2-610-manual-4274585670d809dcc49c7026bda3c532.pdf",
+   "note": "2 × 10 ovladačů; Gain/Level popisky jen z obrázku. SOLO/610 a 6176 zůstávají v plánu (ua.610b)."
   }
  ]
 }

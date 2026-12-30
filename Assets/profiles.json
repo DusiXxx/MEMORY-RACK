@@ -20624,6 +20624,551 @@
      }
     }
    ]
+  },
+  {
+   "id": "ua.2610",
+   "name": "Universal Audio 2-610",
+   "manufacturer": "Universal Audio",
+   "formFactor": "19\" 2U",
+   "kind": "preamp",
+   "category": "mixing",
+   "w": 2400,
+   "h": 442,
+   "image": "ua2610_rack.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle manuálu UA 2-610 Revision 1.2/WS, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "Universal Audio Model 2-610 Dual Channel Tube Preamplifier – manual, Part Number 65-0008, Revision 1.2/WS (© 2007 Universal Audio, Inc.), Specifications s. 1 (19\" × 3,5\" = 2U), Front Panel s. 2–5; kopie cf3.zzounds.com/media/2-610-manual-4274585670d809dcc49c7026bda3c532.pdf (čteno 30. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Gain: text říká jen „po 5 dB“ (příklady −10, −5); polohy −10 … +10 vzaty z textové vrstvy Figure 1 – počet poloh neověřen.",
+    "Level: rozsah ani dB text neuvádí („čísla nejsou dB“); 0–10 jen z textové vrstvy obrázku.",
+    "Input Select: jak se volí impedance Mic 500 / 2.0K a Hi-Z 47K / 2.2M (samostatný přepínač, nebo polohy), text neuvádí – v profilu jen Mic / Line / Hi-Z.",
+    "Typ přepínačů Input Select, Gain, Pad a Power text neuvádí. Low EQ kmitočty bez jednotek (zřejmě Hz).",
+    "Power a kontrolka se neukládají. Zadní volič napětí se neukládá (s. 5 × s. 6 si odporují)."
+   ],
+   "controls": [
+    {
+     "id": "c1_input",
+     "name": "Input Select",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Mic",
+      "Line",
+      "Hi-Z"
+     ],
+     "verified": false,
+     "note": "Input Select: volí vstup Mic, Line nebo Hi-Z (s. 3; kanál 1). Typ přepínače a volba impedance (Mic 500 / 2.0K, Hi-Z 47K / 2.2M) text nepřiřazuje ke konkrétním polohám.",
+     "x": 260,
+     "y": 230,
+     "r": 30,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c1_gain",
+     "name": "Gain",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "−10",
+      "−5",
+      "0",
+      "+5",
+      "+10"
+     ],
+     "verified": false,
+     "note": "Gain: přepínač zisku vstupního stupně po 5 dB (s. 3; kanál 1). Popisky −10 … +10 jen z textové vrstvy obrázku – počet poloh neověřen.",
+     "x": 410,
+     "y": 230,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#7a1a1a"
+     }
+    },
+    {
+     "id": "c1_level",
+     "name": "Level",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "10",
+     "verified": false,
+     "note": "Level: výstupní úroveň (s. 3; kanál 1). Čísla na stupnici NEJSOU dB (s. 3); popisky 0–10 jen z textové vrstvy obrázku.",
+     "x": 580,
+     "y": 230,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "c1_pad",
+     "name": "−15 dB Pad",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "−15 dB Pad: zeslabí vstupní signál o 15 dB (s. 4; kanál 1). Typ spínače text neuvádí.",
+     "verified": false,
+     "x": 730,
+     "y": 190,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        730,
+        190
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#b0b0b0",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c1_polarity",
+     "name": "Polarity",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 2,
+     "options": [
+      "IN ø",
+      "OUT ø"
+     ],
+     "verified": true,
+     "note": "Polarity: páčkový přepínač IN ø (pin 2 hot) / OUT ø (pin 3 hot) (s. 4; kanál 1).",
+     "x": 730,
+     "y": 300,
+     "r": 20,
+     "angleMin": -40,
+     "angleMax": 40,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c1_low_freq",
+     "name": "Low EQ Frequency",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "70",
+      "100",
+      "200"
+     ],
+     "verified": true,
+     "note": "Low EQ Frequency: třípolohový páčkový přepínač kmitočtu 70, 100, 200 (s. 4; kanál 1). Jednotky v textu nejsou uvedeny.",
+     "x": 870,
+     "y": 140,
+     "r": 18,
+     "angleMin": -40,
+     "angleMax": 40,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c1_low_gain",
+     "name": "Low EQ Boost/Cut",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "−9",
+      "−6",
+      "−4.5",
+      "−3",
+      "−1.5",
+      "0",
+      "+1.5",
+      "+3",
+      "+4.5",
+      "+6",
+      "+9"
+     ],
+     "verified": true,
+     "note": "Low EQ Boost/Cut: přepínač 11 poloh −9, −6, −4.5, −3, −1.5, 0, +1.5, +3, +4.5, +6, +9 dB (s. 4; kanál 1).",
+     "x": 870,
+     "y": 260,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c1_high_freq",
+     "name": "High EQ Frequency",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "4.5K",
+      "7K",
+      "10K"
+     ],
+     "verified": true,
+     "note": "High EQ Frequency: třípolohový páčkový přepínač kmitočtu 4.5K, 7K, 10K (s. 4; kanál 1).",
+     "x": 1100,
+     "y": 140,
+     "r": 18,
+     "angleMin": -40,
+     "angleMax": 40,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c1_high_gain",
+     "name": "High EQ Boost/Cut",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "−9",
+      "−6",
+      "−4.5",
+      "−3",
+      "−1.5",
+      "0",
+      "+1.5",
+      "+3",
+      "+4.5",
+      "+6",
+      "+9"
+     ],
+     "verified": true,
+     "note": "High EQ Boost/Cut: přepínač 11 poloh −9, −6, −4.5, −3, −1.5, 0, +1.5, +3, +4.5, +6, +9 dB (s. 4; kanál 1).",
+     "x": 1100,
+     "y": 260,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c2_input",
+     "name": "Input Select",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Mic",
+      "Line",
+      "Hi-Z"
+     ],
+     "verified": false,
+     "note": "Input Select: volí vstup Mic, Line nebo Hi-Z (s. 3; kanál 2). Typ přepínače a volba impedance (Mic 500 / 2.0K, Hi-Z 47K / 2.2M) text nepřiřazuje ke konkrétním polohám.",
+     "x": 1460,
+     "y": 230,
+     "r": 30,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c2_gain",
+     "name": "Gain",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "−10",
+      "−5",
+      "0",
+      "+5",
+      "+10"
+     ],
+     "verified": false,
+     "note": "Gain: přepínač zisku vstupního stupně po 5 dB (s. 3; kanál 2). Popisky −10 … +10 jen z textové vrstvy obrázku – počet poloh neověřen.",
+     "x": 1610,
+     "y": 230,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#7a1a1a"
+     }
+    },
+    {
+     "id": "c2_level",
+     "name": "Level",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "10",
+     "verified": false,
+     "note": "Level: výstupní úroveň (s. 3; kanál 2). Čísla na stupnici NEJSOU dB (s. 3); popisky 0–10 jen z textové vrstvy obrázku.",
+     "x": 1780,
+     "y": 230,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "c2_pad",
+     "name": "−15 dB Pad",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "−15 dB Pad: zeslabí vstupní signál o 15 dB (s. 4; kanál 2). Typ spínače text neuvádí.",
+     "verified": false,
+     "x": 1930,
+     "y": 190,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1930,
+        190
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#b0b0b0",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c2_polarity",
+     "name": "Polarity",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 2,
+     "options": [
+      "IN ø",
+      "OUT ø"
+     ],
+     "verified": true,
+     "note": "Polarity: páčkový přepínač IN ø (pin 2 hot) / OUT ø (pin 3 hot) (s. 4; kanál 2).",
+     "x": 1930,
+     "y": 300,
+     "r": 20,
+     "angleMin": -40,
+     "angleMax": 40,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c2_low_freq",
+     "name": "Low EQ Frequency",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "70",
+      "100",
+      "200"
+     ],
+     "verified": true,
+     "note": "Low EQ Frequency: třípolohový páčkový přepínač kmitočtu 70, 100, 200 (s. 4; kanál 2). Jednotky v textu nejsou uvedeny.",
+     "x": 2070,
+     "y": 140,
+     "r": 18,
+     "angleMin": -40,
+     "angleMax": 40,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c2_low_gain",
+     "name": "Low EQ Boost/Cut",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "−9",
+      "−6",
+      "−4.5",
+      "−3",
+      "−1.5",
+      "0",
+      "+1.5",
+      "+3",
+      "+4.5",
+      "+6",
+      "+9"
+     ],
+     "verified": true,
+     "note": "Low EQ Boost/Cut: přepínač 11 poloh −9, −6, −4.5, −3, −1.5, 0, +1.5, +3, +4.5, +6, +9 dB (s. 4; kanál 2).",
+     "x": 2070,
+     "y": 260,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c2_high_freq",
+     "name": "High EQ Frequency",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "4.5K",
+      "7K",
+      "10K"
+     ],
+     "verified": true,
+     "note": "High EQ Frequency: třípolohový páčkový přepínač kmitočtu 4.5K, 7K, 10K (s. 4; kanál 2).",
+     "x": 2300,
+     "y": 140,
+     "r": 18,
+     "angleMin": -40,
+     "angleMax": 40,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c2_high_gain",
+     "name": "High EQ Boost/Cut",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "−9",
+      "−6",
+      "−4.5",
+      "−3",
+      "−1.5",
+      "0",
+      "+1.5",
+      "+3",
+      "+4.5",
+      "+6",
+      "+9"
+     ],
+     "verified": true,
+     "note": "High EQ Boost/Cut: přepínač 11 poloh −9, −6, −4.5, −3, −1.5, 0, +1.5, +3, +4.5, +6, +9 dB (s. 4; kanál 2).",
+     "x": 2300,
+     "y": 260,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c1_48v",
+     "name": "+48 V (kanál 1)",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "Páčkový spínač: nahoře = fantomové napájení 48 V na MIC INPUT kanálu 1 (s. 4). Umístění ve střední sekci – v kresbě orientační.",
+     "verified": false,
+     "x": 1190,
+     "y": 300,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1190,
+        300
+       ]
+      ],
+      "w": 30,
+      "h": 40,
+      "colour": "#d0d0d0",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c2_48v",
+     "name": "+48 V (kanál 2)",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "Páčkový spínač: nahoře = fantomové napájení 48 V na MIC INPUT kanálu 2 (s. 4). Umístění ve střední sekci – v kresbě orientační.",
+     "verified": false,
+     "x": 1270,
+     "y": 300,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1270,
+        300
+       ]
+      ],
+      "w": 30,
+      "h": 40,
+      "colour": "#d0d0d0",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }

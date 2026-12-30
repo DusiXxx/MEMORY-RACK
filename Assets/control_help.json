@@ -946,6 +946,31 @@
     "airbass": "AirBass / Bypass / Tape Roll-Off: dva pasivní filtry na výstupu – AirBass, nebo Tape Roll-Off (útlum výšek jako u pásku); Bypass = bez filtru.",
     "link": "Link: pravý kanál převezme nastavení levého (Threshold, Attack, Release, Bias, Side Chain EQ, Rectifier) – pro stereo bus."
    }
+  },
+  "ua.2610": {
+   "source": "manuál Universal Audio Model 2-610, Revision 1.2/WS (© 2007), s. 1–5 (kopie cf3.zzounds.com/media/2-610-manual-4274585670d809dcc49c7026bda3c532.pdf)",
+   "controls": {
+    "c1_input": "Input Select (kanál 1): vybírá vstup – Mic (XLR vzadu), Line (XLR vzadu) nebo Hi-Z (jack vpředu, pro kytaru/basu). Mic má impedanci 500 Ω nebo 2 kΩ, Hi-Z 47 kΩ nebo 2,2 MΩ – jiná impedance mění barvu zvuku.",
+    "c1_gain": "Gain (kanál 1): zisk vstupního elektronkového stupně po 5 dB. Tip: vyšší Gain a nižší Level = víc „špinavé“ elektronkové barvy, nižší Gain a vyšší Level = čistší.",
+    "c1_level": "Level (kanál 1): výstupní úroveň. Čísla 0–10 na stupnici nejsou dB – jen orientační poloha.",
+    "c1_pad": "−15 dB Pad (kanál 1): zeslabí vstup o 15 dB – pro hlasité zdroje, aby se vstupní stupeň nepřebudil.",
+    "c1_polarity": "Polarity (kanál 1): IN ø = pin 2 je „hot“ (normál), OUT ø = pin 3 je „hot“ (otočená fáze). Hodí se při více mikrofonech na jednom zdroji.",
+    "c1_low_freq": "Low EQ Frequency (kanál 1): kmitočet basového pásma 70, 100 nebo 200 (Hz).",
+    "c1_low_gain": "Low EQ Boost/Cut (kanál 1): zdvih/útlum basů v krocích −9, −6, −4.5, −3, −1.5, 0, +1.5, +3, +4.5, +6, +9 dB. 0 = bez zásahu.",
+    "c1_high_freq": "High EQ Frequency (kanál 1): kmitočet výškového pásma 4.5K, 7K nebo 10K.",
+    "c1_high_gain": "High EQ Boost/Cut (kanál 1): zdvih/útlum výšek v krocích −9 … +9 dB (11 poloh). 0 = bez zásahu.",
+    "c1_48v": "+48 V (kanál 1): páčka nahoře = fantomové napájení 48 V na mikrofonní vstup (pro kondenzátorové mikrofony). Páskové mikrofony raději bez phantomu.",
+    "c2_input": "Input Select (kanál 2): vybírá vstup – Mic (XLR vzadu), Line (XLR vzadu) nebo Hi-Z (jack vpředu, pro kytaru/basu). Mic má impedanci 500 Ω nebo 2 kΩ, Hi-Z 47 kΩ nebo 2,2 MΩ – jiná impedance mění barvu zvuku.",
+    "c2_gain": "Gain (kanál 2): zisk vstupního elektronkového stupně po 5 dB. Tip: vyšší Gain a nižší Level = víc „špinavé“ elektronkové barvy, nižší Gain a vyšší Level = čistší.",
+    "c2_level": "Level (kanál 2): výstupní úroveň. Čísla 0–10 na stupnici nejsou dB – jen orientační poloha.",
+    "c2_pad": "−15 dB Pad (kanál 2): zeslabí vstup o 15 dB – pro hlasité zdroje, aby se vstupní stupeň nepřebudil.",
+    "c2_polarity": "Polarity (kanál 2): IN ø = pin 2 je „hot“ (normál), OUT ø = pin 3 je „hot“ (otočená fáze). Hodí se při více mikrofonech na jednom zdroji.",
+    "c2_low_freq": "Low EQ Frequency (kanál 2): kmitočet basového pásma 70, 100 nebo 200 (Hz).",
+    "c2_low_gain": "Low EQ Boost/Cut (kanál 2): zdvih/útlum basů v krocích −9, −6, −4.5, −3, −1.5, 0, +1.5, +3, +4.5, +6, +9 dB. 0 = bez zásahu.",
+    "c2_high_freq": "High EQ Frequency (kanál 2): kmitočet výškového pásma 4.5K, 7K nebo 10K.",
+    "c2_high_gain": "High EQ Boost/Cut (kanál 2): zdvih/útlum výšek v krocích −9 … +9 dB (11 poloh). 0 = bez zásahu.",
+    "c2_48v": "+48 V (kanál 2): páčka nahoře = fantomové napájení 48 V na mikrofonní vstup (pro kondenzátorové mikrofony). Páskové mikrofony raději bez phantomu."
+   }
   }
  }
 }
