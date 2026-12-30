@@ -413,16 +413,6 @@
    "note": ""
   },
   {
-   "id": "spl.passeq",
-   "manufacturer": "SPL",
-   "model": "PassEQ",
-   "kind": "eq",
-   "format": "19\" 2U",
-   "status": "plán",
-   "manual": "",
-   "note": ""
-  },
-  {
    "id": "spl.iron",
    "manufacturer": "SPL",
    "model": "Iron",
@@ -601,6 +591,16 @@
    "status": "profil hotový – běh 30. 12. 02:16 (warmaudio.buscomp, jen ruční zadání, rozmístění neověřené)",
    "manual": "Warm Audio BUS-COMP manual (bez verze), kopie cf3.zzounds.com/media/Product_Manual-0192ef03ee9dc6c71b1223402192b3dd.pdf",
    "note": "hodnoty Ratio/Release/Attack, výška v U a typ spínačů neověřeny; HPF polohy ověřeny (s. 6, 10)"
+  },
+  {
+   "id": "spl.passeq",
+   "manufacturer": "SPL",
+   "model": "Passeq (Model 2595)",
+   "kind": "eq",
+   "format": "19\" 4U",
+   "status": "profil hotový – běh 30. 12. 04:16 (spl.passeq, jen ruční zadání, rozmístění neověřené)",
+   "manual": "SPL Passeq Model 2595 manual Version 1.0 – 7/2006, kopie www.musicalstore2005.com/strumenti_accessori/spl-passeq.pdf",
+   "note": "2 kanály × 6 pásem (3 cut, 3 boost) po 12 kmitočtech, HF Q, On; Output (41 kroků) – zda společný, neověřeno; popisky panelu jen v obrázku"
   }
  ]
 }

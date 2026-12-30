@@ -2,6 +2,14 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-30 04:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** SPL Passeq Model 2595 (`spl.passeq`, 2kanálový pasivní EQ, 19" 4U, 29 ovladačů): na kanál 3 útlumová pásma (LF-LMF Cut 30 Hz – 1k9, max −22 dB; MF-MHF Cut 1k – 8k6, −11,5 dB; MHF-HF Cut 580 Hz – 19k5, −14,5 dB) a 3 zdvihová (LF Boost 10–550 Hz, +17 dB; LMF-MHF Boost 220 Hz – 4k8, +10 dB; HF Boost 5k – 20k, +12,5 dB), každé s voličem 12 kmitočtů a knobem Boost/Cut; HF Boost Q (0,1–1,0); podsvícený spínač On (bypass) na kanál; Output (ALPS Big Blue, 41 kroků, „over both channels“). Zdroj: manuál Version 1.0 – 7/2006 (© 2008 SPL electronics GmbH), EN s. 6–15, 25, kopie www.musicalstore2005.com/strumenti_accessori/spl-passeq.pdf. Popisky panelu jen v obrázku; rozpor tabulky s. 12–13 × text s. 15 (MHF-HF Cut), přiřazení +12,5 dB, směr Q, společný/oddělený Output, stupňování Boost/Cut → openQuestions.
+- Builder `Tools/build_gear_2026_12_30b.py`, nápovědy ke všem 29 ovladačům, Data/hardware_db.json (spl.passeq: plán → hotovo), testy v Tests.cpp (profilů 51 → 52, kmitočty 12 poloh, hledání „passeq“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 14590 kontrol OK, 0 selhalo (před: 13672); nápověda 637/637 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: Warm Audio WA73-EQ, UA 610-B, Dangerous BAX EQ, SPL Iron (z plánu v hardware_db); ladění čtení, až bude Mac připojený.
+
 ## 2026-12-30 02:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Warm Audio BUS-COMP (`warmaudio.buscomp`, 2kanálový stereo VCA bus kompresor, jedna sada ovladačů, 9 ovladačů): THRESHOLD (stupnice −20 … +20), ATTACK - mS (příklady 0,1 / 3–4 / 30 ms), RATIO (např. 3:1), RELEASE - S (příklad 0,3 s, na stupnici Auto), HPF-Hz (stupňový: OFF, 30, 60, 105, 125, 185 Hz – ověřeno s. 6 a 10), MAKE-UP (stupnice 0 … +20), COMPRESSOR (ENGAGE / bypass), EXTERNAL SIDE-CHAIN, ENGAGE TRANSFORMERS (CineMag). Zdroj: manuál Warm Audio BUS-COMP (verze/datum neuvedeny), EN s. 4–7 a 10, kopie cf3.zzounds.com/media/Product_Manual-0192ef03ee9dc6c71b1223402192b3dd.pdf. Úplné hodnoty Ratio/Release/Attack (jen v obrázku panelu), výška v U a typ spínačů → openQuestions; POWER a metr se neukládají.
 - Builder `Tools/build_gear_2026_12_30a.py`, nápovědy ke všem 9 ovladačům, Data/hardware_db.json (warmaudio.bus: plán → hotovo), testy v Tests.cpp (profilů 50 → 51, hledání „bus-comp“).

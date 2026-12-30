@@ -843,6 +843,40 @@
     "sidechain": "EXTERNAL SIDE-CHAIN: detektor poslouchá zadní vstup SIDE-CHAIN (např. přes externí EQ) místo vlastního signálu.",
     "transformers": "ENGAGE TRANSFORMERS: výstup přes diskrétní operační zesilovače a transformátory CineMag místo IC – jiná barva zvuku."
    }
+  },
+  "spl.passeq": {
+   "source": "manuál SPL Passeq Model 2595, Version 1.0 – 7/2006, EN s. 6–15 (kopie www.musicalstore2005.com/strumenti_accessori/spl-passeq.pdf)",
+   "controls": {
+    "l_lfboost_freq": "LF Boost – kmitočet (levý kanál): 12 poloh 10 Hz … 550 Hz; zdvih basů, charakteristika shelf (s. 13–14).",
+    "l_lfboost_gain": "LF Boost – zdvih zvoleného pásma (levý kanál), max. +17 dB. Tip: pasivní filtry – zdvih zvýší úroveň, srovnej ji knobem Output.",
+    "l_lfcut_freq": "LF-LMF Cut – kmitočet (levý kanál): 12 poloh 30 Hz … 1k9; útlum basů až nižších středů, charakteristika shelf (s. 13–14).",
+    "l_lfcut_gain": "LF-LMF Cut – útlum zvoleného pásma (levý kanál), max. −22 dB. Tip: útlum a zdvih různých pásem jde kombinovat.",
+    "l_midboost_freq": "LMF-MHF Boost – kmitočet (levý kanál): 12 poloh 220 Hz … 4k8; zdvih středů, peak s pevným Q (s. 14).",
+    "l_midboost_gain": "LMF-MHF Boost – zdvih zvoleného pásma (levý kanál), max. +10 dB. Tip: pasivní filtry – zdvih zvýší úroveň, srovnej ji knobem Output.",
+    "l_midcut_freq": "MF-MHF Cut – kmitočet (levý kanál): 12 poloh 1k … 8k6; útlum středů, peak s pevným Q (s. 14).",
+    "l_midcut_gain": "MF-MHF Cut – útlum zvoleného pásma (levý kanál), max. −11,5 dB. Tip: útlum a zdvih různých pásem jde kombinovat.",
+    "l_hfcut_freq": "MHF-HF Cut – kmitočet (levý kanál): 12 poloh 580 Hz … 19k5; široký útlum výšek podobný shelvingu, 580 Hz – 19,5 kHz (s. 15).",
+    "l_hfcut_gain": "MHF-HF Cut – útlum zvoleného pásma (levý kanál), max. −14,5 dB. Tip: útlum a zdvih různých pásem jde kombinovat.",
+    "l_hfboost_freq": "HF Boost – kmitočet (levý kanál): 12 poloh 5k … 20k; zdvih výšek, peak s proměnným Q (s. 15).",
+    "l_hfboost_gain": "HF Boost – zdvih zvoleného pásma (levý kanál), max. +12,5 dB. Tip: pasivní filtry – zdvih zvýší úroveň, srovnej ji knobem Output.",
+    "l_hfq": "HF Boost Q (levý kanál): šířka pásma HF Boost, Q 0,1 … 1,0. Zcela doprava = Q 1,0. Q se mění spolu se zdvihem.",
+    "l_on": "Zapnutí levého kanálu: podsvícený spínač; vypnuto = bypass, EQ se neuplatní.",
+    "r_lfboost_freq": "LF Boost – kmitočet (pravý kanál): 12 poloh 10 Hz … 550 Hz; zdvih basů, charakteristika shelf (s. 13–14).",
+    "r_lfboost_gain": "LF Boost – zdvih zvoleného pásma (pravý kanál), max. +17 dB. Tip: pasivní filtry – zdvih zvýší úroveň, srovnej ji knobem Output.",
+    "r_lfcut_freq": "LF-LMF Cut – kmitočet (pravý kanál): 12 poloh 30 Hz … 1k9; útlum basů až nižších středů, charakteristika shelf (s. 13–14).",
+    "r_lfcut_gain": "LF-LMF Cut – útlum zvoleného pásma (pravý kanál), max. −22 dB. Tip: útlum a zdvih různých pásem jde kombinovat.",
+    "r_midboost_freq": "LMF-MHF Boost – kmitočet (pravý kanál): 12 poloh 220 Hz … 4k8; zdvih středů, peak s pevným Q (s. 14).",
+    "r_midboost_gain": "LMF-MHF Boost – zdvih zvoleného pásma (pravý kanál), max. +10 dB. Tip: pasivní filtry – zdvih zvýší úroveň, srovnej ji knobem Output.",
+    "r_midcut_freq": "MF-MHF Cut – kmitočet (pravý kanál): 12 poloh 1k … 8k6; útlum středů, peak s pevným Q (s. 14).",
+    "r_midcut_gain": "MF-MHF Cut – útlum zvoleného pásma (pravý kanál), max. −11,5 dB. Tip: útlum a zdvih různých pásem jde kombinovat.",
+    "r_hfcut_freq": "MHF-HF Cut – kmitočet (pravý kanál): 12 poloh 580 Hz … 19k5; široký útlum výšek podobný shelvingu, 580 Hz – 19,5 kHz (s. 15).",
+    "r_hfcut_gain": "MHF-HF Cut – útlum zvoleného pásma (pravý kanál), max. −14,5 dB. Tip: útlum a zdvih různých pásem jde kombinovat.",
+    "r_hfboost_freq": "HF Boost – kmitočet (pravý kanál): 12 poloh 5k … 20k; zdvih výšek, peak s proměnným Q (s. 15).",
+    "r_hfboost_gain": "HF Boost – zdvih zvoleného pásma (pravý kanál), max. +12,5 dB. Tip: pasivní filtry – zdvih zvýší úroveň, srovnej ji knobem Output.",
+    "r_hfq": "HF Boost Q (pravý kanál): šířka pásma HF Boost, Q 0,1 … 1,0. Zcela doprava = Q 1,0. Q se mění spolu se zdvihem.",
+    "r_on": "Zapnutí pravého kanálu: podsvícený spínač; vypnuto = bypass, EQ se neuplatní.",
+    "output": "Output: výstupní úroveň (ALPS „Big Blue“, 41 kroků). Tip: když zdvihy zvýší hlasitost, tady ji stáhneš zpět."
+   }
   }
  }
 }

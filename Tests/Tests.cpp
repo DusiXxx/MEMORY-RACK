@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 51 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 52 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -519,6 +519,15 @@ int main (int argc, char** argv)
             CHECK (bc != nullptr && ! bc->layoutVerified && bc->sources.size() == 1 && rm::loadAsset (bc->image).isValid() && bc->controls.size() == 9);
             CHECK (bc != nullptr && bc->find ("hpf") != nullptr && bc->find ("hpf")->steps == 6 && bc->find ("transformers") != nullptr && bc->find ("sidechain") != nullptr);
             CHECK (bc != nullptr && bc->find ("mix") == nullptr && bc->find ("link") == nullptr);   // Mix ani Link manual neuvadi
+        }
+        // beh 30. 12. 04:16: SPL Passeq Model 2595 (manual Version 1.0 - 7/2006), jen rucni zadani
+        {
+            auto* pq = rm::findProfile ("spl.passeq");
+            CHECK (pq != nullptr && ! pq->layoutVerified && pq->sources.size() == 1 && rm::loadAsset (pq->image).isValid() && pq->controls.size() == 29);
+            CHECK (pq != nullptr && pq->find ("l_lfboost_freq") != nullptr && pq->find ("l_lfboost_freq")->steps == 12 && pq->find ("r_hfcut_freq") != nullptr && pq->find ("r_hfcut_freq")->steps == 12);
+            CHECK (pq != nullptr && pq->find ("l_hfq") != nullptr && pq->find ("r_on") != nullptr && pq->find ("output") != nullptr && pq->find ("link") == nullptr);   // Link manual neuvadi
+            rm::ControlValue v; v.known = true; v.pos = 11;
+            CHECK (pq != nullptr && rm::entryText (*pq->find ("l_hfboost_freq"), v) == "20k" && rm::entryText (*pq->find ("r_hfcut_freq"), v) == "19k5");
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -1804,6 +1813,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 2 && e->browser.visibleIds().contains ("elysia.xpressor.1u") && e->browser.visibleIds().contains ("elysia.xpressor500"));
         e->browser.search.setText ("bus-comp", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("warmaudio.buscomp"));
+        e->browser.search.setText ("passeq", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("spl.passeq"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
         CHECK (e->browser.visibleIds().size() == 7 && e->browser.visibleIds().contains ("heritage.73jr2"));

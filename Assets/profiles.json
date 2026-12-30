@@ -18335,6 +18335,785 @@
      }
     }
    ]
+  },
+  {
+   "id": "spl.passeq",
+   "name": "SPL Passeq (Model 2595)",
+   "manufacturer": "SPL",
+   "formFactor": "19\" rack 4U",
+   "kind": "eq",
+   "category": "mastering",
+   "w": 2400,
+   "h": 884,
+   "image": "passeq_rack.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle manuálu SPL Passeq Version 1.0, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "SPL Passive Equalizer with 120V Makeup Amplifiers – Passeq Model 2595, manuál Version 1.0 – 7/2006 (© 2008 SPL electronics GmbH), EN s. 6–8 (popis), s. 10–11 (zadní a čelní panel), s. 12–15 (kmitočty, rozsahy, Output), s. 25 (technická data); kopie www.musicalstore2005.com/strumenti_accessori/spl-passeq.pdf (čteno 30. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Tištěné popisky čelního panelu a nákres (s. 14–15) jsou v PDF jen obrázek – názvy pásem podle textu, rozmístění orientační.",
+    "Tabulka kmitočtů s. 12–13 má v zahlaví „MHF-HF Boost“, text s. 15 ale řadí 580 Hz – 19,5 kHz k MHF-HF Cut – bráno podle textu.",
+    "Údaj „+12,5 dB“ je na s. 15 u MHF-HF Cut i u HF Boost; v profilu přiřazen HF Boost („full 12.5dB setting“).",
+    "Rozsah Q HF Boost: s. 8 „Q=1 to 0.1“, s. 15 „Q=0.1 to Q=1.0“ – směr stupnice neověřen.",
+    "Output: „central output control“, 41 kroků „over both channels“ – zda jeden knob pro oba kanály, nebo dva soustředné / dva samostatné, neověřeno.",
+    "Zda jsou knoby Boost/Cut stupňové, manuál neuvádí (jen „var. resistor“).",
+    "Napájení (zadní spínač), GND Lift (zadní) a modrá LED se neukládají."
+   ],
+   "controls": [
+    {
+     "id": "l_lfcut_freq",
+     "name": "LF-LMF Cut Freq",
+     "group": "Left",
+     "type": "stepped",
+     "steps": 12,
+     "options": [
+      "30 Hz",
+      "42 Hz",
+      "60 Hz",
+      "95 Hz",
+      "140 Hz",
+      "180 Hz",
+      "270 Hz",
+      "400 Hz",
+      "600 Hz",
+      "900 Hz",
+      "1k2",
+      "1k9"
+     ],
+     "verified": false,
+     "note": "LF-LMF Cut – volič kmitočtu, 12 poloh (levý kanál): útlum basů až nižších středů, charakteristika shelf (s. 13–14). Pořadí kmitočtů z tabulky s. 12–13 (textová vrstva), úhly poloh na panelu neověřeny.",
+     "x": 200,
+     "y": 200,
+     "r": 45,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "l_lfcut_gain",
+     "name": "LF-LMF Cut Cut",
+     "group": "Left",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "−22",
+     "verified": false,
+     "note": "LF-LMF Cut – útlum zvoleného pásma, max. −22 dB (levý kanál; manuál s. 14–15). Potisk a stupňování na panelu z manuálu nečitelné (obrázek) – ukládá se poloha.",
+     "x": 200,
+     "y": 340,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "l_midcut_freq",
+     "name": "MF-MHF Cut Freq",
+     "group": "Left",
+     "type": "stepped",
+     "steps": 12,
+     "options": [
+      "1k",
+      "1k2",
+      "1k6",
+      "1k9",
+      "2k4",
+      "2k9",
+      "3k5",
+      "4k3",
+      "5k",
+      "6k",
+      "7k5",
+      "8k6"
+     ],
+     "verified": false,
+     "note": "MF-MHF Cut – volič kmitočtu, 12 poloh (levý kanál): útlum středů, peak s pevným Q (s. 14). Pořadí kmitočtů z tabulky s. 12–13 (textová vrstva), úhly poloh na panelu neověřeny.",
+     "x": 460,
+     "y": 200,
+     "r": 45,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "l_midcut_gain",
+     "name": "MF-MHF Cut Cut",
+     "group": "Left",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "−11,5",
+     "verified": false,
+     "note": "MF-MHF Cut – útlum zvoleného pásma, max. −11,5 dB (levý kanál; manuál s. 14–15). Potisk a stupňování na panelu z manuálu nečitelné (obrázek) – ukládá se poloha.",
+     "x": 460,
+     "y": 340,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "l_hfcut_freq",
+     "name": "MHF-HF Cut Freq",
+     "group": "Left",
+     "type": "stepped",
+     "steps": 12,
+     "options": [
+      "580 Hz",
+      "780 Hz",
+      "1k2",
+      "1k8",
+      "2k5",
+      "3k9",
+      "5k2",
+      "7k8",
+      "11k",
+      "14k",
+      "18k",
+      "19k5"
+     ],
+     "verified": false,
+     "note": "MHF-HF Cut – volič kmitočtu, 12 poloh (levý kanál): široký útlum výšek podobný shelvingu, 580 Hz – 19,5 kHz (s. 15). Pořadí kmitočtů z tabulky s. 12–13 (textová vrstva), úhly poloh na panelu neověřeny.",
+     "x": 720,
+     "y": 200,
+     "r": 45,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "l_hfcut_gain",
+     "name": "MHF-HF Cut Cut",
+     "group": "Left",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "−14,5",
+     "verified": false,
+     "note": "MHF-HF Cut – útlum zvoleného pásma, max. −14,5 dB (levý kanál; manuál s. 14–15). Potisk a stupňování na panelu z manuálu nečitelné (obrázek) – ukládá se poloha.",
+     "x": 720,
+     "y": 340,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "l_lfboost_freq",
+     "name": "LF Boost Freq",
+     "group": "Left",
+     "type": "stepped",
+     "steps": 12,
+     "options": [
+      "10 Hz",
+      "15 Hz",
+      "18 Hz",
+      "26 Hz",
+      "40 Hz",
+      "54 Hz",
+      "80 Hz",
+      "120 Hz",
+      "180 Hz",
+      "240 Hz",
+      "380 Hz",
+      "550 Hz"
+     ],
+     "verified": false,
+     "note": "LF Boost – volič kmitočtu, 12 poloh (levý kanál): zdvih basů, charakteristika shelf (s. 13–14). Pořadí kmitočtů z tabulky s. 12–13 (textová vrstva), úhly poloh na panelu neověřeny.",
+     "x": 1460,
+     "y": 200,
+     "r": 45,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "l_lfboost_gain",
+     "name": "LF Boost Boost",
+     "group": "Left",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "+17",
+     "verified": false,
+     "note": "LF Boost – zdvih zvoleného pásma, max. +17 dB (levý kanál; manuál s. 14–15). Potisk a stupňování na panelu z manuálu nečitelné (obrázek) – ukládá se poloha.",
+     "x": 1460,
+     "y": 340,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "l_midboost_freq",
+     "name": "LMF-MHF Boost Freq",
+     "group": "Left",
+     "type": "stepped",
+     "steps": 12,
+     "options": [
+      "220 Hz",
+      "320 Hz",
+      "460 Hz",
+      "720 Hz",
+      "1k3",
+      "1k8",
+      "2k3",
+      "2k8",
+      "3k3",
+      "4k",
+      "4k5",
+      "4k8"
+     ],
+     "verified": false,
+     "note": "LMF-MHF Boost – volič kmitočtu, 12 poloh (levý kanál): zdvih středů, peak s pevným Q (s. 14). Pořadí kmitočtů z tabulky s. 12–13 (textová vrstva), úhly poloh na panelu neověřeny.",
+     "x": 1720,
+     "y": 200,
+     "r": 45,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "l_midboost_gain",
+     "name": "LMF-MHF Boost Boost",
+     "group": "Left",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "+10",
+     "verified": false,
+     "note": "LMF-MHF Boost – zdvih zvoleného pásma, max. +10 dB (levý kanál; manuál s. 14–15). Potisk a stupňování na panelu z manuálu nečitelné (obrázek) – ukládá se poloha.",
+     "x": 1720,
+     "y": 340,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "l_hfboost_freq",
+     "name": "HF Boost Freq",
+     "group": "Left",
+     "type": "stepped",
+     "steps": 12,
+     "options": [
+      "5k",
+      "6k",
+      "7k",
+      "8k6",
+      "10k",
+      "12k",
+      "13k",
+      "15k",
+      "16k",
+      "17k",
+      "18k",
+      "20k"
+     ],
+     "verified": false,
+     "note": "HF Boost – volič kmitočtu, 12 poloh (levý kanál): zdvih výšek, peak s proměnným Q (s. 15). Pořadí kmitočtů z tabulky s. 12–13 (textová vrstva), úhly poloh na panelu neověřeny.",
+     "x": 1980,
+     "y": 200,
+     "r": 45,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "l_hfboost_gain",
+     "name": "HF Boost Boost",
+     "group": "Left",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "+12,5",
+     "verified": false,
+     "note": "HF Boost – zdvih zvoleného pásma, max. +12,5 dB (levý kanál; manuál s. 14–15). Potisk a stupňování na panelu z manuálu nečitelné (obrázek) – ukládá se poloha.",
+     "x": 1980,
+     "y": 340,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "l_hfq",
+     "name": "HF Boost Q",
+     "group": "Left",
+     "type": "knob",
+     "minLabel": "0.1",
+     "maxLabel": "1.0",
+     "verified": false,
+     "note": "Q pásma HF Boost, proměnné Q = 0,1 … 1,0; Q = 1,0 = ovladač zcela doprava (s. 8, 15; levý kanál). Že jde o samostatný knob, manuál výslovně neříká. Potisk a stupňování na panelu z manuálu nečitelné (obrázek) – ukládá se poloha.",
+     "x": 2240,
+     "y": 340,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "l_on",
+     "name": "Left On",
+     "group": "Left",
+     "type": "button",
+     "note": "Podsvícený spínač uprostřed čela: zapne nebo přemostí (bypass) levý kanál (s. 11). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 1200,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1200,
+        340
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ffd23a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "r_lfcut_freq",
+     "name": "LF-LMF Cut Freq",
+     "group": "Right",
+     "type": "stepped",
+     "steps": 12,
+     "options": [
+      "30 Hz",
+      "42 Hz",
+      "60 Hz",
+      "95 Hz",
+      "140 Hz",
+      "180 Hz",
+      "270 Hz",
+      "400 Hz",
+      "600 Hz",
+      "900 Hz",
+      "1k2",
+      "1k9"
+     ],
+     "verified": false,
+     "note": "LF-LMF Cut – volič kmitočtu, 12 poloh (pravý kanál): útlum basů až nižších středů, charakteristika shelf (s. 13–14). Pořadí kmitočtů z tabulky s. 12–13 (textová vrstva), úhly poloh na panelu neověřeny.",
+     "x": 200,
+     "y": 590,
+     "r": 45,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "r_lfcut_gain",
+     "name": "LF-LMF Cut Cut",
+     "group": "Right",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "−22",
+     "verified": false,
+     "note": "LF-LMF Cut – útlum zvoleného pásma, max. −22 dB (pravý kanál; manuál s. 14–15). Potisk a stupňování na panelu z manuálu nečitelné (obrázek) – ukládá se poloha.",
+     "x": 200,
+     "y": 730,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "r_midcut_freq",
+     "name": "MF-MHF Cut Freq",
+     "group": "Right",
+     "type": "stepped",
+     "steps": 12,
+     "options": [
+      "1k",
+      "1k2",
+      "1k6",
+      "1k9",
+      "2k4",
+      "2k9",
+      "3k5",
+      "4k3",
+      "5k",
+      "6k",
+      "7k5",
+      "8k6"
+     ],
+     "verified": false,
+     "note": "MF-MHF Cut – volič kmitočtu, 12 poloh (pravý kanál): útlum středů, peak s pevným Q (s. 14). Pořadí kmitočtů z tabulky s. 12–13 (textová vrstva), úhly poloh na panelu neověřeny.",
+     "x": 460,
+     "y": 590,
+     "r": 45,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "r_midcut_gain",
+     "name": "MF-MHF Cut Cut",
+     "group": "Right",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "−11,5",
+     "verified": false,
+     "note": "MF-MHF Cut – útlum zvoleného pásma, max. −11,5 dB (pravý kanál; manuál s. 14–15). Potisk a stupňování na panelu z manuálu nečitelné (obrázek) – ukládá se poloha.",
+     "x": 460,
+     "y": 730,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "r_hfcut_freq",
+     "name": "MHF-HF Cut Freq",
+     "group": "Right",
+     "type": "stepped",
+     "steps": 12,
+     "options": [
+      "580 Hz",
+      "780 Hz",
+      "1k2",
+      "1k8",
+      "2k5",
+      "3k9",
+      "5k2",
+      "7k8",
+      "11k",
+      "14k",
+      "18k",
+      "19k5"
+     ],
+     "verified": false,
+     "note": "MHF-HF Cut – volič kmitočtu, 12 poloh (pravý kanál): široký útlum výšek podobný shelvingu, 580 Hz – 19,5 kHz (s. 15). Pořadí kmitočtů z tabulky s. 12–13 (textová vrstva), úhly poloh na panelu neověřeny.",
+     "x": 720,
+     "y": 590,
+     "r": 45,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "r_hfcut_gain",
+     "name": "MHF-HF Cut Cut",
+     "group": "Right",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "−14,5",
+     "verified": false,
+     "note": "MHF-HF Cut – útlum zvoleného pásma, max. −14,5 dB (pravý kanál; manuál s. 14–15). Potisk a stupňování na panelu z manuálu nečitelné (obrázek) – ukládá se poloha.",
+     "x": 720,
+     "y": 730,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "r_lfboost_freq",
+     "name": "LF Boost Freq",
+     "group": "Right",
+     "type": "stepped",
+     "steps": 12,
+     "options": [
+      "10 Hz",
+      "15 Hz",
+      "18 Hz",
+      "26 Hz",
+      "40 Hz",
+      "54 Hz",
+      "80 Hz",
+      "120 Hz",
+      "180 Hz",
+      "240 Hz",
+      "380 Hz",
+      "550 Hz"
+     ],
+     "verified": false,
+     "note": "LF Boost – volič kmitočtu, 12 poloh (pravý kanál): zdvih basů, charakteristika shelf (s. 13–14). Pořadí kmitočtů z tabulky s. 12–13 (textová vrstva), úhly poloh na panelu neověřeny.",
+     "x": 1460,
+     "y": 590,
+     "r": 45,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "r_lfboost_gain",
+     "name": "LF Boost Boost",
+     "group": "Right",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "+17",
+     "verified": false,
+     "note": "LF Boost – zdvih zvoleného pásma, max. +17 dB (pravý kanál; manuál s. 14–15). Potisk a stupňování na panelu z manuálu nečitelné (obrázek) – ukládá se poloha.",
+     "x": 1460,
+     "y": 730,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "r_midboost_freq",
+     "name": "LMF-MHF Boost Freq",
+     "group": "Right",
+     "type": "stepped",
+     "steps": 12,
+     "options": [
+      "220 Hz",
+      "320 Hz",
+      "460 Hz",
+      "720 Hz",
+      "1k3",
+      "1k8",
+      "2k3",
+      "2k8",
+      "3k3",
+      "4k",
+      "4k5",
+      "4k8"
+     ],
+     "verified": false,
+     "note": "LMF-MHF Boost – volič kmitočtu, 12 poloh (pravý kanál): zdvih středů, peak s pevným Q (s. 14). Pořadí kmitočtů z tabulky s. 12–13 (textová vrstva), úhly poloh na panelu neověřeny.",
+     "x": 1720,
+     "y": 590,
+     "r": 45,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "r_midboost_gain",
+     "name": "LMF-MHF Boost Boost",
+     "group": "Right",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "+10",
+     "verified": false,
+     "note": "LMF-MHF Boost – zdvih zvoleného pásma, max. +10 dB (pravý kanál; manuál s. 14–15). Potisk a stupňování na panelu z manuálu nečitelné (obrázek) – ukládá se poloha.",
+     "x": 1720,
+     "y": 730,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "r_hfboost_freq",
+     "name": "HF Boost Freq",
+     "group": "Right",
+     "type": "stepped",
+     "steps": 12,
+     "options": [
+      "5k",
+      "6k",
+      "7k",
+      "8k6",
+      "10k",
+      "12k",
+      "13k",
+      "15k",
+      "16k",
+      "17k",
+      "18k",
+      "20k"
+     ],
+     "verified": false,
+     "note": "HF Boost – volič kmitočtu, 12 poloh (pravý kanál): zdvih výšek, peak s proměnným Q (s. 15). Pořadí kmitočtů z tabulky s. 12–13 (textová vrstva), úhly poloh na panelu neověřeny.",
+     "x": 1980,
+     "y": 590,
+     "r": 45,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "r_hfboost_gain",
+     "name": "HF Boost Boost",
+     "group": "Right",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "+12,5",
+     "verified": false,
+     "note": "HF Boost – zdvih zvoleného pásma, max. +12,5 dB (pravý kanál; manuál s. 14–15). Potisk a stupňování na panelu z manuálu nečitelné (obrázek) – ukládá se poloha.",
+     "x": 1980,
+     "y": 730,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "r_hfq",
+     "name": "HF Boost Q",
+     "group": "Right",
+     "type": "knob",
+     "minLabel": "0.1",
+     "maxLabel": "1.0",
+     "verified": false,
+     "note": "Q pásma HF Boost, proměnné Q = 0,1 … 1,0; Q = 1,0 = ovladač zcela doprava (s. 8, 15; pravý kanál). Že jde o samostatný knob, manuál výslovně neříká. Potisk a stupňování na panelu z manuálu nečitelné (obrázek) – ukládá se poloha.",
+     "x": 2240,
+     "y": 730,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "r_on",
+     "name": "Right On",
+     "group": "Right",
+     "type": "button",
+     "note": "Podsvícený spínač uprostřed čela: zapne nebo přemostí (bypass) pravý kanál (s. 11). Rozmístění neověřeno.",
+     "verified": false,
+     "x": 1200,
+     "y": 730,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1200,
+        730
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ffd23a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "output",
+     "name": "Output",
+     "group": "Master",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Central Output control – regulátor výstupní úrovně; ALPS „Big Blue“ se 41 kroky „over both channels“ (s. 11, 15). Vyrovná zvýšení úrovně po zdvizích. Zda je jeden pro oba kanály, manuál výslovně neříká. Potisk a stupňování na panelu z manuálu nečitelné (obrázek) – ukládá se poloha.",
+     "x": 1200,
+     "y": 485,
+     "r": 50,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#2050c0"
+     }
+    }
+   ]
   }
  ]
 }
