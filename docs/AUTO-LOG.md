@@ -2,6 +2,15 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-30 06:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Warm Audio WA273-EQ (`warmaudio.wa273eq`, 2kanálový předzesilovač + EQ ve stylu 1073, 32 ovladačů): na kanál +48V, Polarity, Tone (transformátor 1:2 → 1:4, 1200 / 300 Ω), Line, Insert, Instrument, Input (červený, 22 poloh, celkem 80 dB), HI Pass 50/80/160/300 Hz (18 dB/okt), Low 35/60/110/220 Hz ±16 dB, Mid 360/700/1600/3200/4800/7200 Hz ±18 dB (pevné Q), High 10/12/16 kHz ±16 dB, EQ (in), Output. Zdroj: manuál WA273-EQ (© 2018 Warm Audio LLC), Technical Specs s. 3–5, Specifications s. 9, kopie www.musicalstore2005.com/strumenti_accessori/warm-audio-wa273eq.pdf. dB kroků zisku, rozsah Output, výška v U, poloha OFF voličů, soustřednost knobů EQ, rozpor impedance (600/150 × 300/1200 Ω) → openQuestions.
+- Jednokanálový WA73-EQ: oficiální manuál se nepodařilo najít (odkaz gear4music byl EQP-WA) → zůstává v plánu.
+- Builder `Tools/build_gear_2026_12_30c.py`, nápovědy ke všem 32 ovladačům, Data/hardware_db.json (nový záznam warmaudio.wa273eq), testy v Tests.cpp (profilů 52 → 53, předzesilovačů 7 → 8, kmitočty Mid/High, hledání „wa273“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 15695 kontrol OK, 0 selhalo (před: 14590); nápověda 669/669 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: UA 610-B, Dangerous BAX EQ, SPL Iron, WA73-EQ (až bude manuál); ladění čtení, až bude Mac připojený.
+
 ## 2026-12-30 04:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** SPL Passeq Model 2595 (`spl.passeq`, 2kanálový pasivní EQ, 19" 4U, 29 ovladačů): na kanál 3 útlumová pásma (LF-LMF Cut 30 Hz – 1k9, max −22 dB; MF-MHF Cut 1k – 8k6, −11,5 dB; MHF-HF Cut 580 Hz – 19k5, −14,5 dB) a 3 zdvihová (LF Boost 10–550 Hz, +17 dB; LMF-MHF Boost 220 Hz – 4k8, +10 dB; HF Boost 5k – 20k, +12,5 dB), každé s voličem 12 kmitočtů a knobem Boost/Cut; HF Boost Q (0,1–1,0); podsvícený spínač On (bypass) na kanál; Output (ALPS Big Blue, 41 kroků, „over both channels“). Zdroj: manuál Version 1.0 – 7/2006 (© 2008 SPL electronics GmbH), EN s. 6–15, 25, kopie www.musicalstore2005.com/strumenti_accessori/spl-passeq.pdf. Popisky panelu jen v obrázku; rozpor tabulky s. 12–13 × text s. 15 (MHF-HF Cut), přiřazení +12,5 dB, směr Q, společný/oddělený Output, stupňování Boost/Cut → openQuestions.
 - Builder `Tools/build_gear_2026_12_30b.py`, nápovědy ke všem 29 ovladačům, Data/hardware_db.json (spl.passeq: plán → hotovo), testy v Tests.cpp (profilů 51 → 52, kmitočty 12 poloh, hledání „passeq“).

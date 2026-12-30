@@ -19114,6 +19114,821 @@
      }
     }
    ]
+  },
+  {
+   "id": "warmaudio.wa273eq",
+   "name": "Warm Audio WA273-EQ",
+   "manufacturer": "Warm Audio",
+   "formFactor": "19\" rack (výšku manuál neuvádí)",
+   "kind": "preamp",
+   "category": "mixing",
+   "w": 2400,
+   "h": 442,
+   "image": "wa273eq_rack.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle manuálu Warm Audio WA273-EQ, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "Warm Audio WA273-EQ – Dual Channel British Microphone Preamplifier + EQ, uživatelský manuál (© 2018 Warm Audio LLC, verze ani datum neuvedeny), Technical Specs s. 3–5 (položky 1–16 čelního panelu), s. 6 zadní panel, s. 9 Specifications; kopie www.musicalstore2005.com/strumenti_accessori/warm-audio-wa273eq.pdf (čteno 30. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Výšku v U manuál neuvádí (jen „19” rackable“, s. 9) – kresba má 2U, neověřeno.",
+    "Hodnoty zisku v dB pro 22 poloh voliče Input text neuvádí (jen „80dB of gain“) – ukládá se poloha.",
+    "Zda mají voliče HPF / Low / Mid / High polohu vypnuto, text neuvádí – v profilu jen vyjmenované kmitočty.",
+    "Zda jsou knoby zisku pásem soustředné s voliči kmitočtu (jako u 1073), text neříká.",
+    "Položka 1 uvádí impedanci 600 / 150 Ω, položka 4 a s. 6 ale 300 / 1200 Ω – v nápovědě podle položky 4.",
+    "Rozsah Output v dB text neuvádí. Zda jsou všechny ovladače zvlášť pro každý kanál, text výslovně neříká (popisuje jeden kanál; „Dual Channel“).",
+    "Power (s LED) a zadní Ground Lift se neukládají; Pad na čele text neuvádí (linkový vstup vzadu je „padded“)."
+   ],
+   "controls": [
+    {
+     "id": "c1_p48",
+     "name": "+48V",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "+48V: fantomové napájení pro kondenzátorové mikrofony; svítí přilehlá LED (položka 2, s. 3). (kanál 1). Typ spínače a rozmístění neověřeno.",
+     "verified": false,
+     "x": 300,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        300,
+        120
+       ]
+      ],
+      "w": 50,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c1_polarity",
+     "name": "Polarity",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "Polarity: obrátí polaritu signálu (položka 3, s. 3). (kanál 1). Typ spínače a rozmístění neověřeno.",
+     "verified": false,
+     "x": 380,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        380,
+        120
+       ]
+      ],
+      "w": 50,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c1_tone",
+     "name": "Tone",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "Tone: přepne vstupní transformátor z převodu 1:2 na 1:4; zapnuto = vstupní impedance 300 Ω, vypnuto 1200 Ω (položka 4, s. 3). (kanál 1). Typ spínače a rozmístění neověřeno.",
+     "verified": false,
+     "x": 460,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        460,
+        120
+       ]
+      ],
+      "w": 50,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c1_line",
+     "name": "Line",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "Line Input: zapne zadní linkový vstup TRS a odpojí mikrofonní XLR (položka 5, s. 4). (kanál 1). Typ spínače a rozmístění neověřeno.",
+     "verified": false,
+     "x": 540,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        540,
+        120
+       ]
+      ],
+      "w": 50,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c1_insert",
+     "name": "Insert",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "Insert: zařadí insertovou smyčku do cesty signálu (položka 6, s. 4). (kanál 1). Typ spínače a rozmístění neověřeno.",
+     "verified": false,
+     "x": 620,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        620,
+        120
+       ]
+      ],
+      "w": 50,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c1_inst",
+     "name": "Instrument",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "Instrument: zapne přední nástrojový vstup TRS a odpojí mikrofonní XLR (položka 7, s. 4). (kanál 1). Typ spínače a rozmístění neověřeno.",
+     "verified": false,
+     "x": 700,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        700,
+        120
+       ]
+      ],
+      "w": 50,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c1_gain",
+     "name": "Input (Gain)",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Červený knob Input: 22polohový přepínač zisku pro linkové, mikrofonní i Hi-Z zdroje (položka 9, s. 4); celkem 80 dB zisku (s. 9; kanál 1). Hodnoty v dB pro jednotlivé polohy text neuvádí – ukládá se poloha.",
+     "x": 815,
+     "y": 130,
+     "r": 60,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c0281e"
+     }
+    },
+    {
+     "id": "c1_hpf",
+     "name": "HI Pass",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "50 Hz",
+      "80 Hz",
+      "160 Hz",
+      "300 Hz"
+     ],
+     "verified": false,
+     "note": "Horní propust 18 dB/okt, přepínatelná 50, 80, 160, 300 Hz (položka 10, s. 4). (kanál 1). Úhly poloh a případná poloha vypnuto neověřeny.",
+     "x": 990,
+     "y": 130,
+     "r": 42,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "c1_lf_freq",
+     "name": "Low Frequency Freq",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "35 Hz",
+      "60 Hz",
+      "110 Hz",
+      "220 Hz"
+     ],
+     "verified": false,
+     "note": "Basy: shelf ±16 dB, kmitočty 35, 60, 110, 220 Hz (položka 11, s. 4). (kanál 1). Úhly poloh a případná poloha vypnuto neověřeny.",
+     "x": 1275,
+     "y": 130,
+     "r": 42,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "c1_lf_gain",
+     "name": "Low Frequency Gain",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "-16",
+     "maxLabel": "+16",
+     "verified": false,
+     "note": "Zdvih/útlum pásma Low Frequency, ±16 dB (položky 11–13, s. 4; kanál 1). Zda je knob soustředný s voličem kmitočtu, text neuvádí. Potisk stupnice a stupňování text manuálu neuvádí – ukládá se poloha.",
+     "x": 1405,
+     "y": 130,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#5a5a5a"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "c1_mf_freq",
+     "name": "Mid Frequency Freq",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "360 Hz",
+      "700 Hz",
+      "1600 Hz",
+      "3200 Hz",
+      "4800 Hz",
+      "7200 Hz"
+     ],
+     "verified": false,
+     "note": "Středy: peak ±18 dB s pevným Q, středy 360, 700, 1600, 3200, 4800, 7200 Hz (položka 12, s. 4). (kanál 1). Úhly poloh a případná poloha vypnuto neověřeny.",
+     "x": 1560,
+     "y": 130,
+     "r": 42,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "c1_mf_gain",
+     "name": "Mid Frequency Gain",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "-18",
+     "maxLabel": "+18",
+     "verified": false,
+     "note": "Zdvih/útlum pásma Mid Frequency, ±18 dB (položky 11–13, s. 4; kanál 1). Zda je knob soustředný s voličem kmitočtu, text neuvádí. Potisk stupnice a stupňování text manuálu neuvádí – ukládá se poloha.",
+     "x": 1690,
+     "y": 130,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#5a5a5a"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "c1_hf_freq",
+     "name": "High Frequency Freq",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "10 kHz",
+      "12 kHz",
+      "16 kHz"
+     ],
+     "verified": false,
+     "note": "Výšky: shelf ±16 dB, kmitočty 10, 12, 16 kHz (položka 13, s. 4). (kanál 1). Úhly poloh a případná poloha vypnuto neověřeny.",
+     "x": 1845,
+     "y": 130,
+     "r": 42,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "c1_hf_gain",
+     "name": "High Frequency Gain",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "-16",
+     "maxLabel": "+16",
+     "verified": false,
+     "note": "Zdvih/útlum pásma High Frequency, ±16 dB (položky 11–13, s. 4; kanál 1). Zda je knob soustředný s voličem kmitočtu, text neuvádí. Potisk stupnice a stupňování text manuálu neuvádí – ukládá se poloha.",
+     "x": 1975,
+     "y": 130,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#5a5a5a"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "c1_eq",
+     "name": "EQ",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "EQ: zařadí ekvalizér do cesty signálu (položka 14, s. 4; kanál 1). Typ spínače neověřen.",
+     "verified": false,
+     "x": 2100,
+     "y": 130,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2100,
+        130
+       ]
+      ],
+      "w": 50,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c1_output",
+     "name": "Output",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Output: úroveň signálu vystupujícího z WA273-EQ (položka 15, s. 5; kanál 1). Rozsah v dB text neuvádí. Potisk stupnice a stupňování text manuálu neuvádí – ukládá se poloha.",
+     "x": 2250,
+     "y": 130,
+     "r": 45,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "c2_p48",
+     "name": "+48V",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "+48V: fantomové napájení pro kondenzátorové mikrofony; svítí přilehlá LED (položka 2, s. 3). (kanál 2). Typ spínače a rozmístění neověřeno.",
+     "verified": false,
+     "x": 300,
+     "y": 320,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        300,
+        320
+       ]
+      ],
+      "w": 50,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c2_polarity",
+     "name": "Polarity",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "Polarity: obrátí polaritu signálu (položka 3, s. 3). (kanál 2). Typ spínače a rozmístění neověřeno.",
+     "verified": false,
+     "x": 380,
+     "y": 320,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        380,
+        320
+       ]
+      ],
+      "w": 50,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c2_tone",
+     "name": "Tone",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "Tone: přepne vstupní transformátor z převodu 1:2 na 1:4; zapnuto = vstupní impedance 300 Ω, vypnuto 1200 Ω (položka 4, s. 3). (kanál 2). Typ spínače a rozmístění neověřeno.",
+     "verified": false,
+     "x": 460,
+     "y": 320,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        460,
+        320
+       ]
+      ],
+      "w": 50,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c2_line",
+     "name": "Line",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "Line Input: zapne zadní linkový vstup TRS a odpojí mikrofonní XLR (položka 5, s. 4). (kanál 2). Typ spínače a rozmístění neověřeno.",
+     "verified": false,
+     "x": 540,
+     "y": 320,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        540,
+        320
+       ]
+      ],
+      "w": 50,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c2_insert",
+     "name": "Insert",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "Insert: zařadí insertovou smyčku do cesty signálu (položka 6, s. 4). (kanál 2). Typ spínače a rozmístění neověřeno.",
+     "verified": false,
+     "x": 620,
+     "y": 320,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        620,
+        320
+       ]
+      ],
+      "w": 50,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c2_inst",
+     "name": "Instrument",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "Instrument: zapne přední nástrojový vstup TRS a odpojí mikrofonní XLR (položka 7, s. 4). (kanál 2). Typ spínače a rozmístění neověřeno.",
+     "verified": false,
+     "x": 700,
+     "y": 320,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        700,
+        320
+       ]
+      ],
+      "w": 50,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c2_gain",
+     "name": "Input (Gain)",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Červený knob Input: 22polohový přepínač zisku pro linkové, mikrofonní i Hi-Z zdroje (položka 9, s. 4); celkem 80 dB zisku (s. 9; kanál 2). Hodnoty v dB pro jednotlivé polohy text neuvádí – ukládá se poloha.",
+     "x": 815,
+     "y": 330,
+     "r": 60,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c0281e"
+     }
+    },
+    {
+     "id": "c2_hpf",
+     "name": "HI Pass",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "50 Hz",
+      "80 Hz",
+      "160 Hz",
+      "300 Hz"
+     ],
+     "verified": false,
+     "note": "Horní propust 18 dB/okt, přepínatelná 50, 80, 160, 300 Hz (položka 10, s. 4). (kanál 2). Úhly poloh a případná poloha vypnuto neověřeny.",
+     "x": 990,
+     "y": 330,
+     "r": 42,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "c2_lf_freq",
+     "name": "Low Frequency Freq",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "35 Hz",
+      "60 Hz",
+      "110 Hz",
+      "220 Hz"
+     ],
+     "verified": false,
+     "note": "Basy: shelf ±16 dB, kmitočty 35, 60, 110, 220 Hz (položka 11, s. 4). (kanál 2). Úhly poloh a případná poloha vypnuto neověřeny.",
+     "x": 1275,
+     "y": 330,
+     "r": 42,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "c2_lf_gain",
+     "name": "Low Frequency Gain",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "-16",
+     "maxLabel": "+16",
+     "verified": false,
+     "note": "Zdvih/útlum pásma Low Frequency, ±16 dB (položky 11–13, s. 4; kanál 2). Zda je knob soustředný s voličem kmitočtu, text neuvádí. Potisk stupnice a stupňování text manuálu neuvádí – ukládá se poloha.",
+     "x": 1405,
+     "y": 330,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#5a5a5a"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "c2_mf_freq",
+     "name": "Mid Frequency Freq",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "360 Hz",
+      "700 Hz",
+      "1600 Hz",
+      "3200 Hz",
+      "4800 Hz",
+      "7200 Hz"
+     ],
+     "verified": false,
+     "note": "Středy: peak ±18 dB s pevným Q, středy 360, 700, 1600, 3200, 4800, 7200 Hz (položka 12, s. 4). (kanál 2). Úhly poloh a případná poloha vypnuto neověřeny.",
+     "x": 1560,
+     "y": 330,
+     "r": 42,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "c2_mf_gain",
+     "name": "Mid Frequency Gain",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "-18",
+     "maxLabel": "+18",
+     "verified": false,
+     "note": "Zdvih/útlum pásma Mid Frequency, ±18 dB (položky 11–13, s. 4; kanál 2). Zda je knob soustředný s voličem kmitočtu, text neuvádí. Potisk stupnice a stupňování text manuálu neuvádí – ukládá se poloha.",
+     "x": 1690,
+     "y": 330,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#5a5a5a"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "c2_hf_freq",
+     "name": "High Frequency Freq",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "10 kHz",
+      "12 kHz",
+      "16 kHz"
+     ],
+     "verified": false,
+     "note": "Výšky: shelf ±16 dB, kmitočty 10, 12, 16 kHz (položka 13, s. 4). (kanál 2). Úhly poloh a případná poloha vypnuto neověřeny.",
+     "x": 1845,
+     "y": 330,
+     "r": 42,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "c2_hf_gain",
+     "name": "High Frequency Gain",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "-16",
+     "maxLabel": "+16",
+     "verified": false,
+     "note": "Zdvih/útlum pásma High Frequency, ±16 dB (položky 11–13, s. 4; kanál 2). Zda je knob soustředný s voličem kmitočtu, text neuvádí. Potisk stupnice a stupňování text manuálu neuvádí – ukládá se poloha.",
+     "x": 1975,
+     "y": 330,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#5a5a5a"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "c2_eq",
+     "name": "EQ",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "EQ: zařadí ekvalizér do cesty signálu (položka 14, s. 4; kanál 2). Typ spínače neověřen.",
+     "verified": false,
+     "x": 2100,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2100,
+        330
+       ]
+      ],
+      "w": 50,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c2_output",
+     "name": "Output",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Output: úroveň signálu vystupujícího z WA273-EQ (položka 15, s. 5; kanál 2). Rozsah v dB text neuvádí. Potisk stupnice a stupňování text manuálu neuvádí – ukládá se poloha.",
+     "x": 2250,
+     "y": 330,
+     "r": 45,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    }
+   ]
   }
  ]
 }

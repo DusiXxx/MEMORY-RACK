@@ -601,6 +601,16 @@
    "status": "profil hotový – běh 30. 12. 04:16 (spl.passeq, jen ruční zadání, rozmístění neověřené)",
    "manual": "SPL Passeq Model 2595 manual Version 1.0 – 7/2006, kopie www.musicalstore2005.com/strumenti_accessori/spl-passeq.pdf",
    "note": "2 kanály × 6 pásem (3 cut, 3 boost) po 12 kmitočtech, HF Q, On; Output (41 kroků) – zda společný, neověřeno; popisky panelu jen v obrázku"
+  },
+  {
+   "id": "warmaudio.wa273eq",
+   "manufacturer": "Warm Audio",
+   "model": "WA273-EQ",
+   "kind": "preamp/eq",
+   "format": "19\" (výška v manuálu neuvedena)",
+   "status": "profil hotový – běh 30. 12. 06:16 (warmaudio.wa273eq, jen ruční zadání, rozmístění neověřené)",
+   "manual": "Warm Audio WA273-EQ manual (© 2018), kopie www.musicalstore2005.com/strumenti_accessori/warm-audio-wa273eq.pdf",
+   "note": "2 kanály × 16 ovladačů; dB kroků zisku, rozsah Output, výška v U a soustřednost knobů EQ neověřeny. Jednokanálový WA73-EQ = plán (warmaudio.wa73eq)"
   }
  ]
 }

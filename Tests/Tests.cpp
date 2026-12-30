@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 52 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 53 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -528,6 +528,17 @@ int main (int argc, char** argv)
             CHECK (pq != nullptr && pq->find ("l_hfq") != nullptr && pq->find ("r_on") != nullptr && pq->find ("output") != nullptr && pq->find ("link") == nullptr);   // Link manual neuvadi
             rm::ControlValue v; v.known = true; v.pos = 11;
             CHECK (pq != nullptr && rm::entryText (*pq->find ("l_hfboost_freq"), v) == "20k" && rm::entryText (*pq->find ("r_hfcut_freq"), v) == "19k5");
+        }
+        // beh 30. 12. 06:16: Warm Audio WA273-EQ (manual (c) 2018), jen rucni zadani
+        {
+            auto* wa = rm::findProfile ("warmaudio.wa273eq");
+            CHECK (wa != nullptr && ! wa->layoutVerified && wa->sources.size() == 1 && rm::loadAsset (wa->image).isValid() && wa->controls.size() == 32);
+            CHECK (wa != nullptr && wa->find ("c1_hpf") != nullptr && wa->find ("c1_hpf")->steps == 4 && wa->find ("c2_mf_freq") != nullptr && wa->find ("c2_mf_freq")->steps == 6);
+            CHECK (wa != nullptr && wa->find ("c1_lf_freq") != nullptr && wa->find ("c1_lf_freq")->steps == 4 && wa->find ("c2_hf_freq") != nullptr && wa->find ("c2_hf_freq")->steps == 3);
+            CHECK (wa != nullptr && wa->find ("c1_tone") != nullptr && wa->find ("c2_eq") != nullptr && wa->find ("c1_pad") == nullptr && wa->find ("link") == nullptr);   // Pad ani Link text manualu neuvadi
+            rm::ControlValue v; v.known = true; v.pos = 5;
+            CHECK (wa != nullptr && rm::entryText (*wa->find ("c1_mf_freq"), v) == "7200 Hz");
+            v.pos = 2; CHECK (wa != nullptr && rm::entryText (*wa->find ("c2_hf_freq"), v) == "16 kHz");
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -1815,9 +1826,11 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("warmaudio.buscomp"));
         e->browser.search.setText ("passeq", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("spl.passeq"));
+        e->browser.search.setText ("wa273", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
-        CHECK (e->browser.visibleIds().size() == 7 && e->browser.visibleIds().contains ("heritage.73jr2"));
+        CHECK (e->browser.visibleIds().size() == 8 && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
         e->browser.kindBox.setSelectedId (1, juce::sendNotificationSync);
         e->browser.formatBox.setSelectedId (4, juce::sendNotificationSync);     // patchbaye (Samson, Neutrik, dbx PB-48, Behringer PX3000)
         CHECK (e->browser.visibleIds().size() == 4 && e->browser.visibleIds().contains ("dbx.pb48") && e->browser.visibleIds().contains ("behringer.px3000"));

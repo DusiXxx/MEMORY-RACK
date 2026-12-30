@@ -877,6 +877,43 @@
     "r_on": "Zapnutí pravého kanálu: podsvícený spínač; vypnuto = bypass, EQ se neuplatní.",
     "output": "Output: výstupní úroveň (ALPS „Big Blue“, 41 kroků). Tip: když zdvihy zvýší hlasitost, tady ji stáhneš zpět."
    }
+  },
+  "warmaudio.wa273eq": {
+   "source": "manuál Warm Audio WA273-EQ (© 2018), s. 3–5 a 9 (kopie www.musicalstore2005.com/strumenti_accessori/warm-audio-wa273eq.pdf)",
+   "controls": {
+    "c1_p48": "+48V (kanál 1): fantomové napájení pro kondenzátorové mikrofony, svítí LED. Dynamické a páskové mikrofony ho nepotřebují.",
+    "c1_polarity": "Polarity (kanál 1): obrátí polaritu signálu – hodí se při více mikrofonech na jednom zdroji.",
+    "c1_tone": "Tone (kanál 1): vstupní transformátor 1:4 místo 1:2. Zapnuto = vstupní impedance 300 Ω, vypnuto 1200 Ω – jiná barva podle mikrofonu.",
+    "c1_line": "Line (kanál 1): použije zadní linkový vstup TRS místo mikrofonního XLR.",
+    "c1_insert": "Insert (kanál 1): zařadí do cesty signálu insertovou smyčku (externí přístroj).",
+    "c1_inst": "Instrument (kanál 1): použije přední nástrojový vstup (kytara, baskytara, klávesy) místo mikrofonního XLR.",
+    "c1_gain": "Input (kanál 1): červený 22polohový přepínač zisku pro mikrofon, linku i nástroj; celkem až 80 dB. Tip: zisk dolaď knobem Output.",
+    "c1_hpf": "HI Pass (kanál 1): horní propust 18 dB/okt – ořízne basy pod 50, 80, 160 nebo 300 Hz.",
+    "c1_lf_freq": "Low Frequency (kanál 1): kmitočet basového shelfu – 35, 60, 110 nebo 220 Hz.",
+    "c1_lf_gain": "Low Gain (kanál 1): zdvih/útlum basového shelfu ±16 dB.",
+    "c1_mf_freq": "Mid Frequency (kanál 1): střed peak pásma s pevným Q – 360, 700, 1600, 3200, 4800 nebo 7200 Hz.",
+    "c1_mf_gain": "Mid Gain (kanál 1): zdvih/útlum středů ±18 dB.",
+    "c1_hf_freq": "High Frequency (kanál 1): kmitočet výškového shelfu – 10, 12 nebo 16 kHz.",
+    "c1_hf_gain": "High Gain (kanál 1): zdvih/útlum výškového shelfu ±16 dB.",
+    "c1_eq": "EQ (kanál 1): zařadí ekvalizér do cesty; vypnuto = EQ se neuplatní (jen předzesilovač).",
+    "c1_output": "Output (kanál 1): výstupní úroveň kanálu. Tip: s vyšším ziskem Input a staženým Output dostaneš víc „barvy“ předzesilovače.",
+    "c2_p48": "+48V (kanál 2): fantomové napájení pro kondenzátorové mikrofony, svítí LED. Dynamické a páskové mikrofony ho nepotřebují.",
+    "c2_polarity": "Polarity (kanál 2): obrátí polaritu signálu – hodí se při více mikrofonech na jednom zdroji.",
+    "c2_tone": "Tone (kanál 2): vstupní transformátor 1:4 místo 1:2. Zapnuto = vstupní impedance 300 Ω, vypnuto 1200 Ω – jiná barva podle mikrofonu.",
+    "c2_line": "Line (kanál 2): použije zadní linkový vstup TRS místo mikrofonního XLR.",
+    "c2_insert": "Insert (kanál 2): zařadí do cesty signálu insertovou smyčku (externí přístroj).",
+    "c2_inst": "Instrument (kanál 2): použije přední nástrojový vstup (kytara, baskytara, klávesy) místo mikrofonního XLR.",
+    "c2_gain": "Input (kanál 2): červený 22polohový přepínač zisku pro mikrofon, linku i nástroj; celkem až 80 dB. Tip: zisk dolaď knobem Output.",
+    "c2_hpf": "HI Pass (kanál 2): horní propust 18 dB/okt – ořízne basy pod 50, 80, 160 nebo 300 Hz.",
+    "c2_lf_freq": "Low Frequency (kanál 2): kmitočet basového shelfu – 35, 60, 110 nebo 220 Hz.",
+    "c2_lf_gain": "Low Gain (kanál 2): zdvih/útlum basového shelfu ±16 dB.",
+    "c2_mf_freq": "Mid Frequency (kanál 2): střed peak pásma s pevným Q – 360, 700, 1600, 3200, 4800 nebo 7200 Hz.",
+    "c2_mf_gain": "Mid Gain (kanál 2): zdvih/útlum středů ±18 dB.",
+    "c2_hf_freq": "High Frequency (kanál 2): kmitočet výškového shelfu – 10, 12 nebo 16 kHz.",
+    "c2_hf_gain": "High Gain (kanál 2): zdvih/útlum výškového shelfu ±16 dB.",
+    "c2_eq": "EQ (kanál 2): zařadí ekvalizér do cesty; vypnuto = EQ se neuplatní (jen předzesilovač).",
+    "c2_output": "Output (kanál 2): výstupní úroveň kanálu. Tip: s vyšším ziskem Input a staženým Output dostaneš víc „barvy“ předzesilovače."
+   }
   }
  }
 }
