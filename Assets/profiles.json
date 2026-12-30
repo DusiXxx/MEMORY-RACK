@@ -23267,6 +23267,261 @@
      }
     }
    ]
+  },
+  {
+   "id": "warmaudio.wa73",
+   "name": "Warm Audio WA73",
+   "manufacturer": "Warm Audio",
+   "formFactor": "19\" rack (výšku manuál neuvádí)",
+   "kind": "preamp",
+   "category": "mixing",
+   "w": 1600,
+   "h": 221,
+   "image": "wa73_rack.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle manuálu Warm Audio WA73, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "Warm Audio „WA73, Single Channel British Microphone Preamplifier“, uživatelský manuál (© 2018 Warm Audio LLC, revize neuvedena), položky 1–11 čelního panelu (s. 3–4) a Specifications; kopie manuals.online/warm-audio/amplifier/wa73/user-manual/1nduj (čteno 30. 12. 2026; německá část kopie patří k jinému přístroji – Tone Beast TB12 – nepoužita)"
+   ],
+   "openQuestions": [
+    "Výšku v U manuál neuvádí (jen „19” rackable“) – kresba má 1U, neověřeno.",
+    "Hodnoty zisku v dB pro 22 poloh voliče Input text neuvádí (jen „80dB of gain“) – ukládá se poloha.",
+    "Zda má volič HI Pass polohu vypnuto, text neuvádí – v profilu jen 4 vyjmenované kmitočty.",
+    "Rozsah Output v dB text neuvádí.",
+    "Popisky na obrázku čelního panelu (položky 1–11) jsou jen v obrázku, nečteno – pořadí ovladačů orientační.",
+    "Power (s LED), přední nástrojový jack a zadní Ground Lift se neukládají. EQ tento model nemá (WA73-EQ je jiný přístroj, warmaudio.wa73eq = plán)."
+   ],
+   "controls": [
+    {
+     "id": "p48",
+     "name": "+48V",
+     "group": "Preamp",
+     "type": "button",
+     "note": "+48V: fantomové napájení přes mikrofonní XLR; svítí přilehlá LED (položka 1, s. 3). Typ spínače a rozmístění neověřeno.",
+     "verified": false,
+     "x": 300,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        300,
+        110
+       ]
+      ],
+      "w": 50,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "polarity",
+     "name": "Polarity",
+     "group": "Preamp",
+     "type": "button",
+     "note": "Polarity: obrátí polaritu signálu, proti fázovému rušení mezi mikrofony (položka 2, s. 3). Typ spínače a rozmístění neověřeno.",
+     "verified": false,
+     "x": 380,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        380,
+        110
+       ]
+      ],
+      "w": 50,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "tone",
+     "name": "Tone",
+     "group": "Preamp",
+     "type": "button",
+     "note": "Tone: přepne vstupní transformátor z převodu 1:2 na 1:4; zapnuto = vstupní impedance 300 Ω, vypnuto 1200 Ω (položka 3, s. 3). Typ spínače a rozmístění neověřeno.",
+     "verified": false,
+     "x": 460,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        460,
+        110
+       ]
+      ],
+      "w": 50,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "line",
+     "name": "Line",
+     "group": "Preamp",
+     "type": "button",
+     "note": "Line Input: zapne zadní linkový vstup TRS a odpojí mikrofonní XLR (položka 4, s. 3). Typ spínače a rozmístění neověřeno.",
+     "verified": false,
+     "x": 540,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        540,
+        110
+       ]
+      ],
+      "w": 50,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "insert",
+     "name": "Insert",
+     "group": "Preamp",
+     "type": "button",
+     "note": "Insert: zařadí insertovou smyčku do cesty signálu (položka 5, s. 4). Typ spínače a rozmístění neověřeno.",
+     "verified": false,
+     "x": 620,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        620,
+        110
+       ]
+      ],
+      "w": 50,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "inst",
+     "name": "Instrument",
+     "group": "Preamp",
+     "type": "button",
+     "note": "Instrument: zapne přední nástrojový vstup TRS a odpojí mikrofonní XLR (položka 6, s. 4). Typ spínače a rozmístění neověřeno.",
+     "verified": false,
+     "x": 700,
+     "y": 110,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        700,
+        110
+       ]
+      ],
+      "w": 50,
+      "h": 36,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "gain",
+     "name": "Input (Gain)",
+     "group": "Preamp",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Červený knob Input: 22polohový přepínač zisku pro linkové, mikrofonní i Hi-Z zdroje (položka 8, s. 4); celkem 80 dB zisku, odporově odstupňovaný (Specifications). Hodnoty v dB pro jednotlivé polohy text neuvádí – ukládá se poloha.",
+     "x": 870,
+     "y": 110,
+     "r": 60,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#c0281e"
+     }
+    },
+    {
+     "id": "hpf",
+     "name": "HI Pass",
+     "group": "Preamp",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "50 Hz",
+      "80 Hz",
+      "160 Hz",
+      "300 Hz"
+     ],
+     "verified": false,
+     "note": "HI Pass: cívková horní propust 18 dB/okt, přepínatelná 50, 80, 160, 300 Hz (položka 9, s. 4). Úhly poloh a případná poloha vypnuto neověřeny.",
+     "x": 1110,
+     "y": 110,
+     "r": 42,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "output",
+     "name": "Output",
+     "group": "Preamp",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Output: úroveň signálu vystupujícího z WA73, aby nepřebudil další přístroj; dovolí víc „rozjet“ předzesilovač (položka 10, s. 4). Potisk stupnice a rozsah v dB text manuálu neuvádí – ukládá se poloha.",
+     "x": 1350,
+     "y": 110,
+     "r": 45,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    }
+   ]
   }
  ]
 }

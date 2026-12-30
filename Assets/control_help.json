@@ -1075,6 +1075,20 @@
     "ratio": "RATIO: poměr komprese od 1,1:1 (jemně) po LIMIT (asi 20:1).",
     "blend": "BLEND: paralelní komprese – 0 = jen nekomprimovaný signál, úplně vpravo = 100 % kompresoru."
    }
+  },
+  "warmaudio.wa73": {
+   "source": "manuál Warm Audio WA73 (© 2018), položky 1–11, s. 3–4 a Specifications (kopie manuals.online/warm-audio/amplifier/wa73/user-manual/1nduj)",
+   "controls": {
+    "p48": "+48V: fantomové napájení pro kondenzátorové mikrofony, svítí LED. Dynamické a páskové mikrofony ho nepotřebují.",
+    "polarity": "Polarity: obrátí polaritu signálu – hodí se při více mikrofonech na jednom zdroji (proti fázovému rušení).",
+    "tone": "Tone: vstupní transformátor 1:4 místo 1:2. Zapnuto = vstupní impedance 300 Ω (manuál doporučuje pro dynamické a páskové mikrofony), vypnuto 1200 Ω (pro kondenzátorové a dynamické).",
+    "line": "Line: použije zadní linkový vstup TRS místo mikrofonního XLR.",
+    "insert": "Insert: zařadí do cesty signálu insertovou smyčku (externí přístroj).",
+    "inst": "Instrument: použije přední nástrojový vstup (kytara, baskytara, klávesy, syntezátor, bicí automat) místo mikrofonního XLR.",
+    "gain": "Input: červený 22polohový přepínač zisku pro mikrofon, linku i nástroj; celkem až 80 dB. Tip: zisk dolaď knobem Output.",
+    "hpf": "HI Pass: horní propust 18 dB/okt – ořízne basy pod 50, 80, 160 nebo 300 Hz.",
+    "output": "Output: výstupní úroveň. Tip: s vyšším ziskem Input a staženým Output předzesilovač víc „rozjedeš“ a dostaneš víc barvy, aniž přebudíš další přístroj."
+   }
   }
  }
 }

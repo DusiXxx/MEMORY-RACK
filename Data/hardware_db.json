@@ -448,9 +448,9 @@
    "model": "Fusion",
    "kind": "processor",
    "format": "19\" 2U",
-   "status": "plán",
-   "manual": "",
-   "note": ""
+   "status": "profil hotový – běh 29. 12. (ssl.fusion, jen ruční zadání, rozmístění neověřené); db doplněna 30. 12. 19:16",
+   "manual": "SSL Fusion User Guide (January 2021), kopie fullcompass.com/common/files/86617-FUSIONSSLUserGuide.pdf",
+   "note": "21 ovladačů; rozsahy Threshold/X-Over/Width/Space a pořadí na panelu manuál neuvádí."
   },
   {
    "id": "warmaudio.wa73eq",
@@ -460,7 +460,7 @@
    "format": "19\" 1U",
    "status": "plán",
    "manual": "",
-   "note": ""
+   "note": "Běh 30. 12. 19:16: oficiální manuál WA73-EQ nenalezen (nalezené kopie jsou WA73 bez EQ → profil warmaudio.wa73)."
   },
   {
    "id": "ua.610b",
@@ -621,6 +621,16 @@
    "status": "profil hotový – běh 30. 12. 10:16 (ua.2610, jen ruční zadání, rozmístění neověřené)",
    "manual": "UA Model 2-610 manual Rev. 1.2/WS (© 2007), kopie cf3.zzounds.com/media/2-610-manual-4274585670d809dcc49c7026bda3c532.pdf",
    "note": "2 × 10 ovladačů; Gain/Level popisky jen z obrázku. SOLO/610 a 6176 zůstávají v plánu (ua.610b)."
+  },
+  {
+   "id": "warmaudio.wa73",
+   "manufacturer": "Warm Audio",
+   "model": "WA73",
+   "kind": "preamp",
+   "format": "19\" (výška v manuálu neuvedena)",
+   "status": "profil hotový – běh 30. 12. 19:16 (warmaudio.wa73, jen ruční zadání, rozmístění neověřené)",
+   "manual": "Warm Audio WA73 manual (© 2018), kopie manuals.online/warm-audio/amplifier/wa73/user-manual/1nduj",
+   "note": "9 ovladačů (bez EQ); dB kroků zisku, rozsah Output a výška v U neověřeny. WA73-EQ (warmaudio.wa73eq) zůstává v plánu – manuál nenalezen."
   }
  ]
 }

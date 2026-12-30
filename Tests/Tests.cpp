@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 59 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 60 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -604,6 +604,15 @@ int main (int argc, char** argv)
             v.pos = 12; CHECK (pc != nullptr && rm::entryText (*pc->find ("mic_gain"), v) == "66 dB");
             v.pos = 3;  CHECK (pc != nullptr && rm::entryText (*pc->find ("hf_freq"), v) == "25 kHz");
             v.pos = 1;  CHECK (pc != nullptr && rm::entryText (*pc->find ("lf_freq"), v) == "60 Hz");
+        }
+        // beh 30. 12. 19:16: Warm Audio WA73 (manual (c) 2018, bez EQ), jen rucni zadani
+        {
+            auto* w7 = rm::findProfile ("warmaudio.wa73");
+            CHECK (w7 != nullptr && ! w7->layoutVerified && w7->sources.size() == 1 && rm::loadAsset (w7->image).isValid() && w7->controls.size() == 9);
+            CHECK (w7 != nullptr && w7->find ("hpf") != nullptr && w7->find ("hpf")->steps == 4 && w7->find ("tone") != nullptr && w7->find ("gain") != nullptr);
+            CHECK (w7 != nullptr && w7->find ("mf_freq") == nullptr && w7->find ("eq") == nullptr);   // WA73 nema EQ
+            rm::ControlValue v; v.known = true; v.pos = 3;
+            CHECK (w7 != nullptr && rm::entryText (*w7->find ("hpf"), v) == "300 Hz");
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -1905,9 +1914,11 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("kush.clariphonic"));
         e->browser.search.setText ("portico ii channel", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("rupertneve.portico2.ch"));
+        e->browser.search.setText ("wa73", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("warmaudio.wa73"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
-        CHECK (e->browser.visibleIds().size() == 11 && e->browser.visibleIds().contains ("rupertneve.portico2.ch") && e->browser.visibleIds().contains ("focusrite.isatwo") && e->browser.visibleIds().contains ("ua.2610") && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
+        CHECK (e->browser.visibleIds().size() == 12 && e->browser.visibleIds().contains ("warmaudio.wa73") && e->browser.visibleIds().contains ("rupertneve.portico2.ch") && e->browser.visibleIds().contains ("focusrite.isatwo") && e->browser.visibleIds().contains ("ua.2610") && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
         e->browser.kindBox.setSelectedId (1, juce::sendNotificationSync);
         e->browser.formatBox.setSelectedId (4, juce::sendNotificationSync);     // patchbaye (Samson, Neutrik, dbx PB-48, Behringer PX3000)
         CHECK (e->browser.visibleIds().size() == 4 && e->browser.visibleIds().contains ("dbx.pb48") && e->browser.visibleIds().contains ("behringer.px3000"));

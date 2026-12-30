@@ -2,6 +2,16 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-30 19:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Warm Audio WA73 (`warmaudio.wa73`, 1kanálový předzesilovač ve stylu 1073 **bez EQ**, 9 ovladačů): +48V, Polarity, Tone (transformátor 1:2 → 1:4, 1200 / 300 Ω), Line, Insert, Instrument, Input (červený, 22 poloh, celkem 80 dB), HI Pass 50/80/160/300 Hz (18 dB/okt, cívkový), Output. Zdroj: manuál „WA73, Single Channel British Microphone Preamplifier“ (© 2018 Warm Audio LLC), položky 1–11 s. 3–4 a Specifications, kopie manuals.online/warm-audio/amplifier/wa73/user-manual/1nduj (německá část té kopie patří k Tone Beast TB12 → nepoužita). Výška v U, dB kroků zisku, rozsah Output, poloha OFF u HI Pass → openQuestions.
+- **Zkoumáno a odloženo:** WA73-EQ – oficiální manuál nenalezen (nalezené kopie jsou WA73 bez EQ) → zůstává plán. Portico II Channel kompresor (s. 16–19): PDF rupertneve.com přesměruje na static1.squarespace.com a to načíst nešlo (oprávnění) → stále nedoplněno.
+- **Oprava databáze:** `ssl.fusion` měl v Data/hardware_db.json stav „plán“, profil ale existuje od 29. 12. → stav, manuál a poznámka doplněny (úkol „SSL Fusion – doplnit db“).
+- Builder `Tools/build_gear_2026_12_30j.py`, nápovědy ke všem 9 ovladačům, testy v Tests.cpp (profilů 59 → 60, předzesilovačů 11 → 12, HI Pass polohy, bez EQ, hledání „wa73“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 19276 kontrol OK, 0 selhalo (před: 19169); nápověda 809/809 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: Portico II kompresor (jiná kopie manuálu), Cranborne 500R8, ISA 428, Shadow Hills; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-30 17:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené), částečný:** Rupert Neve Designs Portico II Channel (`rupertneve.portico2.ch`, 19" 2U, 30 ovladačů): Mic Pre (MIC GAIN Line + 0–66 dB po 6 dB, TRIM ±6 dB, LINE, +48V, PHASE, MUTE), Filter (HPF 20–250 Hz 12 dB/okt, HPF IN, S/C HPF), EQ (ALL EQ IN, POST COMP; LF ±15 dB 35/60/100/220 Hz + IN + PEAK; LMF ±15 dB, Q 0,7–5, 70–1400 Hz; LMF/HMF IN; HMF ±15 dB, Q 0,7–5, 0,7–14 kHz; DE-ESS; HF ±15 dB 4,7/6,8/12/25 kHz + IN + PEAK), kompresor jen THRESHOLD −30 až +20 dB, RATIO 1,1:1–LIMIT, BLEND 0–100 %. Zdroj: Portico II Channel User Guide (titul „Operations Manual“), s. 4, 6, 10–15, rupertneve.com/s/porticoII-manual-print.pdf.
 - **Nedoděláno:** zbytek kompresoru (COMP IN, FF/FB, GAIN, ATTACK, RELEASE, FAST, SILK/SILK+, TEXTURE, s. 16–19) se z PDF nepodařilo přečíst doslovně (načtení skončilo u BLEND, kopie manuals.online neobsahuje) → v profilu chybí, v openQuestions; nevymýšleno. Rozpor „12-way“ × 13 poloh MIC GAIN a LINE jako tlačítko → openQuestions.
