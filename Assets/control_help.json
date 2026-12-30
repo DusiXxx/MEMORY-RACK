@@ -1089,6 +1089,51 @@
     "hpf": "HI Pass: horní propust 18 dB/okt – ořízne basy pod 50, 80, 160 nebo 300 Hz.",
     "output": "Output: výstupní úroveň. Tip: s vyšším ziskem Input a staženým Output předzesilovač víc „rozjedeš“ a dostaneš víc barvy, aniž přebudíš další přístroj."
    }
+  },
+  "focusrite.isa428": {
+   "source": "Focusrite ISA 428 MkII User Guide 1.1, s. 5–7 a 17 (fael-downloads-prod.focusrite.com/customer/prod/s3fs-public/downloads/ISA%20428%20MkII%20User%20Guide%201.1%20English%20-%20EN.pdf)",
+   "controls": {
+    "c1_input": "Input (kanál 1): volba zdroje – Mic (XLR vzadu), Line (vzadu, pevně 10 kΩ) nebo Instrument (jack vpředu).",
+    "c1_z_in": "Z In (kanál 1): vstupní impedance – mikrofon Low 600 Ω, ISA 110 1.4 kΩ, Med 2.4 kΩ, High 6.8 kΩ; nástroj High 2.4 MΩ / Low 470 kΩ. Mění charakter zdroje; Line neovlivní.",
+    "c1_range": "30–60 (kanál 1): přepne mikrofonní zisk z rozsahu 0–30 dB na 30–60 dB. Tip: před přepnutím stáhni Gain na minimum, ať nedostaneš skok hlasitosti.",
+    "c1_gain": "Gain (kanál 1): hrubý zisk po 10 dB. Mic: 0–30 dB, se 30–60 pak 30–60 dB. Line: −20 až +10 dB. Jemně se dorovná knobem Trim.",
+    "c1_trim": "Input Trim (kanál 1): plynulé doladění zisku – Mic 0 až +20 dB, Line až 20 dB navíc k Gain, Instrument +10 až +40 dB (u nástroje se zisk nastavuje jen tímto knobem).",
+    "c1_hpf_freq": "Filter (kanál 1): kmitočet horní propusti 16 Hz až 420 Hz (18 dB/okt). Účinkuje jen se zapnutým tlačítkem Filter. Tip: ořízne hukot a dunění pod zvoleným kmitočtem.",
+    "c1_filter": "Filter (kanál 1): zapne horní propust 18 dB/okt (kmitočet knobem Filter) pro zvolený vstup.",
+    "c1_insert": "Insert (kanál 1): zařadí signál z Insert Return do cesty před výstup. Insert Send je aktivní vždy (za ziskem a filtrem).",
+    "c1_p48": "+48V (kanál 1): fantomové napájení na mikrofonní XLR. Pozor: páskové a nesymetrické mikrofony může fantom poškodit.",
+    "c1_phase": "Phase (kanál 1): otočí polaritu zvoleného vstupu – např. při dvou mikrofonech na jednom zdroji.",
+    "c2_input": "Input (kanál 2): volba zdroje – Mic (XLR vzadu), Line (vzadu, pevně 10 kΩ) nebo Instrument (jack vpředu).",
+    "c2_z_in": "Z In (kanál 2): vstupní impedance – mikrofon Low 600 Ω, ISA 110 1.4 kΩ, Med 2.4 kΩ, High 6.8 kΩ; nástroj High 2.4 MΩ / Low 470 kΩ. Mění charakter zdroje; Line neovlivní.",
+    "c2_range": "30–60 (kanál 2): přepne mikrofonní zisk z rozsahu 0–30 dB na 30–60 dB. Tip: před přepnutím stáhni Gain na minimum, ať nedostaneš skok hlasitosti.",
+    "c2_gain": "Gain (kanál 2): hrubý zisk po 10 dB. Mic: 0–30 dB, se 30–60 pak 30–60 dB. Line: −20 až +10 dB. Jemně se dorovná knobem Trim.",
+    "c2_trim": "Input Trim (kanál 2): plynulé doladění zisku – Mic 0 až +20 dB, Line až 20 dB navíc k Gain, Instrument +10 až +40 dB (u nástroje se zisk nastavuje jen tímto knobem).",
+    "c2_hpf_freq": "Filter (kanál 2): kmitočet horní propusti 16 Hz až 420 Hz (18 dB/okt). Účinkuje jen se zapnutým tlačítkem Filter. Tip: ořízne hukot a dunění pod zvoleným kmitočtem.",
+    "c2_filter": "Filter (kanál 2): zapne horní propust 18 dB/okt (kmitočet knobem Filter) pro zvolený vstup.",
+    "c2_insert": "Insert (kanál 2): zařadí signál z Insert Return do cesty před výstup. Insert Send je aktivní vždy (za ziskem a filtrem).",
+    "c2_p48": "+48V (kanál 2): fantomové napájení na mikrofonní XLR. Pozor: páskové a nesymetrické mikrofony může fantom poškodit.",
+    "c2_phase": "Phase (kanál 2): otočí polaritu zvoleného vstupu – např. při dvou mikrofonech na jednom zdroji.",
+    "c3_input": "Input (kanál 3): volba zdroje – Mic (XLR vzadu), Line (vzadu, pevně 10 kΩ) nebo Instrument (jack vpředu).",
+    "c3_z_in": "Z In (kanál 3): vstupní impedance – mikrofon Low 600 Ω, ISA 110 1.4 kΩ, Med 2.4 kΩ, High 6.8 kΩ; nástroj High 2.4 MΩ / Low 470 kΩ. Mění charakter zdroje; Line neovlivní.",
+    "c3_range": "30–60 (kanál 3): přepne mikrofonní zisk z rozsahu 0–30 dB na 30–60 dB. Tip: před přepnutím stáhni Gain na minimum, ať nedostaneš skok hlasitosti.",
+    "c3_gain": "Gain (kanál 3): hrubý zisk po 10 dB. Mic: 0–30 dB, se 30–60 pak 30–60 dB. Line: −20 až +10 dB. Jemně se dorovná knobem Trim.",
+    "c3_trim": "Input Trim (kanál 3): plynulé doladění zisku – Mic 0 až +20 dB, Line až 20 dB navíc k Gain, Instrument +10 až +40 dB (u nástroje se zisk nastavuje jen tímto knobem).",
+    "c3_hpf_freq": "Filter (kanál 3): kmitočet horní propusti 16 Hz až 420 Hz (18 dB/okt). Účinkuje jen se zapnutým tlačítkem Filter. Tip: ořízne hukot a dunění pod zvoleným kmitočtem.",
+    "c3_filter": "Filter (kanál 3): zapne horní propust 18 dB/okt (kmitočet knobem Filter) pro zvolený vstup.",
+    "c3_insert": "Insert (kanál 3): zařadí signál z Insert Return do cesty před výstup. Insert Send je aktivní vždy (za ziskem a filtrem).",
+    "c3_p48": "+48V (kanál 3): fantomové napájení na mikrofonní XLR. Pozor: páskové a nesymetrické mikrofony může fantom poškodit.",
+    "c3_phase": "Phase (kanál 3): otočí polaritu zvoleného vstupu – např. při dvou mikrofonech na jednom zdroji.",
+    "c4_input": "Input (kanál 4): volba zdroje – Mic (XLR vzadu), Line (vzadu, pevně 10 kΩ) nebo Instrument (jack vpředu).",
+    "c4_z_in": "Z In (kanál 4): vstupní impedance – mikrofon Low 600 Ω, ISA 110 1.4 kΩ, Med 2.4 kΩ, High 6.8 kΩ; nástroj High 2.4 MΩ / Low 470 kΩ. Mění charakter zdroje; Line neovlivní.",
+    "c4_range": "30–60 (kanál 4): přepne mikrofonní zisk z rozsahu 0–30 dB na 30–60 dB. Tip: před přepnutím stáhni Gain na minimum, ať nedostaneš skok hlasitosti.",
+    "c4_gain": "Gain (kanál 4): hrubý zisk po 10 dB. Mic: 0–30 dB, se 30–60 pak 30–60 dB. Line: −20 až +10 dB. Jemně se dorovná knobem Trim.",
+    "c4_trim": "Input Trim (kanál 4): plynulé doladění zisku – Mic 0 až +20 dB, Line až 20 dB navíc k Gain, Instrument +10 až +40 dB (u nástroje se zisk nastavuje jen tímto knobem).",
+    "c4_hpf_freq": "Filter (kanál 4): kmitočet horní propusti 16 Hz až 420 Hz (18 dB/okt). Účinkuje jen se zapnutým tlačítkem Filter. Tip: ořízne hukot a dunění pod zvoleným kmitočtem.",
+    "c4_filter": "Filter (kanál 4): zapne horní propust 18 dB/okt (kmitočet knobem Filter) pro zvolený vstup.",
+    "c4_insert": "Insert (kanál 4): zařadí signál z Insert Return do cesty před výstup. Insert Send je aktivní vždy (za ziskem a filtrem).",
+    "c4_p48": "+48V (kanál 4): fantomové napájení na mikrofonní XLR. Pozor: páskové a nesymetrické mikrofony může fantom poškodit.",
+    "c4_phase": "Phase (kanál 4): otočí polaritu zvoleného vstupu – např. při dvou mikrofonech na jednom zdroji."
+   }
   }
  }
 }

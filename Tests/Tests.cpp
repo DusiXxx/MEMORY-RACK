@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 60 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 61 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -613,6 +613,15 @@ int main (int argc, char** argv)
             CHECK (w7 != nullptr && w7->find ("mf_freq") == nullptr && w7->find ("eq") == nullptr);   // WA73 nema EQ
             rm::ControlValue v; v.known = true; v.pos = 3;
             CHECK (w7 != nullptr && rm::entryText (*w7->find ("hpf"), v) == "300 Hz");
+        }
+        // beh 30. 12. 21:16: Focusrite ISA 428 MkII (User Guide 1.1), jen rucni zadani
+        {
+            auto* f4 = rm::findProfile ("focusrite.isa428");
+            CHECK (f4 != nullptr && ! f4->layoutVerified && f4->sources.size() == 1 && rm::loadAsset (f4->image).isValid() && f4->controls.size() == 40);
+            CHECK (f4 != nullptr && f4->find ("c4_gain") != nullptr && f4->find ("c4_gain")->steps == 4 && f4->find ("c1_z_in") != nullptr && f4->find ("c1_z_in")->steps == 4 && f4->find ("c5_gain") == nullptr);
+            rm::ControlValue v; v.known = true; v.pos = 3;
+            CHECK (f4 != nullptr && rm::entryText (*f4->find ("c3_z_in"), v) == "High 6.8 kΩ");
+            v.pos = 1; CHECK (f4 != nullptr && rm::entryText (*f4->find ("c2_input"), v) == "Line");
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -1914,11 +1923,13 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("kush.clariphonic"));
         e->browser.search.setText ("portico ii channel", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("rupertneve.portico2.ch"));
+        e->browser.search.setText ("isa 428", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("focusrite.isa428"));
         e->browser.search.setText ("wa73", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("warmaudio.wa73"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
-        CHECK (e->browser.visibleIds().size() == 12 && e->browser.visibleIds().contains ("warmaudio.wa73") && e->browser.visibleIds().contains ("rupertneve.portico2.ch") && e->browser.visibleIds().contains ("focusrite.isatwo") && e->browser.visibleIds().contains ("ua.2610") && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
+        CHECK (e->browser.visibleIds().size() == 13 && e->browser.visibleIds().contains ("focusrite.isa428") && e->browser.visibleIds().contains ("warmaudio.wa73") && e->browser.visibleIds().contains ("rupertneve.portico2.ch") && e->browser.visibleIds().contains ("focusrite.isatwo") && e->browser.visibleIds().contains ("ua.2610") && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
         e->browser.kindBox.setSelectedId (1, juce::sendNotificationSync);
         e->browser.formatBox.setSelectedId (4, juce::sendNotificationSync);     // patchbaye (Samson, Neutrik, dbx PB-48, Behringer PX3000)
         CHECK (e->browser.visibleIds().size() == 4 && e->browser.visibleIds().contains ("dbx.pb48") && e->browser.visibleIds().contains ("behringer.px3000"));

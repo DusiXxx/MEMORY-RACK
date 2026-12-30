@@ -478,9 +478,9 @@
    "model": "ISA One / ISA 428",
    "kind": "preamp",
    "format": "19\"",
-   "status": "ISA Two: profil focusrite.isatwo hotový – běh 30. 12. 13:16 (jen ruční zadání, rozmístění neověřené); ISA One / ISA 428 plán",
-   "manual": "Focusrite ISA Two User Guide v2.0, fael-downloads-prod.focusrite.com/customer/prod/downloads/isa_two_user_guide_v2_en.pdf",
-   "note": "20 ovladačů; rozpor výšky 1U (s. 8) × 88 mm (s. 13) v openQuestions. Běh 30. 12. 15:16: ISA One (User Guide v1.2, FA0187-04, s. 11) je volně stojící skříňka 220 mm šířky s madlem, bez 19\" montáže → nebráno (stejně jako UA SOLO/610)."
+   "status": "ISA Two: profil focusrite.isatwo hotový – běh 30. 12. 13:16; ISA 428 MkII: profil focusrite.isa428 hotový – běh 30. 12. 21:16 (oba jen ruční zadání, rozmístění neověřené); ISA One nebráno (není 19\")",
+   "manual": "Focusrite ISA Two User Guide v2.0, fael-downloads-prod.focusrite.com/customer/prod/downloads/isa_two_user_guide_v2_en.pdf; ISA 428 MkII User Guide 1.1, fael-downloads-prod.focusrite.com/customer/prod/s3fs-public/downloads/ISA%20428%20MkII%20User%20Guide%201.1%20English%20-%20EN.pdf",
+   "note": "20 ovladačů; rozpor výšky 1U (s. 8) × 88 mm (s. 13) v openQuestions. Běh 30. 12. 15:16: ISA One (User Guide v1.2, FA0187-04, s. 11) je volně stojící skříňka 220 mm šířky s madlem, bez 19\" montáže → nebráno (stejně jako UA SOLO/610). ISA 428 MkII: 40 ovladačů (4 kanály), filtr 16–420 Hz × „75 Hz knee“ (s. 17) v openQuestions."
   },
   {
    "id": "dbx.pb48",

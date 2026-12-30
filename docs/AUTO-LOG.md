@@ -2,6 +2,14 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-30 21:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Focusrite ISA 428 MkII (`focusrite.isa428`, 4kanálový mikrofonní předzesilovač, 19" 2U, 40 ovladačů): na kanál Input (Mic / Line / Instrument), Z In (Low 600 Ω, ISA 110 1.4 kΩ, Med 2.4 kΩ, High 6.8 kΩ; u nástroje High 2.4 MΩ / Low 470 kΩ), 30–60, Gain po 10 dB (Mic 0–30 / 30–60 dB, Line −20 až +10 dB), Input Trim (Mic 0 až +20 dB, Instrument +10 až +40 dB), Filter Frequency 16–420 Hz (18 dB/okt) + Filter, Insert, +48V, Phase. Zdroj: ISA 428 MkII User Guide 1.1 English (FA0438-03), s. 4–7, 10, 17, fael-downloads-prod.focusrite.com/customer/prod/s3fs-public/downloads/ISA%20428%20MkII%20User%20Guide%201.1%20English%20-%20EN.pdf. Rozpor filtru 16–420 Hz (s. 6) × „75 Hz knee“ (s. 17), typ prvků Input/Gain, rozmístění, karta A-D (Clock/Ext – typ ovladačů neuveden, neukládá se) → openQuestions.
+- Builder `Tools/build_gear_2026_12_30k.py`, nápovědy ke všem 40 ovladačům, Data/hardware_db.json (focusrite.isa: ISA 428 hotovo), testy v Tests.cpp (profilů 60 → 61, předzesilovačů 12 → 13, polohy Z In/Input, hledání „isa 428“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 20975 kontrol OK, 0 selhalo (předchozí záznam 19276; číslo zahrnuje i nové kontroly); nápověda 849/849 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: Cranborne 500R8, kompresor Portico II Channel (jiná kopie manuálu), Dangerous BAX EQ; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-30 19:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Warm Audio WA73 (`warmaudio.wa73`, 1kanálový předzesilovač ve stylu 1073 **bez EQ**, 9 ovladačů): +48V, Polarity, Tone (transformátor 1:2 → 1:4, 1200 / 300 Ω), Line, Insert, Instrument, Input (červený, 22 poloh, celkem 80 dB), HI Pass 50/80/160/300 Hz (18 dB/okt, cívkový), Output. Zdroj: manuál „WA73, Single Channel British Microphone Preamplifier“ (© 2018 Warm Audio LLC), položky 1–11 s. 3–4 a Specifications, kopie manuals.online/warm-audio/amplifier/wa73/user-manual/1nduj (německá část té kopie patří k Tone Beast TB12 → nepoužita). Výška v U, dB kroků zisku, rozsah Output, poloha OFF u HI Pass → openQuestions.
 - **Zkoumáno a odloženo:** WA73-EQ – oficiální manuál nenalezen (nalezené kopie jsou WA73 bez EQ) → zůstává plán. Portico II Channel kompresor (s. 16–19): PDF rupertneve.com přesměruje na static1.squarespace.com a to načíst nešlo (oprávnění) → stále nedoplněno.

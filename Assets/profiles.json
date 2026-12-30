@@ -23522,6 +23522,1029 @@
      }
     }
    ]
+  },
+  {
+   "id": "focusrite.isa428",
+   "name": "Focusrite ISA 428 MkII",
+   "manufacturer": "Focusrite",
+   "formFactor": "19\" 2U",
+   "kind": "preamp",
+   "category": "mixing",
+   "w": 2400,
+   "h": 442,
+   "image": "isa428_rack.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle ISA 428 MkII User Guide 1.1, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "Focusrite ISA 428 MkII User Guide 1.1 (English, FA0438-03), Introduction s. 4, Channel Controls s. 5–7, Physical Characteristics s. 10, Specifications s. 17; fael-downloads-prod.focusrite.com/customer/prod/s3fs-public/downloads/ISA%20428%20MkII%20User%20Guide%201.1%20English%20-%20EN.pdf (čteno 30. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Horní propust: s. 6 uvádí rozsah 16–420 Hz, Specifications s. 17 „75 Hz knee frequency, 18 dB/octave“ – manuál to nevysvětluje; v profilu 16–420 Hz.",
+    "Z In u nástrojového vstupu má jen 2 polohy (High 2.4 MΩ / Low 470 kΩ, s. 17 překlep „kHz“); profil ukládá 4 mikrofonní polohy.",
+    "Typ prvků Input (tlačítko) a Gain („turned to minimum“) text neupřesňuje; Trim a Filter jako plynulé knoby bez stupnice.",
+    "Volitelná karta A-D (Clock 44.1–192 kHz, Ext, Lock LED): typ ovladačů manuál neuvádí → neukládá se.",
+    "Rozmístění ovladačů (pořadí zleva doprava) manuál neuvádí – kresba orientační. Power, Instrument jacky a LED metry se neukládají."
+   ],
+   "controls": [
+    {
+     "id": "c1_input",
+     "name": "Input",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Mic",
+      "Line",
+      "Instrument"
+     ],
+     "verified": false,
+     "note": "Input: tlačítko krokuje zdroj Mic / Line / Instrument (s. 5; kanál 1).",
+     "x": 190,
+     "y": 200,
+     "r": 18,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c1_z_in",
+     "name": "Z In",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "Low 600 Ω",
+      "ISA 110 1.4 kΩ",
+      "Med 2.4 kΩ",
+      "High 6.8 kΩ"
+     ],
+     "verified": false,
+     "note": "Z In: u mikrofonu tlačítko krokuje Low 600 Ω, ISA 110 1.4 kΩ, Med 2.4 kΩ, High 6.8 kΩ; u Instrument přepíná High 2.4 MΩ / Low 470 kΩ; Line pevně 10 kΩ (s. 6; kanál 1).",
+     "x": 270,
+     "y": 200,
+     "r": 18,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c1_range",
+     "name": "30–60",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "30–60: přepne rozsah zisku mikrofonu z 0–30 dB na 30–60 dB (s. 5–6; kanál 1). Před stiskem dát Gain na minimum.",
+     "verified": true,
+     "x": 350,
+     "y": 200,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        350,
+        200
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c1_gain",
+     "name": "Gain",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "0 / 30 dB",
+      "10 / 40 dB",
+      "20 / 50 dB",
+      "30 / 60 dB"
+     ],
+     "verified": false,
+     "note": "Gain: stupňový zisk po 10 dB – Mic 0–30 dB, se stisknutým 30–60 pak 30–60 dB; Line −20 až +10 dB (s. 5; kanál 1). Text neuvádí výslovně, že jde o otočný přepínač.",
+     "x": 470,
+     "y": 200,
+     "r": 38,
+     "angleMin": -90,
+     "angleMax": 90,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c1_trim",
+     "name": "Input Trim",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "0 dB",
+     "maxLabel": "+20 dB",
+     "verified": true,
+     "note": "Input Trim: plynulé doladění zisku – Mic 0 až +20 dB, Line až 20 dB, Instrument +10 až +40 dB (s. 5–6; kanál 1).",
+     "x": 590,
+     "y": 210,
+     "r": 28,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "c1_hpf_freq",
+     "name": "Filter Frequency",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "16 Hz",
+     "maxLabel": "420 Hz",
+     "verified": true,
+     "note": "High Pass Filter: kmitočet zlomu horní propusti 16 Hz až 420 Hz, 18 dB/okt (s. 6; kanál 1).",
+     "x": 470,
+     "y": 340,
+     "r": 28,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "c1_p48",
+     "name": "+48V",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "+48V: fantomové napájení jen na mikrofonní XLR; Line ani Instrument neovlivní (s. 6); kanál 1.",
+     "verified": true,
+     "x": 190,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        190,
+        340
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c1_phase",
+     "name": "Phase",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "Phase: otočí polaritu zvoleného vstupu (s. 6); kanál 1.",
+     "verified": true,
+     "x": 270,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        270,
+        340
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c1_filter",
+     "name": "Filter",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "Filter: zařadí horní propust 18 dB/okt do cesty zvoleného vstupu (s. 6); kanál 1.",
+     "verified": true,
+     "x": 350,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        350,
+        340
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c1_insert",
+     "name": "Insert",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "Insert: vloží signál z Insert Return do cesty před výstup (s. 6); kanál 1.",
+     "verified": true,
+     "x": 590,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        590,
+        340
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c2_input",
+     "name": "Input",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Mic",
+      "Line",
+      "Instrument"
+     ],
+     "verified": false,
+     "note": "Input: tlačítko krokuje zdroj Mic / Line / Instrument (s. 5; kanál 2).",
+     "x": 710,
+     "y": 200,
+     "r": 18,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c2_z_in",
+     "name": "Z In",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "Low 600 Ω",
+      "ISA 110 1.4 kΩ",
+      "Med 2.4 kΩ",
+      "High 6.8 kΩ"
+     ],
+     "verified": false,
+     "note": "Z In: u mikrofonu tlačítko krokuje Low 600 Ω, ISA 110 1.4 kΩ, Med 2.4 kΩ, High 6.8 kΩ; u Instrument přepíná High 2.4 MΩ / Low 470 kΩ; Line pevně 10 kΩ (s. 6; kanál 2).",
+     "x": 790,
+     "y": 200,
+     "r": 18,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c2_range",
+     "name": "30–60",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "30–60: přepne rozsah zisku mikrofonu z 0–30 dB na 30–60 dB (s. 5–6; kanál 2). Před stiskem dát Gain na minimum.",
+     "verified": true,
+     "x": 870,
+     "y": 200,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        870,
+        200
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c2_gain",
+     "name": "Gain",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "0 / 30 dB",
+      "10 / 40 dB",
+      "20 / 50 dB",
+      "30 / 60 dB"
+     ],
+     "verified": false,
+     "note": "Gain: stupňový zisk po 10 dB – Mic 0–30 dB, se stisknutým 30–60 pak 30–60 dB; Line −20 až +10 dB (s. 5; kanál 2). Text neuvádí výslovně, že jde o otočný přepínač.",
+     "x": 990,
+     "y": 200,
+     "r": 38,
+     "angleMin": -90,
+     "angleMax": 90,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c2_trim",
+     "name": "Input Trim",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "0 dB",
+     "maxLabel": "+20 dB",
+     "verified": true,
+     "note": "Input Trim: plynulé doladění zisku – Mic 0 až +20 dB, Line až 20 dB, Instrument +10 až +40 dB (s. 5–6; kanál 2).",
+     "x": 1110,
+     "y": 210,
+     "r": 28,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "c2_hpf_freq",
+     "name": "Filter Frequency",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "16 Hz",
+     "maxLabel": "420 Hz",
+     "verified": true,
+     "note": "High Pass Filter: kmitočet zlomu horní propusti 16 Hz až 420 Hz, 18 dB/okt (s. 6; kanál 2).",
+     "x": 990,
+     "y": 340,
+     "r": 28,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "c2_p48",
+     "name": "+48V",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "+48V: fantomové napájení jen na mikrofonní XLR; Line ani Instrument neovlivní (s. 6); kanál 2.",
+     "verified": true,
+     "x": 710,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        710,
+        340
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c2_phase",
+     "name": "Phase",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "Phase: otočí polaritu zvoleného vstupu (s. 6); kanál 2.",
+     "verified": true,
+     "x": 790,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        790,
+        340
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c2_filter",
+     "name": "Filter",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "Filter: zařadí horní propust 18 dB/okt do cesty zvoleného vstupu (s. 6); kanál 2.",
+     "verified": true,
+     "x": 870,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        870,
+        340
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c2_insert",
+     "name": "Insert",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "Insert: vloží signál z Insert Return do cesty před výstup (s. 6); kanál 2.",
+     "verified": true,
+     "x": 1110,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1110,
+        340
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c3_input",
+     "name": "Input",
+     "group": "Channel 3",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Mic",
+      "Line",
+      "Instrument"
+     ],
+     "verified": false,
+     "note": "Input: tlačítko krokuje zdroj Mic / Line / Instrument (s. 5; kanál 3).",
+     "x": 1230,
+     "y": 200,
+     "r": 18,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c3_z_in",
+     "name": "Z In",
+     "group": "Channel 3",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "Low 600 Ω",
+      "ISA 110 1.4 kΩ",
+      "Med 2.4 kΩ",
+      "High 6.8 kΩ"
+     ],
+     "verified": false,
+     "note": "Z In: u mikrofonu tlačítko krokuje Low 600 Ω, ISA 110 1.4 kΩ, Med 2.4 kΩ, High 6.8 kΩ; u Instrument přepíná High 2.4 MΩ / Low 470 kΩ; Line pevně 10 kΩ (s. 6; kanál 3).",
+     "x": 1310,
+     "y": 200,
+     "r": 18,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c3_range",
+     "name": "30–60",
+     "group": "Channel 3",
+     "type": "button",
+     "note": "30–60: přepne rozsah zisku mikrofonu z 0–30 dB na 30–60 dB (s. 5–6; kanál 3). Před stiskem dát Gain na minimum.",
+     "verified": true,
+     "x": 1390,
+     "y": 200,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1390,
+        200
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c3_gain",
+     "name": "Gain",
+     "group": "Channel 3",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "0 / 30 dB",
+      "10 / 40 dB",
+      "20 / 50 dB",
+      "30 / 60 dB"
+     ],
+     "verified": false,
+     "note": "Gain: stupňový zisk po 10 dB – Mic 0–30 dB, se stisknutým 30–60 pak 30–60 dB; Line −20 až +10 dB (s. 5; kanál 3). Text neuvádí výslovně, že jde o otočný přepínač.",
+     "x": 1510,
+     "y": 200,
+     "r": 38,
+     "angleMin": -90,
+     "angleMax": 90,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c3_trim",
+     "name": "Input Trim",
+     "group": "Channel 3",
+     "type": "knob",
+     "minLabel": "0 dB",
+     "maxLabel": "+20 dB",
+     "verified": true,
+     "note": "Input Trim: plynulé doladění zisku – Mic 0 až +20 dB, Line až 20 dB, Instrument +10 až +40 dB (s. 5–6; kanál 3).",
+     "x": 1630,
+     "y": 210,
+     "r": 28,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "c3_hpf_freq",
+     "name": "Filter Frequency",
+     "group": "Channel 3",
+     "type": "knob",
+     "minLabel": "16 Hz",
+     "maxLabel": "420 Hz",
+     "verified": true,
+     "note": "High Pass Filter: kmitočet zlomu horní propusti 16 Hz až 420 Hz, 18 dB/okt (s. 6; kanál 3).",
+     "x": 1510,
+     "y": 340,
+     "r": 28,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "c3_p48",
+     "name": "+48V",
+     "group": "Channel 3",
+     "type": "button",
+     "note": "+48V: fantomové napájení jen na mikrofonní XLR; Line ani Instrument neovlivní (s. 6); kanál 3.",
+     "verified": true,
+     "x": 1230,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1230,
+        340
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c3_phase",
+     "name": "Phase",
+     "group": "Channel 3",
+     "type": "button",
+     "note": "Phase: otočí polaritu zvoleného vstupu (s. 6); kanál 3.",
+     "verified": true,
+     "x": 1310,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1310,
+        340
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c3_filter",
+     "name": "Filter",
+     "group": "Channel 3",
+     "type": "button",
+     "note": "Filter: zařadí horní propust 18 dB/okt do cesty zvoleného vstupu (s. 6); kanál 3.",
+     "verified": true,
+     "x": 1390,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1390,
+        340
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c3_insert",
+     "name": "Insert",
+     "group": "Channel 3",
+     "type": "button",
+     "note": "Insert: vloží signál z Insert Return do cesty před výstup (s. 6); kanál 3.",
+     "verified": true,
+     "x": 1630,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1630,
+        340
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c4_input",
+     "name": "Input",
+     "group": "Channel 4",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Mic",
+      "Line",
+      "Instrument"
+     ],
+     "verified": false,
+     "note": "Input: tlačítko krokuje zdroj Mic / Line / Instrument (s. 5; kanál 4).",
+     "x": 1750,
+     "y": 200,
+     "r": 18,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c4_z_in",
+     "name": "Z In",
+     "group": "Channel 4",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "Low 600 Ω",
+      "ISA 110 1.4 kΩ",
+      "Med 2.4 kΩ",
+      "High 6.8 kΩ"
+     ],
+     "verified": false,
+     "note": "Z In: u mikrofonu tlačítko krokuje Low 600 Ω, ISA 110 1.4 kΩ, Med 2.4 kΩ, High 6.8 kΩ; u Instrument přepíná High 2.4 MΩ / Low 470 kΩ; Line pevně 10 kΩ (s. 6; kanál 4).",
+     "x": 1830,
+     "y": 200,
+     "r": 18,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c4_range",
+     "name": "30–60",
+     "group": "Channel 4",
+     "type": "button",
+     "note": "30–60: přepne rozsah zisku mikrofonu z 0–30 dB na 30–60 dB (s. 5–6; kanál 4). Před stiskem dát Gain na minimum.",
+     "verified": true,
+     "x": 1910,
+     "y": 200,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1910,
+        200
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c4_gain",
+     "name": "Gain",
+     "group": "Channel 4",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "0 / 30 dB",
+      "10 / 40 dB",
+      "20 / 50 dB",
+      "30 / 60 dB"
+     ],
+     "verified": false,
+     "note": "Gain: stupňový zisk po 10 dB – Mic 0–30 dB, se stisknutým 30–60 pak 30–60 dB; Line −20 až +10 dB (s. 5; kanál 4). Text neuvádí výslovně, že jde o otočný přepínač.",
+     "x": 2030,
+     "y": 200,
+     "r": 38,
+     "angleMin": -90,
+     "angleMax": 90,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "c4_trim",
+     "name": "Input Trim",
+     "group": "Channel 4",
+     "type": "knob",
+     "minLabel": "0 dB",
+     "maxLabel": "+20 dB",
+     "verified": true,
+     "note": "Input Trim: plynulé doladění zisku – Mic 0 až +20 dB, Line až 20 dB, Instrument +10 až +40 dB (s. 5–6; kanál 4).",
+     "x": 2150,
+     "y": 210,
+     "r": 28,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "c4_hpf_freq",
+     "name": "Filter Frequency",
+     "group": "Channel 4",
+     "type": "knob",
+     "minLabel": "16 Hz",
+     "maxLabel": "420 Hz",
+     "verified": true,
+     "note": "High Pass Filter: kmitočet zlomu horní propusti 16 Hz až 420 Hz, 18 dB/okt (s. 6; kanál 4).",
+     "x": 2030,
+     "y": 340,
+     "r": 28,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "c4_p48",
+     "name": "+48V",
+     "group": "Channel 4",
+     "type": "button",
+     "note": "+48V: fantomové napájení jen na mikrofonní XLR; Line ani Instrument neovlivní (s. 6); kanál 4.",
+     "verified": true,
+     "x": 1750,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1750,
+        340
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c4_phase",
+     "name": "Phase",
+     "group": "Channel 4",
+     "type": "button",
+     "note": "Phase: otočí polaritu zvoleného vstupu (s. 6); kanál 4.",
+     "verified": true,
+     "x": 1830,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1830,
+        340
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c4_filter",
+     "name": "Filter",
+     "group": "Channel 4",
+     "type": "button",
+     "note": "Filter: zařadí horní propust 18 dB/okt do cesty zvoleného vstupu (s. 6); kanál 4.",
+     "verified": true,
+     "x": 1910,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1910,
+        340
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "c4_insert",
+     "name": "Insert",
+     "group": "Channel 4",
+     "type": "button",
+     "note": "Insert: vloží signál z Insert Return do cesty před výstup (s. 6); kanál 4.",
+     "verified": true,
+     "x": 2150,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2150,
+        340
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }
