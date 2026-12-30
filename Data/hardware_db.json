@@ -420,7 +420,7 @@
    "format": "19\" 1U",
    "status": "plán",
    "manual": "",
-   "note": ""
+   "note": "Běh 30. 12. 23:16: User Guide rev. 4.0 (duben 2013, vintageking.com/cdn/shop/files/bax-manual-v4.pdf) ani Chop Shop PDF neuvádí kmitočty filtrů/shelfů ani rozsah zisku (jen na potisku); Front Panel PDF a Recall Sheet z dangerousmusic.com/bax-eq-downloads bez odkazu → nebráno."
   },
   {
    "id": "chandler.tg1",
@@ -508,9 +508,9 @@
    "model": "500R8",
    "kind": "500 rack / interface",
    "format": "19\" 2U",
-   "status": "plán",
-   "manual": "",
-   "note": ""
+   "status": "profil cranborne.500r8 hotový – běh 30. 12. 23:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Cranborne Audio 500R8 User Manual (© 2024), kmraudio.com/cdn/shop/files/500R8_User_Manual_30_04_24.pdf",
+   "note": "44 ovladačů (8 slotů × Source/Chain/Mix/Pan + monitor sekce); Slot Bypass (rozpor čelní panel × backplane) a výška 4U v openQuestions."
   },
   {
    "id": "api.lunchbox",

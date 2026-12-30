@@ -24545,6 +24545,1058 @@
      }
     }
    ]
+  },
+  {
+   "id": "cranborne.500r8",
+   "name": "Cranborne Audio 500R8",
+   "manufacturer": "Cranborne Audio",
+   "formFactor": "19\" 4U",
+   "kind": "other",
+   "category": "mixing",
+   "w": 2400,
+   "h": 884,
+   "image": "500r8_rack.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle 500R8 User Manual (© 2024), rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "Cranborne Audio 500R8 User Manual (© 2024 Cranborne Audio Ltd), Front Panel s. 6, Getting Started s. 12–13, slot Source / Chain / Bypass s. 17–19, Summing Mixer s. 21, Aux & Monitor s. 22–24, Monitor Controller s. 25–26, Talkback s. 27, tipy s. 42–43; kmraudio.com/cdn/shop/files/500R8_User_Manual_30_04_24.pdf (čteno 30. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Výška 4U (185 mm) je z části manuálu s. 56, která nebyla přečtena doslovně – ověřit.",
+    "Typ ovladačů (otočný / páčka) manuál u Source, Chain, DAW Select ani u knobů výslovně neuvádí; Source uložen jako 3polohový volič.",
+    "Slot Bypass: s. 6 ho řadí na čelní panel, s. 17 a 38 ho umisťují u backplane konektoru slotu → neukládá se.",
+    "Počet přepínačů DAW Select (jeden na Aux a jeden na Monitor) manuál výslovně neuvádí; rozsah Monitor/Aux Level neuveden.",
+    "Rozmístění ovladačů (pořadí, poloha monitor sekce) manuál neuvádí – kresba orientační. Power, LED metr a sluchátkové jacky se neukládají."
+   ],
+   "controls": [
+    {
+     "id": "s1_source",
+     "name": "Source",
+     "group": "Slot 1",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "C.A.S.T.",
+      "ANLG",
+      "USB"
+     ],
+     "verified": false,
+     "note": "Source: co jde do vstupu modulu – C.A.S.T., ANLG (analog) nebo USB (s. 18; slot 1). Typ přepínače manuál neuvádí.",
+     "x": 160,
+     "y": 580,
+     "r": 18,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "s1_chain",
+     "name": "Chain",
+     "group": "Slot 1",
+     "type": "button",
+     "note": "Chain: přebije Source a pošle do slotu výstup předchozího slotu (zleva doprava), řetězy 2, 4 nebo 8 (s. 19; slot 1).",
+     "verified": true,
+     "x": 250,
+     "y": 580,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        250,
+        580
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "s1_mix",
+     "name": "Mix Level",
+     "group": "Slot 1",
+     "type": "knob",
+     "minLabel": "−∞",
+     "maxLabel": "+10 dB",
+     "verified": true,
+     "note": "Mix Level: úroveň slotu do sumačního mixu, −∞ až +10 dB (s. 21; slot 1).",
+     "x": 205,
+     "y": 690,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "s1_pan",
+     "name": "Pan",
+     "group": "Slot 1",
+     "type": "knob",
+     "minLabel": "L",
+     "maxLabel": "R",
+     "verified": true,
+     "note": "Pan: panoráma slotu v sumačním mixu, aretace uprostřed, pan law −4,5 dB (s. 21; slot 1).",
+     "x": 205,
+     "y": 800,
+     "r": 22,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     },
+     "centreLabel": "C"
+    },
+    {
+     "id": "s2_source",
+     "name": "Source",
+     "group": "Slot 2",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "C.A.S.T.",
+      "ANLG",
+      "USB"
+     ],
+     "verified": false,
+     "note": "Source: co jde do vstupu modulu – C.A.S.T., ANLG (analog) nebo USB (s. 18; slot 2). Typ přepínače manuál neuvádí.",
+     "x": 370,
+     "y": 580,
+     "r": 18,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "s2_chain",
+     "name": "Chain",
+     "group": "Slot 2",
+     "type": "button",
+     "note": "Chain: přebije Source a pošle do slotu výstup předchozího slotu (zleva doprava), řetězy 2, 4 nebo 8 (s. 19; slot 2).",
+     "verified": true,
+     "x": 460,
+     "y": 580,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        460,
+        580
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "s2_mix",
+     "name": "Mix Level",
+     "group": "Slot 2",
+     "type": "knob",
+     "minLabel": "−∞",
+     "maxLabel": "+10 dB",
+     "verified": true,
+     "note": "Mix Level: úroveň slotu do sumačního mixu, −∞ až +10 dB (s. 21; slot 2).",
+     "x": 415,
+     "y": 690,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "s2_pan",
+     "name": "Pan",
+     "group": "Slot 2",
+     "type": "knob",
+     "minLabel": "L",
+     "maxLabel": "R",
+     "verified": true,
+     "note": "Pan: panoráma slotu v sumačním mixu, aretace uprostřed, pan law −4,5 dB (s. 21; slot 2).",
+     "x": 415,
+     "y": 800,
+     "r": 22,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     },
+     "centreLabel": "C"
+    },
+    {
+     "id": "s3_source",
+     "name": "Source",
+     "group": "Slot 3",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "C.A.S.T.",
+      "ANLG",
+      "USB"
+     ],
+     "verified": false,
+     "note": "Source: co jde do vstupu modulu – C.A.S.T., ANLG (analog) nebo USB (s. 18; slot 3). Typ přepínače manuál neuvádí.",
+     "x": 580,
+     "y": 580,
+     "r": 18,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "s3_chain",
+     "name": "Chain",
+     "group": "Slot 3",
+     "type": "button",
+     "note": "Chain: přebije Source a pošle do slotu výstup předchozího slotu (zleva doprava), řetězy 2, 4 nebo 8 (s. 19; slot 3).",
+     "verified": true,
+     "x": 670,
+     "y": 580,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        670,
+        580
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "s3_mix",
+     "name": "Mix Level",
+     "group": "Slot 3",
+     "type": "knob",
+     "minLabel": "−∞",
+     "maxLabel": "+10 dB",
+     "verified": true,
+     "note": "Mix Level: úroveň slotu do sumačního mixu, −∞ až +10 dB (s. 21; slot 3).",
+     "x": 625,
+     "y": 690,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "s3_pan",
+     "name": "Pan",
+     "group": "Slot 3",
+     "type": "knob",
+     "minLabel": "L",
+     "maxLabel": "R",
+     "verified": true,
+     "note": "Pan: panoráma slotu v sumačním mixu, aretace uprostřed, pan law −4,5 dB (s. 21; slot 3).",
+     "x": 625,
+     "y": 800,
+     "r": 22,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     },
+     "centreLabel": "C"
+    },
+    {
+     "id": "s4_source",
+     "name": "Source",
+     "group": "Slot 4",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "C.A.S.T.",
+      "ANLG",
+      "USB"
+     ],
+     "verified": false,
+     "note": "Source: co jde do vstupu modulu – C.A.S.T., ANLG (analog) nebo USB (s. 18; slot 4). Typ přepínače manuál neuvádí.",
+     "x": 790,
+     "y": 580,
+     "r": 18,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "s4_chain",
+     "name": "Chain",
+     "group": "Slot 4",
+     "type": "button",
+     "note": "Chain: přebije Source a pošle do slotu výstup předchozího slotu (zleva doprava), řetězy 2, 4 nebo 8 (s. 19; slot 4).",
+     "verified": true,
+     "x": 880,
+     "y": 580,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        880,
+        580
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "s4_mix",
+     "name": "Mix Level",
+     "group": "Slot 4",
+     "type": "knob",
+     "minLabel": "−∞",
+     "maxLabel": "+10 dB",
+     "verified": true,
+     "note": "Mix Level: úroveň slotu do sumačního mixu, −∞ až +10 dB (s. 21; slot 4).",
+     "x": 835,
+     "y": 690,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "s4_pan",
+     "name": "Pan",
+     "group": "Slot 4",
+     "type": "knob",
+     "minLabel": "L",
+     "maxLabel": "R",
+     "verified": true,
+     "note": "Pan: panoráma slotu v sumačním mixu, aretace uprostřed, pan law −4,5 dB (s. 21; slot 4).",
+     "x": 835,
+     "y": 800,
+     "r": 22,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     },
+     "centreLabel": "C"
+    },
+    {
+     "id": "s5_source",
+     "name": "Source",
+     "group": "Slot 5",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "C.A.S.T.",
+      "ANLG",
+      "USB"
+     ],
+     "verified": false,
+     "note": "Source: co jde do vstupu modulu – C.A.S.T., ANLG (analog) nebo USB (s. 18; slot 5). Typ přepínače manuál neuvádí.",
+     "x": 1000,
+     "y": 580,
+     "r": 18,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "s5_chain",
+     "name": "Chain",
+     "group": "Slot 5",
+     "type": "button",
+     "note": "Chain: přebije Source a pošle do slotu výstup předchozího slotu (zleva doprava), řetězy 2, 4 nebo 8 (s. 19; slot 5).",
+     "verified": true,
+     "x": 1090,
+     "y": 580,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1090,
+        580
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "s5_mix",
+     "name": "Mix Level",
+     "group": "Slot 5",
+     "type": "knob",
+     "minLabel": "−∞",
+     "maxLabel": "+10 dB",
+     "verified": true,
+     "note": "Mix Level: úroveň slotu do sumačního mixu, −∞ až +10 dB (s. 21; slot 5).",
+     "x": 1045,
+     "y": 690,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "s5_pan",
+     "name": "Pan",
+     "group": "Slot 5",
+     "type": "knob",
+     "minLabel": "L",
+     "maxLabel": "R",
+     "verified": true,
+     "note": "Pan: panoráma slotu v sumačním mixu, aretace uprostřed, pan law −4,5 dB (s. 21; slot 5).",
+     "x": 1045,
+     "y": 800,
+     "r": 22,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     },
+     "centreLabel": "C"
+    },
+    {
+     "id": "s6_source",
+     "name": "Source",
+     "group": "Slot 6",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "C.A.S.T.",
+      "ANLG",
+      "USB"
+     ],
+     "verified": false,
+     "note": "Source: co jde do vstupu modulu – C.A.S.T., ANLG (analog) nebo USB (s. 18; slot 6). Typ přepínače manuál neuvádí.",
+     "x": 1210,
+     "y": 580,
+     "r": 18,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "s6_chain",
+     "name": "Chain",
+     "group": "Slot 6",
+     "type": "button",
+     "note": "Chain: přebije Source a pošle do slotu výstup předchozího slotu (zleva doprava), řetězy 2, 4 nebo 8 (s. 19; slot 6).",
+     "verified": true,
+     "x": 1300,
+     "y": 580,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1300,
+        580
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "s6_mix",
+     "name": "Mix Level",
+     "group": "Slot 6",
+     "type": "knob",
+     "minLabel": "−∞",
+     "maxLabel": "+10 dB",
+     "verified": true,
+     "note": "Mix Level: úroveň slotu do sumačního mixu, −∞ až +10 dB (s. 21; slot 6).",
+     "x": 1255,
+     "y": 690,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "s6_pan",
+     "name": "Pan",
+     "group": "Slot 6",
+     "type": "knob",
+     "minLabel": "L",
+     "maxLabel": "R",
+     "verified": true,
+     "note": "Pan: panoráma slotu v sumačním mixu, aretace uprostřed, pan law −4,5 dB (s. 21; slot 6).",
+     "x": 1255,
+     "y": 800,
+     "r": 22,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     },
+     "centreLabel": "C"
+    },
+    {
+     "id": "s7_source",
+     "name": "Source",
+     "group": "Slot 7",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "C.A.S.T.",
+      "ANLG",
+      "USB"
+     ],
+     "verified": false,
+     "note": "Source: co jde do vstupu modulu – C.A.S.T., ANLG (analog) nebo USB (s. 18; slot 7). Typ přepínače manuál neuvádí.",
+     "x": 1420,
+     "y": 580,
+     "r": 18,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "s7_chain",
+     "name": "Chain",
+     "group": "Slot 7",
+     "type": "button",
+     "note": "Chain: přebije Source a pošle do slotu výstup předchozího slotu (zleva doprava), řetězy 2, 4 nebo 8 (s. 19; slot 7).",
+     "verified": true,
+     "x": 1510,
+     "y": 580,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1510,
+        580
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "s7_mix",
+     "name": "Mix Level",
+     "group": "Slot 7",
+     "type": "knob",
+     "minLabel": "−∞",
+     "maxLabel": "+10 dB",
+     "verified": true,
+     "note": "Mix Level: úroveň slotu do sumačního mixu, −∞ až +10 dB (s. 21; slot 7).",
+     "x": 1465,
+     "y": 690,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "s7_pan",
+     "name": "Pan",
+     "group": "Slot 7",
+     "type": "knob",
+     "minLabel": "L",
+     "maxLabel": "R",
+     "verified": true,
+     "note": "Pan: panoráma slotu v sumačním mixu, aretace uprostřed, pan law −4,5 dB (s. 21; slot 7).",
+     "x": 1465,
+     "y": 800,
+     "r": 22,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     },
+     "centreLabel": "C"
+    },
+    {
+     "id": "s8_source",
+     "name": "Source",
+     "group": "Slot 8",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "C.A.S.T.",
+      "ANLG",
+      "USB"
+     ],
+     "verified": false,
+     "note": "Source: co jde do vstupu modulu – C.A.S.T., ANLG (analog) nebo USB (s. 18; slot 8). Typ přepínače manuál neuvádí.",
+     "x": 1630,
+     "y": 580,
+     "r": 18,
+     "angleMin": -60,
+     "angleMax": 60,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "s8_chain",
+     "name": "Chain",
+     "group": "Slot 8",
+     "type": "button",
+     "note": "Chain: přebije Source a pošle do slotu výstup předchozího slotu (zleva doprava), řetězy 2, 4 nebo 8 (s. 19; slot 8).",
+     "verified": true,
+     "x": 1720,
+     "y": 580,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1720,
+        580
+       ]
+      ],
+      "w": 40,
+      "h": 30,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "s8_mix",
+     "name": "Mix Level",
+     "group": "Slot 8",
+     "type": "knob",
+     "minLabel": "−∞",
+     "maxLabel": "+10 dB",
+     "verified": true,
+     "note": "Mix Level: úroveň slotu do sumačního mixu, −∞ až +10 dB (s. 21; slot 8).",
+     "x": 1675,
+     "y": 690,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "s8_pan",
+     "name": "Pan",
+     "group": "Slot 8",
+     "type": "knob",
+     "minLabel": "L",
+     "maxLabel": "R",
+     "verified": true,
+     "note": "Pan: panoráma slotu v sumačním mixu, aretace uprostřed, pan law −4,5 dB (s. 21; slot 8).",
+     "x": 1675,
+     "y": 800,
+     "r": 22,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     },
+     "centreLabel": "C"
+    },
+    {
+     "id": "aux_blend",
+     "name": "Aux Blend",
+     "group": "Monitor",
+     "type": "knob",
+     "minLabel": "MIX",
+     "maxLabel": "DAW",
+     "verified": true,
+     "note": "Aux Blend: poměr Mix (sumační mixer, doleva) × DAW (doprava) pro Aux sběrnici, plynule (s. 22).",
+     "x": 1890,
+     "y": 150,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "mon_blend",
+     "name": "Monitor Blend",
+     "group": "Monitor",
+     "type": "knob",
+     "minLabel": "MIX",
+     "maxLabel": "DAW",
+     "verified": true,
+     "note": "Monitor Blend: poměr Mix (doleva) × DAW (doprava) pro Monitor sběrnici, plynule (s. 22).",
+     "x": 2070,
+     "y": 150,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "aux_daw_sel",
+     "name": "Aux DAW Select",
+     "group": "Monitor",
+     "type": "button",
+     "note": "DAW Select (Aux): volba DAW (USB 1/2) nebo DAW 2 (USB 29/30 při 44,1/48 kHz, nebo zadní vstupy DAW 2) pro Aux (s. 23). Typ a počet přepínačů manuál neuvádí výslovně.",
+     "verified": true,
+     "x": 1890,
+     "y": 250,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1890,
+        250
+       ]
+      ],
+      "w": 50,
+      "h": 34,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "mon_daw_sel",
+     "name": "Monitor DAW Select",
+     "group": "Monitor",
+     "type": "button",
+     "note": "DAW Select (Monitor): volba DAW nebo DAW 2 pro Monitor sběrnici (s. 23).",
+     "verified": true,
+     "x": 2070,
+     "y": 250,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2070,
+        250
+       ]
+      ],
+      "w": 50,
+      "h": 34,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "aux_level",
+     "name": "Aux Level",
+     "group": "Monitor",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": true,
+     "note": "Aux Level: hlavní úroveň Aux sběrnice (Aux sluchátka a zadní Aux výstupy) (s. 24). Rozsah manuál neuvádí.",
+     "x": 1890,
+     "y": 380,
+     "r": 36,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "mon_level",
+     "name": "Monitor Level",
+     "group": "Monitor",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": true,
+     "note": "Monitor Level: hlavní úroveň Monitor sběrnice (reproduktory a Monitor sluchátka) (s. 24). Rozsah manuál neuvádí.",
+     "x": 2070,
+     "y": 380,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "tb_level",
+     "name": "Talkback Level",
+     "group": "Monitor",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": true,
+     "note": "Talkback Level: zisk talkbacku, „30 dB“ rezervy, společný pro všechny cíle (s. 27).",
+     "x": 1890,
+     "y": 520,
+     "r": 26,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#303030"
+     }
+    },
+    {
+     "id": "talk",
+     "name": "Talk",
+     "group": "Monitor",
+     "type": "button",
+     "note": "Talk: krátký stisk = zapnuto (drží), podržení = jen po dobu stisku; ztlumí Aux mix o 12 dB a zapne Dim (s. 27).",
+     "verified": true,
+     "x": 2070,
+     "y": 520,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2070,
+        520
+       ]
+      ],
+      "w": 50,
+      "h": 34,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "spkr_ab",
+     "name": "SPKR A/B",
+     "group": "Monitor",
+     "type": "button",
+     "note": "SPKR A/B: zapnuto = Monitor do reproduktorů B, vypnuto = A (s. 25).",
+     "verified": true,
+     "x": 1850,
+     "y": 640,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1850,
+        640
+       ]
+      ],
+      "w": 50,
+      "h": 34,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "mono",
+     "name": "Mono",
+     "group": "Monitor",
+     "type": "button",
+     "note": "Mono: sečte Monitor sběrnici do mona – reproduktory i Monitor sluchátka (s. 26).",
+     "verified": true,
+     "x": 1950,
+     "y": 640,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1950,
+        640
+       ]
+      ],
+      "w": 50,
+      "h": 34,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "mute",
+     "name": "Mute",
+     "group": "Monitor",
+     "type": "button",
+     "note": "Mute: vypne výstupy Speaker A i B; sluchátek se netýká (s. 26).",
+     "verified": true,
+     "x": 2050,
+     "y": 640,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2050,
+        640
+       ]
+      ],
+      "w": 50,
+      "h": 34,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "dim",
+     "name": "Dim",
+     "group": "Monitor",
+     "type": "button",
+     "note": "Dim: ztlumí Monitor sběrnici o 12 dB (reproduktory i sluchátka) (s. 26).",
+     "verified": true,
+     "x": 2150,
+     "y": 640,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2150,
+        640
+       ]
+      ],
+      "w": 50,
+      "h": 34,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }

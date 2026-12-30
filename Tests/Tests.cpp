@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 61 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 62 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -622,6 +622,14 @@ int main (int argc, char** argv)
             rm::ControlValue v; v.known = true; v.pos = 3;
             CHECK (f4 != nullptr && rm::entryText (*f4->find ("c3_z_in"), v) == "High 6.8 kΩ");
             v.pos = 1; CHECK (f4 != nullptr && rm::entryText (*f4->find ("c2_input"), v) == "Line");
+        }
+        // beh 30. 12. 23:16: Cranborne Audio 500R8 (User Manual (c) 2024), jen rucni zadani
+        {
+            auto* cr = rm::findProfile ("cranborne.500r8");
+            CHECK (cr != nullptr && ! cr->layoutVerified && cr->sources.size() == 1 && rm::loadAsset (cr->image).isValid() && cr->controls.size() == 44);
+            CHECK (cr != nullptr && cr->find ("s8_source") != nullptr && cr->find ("s8_source")->steps == 3 && cr->find ("s9_mix") == nullptr && cr->find ("mon_level") != nullptr && cr->find ("dim") != nullptr);
+            rm::ControlValue v; v.known = true; v.pos = 2;
+            CHECK (cr != nullptr && rm::entryText (*cr->find ("s1_source"), v) == "USB");
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -1923,6 +1931,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("kush.clariphonic"));
         e->browser.search.setText ("portico ii channel", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("rupertneve.portico2.ch"));
+        e->browser.search.setText ("500r8", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("cranborne.500r8"));
         e->browser.search.setText ("isa 428", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("focusrite.isa428"));
         e->browser.search.setText ("wa73", true); pump (10);

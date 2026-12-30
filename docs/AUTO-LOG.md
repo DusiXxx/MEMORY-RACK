@@ -2,6 +2,15 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-30 23:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Cranborne Audio 500R8 (`cranborne.500r8`, USB rozhraní + sumační mixer + 8slotový 500 series rack, 44 ovladačů): na slot Source (C.A.S.T. / ANLG / USB), Chain, Mix Level −∞ až +10 dB, Pan (aretace, pan law −4,5 dB); monitor sekce Aux Blend, Monitor Blend (Mix ↔ DAW), DAW Select Aux / Monitor, Aux Level, Monitor Level, Talkback Level (30 dB), Talk (stisk = drží, podržení = push-to-talk, −12 dB Aux + Dim), SPKR A/B, Mono, Mute, Dim (−12 dB). Zdroj: 500R8 User Manual (© 2024 Cranborne Audio Ltd), s. 6, 12–13, 17–27, 42–43, kmraudio.com/cdn/shop/files/500R8_User_Manual_30_04_24.pdf. Výška 4U (s. 56 nečtena doslovně), typy přepínačů, Slot Bypass (rozpor čelní panel × backplane → neukládá se), počet DAW Select → openQuestions.
+- **Zkoumáno a odloženo:** Dangerous BAX EQ – User Guide rev. 4.0 (duben 2013) ani Chop Shop PDF neuvádí kmitočty filtrů/shelfů ani rozsah zisku (jsou jen na potisku); Front Panel PDF / Recall Sheet z dangerousmusic.com/bax-eq-downloads bez odkazu → nebráno, poznámka v Data/hardware_db.json.
+- Builder `Tools/build_gear_2026_12_30l.py`, nápovědy ke všem 44 ovladačům, Data/hardware_db.json (cranborne.500r8: plán → hotovo), testy v Tests.cpp (profilů 61 → 62, polohy Source, hledání „500r8“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 23013 kontrol OK, 0 selhalo (předchozí záznam 20975; číslo zahrnuje i nové kontroly); nápověda 893/893 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: kompresor Portico II Channel (jiná kopie manuálu), Shadow Hills (hardware manuál), BAX EQ jen s čitelným Front Panel PDF; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-30 21:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Focusrite ISA 428 MkII (`focusrite.isa428`, 4kanálový mikrofonní předzesilovač, 19" 2U, 40 ovladačů): na kanál Input (Mic / Line / Instrument), Z In (Low 600 Ω, ISA 110 1.4 kΩ, Med 2.4 kΩ, High 6.8 kΩ; u nástroje High 2.4 MΩ / Low 470 kΩ), 30–60, Gain po 10 dB (Mic 0–30 / 30–60 dB, Line −20 až +10 dB), Input Trim (Mic 0 až +20 dB, Instrument +10 až +40 dB), Filter Frequency 16–420 Hz (18 dB/okt) + Filter, Insert, +48V, Phase. Zdroj: ISA 428 MkII User Guide 1.1 English (FA0438-03), s. 4–7, 10, 17, fael-downloads-prod.focusrite.com/customer/prod/s3fs-public/downloads/ISA%20428%20MkII%20User%20Guide%201.1%20English%20-%20EN.pdf. Rozpor filtru 16–420 Hz (s. 6) × „75 Hz knee“ (s. 17), typ prvků Input/Gain, rozmístění, karta A-D (Clock/Ext – typ ovladačů neuveden, neukládá se) → openQuestions.
 - Builder `Tools/build_gear_2026_12_30k.py`, nápovědy ke všem 40 ovladačům, Data/hardware_db.json (focusrite.isa: ISA 428 hotovo), testy v Tests.cpp (profilů 60 → 61, předzesilovačů 12 → 13, polohy Z In/Input, hledání „isa 428“).
