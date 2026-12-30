@@ -473,16 +473,6 @@
    "note": ""
   },
   {
-   "id": "warmaudio.bus",
-   "manufacturer": "Warm Audio",
-   "model": "Bus-Comp",
-   "kind": "compressor",
-   "format": "19\" 2U",
-   "status": "plán",
-   "manual": "",
-   "note": ""
-  },
-  {
    "id": "warmaudio.wa73eq",
    "manufacturer": "Warm Audio",
    "model": "WA73-EQ",
@@ -601,6 +591,16 @@
    "status": "profil hotový – běh 29. 12. 23:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "xpressor manual Version 1.2 (© 2015), kopie r2.gear4music.com/media/37/374099/download_374099.pdf",
    "note": "rozsahy stupnic, výška v U a typ spínačů Log Rel / Auto Fast neověřeny; 500 verze = elysia.xpressor500"
+  },
+  {
+   "id": "warmaudio.bus",
+   "manufacturer": "Warm Audio",
+   "model": "BUS-COMP",
+   "kind": "compressor",
+   "format": "19\" (výška v manuálu neuvedena)",
+   "status": "profil hotový – běh 30. 12. 02:16 (warmaudio.buscomp, jen ruční zadání, rozmístění neověřené)",
+   "manual": "Warm Audio BUS-COMP manual (bez verze), kopie cf3.zzounds.com/media/Product_Manual-0192ef03ee9dc6c71b1223402192b3dd.pdf",
+   "note": "hodnoty Ratio/Release/Attack, výška v U a typ spínačů neověřeny; HPF polohy ověřeny (s. 6, 10)"
   }
  ]
 }

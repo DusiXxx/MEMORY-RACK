@@ -829,6 +829,20 @@
     "gain": "GAIN: make-up zisk – dorovná hlasitost ztracenou kompresí.",
     "mix": "MIX: poměr suchého (dry) a komprimovaného (wet) signálu – paralelní komprese přímo v přístroji."
    }
+  },
+  "warmaudio.buscomp": {
+   "source": "manuál Warm Audio BUS-COMP, EN s. 5–7 a 10 (kopie cf3.zzounds.com/media/Product_Manual-0192ef03ee9dc6c71b1223402192b3dd.pdf)",
+   "controls": {
+    "threshold": "THRESHOLD: práh – od jaké úrovně začne kompresor pracovat. Stupnice −20 … +20. Tip: níž = víc komprese.",
+    "attack": "ATTACK (ms): náběh. 0,1 ms = kompresor zasáhne okamžitě; manuál dává příklady 3–4 ms a 30 ms, nastavit jde cokoli mezi.",
+    "ratio": "RATIO: míra komprese signálu nad prahem, např. 3:1. Poměr 1:1 nekomprimuje vůbec.",
+    "release": "RELEASE (s): doběh – jak rychle kompresor přestane působit, např. 0,3 s. Na stupnici je i Auto.",
+    "hpf": "HPF (Hz): horní propust – zeslabí zvolenou nízkou frekvenci a vše pod ní. Polohy OFF, 30, 60, 105, 125, 185 Hz.",
+    "makeup": "MAKE-UP: výstupní zisk – dorovná hlasitost ztracenou kompresí. Stupnice 0 … +20.",
+    "compressor": "COMPRESSOR (ENGAGE): zapne kompresor. Vypnuto = bypass, zvuk prochází dál bez komprese.",
+    "sidechain": "EXTERNAL SIDE-CHAIN: detektor poslouchá zadní vstup SIDE-CHAIN (např. přes externí EQ) místo vlastního signálu.",
+    "transformers": "ENGAGE TRANSFORMERS: výstup přes diskrétní operační zesilovače a transformátory CineMag místo IC – jiná barva zvuku."
+   }
   }
  }
 }

@@ -18100,6 +18100,241 @@
      }
     }
    ]
+  },
+  {
+   "id": "warmaudio.buscomp",
+   "name": "Warm Audio BUS-COMP",
+   "manufacturer": "Warm Audio",
+   "formFactor": "19\" rack (výšku manuál neuvádí)",
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 2400,
+   "h": 221,
+   "image": "buscomp_rack.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle manuálu Warm Audio BUS-COMP, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "Warm Audio BUS-COMP – 2 Channel VCA Bus Compressor, uživatelský manuál (verze ani datum neuvedeny), EN s. 4 úvod, s. 5–7 Front Panel, s. 7 Rear Panel, s. 10 Specifications; kopie cf3.zzounds.com/media/Product_Manual-0192ef03ee9dc6c71b1223402192b3dd.pdf (čteno 30. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Verzi, datum, výšku v U ani rozměry manuál neuvádí (specifikace s. 10) – kresba má 1U, neověřeno.",
+    "Úplné hodnoty stupnic Ratio a Release (vč. polohy Auto) jsou v textu manuálu jen v obrázku panelu, nečitelně – ukládá se poloha.",
+    "Attack: tištěné hodnoty asi .1/.3/.6/3/10/30 ms, ale přiřazení k ryskám a stupňování (text říká „anything in between“) neověřeno.",
+    "Zda jsou ovladače společné pro oba kanály, manuál výslovně neříká; panel má jednu sadu, link spínač manuál neuvádí.",
+    "POWER ON/OFF se neukládá. Metr dB COMPRESSION je jen ukazatel."
+   ],
+   "controls": [
+    {
+     "id": "threshold",
+     "name": "THRESHOLD",
+     "group": "",
+     "type": "knob",
+     "minLabel": "-20",
+     "maxLabel": "+20",
+     "verified": false,
+     "note": "Úroveň, od které kompresor začne pracovat (manuál s. 5). Potisk stupnice −20 … +20. Úplný potisk stupnice a stupňování text manuálu nepřiřazuje – ukládá se poloha.",
+     "x": 680,
+     "y": 105,
+     "r": 50,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "attack",
+     "name": "ATTACK - mS",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Náběh v milisekundách; text uvádí příklady 0,1 ms (okamžitě), 3–4 ms a 30 ms „a cokoli mezi tím“ (manuál s. 5). Úplný potisk stupnice a stupňování text manuálu nepřiřazuje – ukládá se poloha.",
+     "x": 880,
+     "y": 105,
+     "r": 50,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "ratio",
+     "name": "RATIO",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Míra komprese signálů nad prahem, např. 3:1; 1:1 nekomprimuje (manuál s. 5). Úplný potisk stupnice a stupňování text manuálu nepřiřazuje – ukládá se poloha.",
+     "x": 1080,
+     "y": 105,
+     "r": 50,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "release",
+     "name": "RELEASE - S",
+     "group": "",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Doběh v sekundách – čas, za který kompresor přestane signál ovlivňovat; příklad 0,3 s; na stupnici je i Auto (manuál s. 6). Úplný potisk stupnice a stupňování text manuálu nepřiřazuje – ukládá se poloha.",
+     "x": 1280,
+     "y": 105,
+     "r": 50,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "hpf",
+     "name": "HPF-Hz",
+     "group": "",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "OFF",
+      "30 Hz",
+      "60 Hz",
+      "105 Hz",
+      "125 Hz",
+      "185 Hz"
+     ],
+     "verified": false,
+     "note": "Horní propust v cestě detektoru/signálu: zeslabí zvolenou nízkou frekvenci a vše pod ní; polohy OFF, 30, 60, 105, 125, 185 Hz (manuál s. 6 a 10). Úhly poloh na panelu neověřeny.",
+     "x": 1480,
+     "y": 105,
+     "r": 50,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "makeup",
+     "name": "MAKE-UP",
+     "group": "",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "+20",
+     "verified": false,
+     "note": "Výstupní zisk – vrátí úroveň ztracenou kompresí (manuál s. 6). Potisk stupnice 0 … +20. Úplný potisk stupnice a stupňování text manuálu nepřiřazuje – ukládá se poloha.",
+     "x": 1680,
+     "y": 105,
+     "r": 50,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "compressor",
+     "name": "COMPRESSOR",
+     "group": "Switches",
+     "type": "button",
+     "note": "ENGAGE: zapne kompresor; vypnuto = bypass, audio dál prochází (manuál s. 6). Typ spínače a rozmístění neověřeno.",
+     "verified": false,
+     "x": 1880,
+     "y": 105,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1880,
+        105
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "sidechain",
+     "name": "EXT SIDE-CHAIN",
+     "group": "Switches",
+     "type": "button",
+     "note": "OFF / EXTERNAL SIDE-CHAIN: detektor řídí externí sidechain (zadní vstup SIDE-CHAIN INPUT, např. přes EQ) místo vnitřního (manuál s. 6–7). Typ spínače a rozmístění neověřeno.",
+     "verified": false,
+     "x": 2030,
+     "y": 105,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2030,
+        105
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "transformers",
+     "name": "ENGAGE TRANSFORMERS",
+     "group": "Switches",
+     "type": "button",
+     "note": "Make-up stupeň přepne z IC výstupu na diskrétní operační zesilovače s transformátory CineMag (manuál s. 7). Typ spínače a rozmístění neověřeno.",
+     "verified": false,
+     "x": 2180,
+     "y": 105,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2180,
+        105
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }

@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 50 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 51 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -512,6 +512,13 @@ int main (int argc, char** argv)
             CHECK (xp != nullptr && ! xp->layoutVerified && xp->sources.size() == 1 && rm::loadAsset (xp->image).isValid() && xp->controls.size() == 12);
             CHECK (xp != nullptr && xp->find ("grl") != nullptr && xp->find ("hitit") != nullptr && xp->find ("mix") != nullptr && xp->find ("autofast") != nullptr);
             CHECK (xp != nullptr && xp->find ("l_threshold") == nullptr && xp->find ("link") == nullptr);   // jedna sada ovladacu pro oba kanaly (manual s. 5)
+        }
+        // beh 30. 12. 02:16: Warm Audio BUS-COMP (manual bez verze, EN s. 5-7, 10), jen rucni zadani
+        {
+            auto* bc = rm::findProfile ("warmaudio.buscomp");
+            CHECK (bc != nullptr && ! bc->layoutVerified && bc->sources.size() == 1 && rm::loadAsset (bc->image).isValid() && bc->controls.size() == 9);
+            CHECK (bc != nullptr && bc->find ("hpf") != nullptr && bc->find ("hpf")->steps == 6 && bc->find ("transformers") != nullptr && bc->find ("sidechain") != nullptr);
+            CHECK (bc != nullptr && bc->find ("mix") == nullptr && bc->find ("link") == nullptr);   // Mix ani Link manual neuvadi
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -1795,6 +1802,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("elysia.alpha"));
         e->browser.search.setText ("xpressor", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 2 && e->browser.visibleIds().contains ("elysia.xpressor.1u") && e->browser.visibleIds().contains ("elysia.xpressor500"));
+        e->browser.search.setText ("bus-comp", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("warmaudio.buscomp"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
         CHECK (e->browser.visibleIds().size() == 7 && e->browser.visibleIds().contains ("heritage.73jr2"));

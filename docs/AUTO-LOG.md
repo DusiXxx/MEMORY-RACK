@@ -2,6 +2,14 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-30 02:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Warm Audio BUS-COMP (`warmaudio.buscomp`, 2kanálový stereo VCA bus kompresor, jedna sada ovladačů, 9 ovladačů): THRESHOLD (stupnice −20 … +20), ATTACK - mS (příklady 0,1 / 3–4 / 30 ms), RATIO (např. 3:1), RELEASE - S (příklad 0,3 s, na stupnici Auto), HPF-Hz (stupňový: OFF, 30, 60, 105, 125, 185 Hz – ověřeno s. 6 a 10), MAKE-UP (stupnice 0 … +20), COMPRESSOR (ENGAGE / bypass), EXTERNAL SIDE-CHAIN, ENGAGE TRANSFORMERS (CineMag). Zdroj: manuál Warm Audio BUS-COMP (verze/datum neuvedeny), EN s. 4–7 a 10, kopie cf3.zzounds.com/media/Product_Manual-0192ef03ee9dc6c71b1223402192b3dd.pdf. Úplné hodnoty Ratio/Release/Attack (jen v obrázku panelu), výška v U a typ spínačů → openQuestions; POWER a metr se neukládají.
+- Builder `Tools/build_gear_2026_12_30a.py`, nápovědy ke všem 9 ovladačům, Data/hardware_db.json (warmaudio.bus: plán → hotovo), testy v Tests.cpp (profilů 50 → 51, hledání „bus-comp“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 13672 kontrol OK, 0 selhalo (před: 13566); nápověda 608/608 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: SPL Passeq, Warm Audio WA73-EQ, UA 610-B, Dangerous BAX EQ (z plánu v hardware_db); ladění čtení, až bude Mac připojený.
+
 ## 2026-12-29 23:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** elysia xpressor 19" (`elysia.xpressor.1u`, stereo kompresor, jedna sada ovladačů pro oba kanály, 12 ovladačů): Thresh, Attack (čas do 10 dB GR), Release, Ratio (i záporné poměry), Hit It! (hardwarový bypass, GR metr aktivní), Warm (slew-rate výstupu), Log Rel, Auto Fast, SCF (low-cut v sidechainu), GRL (vždy aktivní), Gain, Mix (dry/wet). Zdroj: xpressor manual Version 1.2 (© 2015 elysia GmbH), EN s. 4–13, kopie r2.gear4music.com/media/37/374099/download_374099.pdf. Číselné rozsahy (jen v obrázku panelu), výška v U a typ spínačů Log Rel / Auto Fast → openQuestions; externí sidechain = jack v EXT 1 (neukládá se).
 - Builder `Tools/build_gear_2026_12_29m.py`, nápovědy ke všem 12 ovladačům, záznam v Data/hardware_db.json, testy v Tests.cpp (profilů 49 → 50, hledání „xpressor“ = 19" + 500).
