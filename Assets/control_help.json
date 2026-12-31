@@ -1209,6 +1209,32 @@
     "hf_peak": "HF Peak: zvonový zdvih horního středu, plynule 0 až +8 dB na kmitočtu High Frequency.",
     "in_out": "In/Out: vyřadí nebo zařadí filtr bez lupnutí a změny hlasitosti. Elektronkový zesilovač zůstává v cestě i při Out – hodí se na férové A/B."
    }
+  },
+  "tubetech.smc2b": {
+   "source": "Manuál TUBE-TECH SMC 2B (Lydkraft), s. 1–2, 7 (manualsdir.com/manuals/742815/tube-tech-smc-2b-multiband-opto-compressor.html); www.tube-tech.com/smc-2b-multiband-opto-compressor/",
+   "controls": {
+    "low_threshold": "Threshold Low: práh komprese low pásma, plynule off až −20 dBu. Práh je bod, kde zisk klesne o 1 dB. Platí pro oba kanály.",
+    "low_ratio": "Ratio Low: poměr komprese low pásma, plynule 1,5:1 až 10:1.",
+    "low_attack": "Attack Low: jak rychle low pásmo začne stlačovat, plynule 3–200 ms (starší revize manuálu uvádí 1–100 ms).",
+    "low_release": "Release Low: jak rychle se low pásmo uvolní, plynule 0,06–2 s (starší revize 0,07–2,5 s).",
+    "low_gain": "Gain Low: dorovnání hlasitosti low pásma po kompresi, off až +10 dB. Pásma se pak sčítají – Gain je zároveň hrubý „EQ“ mezi pásmy.",
+    "mid_threshold": "Threshold Mid: práh komprese mid pásma, plynule off až −20 dBu. Práh je bod, kde zisk klesne o 1 dB. Platí pro oba kanály.",
+    "mid_ratio": "Ratio Mid: poměr komprese mid pásma, plynule 1,5:1 až 10:1.",
+    "mid_attack": "Attack Mid: jak rychle mid pásmo začne stlačovat, plynule 3–200 ms (starší revize manuálu uvádí 1–100 ms).",
+    "mid_release": "Release Mid: jak rychle se mid pásmo uvolní, plynule 0,06–2 s (starší revize 0,07–2,5 s).",
+    "mid_gain": "Gain Mid: dorovnání hlasitosti mid pásma po kompresi, off až +10 dB. Pásma se pak sčítají – Gain je zároveň hrubý „EQ“ mezi pásmy.",
+    "high_threshold": "Threshold High: práh komprese high pásma, plynule off až −20 dBu. Práh je bod, kde zisk klesne o 1 dB. Platí pro oba kanály.",
+    "high_ratio": "Ratio High: poměr komprese high pásma, plynule 1,5:1 až 10:1.",
+    "high_attack": "Attack High: jak rychle high pásmo začne stlačovat, plynule 3–200 ms (starší revize manuálu uvádí 1–100 ms).",
+    "high_release": "Release High: jak rychle se high pásmo uvolní, plynule 0,06–2 s (starší revize 0,07–2,5 s).",
+    "high_gain": "Gain High: dorovnání hlasitosti high pásma po kompresi, off až +10 dB. Pásma se pak sčítají – Gain je zároveň hrubý „EQ“ mezi pásmy.",
+    "xo_low": "X-Over Low: kde se dělí spodní a střední pásmo – plynule 60–300 Hz, s násobičem ×4 240–1200 Hz.",
+    "xo_mult": "Násobič ×1/×4 pro X-Over Low: ×1 = 60–300 Hz, ×4 = 0,24–1,2 kHz.",
+    "xo_high": "X-Over High: kde se dělí střední a horní pásmo – plynule 1,2–6 kHz.",
+    "output_gain": "Output Gain: celkový výstupní zisk, plynule off až +10 dB.",
+    "balance": "Balance: jemné vyrovnání úrovně kanálu 1 proti kanálu 2 v rozsahu ±1,5 dB.",
+    "comp_in": "COMP in/out: relé, které celý přístroj obejde (bypass) – rychlé A/B porovnání."
+   }
   }
  }
 }

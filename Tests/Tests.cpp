@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 64 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 65 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -652,6 +652,14 @@ int main (int argc, char** argv)
             CHECK (me != nullptr && rm::entryText (*me->find ("mf_freq"), v) == "7 kHz");
             v.pos = 0; CHECK (me != nullptr && rm::entryText (*me->find ("hf_freq"), v) == "1.5 kHz");
             v.pos = 3; CHECK (me != nullptr && rm::entryText (*me->find ("lf_freq"), v) == "0.7 kHz");
+        }
+        // beh 31. 12. 06:16: Tube-Tech SMC 2B (manual Lydkraft, manualsdir + tube-tech.com), jen rucni zadani
+        {
+            auto* sm = rm::findProfile ("tubetech.smc2b");
+            CHECK (sm != nullptr && ! sm->layoutVerified && sm->sources.size() == 1 && rm::loadAsset (sm->image).isValid() && sm->controls.size() == 21);
+            CHECK (sm != nullptr && sm->find ("low_threshold") != nullptr && sm->find ("mid_ratio") != nullptr && sm->find ("high_release") != nullptr && sm->find ("mid_gain") != nullptr);
+            CHECK (sm != nullptr && sm->find ("high_ratio")->maxLabel == "10:1" && sm->find ("low_attack")->maxLabel == "200 ms" && sm->find ("xo_high")->minLabel == "1.2 kHz");
+            CHECK (sm != nullptr && sm->find ("output_gain")->maxLabel == "+10 dB" && sm->find ("balance") != nullptr && sm->find ("comp_in") != nullptr && sm->find ("xo_mult") != nullptr);
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -1961,6 +1969,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.pe1c"));
         e->browser.search.setText ("me 1b", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.me1b"));
+        e->browser.search.setText ("smc 2b", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.smc2b"));
         e->browser.search.setText ("wa73", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("warmaudio.wa73"));
         e->browser.search.setText ("", true);

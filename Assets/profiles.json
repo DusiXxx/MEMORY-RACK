@@ -26025,6 +26025,466 @@
      }
     }
    ]
+  },
+  {
+   "id": "tubetech.smc2b",
+   "name": "Tube-Tech SMC 2B",
+   "manufacturer": "Tube-Tech (Lydkraft)",
+   "formFactor": "19\" 2U",
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 2400,
+   "h": 442,
+   "image": "smc2b.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle manuálu SMC 2B a tube-tech.com, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "TUBE-TECH SMC 2B Stereo Multiband Compressor – manuál (Lydkraft ApS), s. 1–2, 4–5, 7 (Technical specifications), 8, kopie manualsdir.com/manuals/742815/tube-tech-smc-2b-multiband-opto-compressor.html (s. 1 revize 131113); starší revize 030318 mat.our.dmu.ac.uk/wp-content/uploads/sites/8/2017/09/Tube_Tech_ManSMC2B-1.pdf; oficiální stránka www.tube-tech.com/smc-2b-multiband-opto-compressor/ (vše čteno 31. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Attack/Release: novější revize manuálu (s. 1 „131113“, s. 7) uvádí 3–200 ms a 0,06–2 s, starší revize 030318 1–100 ms a 0,07–2,5 s; oficiální PDF Manual-SMC-2B-230227 načíst nešlo. Uloženy hodnoty novější revize.",
+    "Rozmístění ovladačů, síťový vypínač a počet LED displejů redukce zisku manuál neuvádí (LED −7 a −10 jsou zmíněny jen v postupu kalibrace) → displej se neukládá, kresba orientační.",
+    "Typ prvku násobiče ×1/×4 a COMP in/out (tlačítko × páčka) neuveden. Profil je standardní SMC 2B (Gain off až +10 dB, plynulé děliče); mastering SMC 2BM má stupňované děliče a Gain −1 až +10 dB → nebráno.",
+    "Stránka výrobce mluví o „three independent optical stereo compressors“, manuál o postranních řetězcích společných pro L a P – sada ovladačů na pásmo je jedna pro oba kanály."
+   ],
+   "controls": [
+    {
+     "id": "low_threshold",
+     "name": "Low Threshold",
+     "group": "Low Band",
+     "type": "knob",
+     "minLabel": "off",
+     "maxLabel": "−20 dBu",
+     "verified": true,
+     "note": "Threshold Low: práh pásma, plynule off až −20 dBu; práh = bod, kde zisk klesne o 1 dB (s. 1, 7).",
+     "x": 600,
+     "y": 118,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "low_ratio",
+     "name": "Low Ratio",
+     "group": "Low Band",
+     "type": "knob",
+     "minLabel": "1.5:1",
+     "maxLabel": "10:1",
+     "verified": true,
+     "note": "Ratio Low: poměr komprese pásma, plynule 1,5:1 až 10:1 (s. 1, 7).",
+     "x": 770,
+     "y": 118,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "low_attack",
+     "name": "Low Attack",
+     "group": "Low Band",
+     "type": "knob",
+     "minLabel": "3 ms",
+     "maxLabel": "200 ms",
+     "verified": true,
+     "note": "Attack Low: náběh, plynule 3–200 ms (s. 1 rev. 131113, s. 7; starší revize uvádí 1–100 ms).",
+     "x": 940,
+     "y": 118,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "low_release",
+     "name": "Low Release",
+     "group": "Low Band",
+     "type": "knob",
+     "minLabel": "0.06 s",
+     "maxLabel": "2 s",
+     "verified": true,
+     "note": "Release Low: uvolnění, plynule 0,06–2 s (s. 1 rev. 131113, s. 7; starší revize 0,07–2,5 s).",
+     "x": 1110,
+     "y": 118,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "low_gain",
+     "name": "Low Gain",
+     "group": "Low Band",
+     "type": "knob",
+     "minLabel": "off",
+     "maxLabel": "+10 dB",
+     "verified": true,
+     "note": "Gain Low: zesílení pásma po kompresi, off až +10 dB (s. 1, 7).",
+     "x": 1280,
+     "y": 118,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "mid_threshold",
+     "name": "Mid Threshold",
+     "group": "Mid Band",
+     "type": "knob",
+     "minLabel": "off",
+     "maxLabel": "−20 dBu",
+     "verified": true,
+     "note": "Threshold Mid: práh pásma, plynule off až −20 dBu; práh = bod, kde zisk klesne o 1 dB (s. 1, 7).",
+     "x": 600,
+     "y": 233,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "mid_ratio",
+     "name": "Mid Ratio",
+     "group": "Mid Band",
+     "type": "knob",
+     "minLabel": "1.5:1",
+     "maxLabel": "10:1",
+     "verified": true,
+     "note": "Ratio Mid: poměr komprese pásma, plynule 1,5:1 až 10:1 (s. 1, 7).",
+     "x": 770,
+     "y": 233,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "mid_attack",
+     "name": "Mid Attack",
+     "group": "Mid Band",
+     "type": "knob",
+     "minLabel": "3 ms",
+     "maxLabel": "200 ms",
+     "verified": true,
+     "note": "Attack Mid: náběh, plynule 3–200 ms (s. 1 rev. 131113, s. 7; starší revize uvádí 1–100 ms).",
+     "x": 940,
+     "y": 233,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "mid_release",
+     "name": "Mid Release",
+     "group": "Mid Band",
+     "type": "knob",
+     "minLabel": "0.06 s",
+     "maxLabel": "2 s",
+     "verified": true,
+     "note": "Release Mid: uvolnění, plynule 0,06–2 s (s. 1 rev. 131113, s. 7; starší revize 0,07–2,5 s).",
+     "x": 1110,
+     "y": 233,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "mid_gain",
+     "name": "Mid Gain",
+     "group": "Mid Band",
+     "type": "knob",
+     "minLabel": "off",
+     "maxLabel": "+10 dB",
+     "verified": true,
+     "note": "Gain Mid: zesílení pásma po kompresi, off až +10 dB (s. 1, 7).",
+     "x": 1280,
+     "y": 233,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "high_threshold",
+     "name": "High Threshold",
+     "group": "High Band",
+     "type": "knob",
+     "minLabel": "off",
+     "maxLabel": "−20 dBu",
+     "verified": true,
+     "note": "Threshold High: práh pásma, plynule off až −20 dBu; práh = bod, kde zisk klesne o 1 dB (s. 1, 7).",
+     "x": 600,
+     "y": 348,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "high_ratio",
+     "name": "High Ratio",
+     "group": "High Band",
+     "type": "knob",
+     "minLabel": "1.5:1",
+     "maxLabel": "10:1",
+     "verified": true,
+     "note": "Ratio High: poměr komprese pásma, plynule 1,5:1 až 10:1 (s. 1, 7).",
+     "x": 770,
+     "y": 348,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "high_attack",
+     "name": "High Attack",
+     "group": "High Band",
+     "type": "knob",
+     "minLabel": "3 ms",
+     "maxLabel": "200 ms",
+     "verified": true,
+     "note": "Attack High: náběh, plynule 3–200 ms (s. 1 rev. 131113, s. 7; starší revize uvádí 1–100 ms).",
+     "x": 940,
+     "y": 348,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "high_release",
+     "name": "High Release",
+     "group": "High Band",
+     "type": "knob",
+     "minLabel": "0.06 s",
+     "maxLabel": "2 s",
+     "verified": true,
+     "note": "Release High: uvolnění, plynule 0,06–2 s (s. 1 rev. 131113, s. 7; starší revize 0,07–2,5 s).",
+     "x": 1110,
+     "y": 348,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "high_gain",
+     "name": "High Gain",
+     "group": "High Band",
+     "type": "knob",
+     "minLabel": "off",
+     "maxLabel": "+10 dB",
+     "verified": true,
+     "note": "Gain High: zesílení pásma po kompresi, off až +10 dB (s. 1, 7).",
+     "x": 1280,
+     "y": 348,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "xo_low",
+     "name": "X-Over Low",
+     "group": "Crossover",
+     "type": "knob",
+     "minLabel": "60 Hz",
+     "maxLabel": "300 Hz",
+     "verified": true,
+     "note": "X-Over Low: dělicí kmitočet Low/Mid, plynule 60–300 Hz při ×1, 240–1200 Hz při ×4 (s. 1, 7).",
+     "x": 1720,
+     "y": 150,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "xo_mult",
+     "name": "X-Over Low ×1/×4",
+     "group": "Crossover",
+     "type": "button",
+     "note": "Násobič dělicího kmitočtu Low: ×1 = 60–300 Hz, ×4 = 0,24–1,2 kHz (s. 3–4, 7); typ prvku neuveden.",
+     "verified": true,
+     "x": 1720,
+     "y": 300,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1720,
+        300
+       ]
+      ],
+      "w": 40,
+      "h": 40,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "xo_high",
+     "name": "X-Over High",
+     "group": "Crossover",
+     "type": "knob",
+     "minLabel": "1.2 kHz",
+     "maxLabel": "6 kHz",
+     "verified": true,
+     "note": "X-Over High: dělicí kmitočet Mid/High, plynule 1,2–6 kHz (s. 1, 7; tube-tech.com).",
+     "x": 1900,
+     "y": 150,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "output_gain",
+     "name": "Output Gain",
+     "group": "Output",
+     "type": "knob",
+     "minLabel": "off",
+     "maxLabel": "+10 dB",
+     "verified": true,
+     "note": "Output Gain: výstupní zisk, plynule off až +10 dB (s. 2, 7; tube-tech.com).",
+     "x": 2080,
+     "y": 150,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "balance",
+     "name": "Balance",
+     "group": "Output",
+     "type": "knob",
+     "minLabel": "−1.5 dB",
+     "maxLabel": "+1.5 dB",
+     "verified": true,
+     "note": "Balance: vyrovnání úrovně kanál 1 × kanál 2, ±1,5 dB (s. 2; tube-tech.com).",
+     "x": 2080,
+     "y": 320,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "comp_in",
+     "name": "Comp In/Out",
+     "group": "Switches",
+     "type": "button",
+     "note": "COMP in/out: relé, které obchází celý přístroj (s. 1).",
+     "verified": true,
+     "x": 1900,
+     "y": 300,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1900,
+        300
+       ]
+      ],
+      "w": 40,
+      "h": 70,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }

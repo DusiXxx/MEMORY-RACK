@@ -2,6 +2,15 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-31 05:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Tube-Tech SMC 2B Stereo Multiband Compressor (`tubetech.smc2b`, 19" 2U, 3pásmový optický kompresor, 21 ovladačů): na pásmo Low/Mid/High Threshold off až −20 dBu, Ratio 1,5:1–10:1, Attack 3–200 ms, Release 0,06–2 s, Gain off až +10 dB; X-Over Low 60–300 Hz (×4 = 240–1200 Hz) + násobič ×1/×4, X-Over High 1,2–6 kHz, Output Gain off až +10 dB, Balance ±1,5 dB, COMP in/out (relé, bypass). Zdroj: manuál SMC 2B (Lydkraft ApS), s. 1–2, 4–5, 7–8, kopie manualsdir.com/manuals/742815/tube-tech-smc-2b-multiband-opto-compressor.html; starší revize 030318 mat.our.dmu.ac.uk/…/Tube_Tech_ManSMC2B-1.pdf; www.tube-tech.com/smc-2b-multiband-opto-compressor/.
+- **Rozpor (openQuestions):** Attack/Release 3–200 ms / 0,06–2 s (rev. 131113 a specifikace s. 7, uloženo) × 1–100 ms / 0,07–2,5 s (rev. 030318). Oficiální PDF Manual-SMC-2B-230227 a Tech Spec Sheet načíst nešlo (žádost o oprávnění bez odpovědi). Rozmístění, počet LED displeje, typ prvků ×1/×4 a COMP in → openQuestions; displej se neukládá. Mastering SMC 2BM (stupňované děliče) nebráno.
+- Builder `Tools/build_gear_2026_12_31c.py`, nápovědy ke všem 21 ovladačům, Data/hardware_db.json (nová položka tubetech.smc2b), testy v Tests.cpp (profilů 64 → 65, rozsahy, hledání „smc 2b“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 23689 kontrol OK, 0 selhalo (předchozí záznam 23199; číslo zahrnuje i nové kontroly); nápověda 930/930 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: kompresor Portico II Channel (jiná kopie manuálu), Shadow Hills (hardware manuál), Tube-Tech SSA 2B / MP 1A; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-31 03:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Tube-Tech ME 1B Midrange Equalizer (`tubetech.me1b`, 1kanálový pasivní středový EQ, 7 ovladačů): Low Frequency 0.2/0.3/0.5/0.7/1 kHz + Peak 0 až +10 dB; Mid Frequency 0.2, 0.3, 0.5, 0.7, 1, 1.5, 2, 3, 4, 5, 7 kHz + Dip 0 až −10 dB; High Frequency 1.5/2/3/4/5 kHz + Peak 0 až +8 dB (všechny zvonové, šířka pevná); In/Out (zesilovač zůstává v cestě). Zdroj: manuál „TUBE-TECH ME 1B mid equalizer“ (LYDKRAFT ApS, kód 040319), s. 1–2, kopie manualsdir.com/manuals/742810/tube-tech-me-1b-midrange-equalizer.html, ověřeno proti www.tube-tech.com/me-1b-midrange-equalizer/. Výška v U, síťový vypínač a přesné rozmístění → openQuestions (zdroj říká jen pořadí sekcí a „přepínač vlevo od knobu“).
 - Builder `Tools/build_gear_2026_12_31b.py`, nápovědy ke všem 7 ovladačům, Data/hardware_db.json (nová položka tubetech.me1b), testy v Tests.cpp (profilů 63 → 64, polohy kmitočtů, rozsahy, hledání „me 1b“).

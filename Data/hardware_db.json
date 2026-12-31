@@ -651,6 +651,16 @@
    "status": "profil tubetech.me1b hotový – běh 31. 12. 03:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Manuál ME 1B (LYDKRAFT, 040319), kopie manualsdir.com/manuals/742810/tube-tech-me-1b-midrange-equalizer.html; www.tube-tech.com/me-1b-midrange-equalizer/",
    "note": "7 ovladačů (LF Freq/Peak, MF Freq/Dip, HF Freq/Peak, In/Out); výška v U a síťový vypínač v openQuestions."
+  },
+  {
+   "id": "tubetech.smc2b",
+   "manufacturer": "Tube-Tech",
+   "model": "SMC 2B",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "profil tubetech.smc2b hotový – běh 31. 12. 06:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Manuál SMC 2B (Lydkraft), kopie manualsdir.com/manuals/742815/tube-tech-smc-2b-multiband-opto-compressor.html; www.tube-tech.com/smc-2b-multiband-opto-compressor/; oficiální PDF Manual-SMC-2B-230227 nenačteno",
+   "note": "21 ovladačů (3 pásma × Threshold/Ratio/Attack/Release/Gain, X-Over Low + ×1/×4, X-Over High, Output Gain, Balance, Comp In); rozpor Attack/Release mezi revizemi v openQuestions; SMC 2BM nebráno."
   }
  ]
 }
