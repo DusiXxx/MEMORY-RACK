@@ -691,6 +691,16 @@
    "status": "profil tubetech.mec1a hotový – běh 31. 12. 13:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Manuál MEC 1A (Lydkraft ApS, 980112), kopie manualsdir.com/manuals/742807/tube-tech-mec-1a-recording-channel.html a soundland.de/media/pdf/49/c7/ed/a_269608_tubetechmec1a.pdf",
    "note": "26 ovladačů (předzesilovač, EQ, kompresor, výstup); rozpory Release/Threshold/Mid gain a DI v openQuestions."
+  },
+  {
+   "id": "tubetech.cl2a",
+   "manufacturer": "Tube-Tech",
+   "model": "CL 2A",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "profil tubetech.cl2a hotový – běh 31. 12. 15:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Manuál CL 2A (Lydkraft ApS, 150203/981214/150130), kopie manualsdir.com/manuals/742813/tube-tech-cl-2a-dual-opto-compressor.html",
+   "note": "2 kanály × 9 ovladačů; rozpor Attack 1 × 3 ms, rozdělení ovladačů na kanály podle webu výrobce (openQuestions)."
   }
  ]
 }

@@ -2,6 +2,15 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-31 15:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Tube-Tech CL 2A Dual Opto Compressor (`tubetech.cl2a`, 19" 2U, 2 nezávislé kanály × 9 ovladačů = 18): na kanál Gain off až +10 dB (za obvodem stažení), Ratio 1,5:1–10:1, Threshold off až −20 dBu, Attack 1–60 ms, Release 0,06–2 s, Att/Rel Fixed (3 ms / 60 ms) / Manual, Meter Comp/Output (0 VU = +4 dBu), Link Off/Link 1/Link 2, In/Out (celý bypass, relé); VU na kanál. Zdroj: manuál CL 2A (Lydkraft ApS, zápatí 150203 / 981214 / 150130), s. 1–3 a 7, kopie manualsdir.com/manuals/742813/tube-tech-cl-2a-dual-opto-compressor.html (+ manualmachine.com/tubetech/cl2a/1807595-user-manual), ověřeno proti www.tube-tech.com/cl-2a-dual-opto-compressor/.
+- **openQuestions:** manuál popisuje ovladače jen jednou – rozdělení na 2 kanály a VU na kanál podle webu výrobce („two independent, linkable channels“, „VU meters“); Attack 1 ms (s. 3) × 3 ms (spec s. 7); popisek Comp × Compression; polohy Link odvozeny z textu; síťový vypínač a LED neuvedeny. Oficiální PDF (brožura, spec sheet) nešlo načíst (přesměrování 302).
+- Builder `Tools/build_gear_2026_12_31g.py`, nápovědy ke všem 18 ovladačům, Data/hardware_db.json (nová položka tubetech.cl2a), testy v Tests.cpp (profilů 68 → 69, polohy Link/Att-Rel, rozsahy, hledání „cl 2a“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 25301 kontrol OK, 0 selhalo (předchozí záznam 24927; zahrnuje i nové kontroly); nápověda 1000/1000 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: Tube-Tech LCA 2B (manuál MANLCA2A na tube-tech.com existuje pro LCA 2A), kompresor Portico II Channel, Shadow Hills; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-31 13:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Tube-Tech MEC 1A Recording Channel (`tubetech.mec1a`, elektronkový kanálový pás 19" 2U, 27 ovladačů): předzesilovač Gain +20 až +60 dB po 10 dB, Fine Gain 0 až +10 dB po 1 dB, Low Cut Off/20/40 Hz, Phantom, Pad −20 dB, Phase; EQ Low Shelf 20–160 Hz (6 poloh) + Gain 0–15 dB + Boost/Cut, Mid 40 Hz–10 kHz (12 poloh) + Gain 0–20 dB + BW Sharp–Broad + Boost/Cut, High Shelf 4–26 kHz (6 poloh) + Gain 0–15 dB + Boost/Cut, EQ In; kompresor Ratio 1,5:1–10:1, Threshold off až −20 dBu, Attack 1–100 ms, Release 0,07–2,5 s, Att/Rel Fixed/Manual, Link 1/Off/2, Comp In; Output Gain off až +10 dB, Meter Compression/Output, EQ-COMP/COMP-EQ. Zdroj: manuál MEC 1A (Lydkraft ApS, kód 980112), s. 1–4, kopie manualsdir.com/manuals/742807/… a soundland.de/media/pdf/49/c7/ed/a_269608_tubetechmec1a.pdf, ověřeno proti tube-tech.com/mec1a-recording-channel/.
 - **openQuestions:** Release 0,07–2,5 s (manuál) × 60 ms–2 s (spec sheet); Threshold dBm × dBu; Mid gain 0–20 dB × „±12 nebo ±20 dB“; typ prvku Phase/Low Cut/Boost-Cut; DI a rozmístění neuvedeny.

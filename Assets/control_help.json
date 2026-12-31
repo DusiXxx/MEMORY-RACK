@@ -1302,6 +1302,29 @@
     "meter": "Meter: Compression = VU ukazuje stažení (v klidu 0 VU), Output = úroveň na výstupu (0 VU = +4 dBm). Manuál radí nechávat na Compression – v poloze Output může vznikat zkreslení.",
     "routing": "EQ-Comp: pořadí bloků – EQ-COMP = předzesilovač → EQ → kompresor, COMP-EQ = předzesilovač → kompresor → EQ."
    }
+  },
+  "tubetech.cl2a": {
+   "source": "Manuál TUBE-TECH CL 2A (Lydkraft ApS, 150203/981214), s. 1–3, 7 (manualsdir.com/manuals/742813/tube-tech-cl-2a-dual-opto-compressor.html); www.tube-tech.com/cl-2a-dual-opto-compressor/",
+   "controls": {
+    "ch1_gain": "Gain (kanál 1): výstupní (dorovnávací) zisk plynule off až +10 dB. Je až za obvodem stažení, takže nemění práh.",
+    "ch1_ratio": "Ratio (kanál 1): poměr komprese plynule 1,5:1 až 10:1. Při 1,5:1 dá nárůst vstupu o 12 dB nárůst výstupu o 8 dB.",
+    "ch1_threshold": "Threshold (kanál 1): práh plynule off až −20 dBu. Prahem se rozumí bod, kde se zisk sníží o 1 dB.",
+    "ch1_attack": "Attack (kanál 1): náběh plynule 1–60 ms (specifikace uvádí 3–60 ms). Působí jen při Att/Rel = Manual.",
+    "ch1_release": "Release (kanál 1): uvolnění plynule 0,06–2 s. Působí jen při Att/Rel = Manual.",
+    "ch1_att_rel": "Att/Rel (kanál 1): Fixed = pevný attack 3 ms a release 60 ms; Manual = attack 1–60 ms a release 0,06–2 s podle knobů.",
+    "ch1_meter": "Meter (kanál 1): Comp = VU ukazuje stažení (v klidu 0 VU), Output = úroveň na výstupu (0 VU = +4 dBu). Manuál radí nechávat na Compression.",
+    "ch1_link": "Link (kanál 1): propojí kompresory na sběrnici 1 nebo 2 (až 10 kusů, např. pro stereo). Off = kompresor pracuje samostatně.",
+    "ch1_in_out": "In/Out (kanál 1): zařadí kompresor do signálové cesty; v poloze Out je celý kompresor obejitý.",
+    "ch2_gain": "Gain (kanál 2): výstupní (dorovnávací) zisk plynule off až +10 dB. Je až za obvodem stažení, takže nemění práh.",
+    "ch2_ratio": "Ratio (kanál 2): poměr komprese plynule 1,5:1 až 10:1. Při 1,5:1 dá nárůst vstupu o 12 dB nárůst výstupu o 8 dB.",
+    "ch2_threshold": "Threshold (kanál 2): práh plynule off až −20 dBu. Prahem se rozumí bod, kde se zisk sníží o 1 dB.",
+    "ch2_attack": "Attack (kanál 2): náběh plynule 1–60 ms (specifikace uvádí 3–60 ms). Působí jen při Att/Rel = Manual.",
+    "ch2_release": "Release (kanál 2): uvolnění plynule 0,06–2 s. Působí jen při Att/Rel = Manual.",
+    "ch2_att_rel": "Att/Rel (kanál 2): Fixed = pevný attack 3 ms a release 60 ms; Manual = attack 1–60 ms a release 0,06–2 s podle knobů.",
+    "ch2_meter": "Meter (kanál 2): Comp = VU ukazuje stažení (v klidu 0 VU), Output = úroveň na výstupu (0 VU = +4 dBu). Manuál radí nechávat na Compression.",
+    "ch2_link": "Link (kanál 2): propojí kompresory na sběrnici 1 nebo 2 (až 10 kusů, např. pro stereo). Off = kompresor pracuje samostatně.",
+    "ch2_in_out": "In/Out (kanál 2): zařadí kompresor do signálové cesty; v poloze Out je celý kompresor obejitý."
+   }
   }
  }
 }

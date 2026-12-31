@@ -27842,6 +27842,425 @@
      }
     }
    ]
+  },
+  {
+   "id": "tubetech.cl2a",
+   "name": "Tube-Tech CL 2A",
+   "manufacturer": "Tube-Tech (Lydkraft)",
+   "formFactor": "19\" 2U",
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 2400,
+   "h": 442,
+   "image": "cl2a.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle manuálu CL 2A, rozmístění orientační (pořadí podle textu manuálu) – z fotky se nečte.",
+   "sources": [
+    "TUBE-TECH CL 2A Dual Opto Compressor – manuál (Lydkraft ApS, zápatí 150203 / 981214 / 150130), s. 1–3 a 7, kopie manualsdir.com/manuals/742813/tube-tech-cl-2a-dual-opto-compressor.html (a manualmachine.com/tubetech/cl2a/1807595-user-manual); ověřeno proti www.tube-tech.com/cl-2a-dual-opto-compressor/ (čteno 31. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Manuál popisuje ovladače jen jednou (bez označení kanálu); že má každý ze dvou kanálů vlastní sadu a vlastní VU, plyne ze stránky výrobce („two independent, linkable channels“, „VU meters“) – rozmístění neověřeno, pošli fotku zepředu.",
+    "Attack: s. 3 „1 až 60 ms“ (uloženo) × specifikace s. 7 „3 až 60 ms“. Popisek přepínače Meter: „Comp.“ (s. 3) × „Compression“ (s. 3, 6).",
+    "Link: polohy Off / Link 1 / Link 2 odvozeny z textu s. 3, pořadí a typ prvku neuvedeny; web zmiňuje link pro stereo provoz dvou kanálů. Síťový vypínač a LED manuál neuvádí."
+   ],
+   "controls": [
+    {
+     "id": "ch1_gain",
+     "name": "Gain",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Off",
+     "maxLabel": "+10 dB",
+     "verified": true,
+     "note": "Výstupní zisk plynule off až +10 dB, za obvodem stažení – neovlivní práh (s. 2).",
+     "x": 200,
+     "y": 200,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_ratio",
+     "name": "Ratio",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "1.5:1",
+     "maxLabel": "10:1",
+     "verified": true,
+     "note": "Poměr komprese plynule 1,5:1 až 10:1 (s. 2).",
+     "x": 340,
+     "y": 200,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_threshold",
+     "name": "Threshold",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Off",
+     "maxLabel": "-20 dBu",
+     "verified": true,
+     "note": "Práh plynule off až −20 dBu (bod stažení o 1 dB) (s. 2).",
+     "x": 480,
+     "y": 200,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_attack",
+     "name": "Attack",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "1 ms",
+     "maxLabel": "60 ms",
+     "verified": true,
+     "note": "Náběh plynule 1–60 ms, platí v poloze Manual (s. 3; spec s. 7 uvádí 3–60 ms).",
+     "x": 620,
+     "y": 200,
+     "r": 32,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_release",
+     "name": "Release",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "0.06 s",
+     "maxLabel": "2 s",
+     "verified": true,
+     "note": "Uvolnění plynule 0,06–2 s, platí v poloze Manual (s. 3, 7).",
+     "x": 740,
+     "y": 200,
+     "r": 32,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_att_rel",
+     "name": "Att/Rel",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 2,
+     "options": [
+      "Fixed",
+      "Manual"
+     ],
+     "verified": true,
+     "note": "Fixed = attack 3 ms / release 60 ms, Manual = podle knobů (s. 3).",
+     "x": 200,
+     "y": 350,
+     "r": 22,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_meter",
+     "name": "Meter",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 2,
+     "options": [
+      "Comp",
+      "Output"
+     ],
+     "verified": true,
+     "note": "VU ukazuje stažení (Comp, v klidu 0 VU) nebo výstup (0 VU = +4 dBu) (s. 2–3).",
+     "x": 340,
+     "y": 350,
+     "r": 22,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_link",
+     "name": "Link",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Off",
+      "Link 1",
+      "Link 2"
+     ],
+     "verified": true,
+     "note": "Propojení kompresorů přes sběrnici 1 nebo 2; Off = samostatně (s. 1, 3).",
+     "x": 480,
+     "y": 350,
+     "r": 24,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_in_out",
+     "name": "In/Out",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "Zařadí kompresor do cesty; v poloze Out je celý obejitý (s. 3; web: relé bez lupnutí).",
+     "verified": true,
+     "x": 620,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        620,
+        340
+       ]
+      ],
+      "w": 30,
+      "h": 54,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ch2_gain",
+     "name": "Gain",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Off",
+     "maxLabel": "+10 dB",
+     "verified": true,
+     "note": "Výstupní zisk plynule off až +10 dB, za obvodem stažení – neovlivní práh (s. 2).",
+     "x": 1340,
+     "y": 200,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_ratio",
+     "name": "Ratio",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "1.5:1",
+     "maxLabel": "10:1",
+     "verified": true,
+     "note": "Poměr komprese plynule 1,5:1 až 10:1 (s. 2).",
+     "x": 1480,
+     "y": 200,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_threshold",
+     "name": "Threshold",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Off",
+     "maxLabel": "-20 dBu",
+     "verified": true,
+     "note": "Práh plynule off až −20 dBu (bod stažení o 1 dB) (s. 2).",
+     "x": 1620,
+     "y": 200,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_attack",
+     "name": "Attack",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "1 ms",
+     "maxLabel": "60 ms",
+     "verified": true,
+     "note": "Náběh plynule 1–60 ms, platí v poloze Manual (s. 3; spec s. 7 uvádí 3–60 ms).",
+     "x": 1760,
+     "y": 200,
+     "r": 32,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_release",
+     "name": "Release",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "0.06 s",
+     "maxLabel": "2 s",
+     "verified": true,
+     "note": "Uvolnění plynule 0,06–2 s, platí v poloze Manual (s. 3, 7).",
+     "x": 1880,
+     "y": 200,
+     "r": 32,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_att_rel",
+     "name": "Att/Rel",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 2,
+     "options": [
+      "Fixed",
+      "Manual"
+     ],
+     "verified": true,
+     "note": "Fixed = attack 3 ms / release 60 ms, Manual = podle knobů (s. 3).",
+     "x": 1340,
+     "y": 350,
+     "r": 22,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_meter",
+     "name": "Meter",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 2,
+     "options": [
+      "Comp",
+      "Output"
+     ],
+     "verified": true,
+     "note": "VU ukazuje stažení (Comp, v klidu 0 VU) nebo výstup (0 VU = +4 dBu) (s. 2–3).",
+     "x": 1480,
+     "y": 350,
+     "r": 22,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_link",
+     "name": "Link",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Off",
+      "Link 1",
+      "Link 2"
+     ],
+     "verified": true,
+     "note": "Propojení kompresorů přes sběrnici 1 nebo 2; Off = samostatně (s. 1, 3).",
+     "x": 1620,
+     "y": 350,
+     "r": 24,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_in_out",
+     "name": "In/Out",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "Zařadí kompresor do cesty; v poloze Out je celý obejitý (s. 3; web: relé bez lupnutí).",
+     "verified": true,
+     "x": 1760,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1760,
+        340
+       ]
+      ],
+      "w": 30,
+      "h": 54,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }
