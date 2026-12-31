@@ -701,6 +701,16 @@
    "status": "profil tubetech.cl2a hotový – běh 31. 12. 15:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Manuál CL 2A (Lydkraft ApS, 150203/981214/150130), kopie manualsdir.com/manuals/742813/tube-tech-cl-2a-dual-opto-compressor.html",
    "note": "2 kanály × 9 ovladačů; rozpor Attack 1 × 3 ms, rozdělení ovladačů na kanály podle webu výrobce (openQuestions)."
+  },
+  {
+   "id": "tubetech.lca2b",
+   "manufacturer": "Tube-Tech",
+   "model": "LCA 2B",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "profil tubetech.lca2b hotový – běh 31. 12. 19:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Manuál LCA 2B (Lydkraft ApS, 150205/940530/150130), kopie manualsdir.com/manuals/742814/tube-tech-lca-2b-dual-channel-tube-vca-compressor.html",
+   "note": "2 kanály × 10 ovladačů; rozpory Threshold −10 × −20 dBu, Attack, Release (openQuestions)."
   }
  ]
 }

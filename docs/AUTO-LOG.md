@@ -2,6 +2,15 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-31 19:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Tube-Tech LCA 2B (`tubetech.lca2b`, 19" 2U, 2 nezávislé kanály × 10 ovladačů = 20): na kanál Threshold off až −10 dBu, Ratio 1,6:1–20:1, Attack 0,3–70 ms, Release 0,07–2 s, Gain −6 až +10 dB, Att/Rel Manual + předvolby 1–6 (1,5 ms/0,25 s … 1,5 ms/0,5–4–20 s), Limiter Threshold off až 0 dBu (limiter pevně 0,6 ms / 0,5 s / 20:1), Limiter On/Off, Link Off/Link 1/Link 2, In/Bypass. LED stažení (0–20 dB) a LED limiteru se neukládají. Zdroj: manuál LCA 2B (Lydkraft ApS, zápatí 150205 / 940530 / 941010 / 150130 JGP), s. 1–3 a 7, kopie manualsdir.com/manuals/742814/tube-tech-lca-2b-dual-channel-tube-vca-compressor.html, ověřeno proti www.tube-tech.com/lca-2b-dual-channel-tube-vca-compressor/.
+- **openQuestions:** Threshold −10 dBu (manuál) × −20 dBu (web); Attack 0,3–70 (s. 2) × 0,3–10 (s. 3) × 0,2–70 ms (s. 7); Release 0,07 × 0,1 s; attack limiteru 0,6 × 0,8 ms (web); Att/Rel uložen jako jeden přepínač Manual/1–6 (manuál fyzickou podobu neuvádí); rozmístění a typ prvků neuvedeny.
+- Builder `Tools/build_gear_2026_12_31h.py`, nápovědy ke všem 20 ovladačům, Data/hardware_db.json (nová položka tubetech.lca2b), testy v Tests.cpp (profilů 69 → 70, polohy Att/Rel a Link, rozsahy, hledání „lca 2b“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 25754 kontrol OK, 0 selhalo (předchozí záznam 25301; zahrnuje i nové kontroly); nápověda 1020/1020 ovladačů.
+- Čísla: umělá sada 761/910, špatně 0 (záznam uvádí 1; kód čtení nezměněn, baseline neměněna). Skutečné fotky a rack: neměřeno (Mac).
+- Další běh: Shadow Hills jen s hardwarovým manuálem (zatím nenalezen), Tube-Tech HLT 2A / SSA 2B s oficiálním PDF; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-31 15:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Tube-Tech CL 2A Dual Opto Compressor (`tubetech.cl2a`, 19" 2U, 2 nezávislé kanály × 9 ovladačů = 18): na kanál Gain off až +10 dB (za obvodem stažení), Ratio 1,5:1–10:1, Threshold off až −20 dBu, Attack 1–60 ms, Release 0,06–2 s, Att/Rel Fixed (3 ms / 60 ms) / Manual, Meter Comp/Output (0 VU = +4 dBu), Link Off/Link 1/Link 2, In/Out (celý bypass, relé); VU na kanál. Zdroj: manuál CL 2A (Lydkraft ApS, zápatí 150203 / 981214 / 150130), s. 1–3 a 7, kopie manualsdir.com/manuals/742813/tube-tech-cl-2a-dual-opto-compressor.html (+ manualmachine.com/tubetech/cl2a/1807595-user-manual), ověřeno proti www.tube-tech.com/cl-2a-dual-opto-compressor/.
 - **openQuestions:** manuál popisuje ovladače jen jednou – rozdělení na 2 kanály a VU na kanál podle webu výrobce („two independent, linkable channels“, „VU meters“); Attack 1 ms (s. 3) × 3 ms (spec s. 7); popisek Comp × Compression; polohy Link odvozeny z textu; síťový vypínač a LED neuvedeny. Oficiální PDF (brožura, spec sheet) nešlo načíst (přesměrování 302).

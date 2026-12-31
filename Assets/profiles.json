@@ -28261,6 +28261,483 @@
      }
     }
    ]
+  },
+  {
+   "id": "tubetech.lca2b",
+   "name": "Tube-Tech LCA 2B",
+   "manufacturer": "Tube-Tech (Lydkraft)",
+   "formFactor": "19\" 2U",
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 2400,
+   "h": 442,
+   "image": "lca2b.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle manuálu LCA 2B, rozmístění orientační – z fotky se nečte. LED stažení (0–20 dB) a LED limiteru se neukládají.",
+   "sources": [
+    "TUBE-TECH LCA 2B – manuál (Lydkraft ApS, zápatí 150205 / 940530 / 941010 / 150130 JGP), s. 1–3 a 7, kopie manualsdir.com/manuals/742814/tube-tech-lca-2b-dual-channel-tube-vca-compressor.html; ověřeno proti www.tube-tech.com/lca-2b-dual-channel-tube-vca-compressor/ (čteno 31. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Manuál popisuje ovladače jen jednou; že má každý kanál vlastní sadu, plyne ze s. 1 („independent compressor and limiter per channel“). Rozmístění a typ prvků (knob/páčka/tlačítko) neuvedeny – pošli fotku zepředu.",
+    "Threshold kompresoru: s. 2 a 7 „off až −10 dBu“ (uloženo) × web „Off to −20 dBU“. Attack: s. 2 0,3–70 ms (uloženo) × s. 3 0,3–10 ms × s. 7 0,2–70 ms. Release: 0,07 s (s. 2–3, uloženo) × 0,1 s (s. 7). Attack limiteru 0,6 ms (manuál) × 0,8 ms (web).",
+    "Att/Rel: manuál uvádí volbu „Manual“ a „Preset“ s předvolbami 1–6; zda jde o jeden přepínač se 7 polohami (uloženo) nebo dva prvky, neuvedeno. Popisek polohy Off u Link neuveden."
+   ],
+   "controls": [
+    {
+     "id": "ch1_threshold",
+     "name": "Threshold",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Off",
+     "maxLabel": "-10 dBu",
+     "verified": true,
+     "note": "Práh kompresoru plynule off až −10 dBu (bod stažení o 1 dB, vztažen k výstupu) (s. 2, 7; web uvádí −20 dBu).",
+     "x": 180,
+     "y": 200,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_ratio",
+     "name": "Ratio",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "1.6:1",
+     "maxLabel": "20:1",
+     "verified": true,
+     "note": "Poměr komprese plynule 1,6:1 až 20:1 (s. 2, 7).",
+     "x": 320,
+     "y": 200,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_attack",
+     "name": "Attack",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "0.3 ms",
+     "maxLabel": "70 ms",
+     "verified": true,
+     "note": "Náběh plynule 0,3–70 ms, platí při Att/Rel = Manual (s. 2; s. 3 uvádí 0,3–10 ms, s. 7 0,2–70 ms).",
+     "x": 460,
+     "y": 200,
+     "r": 32,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_release",
+     "name": "Release",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "0.07 s",
+     "maxLabel": "2 s",
+     "verified": true,
+     "note": "Uvolnění plynule 0,07–2 s, platí při Att/Rel = Manual (s. 2–3; s. 7 uvádí 0,1–2 s).",
+     "x": 580,
+     "y": 200,
+     "r": 32,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_gain",
+     "name": "Gain",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "-6 dB",
+     "maxLabel": "+10 dB",
+     "verified": true,
+     "note": "Výstupní zisk plynule −6 až +10 dB, mezi VCA a výstupním stupněm (s. 2, 7).",
+     "x": 720,
+     "y": 200,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_att_rel",
+     "name": "Att/Rel",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 7,
+     "options": [
+      "Manual",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "verified": true,
+     "note": "Manual = podle knobů Attack/Release, 1–6 = předvolby časů (s. 3, 7).",
+     "x": 180,
+     "y": 350,
+     "r": 26,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_lim_threshold",
+     "name": "Limiter Threshold",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Off",
+     "maxLabel": "0 dBu",
+     "verified": true,
+     "note": "Práh limiteru plynule off až 0 dBu; limiter má pevně attack 0,6 ms, release 0,5 s, ratio 20:1 (s. 3, 7).",
+     "x": 340,
+     "y": 350,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_lim_on",
+     "name": "Limiter On",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "Limiter zapnut/vypnut; Off limiter vyřadí (s. 3).",
+     "verified": true,
+     "x": 480,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        480,
+        340
+       ]
+      ],
+      "w": 30,
+      "h": 54,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ch1_link",
+     "name": "Link",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Off",
+      "Link 1",
+      "Link 2"
+     ],
+     "verified": true,
+     "note": "Propojení kompresorů přes sběrnici 1 nebo 2; Off = samostatně (s. 1–2).",
+     "x": 600,
+     "y": 350,
+     "r": 24,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_in_out",
+     "name": "In/Bypass",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "In = kompresor v cestě, Bypass = celý přístroj vyřazen (s. 2).",
+     "verified": true,
+     "x": 720,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        720,
+        340
+       ]
+      ],
+      "w": 30,
+      "h": 54,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ch2_threshold",
+     "name": "Threshold",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Off",
+     "maxLabel": "-10 dBu",
+     "verified": true,
+     "note": "Práh kompresoru plynule off až −10 dBu (bod stažení o 1 dB, vztažen k výstupu) (s. 2, 7; web uvádí −20 dBu).",
+     "x": 1320,
+     "y": 200,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_ratio",
+     "name": "Ratio",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "1.6:1",
+     "maxLabel": "20:1",
+     "verified": true,
+     "note": "Poměr komprese plynule 1,6:1 až 20:1 (s. 2, 7).",
+     "x": 1460,
+     "y": 200,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_attack",
+     "name": "Attack",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "0.3 ms",
+     "maxLabel": "70 ms",
+     "verified": true,
+     "note": "Náběh plynule 0,3–70 ms, platí při Att/Rel = Manual (s. 2; s. 3 uvádí 0,3–10 ms, s. 7 0,2–70 ms).",
+     "x": 1600,
+     "y": 200,
+     "r": 32,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_release",
+     "name": "Release",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "0.07 s",
+     "maxLabel": "2 s",
+     "verified": true,
+     "note": "Uvolnění plynule 0,07–2 s, platí při Att/Rel = Manual (s. 2–3; s. 7 uvádí 0,1–2 s).",
+     "x": 1720,
+     "y": 200,
+     "r": 32,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_gain",
+     "name": "Gain",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "-6 dB",
+     "maxLabel": "+10 dB",
+     "verified": true,
+     "note": "Výstupní zisk plynule −6 až +10 dB, mezi VCA a výstupním stupněm (s. 2, 7).",
+     "x": 1860,
+     "y": 200,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_att_rel",
+     "name": "Att/Rel",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 7,
+     "options": [
+      "Manual",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "verified": true,
+     "note": "Manual = podle knobů Attack/Release, 1–6 = předvolby časů (s. 3, 7).",
+     "x": 1320,
+     "y": 350,
+     "r": 26,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_lim_threshold",
+     "name": "Limiter Threshold",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Off",
+     "maxLabel": "0 dBu",
+     "verified": true,
+     "note": "Práh limiteru plynule off až 0 dBu; limiter má pevně attack 0,6 ms, release 0,5 s, ratio 20:1 (s. 3, 7).",
+     "x": 1480,
+     "y": 350,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_lim_on",
+     "name": "Limiter On",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "Limiter zapnut/vypnut; Off limiter vyřadí (s. 3).",
+     "verified": true,
+     "x": 1620,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1620,
+        340
+       ]
+      ],
+      "w": 30,
+      "h": 54,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ch2_link",
+     "name": "Link",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Off",
+      "Link 1",
+      "Link 2"
+     ],
+     "verified": true,
+     "note": "Propojení kompresorů přes sběrnici 1 nebo 2; Off = samostatně (s. 1–2).",
+     "x": 1740,
+     "y": 350,
+     "r": 24,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_in_out",
+     "name": "In/Bypass",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "In = kompresor v cestě, Bypass = celý přístroj vyřazen (s. 2).",
+     "verified": true,
+     "x": 1860,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1860,
+        340
+       ]
+      ],
+      "w": 30,
+      "h": 54,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }

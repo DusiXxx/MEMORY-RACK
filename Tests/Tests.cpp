@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 69 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 70 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -704,6 +704,17 @@ int main (int argc, char** argv)
             rm::ControlValue v; v.known = true; v.pos = 2;
             CHECK (cl != nullptr && rm::entryText (*cl->find ("ch2_link"), v) == "Link 2");
             v.pos = 1; CHECK (cl != nullptr && rm::entryText (*cl->find ("ch1_att_rel"), v) == "Manual");
+        }
+        // beh 31. 12. 19:16: Tube-Tech LCA 2B (manual Lydkraft 150205/940530, manualsdir + tube-tech.com), jen rucni zadani
+        {
+            auto* lc = rm::findProfile ("tubetech.lca2b");
+            CHECK (lc != nullptr && ! lc->layoutVerified && lc->sources.size() == 1 && rm::loadAsset (lc->image).isValid() && lc->controls.size() == 20);
+            CHECK (lc != nullptr && lc->find ("ch1_att_rel")->steps == 7 && lc->find ("ch2_link")->steps == 3);
+            CHECK (lc != nullptr && lc->find ("ch1_ratio")->maxLabel == "20:1" && lc->find ("ch2_gain")->minLabel == "-6 dB" && lc->find ("ch1_lim_threshold")->maxLabel == "0 dBu");
+            rm::ControlValue v; v.known = true; v.pos = 0;
+            CHECK (lc != nullptr && rm::entryText (*lc->find ("ch2_att_rel"), v) == "Manual");
+            v.pos = 6; CHECK (lc != nullptr && rm::entryText (*lc->find ("ch1_att_rel"), v) == "6");
+            v.pos = 1; CHECK (lc != nullptr && rm::entryText (*lc->find ("ch1_link"), v) == "Link 1");
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -2019,6 +2030,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.mp1a"));
         e->browser.search.setText ("mec 1a", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.mec1a"));
+        e->browser.search.setText ("lca 2b", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.lca2b"));
         e->browser.search.setText ("cl 2a", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.cl2a"));
         e->browser.search.setText ("6176", true); pump (10);

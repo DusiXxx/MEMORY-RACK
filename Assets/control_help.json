@@ -1325,6 +1325,31 @@
     "ch2_link": "Link (kanál 2): propojí kompresory na sběrnici 1 nebo 2 (až 10 kusů, např. pro stereo). Off = kompresor pracuje samostatně.",
     "ch2_in_out": "In/Out (kanál 2): zařadí kompresor do signálové cesty; v poloze Out je celý kompresor obejitý."
    }
+  },
+  "tubetech.lca2b": {
+   "source": "Manuál TUBE-TECH LCA 2B (Lydkraft ApS, 150205/940530/150130), s. 1–3, 7 (manualsdir.com/manuals/742814/tube-tech-lca-2b-dual-channel-tube-vca-compressor.html); www.tube-tech.com/lca-2b-dual-channel-tube-vca-compressor/",
+   "controls": {
+    "ch1_threshold": "Threshold (kanál 1): práh kompresoru plynule off až −10 dBu (web uvádí −20 dBu). Prahem se rozumí bod stažení o 1 dB, vztažený k výstupní úrovni. Při ratio nad 15:1 a prahu pod −5 dB může kompresor přehánět.",
+    "ch1_ratio": "Ratio (kanál 1): poměr komprese plynule 1,6:1 až 20:1. Při 2:1 dá nárůst vstupu o 10 dB nárůst výstupu o 5 dB.",
+    "ch1_attack": "Attack (kanál 1): náběh plynule 0,3–70 ms (manuál uvádí na různých stranách i 0,3–10 a 0,2–70 ms). Působí jen při Att/Rel = Manual.",
+    "ch1_release": "Release (kanál 1): uvolnění plynule 0,07–2 s (specifikace 0,1–2 s). Působí jen při Att/Rel = Manual.",
+    "ch1_gain": "Gain (kanál 1): výstupní (dorovnávací) zisk plynule −6 až +10 dB, vyrovná ztrátu hlasitosti při kompresi.",
+    "ch1_att_rel": "Att/Rel (kanál 1): Manual = časy podle knobů Attack a Release; předvolby attack/release: 1 = 1,5 ms / 0,25 s; 2 = 1,5 ms / 0,8 s; 3 = 3 ms / 2,2 s; 4 = 6 ms / 5 s; 5 = 3 ms / 0,5–4 s podle programu; 6 = 1,5 ms / 0,5–4–20 s podle programu.",
+    "ch1_lim_threshold": "Limiter Threshold (kanál 1): práh limiteru plynule off až 0 dBu. Limiter má pevný attack 0,6 ms, release 0,5 s a ratio 20:1; když pracuje, svítí červená LED.",
+    "ch1_lim_on": "Limiter On/Off (kanál 1): zapíná limiter; v poloze Off je limiter vyřazen.",
+    "ch1_link": "Link (kanál 1): propojí kompresory na sběrnici Link 1 nebo Link 2 – oba kanály na Link 1 stahují úplně stejně (stereo). Off = kanál pracuje samostatně.",
+    "ch1_in_out": "In/Bypass (kanál 1): In zařadí kompresor do cesty; v Bypass je celý přístroj vyřazen.",
+    "ch2_threshold": "Threshold (kanál 2): práh kompresoru plynule off až −10 dBu (web uvádí −20 dBu). Prahem se rozumí bod stažení o 1 dB, vztažený k výstupní úrovni. Při ratio nad 15:1 a prahu pod −5 dB může kompresor přehánět.",
+    "ch2_ratio": "Ratio (kanál 2): poměr komprese plynule 1,6:1 až 20:1. Při 2:1 dá nárůst vstupu o 10 dB nárůst výstupu o 5 dB.",
+    "ch2_attack": "Attack (kanál 2): náběh plynule 0,3–70 ms (manuál uvádí na různých stranách i 0,3–10 a 0,2–70 ms). Působí jen při Att/Rel = Manual.",
+    "ch2_release": "Release (kanál 2): uvolnění plynule 0,07–2 s (specifikace 0,1–2 s). Působí jen při Att/Rel = Manual.",
+    "ch2_gain": "Gain (kanál 2): výstupní (dorovnávací) zisk plynule −6 až +10 dB, vyrovná ztrátu hlasitosti při kompresi.",
+    "ch2_att_rel": "Att/Rel (kanál 2): Manual = časy podle knobů Attack a Release; předvolby attack/release: 1 = 1,5 ms / 0,25 s; 2 = 1,5 ms / 0,8 s; 3 = 3 ms / 2,2 s; 4 = 6 ms / 5 s; 5 = 3 ms / 0,5–4 s podle programu; 6 = 1,5 ms / 0,5–4–20 s podle programu.",
+    "ch2_lim_threshold": "Limiter Threshold (kanál 2): práh limiteru plynule off až 0 dBu. Limiter má pevný attack 0,6 ms, release 0,5 s a ratio 20:1; když pracuje, svítí červená LED.",
+    "ch2_lim_on": "Limiter On/Off (kanál 2): zapíná limiter; v poloze Off je limiter vyřazen.",
+    "ch2_link": "Link (kanál 2): propojí kompresory na sběrnici Link 1 nebo Link 2 – oba kanály na Link 1 stahují úplně stejně (stereo). Off = kanál pracuje samostatně.",
+    "ch2_in_out": "In/Bypass (kanál 2): In zařadí kompresor do cesty; v Bypass je celý přístroj vyřazen."
+   }
   }
  }
 }
