@@ -681,6 +681,16 @@
    "status": "profil ua.6176 hotový – běh 31. 12. 09:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Model 6176 Channel Strip, PN 65-40634 Rev 01 (© 2009), kopie kmraudio.com/cdn/shop/files/6176_Manual.pdf",
    "note": "17 ovladačů (předzesilovač 610 + EQ + 1176LN); popisky Gain, volba impedance a GR Zero Set v openQuestions."
+  },
+  {
+   "id": "tubetech.mec1a",
+   "manufacturer": "Tube-Tech",
+   "model": "MEC 1A",
+   "kind": "preamp",
+   "format": "19\" 2U",
+   "status": "profil tubetech.mec1a hotový – běh 31. 12. 13:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Manuál MEC 1A (Lydkraft ApS, 980112), kopie manualsdir.com/manuals/742807/tube-tech-mec-1a-recording-channel.html a soundland.de/media/pdf/49/c7/ed/a_269608_tubetechmec1a.pdf",
+   "note": "26 ovladačů (předzesilovač, EQ, kompresor, výstup); rozpory Release/Threshold/Mid gain a DI v openQuestions."
   }
  ]
 }

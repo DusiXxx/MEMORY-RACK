@@ -27171,6 +27171,677 @@
      }
     }
    ]
+  },
+  {
+   "id": "tubetech.mec1a",
+   "name": "Tube-Tech MEC 1A",
+   "manufacturer": "Tube-Tech (Lydkraft)",
+   "formFactor": "19\" 2U",
+   "kind": "preamp",
+   "category": "mixing",
+   "w": 2400,
+   "h": 442,
+   "image": "mec1a.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle manuálu MEC 1A, rozmístění orientační (pořadí podle textu manuálu) – z fotky se nečte.",
+   "sources": [
+    "TUBE-TECH MEC 1A Recording Channel – manuál (Lydkraft ApS, kód v zápatí 980112), s. 1–4, kopie manualsdir.com/manuals/742807/tube-tech-mec-1a-recording-channel.html a soundland.de/media/pdf/49/c7/ed/a_269608_tubetechmec1a.pdf (vč. Tech Spec Sheet); ověřeno proti www.tube-tech.com/mec1a-recording-channel/ (čteno 31. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Release: manuál s. 4 „0,07 až 2,5 s“ (uloženo) × Tech Spec Sheet „60 ms až 2 s“.",
+    "Threshold: manuál s. 3 „off to −20 dBm“ × spec sheet „off to −20 dBu“ (uloženo dBu). Mid gain: s. 3 „0 až 20 dB“ (uloženo) × soundland „±12 dB nebo ±20 dB“.",
+    "Typ prvku Phase, Low Cut, Boost/Cut a EQ-COMP manuál neuvádí (jen „switch“/„position“); DI vstup (+10 až +60 dB) – umístění neuvedeno, neukládá se. Rozmístění na panelu a síťový vypínač neuvedeny."
+   ],
+   "controls": [
+    {
+     "id": "gain_coarse",
+     "name": "Gain",
+     "group": "Mic Preamp",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "+20 dB",
+      "+30 dB",
+      "+40 dB",
+      "+50 dB",
+      "+60 dB"
+     ],
+     "verified": true,
+     "note": "Hrubý zisk +20 až +60 dB po 10 dB (s. 2).",
+     "x": 150,
+     "y": 180,
+     "r": 46,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "gain_fine",
+     "name": "Fine Gain",
+     "group": "Mic Preamp",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "0 dB",
+      "+1 dB",
+      "+2 dB",
+      "+3 dB",
+      "+4 dB",
+      "+5 dB",
+      "+6 dB",
+      "+7 dB",
+      "+8 dB",
+      "+9 dB",
+      "+10 dB"
+     ],
+     "verified": true,
+     "note": "Jemný zisk 0 až +10 dB po 1 dB (s. 2).",
+     "x": 300,
+     "y": 180,
+     "r": 36,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "low_cut",
+     "name": "Low Cut",
+     "group": "Mic Preamp",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Off",
+      "20 Hz",
+      "40 Hz"
+     ],
+     "verified": true,
+     "note": "Off, 20 Hz (12 dB/okt), 40 Hz (6 dB/okt) (s. 2).",
+     "x": 150,
+     "y": 340,
+     "r": 30,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "phantom",
+     "name": "Phantom",
+     "group": "Mic Preamp",
+     "type": "button",
+     "note": "+48 V pro mikrofon přes dva odpory 6,81 kΩ (s. 2).",
+     "verified": true,
+     "x": 260,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        260,
+        330
+       ]
+      ],
+      "w": 30,
+      "h": 54,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "pad",
+     "name": "Pad",
+     "group": "Mic Preamp",
+     "type": "button",
+     "note": "0 dB nebo −20 dB před mikrofonním transformátorem (s. 2).",
+     "verified": true,
+     "x": 330,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        330,
+        330
+       ]
+      ],
+      "w": 30,
+      "h": 54,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "phase",
+     "name": "Phase",
+     "group": "Mic Preamp",
+     "type": "button",
+     "note": "Otočení fáze – manuál jen uvádí „switchable phase reverse“ (s. 1), typ prvku neuvádí.",
+     "verified": true,
+     "x": 400,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        400,
+        330
+       ]
+      ],
+      "w": 30,
+      "h": 54,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ls_freq",
+     "name": "Low Shelf Hz",
+     "group": "Equalizer",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "20 Hz",
+      "30 Hz",
+      "50 Hz",
+      "70 Hz",
+      "100 Hz",
+      "160 Hz"
+     ],
+     "verified": true,
+     "note": "Kmitočet dolního shelfu 20–160 Hz, 6 poloh (s. 3).",
+     "x": 520,
+     "y": 180,
+     "r": 34,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ls_gain",
+     "name": "Low Gain",
+     "group": "Equalizer",
+     "type": "knob",
+     "minLabel": "0 dB",
+     "maxLabel": "15 dB",
+     "verified": true,
+     "note": "Zisk dolního shelfu plynule 0 až 15 dB, směr volí Boost/Cut (s. 2).",
+     "x": 520,
+     "y": 340,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ls_bc",
+     "name": "Boost/Cut",
+     "group": "Equalizer",
+     "type": "stepped",
+     "steps": 2,
+     "options": [
+      "Boost",
+      "Cut"
+     ],
+     "verified": true,
+     "note": "Zda Low Gain zesiluje, nebo zeslabuje (s. 3).",
+     "x": 640,
+     "y": 340,
+     "r": 22,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "mid_freq",
+     "name": "Mid Hz",
+     "group": "Equalizer",
+     "type": "stepped",
+     "steps": 12,
+     "options": [
+      "40 Hz",
+      "60 Hz",
+      "80 Hz",
+      "130 Hz",
+      "250 Hz",
+      "500 Hz",
+      "1 kHz",
+      "1.6 kHz",
+      "2.5 kHz",
+      "4 kHz",
+      "7 kHz",
+      "10 kHz"
+     ],
+     "verified": true,
+     "note": "Kmitočet středového pásma 40 Hz – 10 kHz, 12 poloh (s. 3).",
+     "x": 780,
+     "y": 180,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "mid_gain",
+     "name": "Mid Gain",
+     "group": "Equalizer",
+     "type": "knob",
+     "minLabel": "0 dB",
+     "maxLabel": "20 dB",
+     "verified": true,
+     "note": "Zisk středů plynule 0 až 20 dB, směr volí Boost/Cut (s. 3).",
+     "x": 780,
+     "y": 340,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "mid_bw",
+     "name": "BW",
+     "group": "Equalizer",
+     "type": "knob",
+     "minLabel": "Sharp",
+     "maxLabel": "Broad",
+     "verified": true,
+     "note": "Šířka pásma středů plynule od Sharp po Broad (s. 3).",
+     "x": 920,
+     "y": 180,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "mid_bc",
+     "name": "Boost/Cut",
+     "group": "Equalizer",
+     "type": "stepped",
+     "steps": 2,
+     "options": [
+      "Boost",
+      "Cut"
+     ],
+     "verified": true,
+     "note": "Zda Mid Gain zesiluje, nebo zeslabuje (s. 3).",
+     "x": 920,
+     "y": 340,
+     "r": 22,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "hs_freq",
+     "name": "High Shelf kHz",
+     "group": "Equalizer",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "4 kHz",
+      "6 kHz",
+      "8 kHz",
+      "12 kHz",
+      "18 kHz",
+      "26 kHz"
+     ],
+     "verified": true,
+     "note": "Kmitočet horního shelfu 4–26 kHz, 6 poloh (s. 3).",
+     "x": 1060,
+     "y": 180,
+     "r": 34,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "hs_gain",
+     "name": "High Gain",
+     "group": "Equalizer",
+     "type": "knob",
+     "minLabel": "0 dB",
+     "maxLabel": "15 dB",
+     "verified": true,
+     "note": "Zisk horního shelfu plynule 0 až 15 dB, směr volí Boost/Cut (s. 3).",
+     "x": 1060,
+     "y": 340,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "hs_bc",
+     "name": "Boost/Cut",
+     "group": "Equalizer",
+     "type": "stepped",
+     "steps": 2,
+     "options": [
+      "Boost",
+      "Cut"
+     ],
+     "verified": true,
+     "note": "Zda High Gain zesiluje, nebo zeslabuje (s. 3).",
+     "x": 1180,
+     "y": 340,
+     "r": 22,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "eq_in",
+     "name": "EQ In",
+     "group": "Equalizer",
+     "type": "button",
+     "note": "Zapíná a vypíná kmitočtovou síť ekvalizéru (s. 3).",
+     "verified": true,
+     "x": 1180,
+     "y": 180,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1180,
+        180
+       ]
+      ],
+      "w": 30,
+      "h": 54,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ratio",
+     "name": "Ratio",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "1.5:1",
+     "maxLabel": "10:1",
+     "verified": true,
+     "note": "Poměr komprese plynule 1,5:1 až 10:1 (s. 3).",
+     "x": 1320,
+     "y": 180,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "threshold",
+     "name": "Threshold",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "Off",
+     "maxLabel": "-20 dBu",
+     "verified": true,
+     "note": "Práh plynule off až −20 dBu (s. 3, spec sheet).",
+     "x": 1320,
+     "y": 340,
+     "r": 34,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "attack",
+     "name": "Attack",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "1 ms",
+     "maxLabel": "100 ms",
+     "verified": true,
+     "note": "Náběh plynule 1–100 ms (platí v poloze Manual) (s. 3–4).",
+     "x": 1460,
+     "y": 180,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "release",
+     "name": "Release",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "0.07 s",
+     "maxLabel": "2.5 s",
+     "verified": true,
+     "note": "Uvolnění plynule 0,07–2,5 s (s. 4; spec sheet uvádí 60 ms – 2 s).",
+     "x": 1460,
+     "y": 340,
+     "r": 30,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "att_rel",
+     "name": "Att/Rel",
+     "group": "Compressor",
+     "type": "stepped",
+     "steps": 2,
+     "options": [
+      "Fixed",
+      "Manual"
+     ],
+     "verified": true,
+     "note": "Fixed = attack 1 ms / release 50 ms, Manual = podle knobů (s. 4).",
+     "x": 1580,
+     "y": 180,
+     "r": 22,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "link",
+     "name": "Link",
+     "group": "Compressor",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Link 1",
+      "Off",
+      "Link 2"
+     ],
+     "verified": true,
+     "note": "Propojení více kompresorů na sběrnici 1 nebo 2, střed = samostatně (s. 4).",
+     "x": 1580,
+     "y": 340,
+     "r": 24,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "comp_in",
+     "name": "Comp In",
+     "group": "Compressor",
+     "type": "button",
+     "note": "Vypíná postranní řetězec kompresoru (s. 3).",
+     "verified": true,
+     "x": 1690,
+     "y": 180,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1690,
+        180
+       ]
+      ],
+      "w": 30,
+      "h": 54,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "output_gain",
+     "name": "Output Gain",
+     "group": "Output",
+     "type": "knob",
+     "minLabel": "Off",
+     "maxLabel": "+10 dB",
+     "verified": true,
+     "note": "Výstupní úroveň plynule off až +10 dB, dorovnání po kompresi (s. 2, 4).",
+     "x": 1830,
+     "y": 260,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "meter",
+     "name": "Meter",
+     "group": "Output",
+     "type": "stepped",
+     "steps": 2,
+     "options": [
+      "Compression",
+      "Output"
+     ],
+     "verified": true,
+     "note": "VU ukazuje stažení (Compression) nebo výstup, 0 VU = +4 dBm (Output) (s. 4).",
+     "x": 1960,
+     "y": 340,
+     "r": 22,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "routing",
+     "name": "EQ-Comp",
+     "group": "Output",
+     "type": "stepped",
+     "steps": 2,
+     "options": [
+      "EQ-COMP",
+      "COMP-EQ"
+     ],
+     "verified": true,
+     "note": "Pořadí: EQ → kompresor, nebo kompresor → EQ (s. 4).",
+     "x": 1960,
+     "y": 180,
+     "r": 22,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    }
+   ]
   }
  ]
 }

@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 67 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 68 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -682,6 +682,18 @@ int main (int argc, char** argv)
             v.pos = 6; CHECK (ua != nullptr && rm::entryText (*ua->find ("ratio"), v) == "All");
             v.pos = 1; CHECK (ua != nullptr && rm::entryText (*ua->find ("lf_freq"), v) == "100 Hz");
             v.pos = 10; CHECK (ua != nullptr && rm::entryText (*ua->find ("hf_gain"), v) == "+9 dB");
+        }
+        // beh 31. 12. 13:16: Tube-Tech MEC 1A (manual Lydkraft 980112, manualsdir + soundland), jen rucni zadani
+        {
+            auto* me = rm::findProfile ("tubetech.mec1a");
+            CHECK (me != nullptr && ! me->layoutVerified && me->sources.size() == 1 && rm::loadAsset (me->image).isValid() && me->controls.size() == 27);
+            CHECK (me != nullptr && me->find ("gain_coarse")->steps == 5 && me->find ("gain_fine")->steps == 11 && me->find ("mid_freq")->steps == 12 && me->find ("link")->steps == 3);
+            CHECK (me != nullptr && me->find ("ratio")->maxLabel == "10:1" && me->find ("release")->maxLabel == "2.5 s" && me->find ("output_gain")->minLabel == "Off");
+            rm::ControlValue v; v.known = true; v.pos = 4;
+            CHECK (me != nullptr && rm::entryText (*me->find ("gain_coarse"), v) == "+60 dB");
+            v.pos = 5; CHECK (me != nullptr && rm::entryText (*me->find ("hs_freq"), v) == "26 kHz");
+            v.pos = 1; CHECK (me != nullptr && rm::entryText (*me->find ("link"), v) == "Off");
+            v.pos = 7; CHECK (me != nullptr && rm::entryText (*me->find ("mid_freq"), v) == "1.6 kHz");
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -1995,13 +2007,15 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.smc2b"));
         e->browser.search.setText ("mp 1a", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.mp1a"));
+        e->browser.search.setText ("mec 1a", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.mec1a"));
         e->browser.search.setText ("6176", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("ua.6176"));
         e->browser.search.setText ("wa73", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("warmaudio.wa73"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
-        CHECK (e->browser.visibleIds().size() == 15 && e->browser.visibleIds().contains ("ua.6176") && e->browser.visibleIds().contains ("tubetech.mp1a") && e->browser.visibleIds().contains ("focusrite.isa428") && e->browser.visibleIds().contains ("warmaudio.wa73") && e->browser.visibleIds().contains ("rupertneve.portico2.ch") && e->browser.visibleIds().contains ("focusrite.isatwo") && e->browser.visibleIds().contains ("ua.2610") && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
+        CHECK (e->browser.visibleIds().size() == 16 && e->browser.visibleIds().contains ("tubetech.mec1a") && e->browser.visibleIds().contains ("ua.6176") && e->browser.visibleIds().contains ("tubetech.mp1a") && e->browser.visibleIds().contains ("focusrite.isa428") && e->browser.visibleIds().contains ("warmaudio.wa73") && e->browser.visibleIds().contains ("rupertneve.portico2.ch") && e->browser.visibleIds().contains ("focusrite.isatwo") && e->browser.visibleIds().contains ("ua.2610") && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
         e->browser.kindBox.setSelectedId (1, juce::sendNotificationSync);
         e->browser.formatBox.setSelectedId (4, juce::sendNotificationSync);     // patchbaye (Samson, Neutrik, dbx PB-48, Behringer PX3000)
         CHECK (e->browser.visibleIds().size() == 4 && e->browser.visibleIds().contains ("dbx.pb48") && e->browser.visibleIds().contains ("behringer.px3000"));

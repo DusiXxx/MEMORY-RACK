@@ -1270,6 +1270,38 @@
     "ratio": "Ratio: BP = bypass (kompresor obejitý, ostatní jeho ovladače nepůsobí), 1 = 1:1, 4 a 8 = komprese, 12 a 20 = limiting, All = „všechna tlačítka“ (British mode) jako u 1176 se stisknutými 4 tlačítky – měřák pak „šílí“.",
     "meter": "Meter Function: co ukazuje VU měřák – PRE (výstup předzesilovače, 0 = +4 dBm), GR (míra stažení) nebo COMP (výstup kompresoru)."
    }
+  },
+  "tubetech.mec1a": {
+   "source": "Manuál TUBE-TECH MEC 1A (Lydkraft ApS, 980112), s. 1–4 (manualsdir.com/manuals/742807/tube-tech-mec-1a-recording-channel.html; soundland.de/media/pdf/49/c7/ed/a_269608_tubetechmec1a.pdf)",
+   "controls": {
+    "gain_coarse": "Gain: hrubý zisk mikrofonního předzesilovače +20 až +60 dB po 10 dB. Spolu s Fine Gain dává +20 až +70 dB (DI vstup +10 až +60 dB).",
+    "gain_fine": "Fine Gain: jemné doladění zisku 0 až +10 dB po 1 dB, přičítá se k hrubému Gain.",
+    "low_cut": "Low Cut: odřízne basy – Off, 20 Hz (12 dB/okt) nebo 40 Hz (6 dB/okt). Platí pro mikrofon i DI.",
+    "phantom": "Phantom: zapíná fantomové napájení +48 V pro kondenzátorové mikrofony (přes dva odpory 6,81 kΩ).",
+    "pad": "Pad: útlum −20 dB před mikrofonním transformátorem, na hlasité zdroje. Jinak 0 dB.",
+    "phase": "Phase: otočení fáze (manuál uvádí přepínatelné otočení fáze).",
+    "ls_freq": "Low Shelf Hz: kmitočet dolního shelfu – 20, 30, 50, 70, 100 nebo 160 Hz (bod 3 dB od maxima/minima).",
+    "ls_gain": "Low Gain: zisk dolního shelfu plynule 0 až 15 dB. Zda zesiluje, nebo zeslabuje, určuje přepínač Boost/Cut.",
+    "ls_bc": "Boost/Cut (Low): určuje, zda Low Gain basy zesiluje (Boost), nebo zeslabuje (Cut).",
+    "mid_freq": "Mid Hz: kmitočet středového pásma – 40, 60, 80, 130, 250, 500 Hz, 1, 1.6, 2.5, 4, 7 nebo 10 kHz.",
+    "mid_gain": "Mid Gain: zisk středového pásma plynule 0 až 20 dB, směr určuje Boost/Cut.",
+    "mid_bw": "BW: šířka středového pásma plynule od úzké (Sharp) po širokou (Broad).",
+    "mid_bc": "Boost/Cut (Mid): určuje, zda Mid Gain středy zesiluje, nebo zeslabuje.",
+    "hs_freq": "High Shelf kHz: kmitočet horního shelfu – 4, 6, 8, 12, 18 nebo 26 kHz.",
+    "hs_gain": "High Gain: zisk horního shelfu plynule 0 až 15 dB, směr určuje Boost/Cut.",
+    "hs_bc": "Boost/Cut (High): určuje, zda High Gain výšky zesiluje, nebo zeslabuje.",
+    "eq_in": "EQ In: zapíná a vypíná kmitočtovou síť ekvalizéru (porovnání s EQ a bez EQ).",
+    "ratio": "Ratio: poměr komprese plynule od 1,5:1 do 10:1.",
+    "threshold": "Threshold: práh komprese plynule od off do −20 dBu. Prahem se rozumí bod, kde se zisk sníží o 1 dB.",
+    "attack": "Attack: náběh 1–100 ms. Působí jen v poloze Att/Rel = Manual.",
+    "release": "Release: uvolnění 0,07–2,5 s (spec sheet uvádí 60 ms – 2 s). Působí jen v poloze Att/Rel = Manual.",
+    "att_rel": "Att/Rel: Fixed = pevný attack 1 ms a release 50 ms; Manual = attack a release podle knobů.",
+    "link": "Link: propojí více kompresorů na sběrnici 1 nebo 2 (mezi sběrnicemi není rozdíl). Střední poloha Off = kompresor pracuje samostatně.",
+    "comp_in": "Comp In: zapíná a vypíná kompresor (vypíná jeho postranní řetězec).",
+    "output_gain": "Output Gain: výstupní úroveň plynule off až +10 dB, slouží k dorovnání hlasitosti ztracené kompresí.",
+    "meter": "Meter: Compression = VU ukazuje stažení (v klidu 0 VU), Output = úroveň na výstupu (0 VU = +4 dBm). Manuál radí nechávat na Compression – v poloze Output může vznikat zkreslení.",
+    "routing": "EQ-Comp: pořadí bloků – EQ-COMP = předzesilovač → EQ → kompresor, COMP-EQ = předzesilovač → kompresor → EQ."
+   }
   }
  }
 }

@@ -2,6 +2,16 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-31 13:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Tube-Tech MEC 1A Recording Channel (`tubetech.mec1a`, elektronkový kanálový pás 19" 2U, 27 ovladačů): předzesilovač Gain +20 až +60 dB po 10 dB, Fine Gain 0 až +10 dB po 1 dB, Low Cut Off/20/40 Hz, Phantom, Pad −20 dB, Phase; EQ Low Shelf 20–160 Hz (6 poloh) + Gain 0–15 dB + Boost/Cut, Mid 40 Hz–10 kHz (12 poloh) + Gain 0–20 dB + BW Sharp–Broad + Boost/Cut, High Shelf 4–26 kHz (6 poloh) + Gain 0–15 dB + Boost/Cut, EQ In; kompresor Ratio 1,5:1–10:1, Threshold off až −20 dBu, Attack 1–100 ms, Release 0,07–2,5 s, Att/Rel Fixed/Manual, Link 1/Off/2, Comp In; Output Gain off až +10 dB, Meter Compression/Output, EQ-COMP/COMP-EQ. Zdroj: manuál MEC 1A (Lydkraft ApS, kód 980112), s. 1–4, kopie manualsdir.com/manuals/742807/… a soundland.de/media/pdf/49/c7/ed/a_269608_tubetechmec1a.pdf, ověřeno proti tube-tech.com/mec1a-recording-channel/.
+- **openQuestions:** Release 0,07–2,5 s (manuál) × 60 ms–2 s (spec sheet); Threshold dBm × dBu; Mid gain 0–20 dB × „±12 nebo ±20 dB“; typ prvku Phase/Low Cut/Boost-Cut; DI a rozmístění neuvedeny.
+- **Zkoumáno a odloženo:** Tube-Tech SSA 2B – kopie manuálu (manualsdir) nepopisuje čelní ovladače kromě atenuátoru 2×23 poloh a přepínačů mono/stereo bez popisků poloh; oficiální PDF načíst nešlo → nebráno.
+- Builder `Tools/build_gear_2026_12_31f.py`, nápovědy ke všem 27 ovladačům, Data/hardware_db.json (nová položka tubetech.mec1a), testy v Tests.cpp (profilů 67 → 68, předzesilovačů 15 → 16, polohy Gain/Mid/HS/Link, hledání „mec 1a“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: nezkoušeno (domény blokované podle minulých běhů).
+- Celý běh testů: 24927 kontrol OK, 0 selhalo (předchozí záznam 24121; zahrnuje i nové kontroly); nápověda 982/982 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: kompresor Portico II Channel, Shadow Hills, další Tube-Tech (CL 2A, LCA 2B); ladění čtení, až bude Mac připojený.
+
 ## 2026-12-31 09:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Universal Audio 6176 (`ua.6176`, kanálový pás 19" 2U: elektronkový předzesilovač 610 + shelf EQ + kompresor 1176LN, 17 ovladačů): Gain (po 5 dB, ukládá se poloha), Input Select Mic/Line/Hi-Z, Level, −15 dB Pad, Polarity, High Frequency 4.5K/7K/10K, Low Frequency 70/100/200 Hz, High/Low Boost/Cut −9 až +9 dB (11 kroků), +48v, Join/Split; kompresor Input, Attack 20–800 µs, Release 50–1100 ms, Output, Ratio BP/1/4/8/12/20/All, Meter Function PRE/GR/COMP. Zdroj: „Model 6176 Channel Strip“ PN 65-40634 Rev 01 (© 2009 Universal Audio), s. 1–8, kopie kmraudio.com/cdn/shop/files/6176_Manual.pdf.
 - **openQuestions:** popisky poloh Gain, ovladač volby impedance (Mic 500 Ω/2.0K, Hi-Z 47K/2.2M), trimr GR Zero Set (s. 27 nečtena), přesné pořadí zleva doprava. Stránky manualsdir (s. 4, 6) načíst nešlo (oprávnění).
