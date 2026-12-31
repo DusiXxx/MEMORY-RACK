@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 63 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 64 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -641,6 +641,17 @@ int main (int argc, char** argv)
             CHECK (pe != nullptr && rm::entryText (*pe->find ("hf_freq"), v) == "1.5 kHz");
             v.pos = 3; CHECK (pe != nullptr && rm::entryText (*pe->find ("lf_freq"), v) == "100 Hz");
             v.pos = 2; CHECK (pe != nullptr && rm::entryText (*pe->find ("atten_sel"), v) == "20 kHz");
+        }
+        // beh 31. 12. 03:16: Tube-Tech ME 1B (manual LYDKRAFT 040319 + tube-tech.com), jen rucni zadani
+        {
+            auto* me = rm::findProfile ("tubetech.me1b");
+            CHECK (me != nullptr && ! me->layoutVerified && me->sources.size() == 1 && rm::loadAsset (me->image).isValid() && me->controls.size() == 7);
+            CHECK (me != nullptr && me->find ("lf_freq")->steps == 5 && me->find ("mf_freq")->steps == 11 && me->find ("hf_freq")->steps == 5 && me->find ("bandwidth") == nullptr);
+            CHECK (me != nullptr && me->find ("lf_peak")->maxLabel == "+10 dB" && me->find ("hf_peak")->maxLabel == "+8 dB" && me->find ("mf_dip")->maxLabel == juce::String::fromUTF8 ("\u221210 dB"));
+            rm::ControlValue v; v.known = true; v.pos = 10;
+            CHECK (me != nullptr && rm::entryText (*me->find ("mf_freq"), v) == "7 kHz");
+            v.pos = 0; CHECK (me != nullptr && rm::entryText (*me->find ("hf_freq"), v) == "1.5 kHz");
+            v.pos = 3; CHECK (me != nullptr && rm::entryText (*me->find ("lf_freq"), v) == "0.7 kHz");
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -1948,6 +1959,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("focusrite.isa428"));
         e->browser.search.setText ("pe 1c", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.pe1c"));
+        e->browser.search.setText ("me 1b", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.me1b"));
         e->browser.search.setText ("wa73", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("warmaudio.wa73"));
         e->browser.search.setText ("", true);

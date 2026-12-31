@@ -641,6 +641,16 @@
    "status": "profil tubetech.pe1c hotový – běh 31. 12. 02:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Manuál PE 1C (LYDKRAFT, 030507), kopie manualsdir.com/manuals/742809/tube-tech-pe-1c-program-equalizer.html; www.tube-tech.com/pe-1c-program-equalizer/",
    "note": "9 ovladačů (LF Boost/Atten/Freq, HF Boost/Bandwidth/Freq, HF Atten/Sel, In/Out); výška v U a pořadí na panelu v openQuestions."
+  },
+  {
+   "id": "tubetech.me1b",
+   "manufacturer": "Tube-Tech",
+   "model": "ME 1B",
+   "kind": "eq",
+   "format": "19\"",
+   "status": "profil tubetech.me1b hotový – běh 31. 12. 03:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Manuál ME 1B (LYDKRAFT, 040319), kopie manualsdir.com/manuals/742810/tube-tech-me-1b-midrange-equalizer.html; www.tube-tech.com/me-1b-midrange-equalizer/",
+   "note": "7 ovladačů (LF Freq/Peak, MF Freq/Dip, HF Freq/Peak, In/Out); výška v U a síťový vypínač v openQuestions."
   }
  ]
 }

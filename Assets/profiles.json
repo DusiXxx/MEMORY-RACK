@@ -25829,6 +25829,202 @@
      }
     }
    ]
+  },
+  {
+   "id": "tubetech.me1b",
+   "name": "Tube-Tech ME 1B",
+   "manufacturer": "Tube-Tech (Lydkraft)",
+   "formFactor": "19\"",
+   "kind": "eq",
+   "category": "mixing",
+   "w": 2400,
+   "h": 442,
+   "image": "me1b.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle manuálu ME 1B a tube-tech.com, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "TUBE-TECH ME 1B mid equalizer – manuál (LYDKRAFT ApS, kód 040319), s. 1–2 (CONTROLS), kopie manualsdir.com/manuals/742810/tube-tech-me-1b-midrange-equalizer.html; oficiální stránka www.tube-tech.com/me-1b-midrange-equalizer/ (Features and Technical Specifications) (obojí čteno 31. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Výšku v U ani rozměry manuál ani stránka výrobce v textu neuvádí; kresba 2U jen orientačně.",
+    "Rozmístění: manuál uvádí jen pořadí sekcí LOW / MID / HIGH / IN-OUT a že přepínač kmitočtu je vlevo od knobu; síťový vypínač a kontrolka nepopsány → neukládají se.",
+    "Šířku pásma nelze nastavit (stránka výrobce: pevně širší než u MEQ5). Stupnice knobů neověřeny – ukládá se poloha; manuál je kopie třetí strany (manualsdir.com), na s. 1 překlep „ME 1A“."
+   ],
+   "controls": [
+    {
+     "id": "lf_freq",
+     "name": "Low Frequency",
+     "group": "Low Frequency",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "0.2 kHz",
+      "0.3 kHz",
+      "0.5 kHz",
+      "0.7 kHz",
+      "1 kHz"
+     ],
+     "verified": true,
+     "note": "Low Frequency: kmitočet maximálního zdvihu – 0.2, 0.3, 0.5, 0.7, 1 kHz (manuál s. 2); přepínač je vlevo od Peak.",
+     "x": 560,
+     "y": 240,
+     "r": 40,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "lf_peak",
+     "name": "Peak",
+     "group": "Low Frequency",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "+10 dB",
+     "verified": true,
+     "note": "LF Peak: zvonový zdvih, plynule 0 až +10 dB (s. 2; tube-tech.com).",
+     "x": 760,
+     "y": 240,
+     "r": 50,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "mf_freq",
+     "name": "Mid Frequency",
+     "group": "Mid Frequency",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "0.2 kHz",
+      "0.3 kHz",
+      "0.5 kHz",
+      "0.7 kHz",
+      "1 kHz",
+      "1.5 kHz",
+      "2 kHz",
+      "3 kHz",
+      "4 kHz",
+      "5 kHz",
+      "7 kHz"
+     ],
+     "verified": true,
+     "note": "Mid Frequency: kmitočet poklesu – 0.2, 0.3, 0.5, 0.7, 1, 1.5, 2, 3, 4, 5, 7 kHz (s. 2); vlevo od Dip.",
+     "x": 1040,
+     "y": 240,
+     "r": 40,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "mf_dip",
+     "name": "Dip",
+     "group": "Mid Frequency",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "−10 dB",
+     "verified": true,
+     "note": "MF Dip: zvonový pokles, plynule 0 až −10 dB (s. 2; tube-tech.com).",
+     "x": 1240,
+     "y": 240,
+     "r": 50,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "hf_freq",
+     "name": "High Frequency",
+     "group": "High Frequency",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "1.5 kHz",
+      "2 kHz",
+      "3 kHz",
+      "4 kHz",
+      "5 kHz"
+     ],
+     "verified": true,
+     "note": "High Frequency: kmitočet maximálního zdvihu – 1.5, 2, 3, 4, 5 kHz (s. 2); vlevo od Peak.",
+     "x": 1520,
+     "y": 240,
+     "r": 40,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "hf_peak",
+     "name": "Peak",
+     "group": "High Frequency",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "+8 dB",
+     "verified": true,
+     "note": "HF Peak: zvonový zdvih, plynule 0 až +8 dB (s. 2; tube-tech.com).",
+     "x": 1720,
+     "y": 240,
+     "r": 50,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#1a1a1a"
+     }
+    },
+    {
+     "id": "in_out",
+     "name": "In / Out",
+     "group": "Switches",
+     "type": "button",
+     "note": "In/Out: zařadí/vyřadí filtr bez lupnutí a změny úrovně; zesilovač zůstává v cestě (s. 1, 2).",
+     "verified": true,
+     "x": 2010,
+     "y": 240,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2010,
+        240
+       ]
+      ],
+      "w": 40,
+      "h": 70,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }

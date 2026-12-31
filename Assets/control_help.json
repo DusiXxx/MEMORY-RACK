@@ -1197,6 +1197,18 @@
     "atten_sel": "Atten Sel: kmitočet HF Atten – 5, 10 nebo 20 kHz.",
     "in_out": "In/Out: páčkový spínač, vyřadí nebo zařadí filtr bez lupnutí a změny hlasitosti. Elektronkový zesilovač zůstává v cestě i při Out – hodí se na férové A/B."
    }
+  },
+  "tubetech.me1b": {
+   "source": "Manuál TUBE-TECH ME 1B (LYDKRAFT, 040319), s. 1–2 (manualsdir.com/manuals/742810/tube-tech-me-1b-midrange-equalizer.html); www.tube-tech.com/me-1b-midrange-equalizer/",
+   "controls": {
+    "lf_freq": "Low Frequency: kmitočet, kde Peak spodního pásma zdvihá nejvíc – 0.2, 0.3, 0.5, 0.7 nebo 1 kHz.",
+    "lf_peak": "LF Peak: zvonový zdvih spodního středu, plynule 0 až +10 dB na kmitočtu Low Frequency. Šířka pásma je pevná.",
+    "mf_freq": "Mid Frequency: kmitočet poklesu Dip – 11 poloh 0.2, 0.3, 0.5, 0.7, 1, 1.5, 2, 3, 4, 5 a 7 kHz.",
+    "mf_dip": "MF Dip: zvonový pokles středů, plynule 0 až −10 dB na kmitočtu Mid Frequency. Hodí se na ubrání „krabicového“ nebo nosového pásma.",
+    "hf_freq": "High Frequency: kmitočet, kde Peak horního pásma zdvihá nejvíc – 1.5, 2, 3, 4 nebo 5 kHz.",
+    "hf_peak": "HF Peak: zvonový zdvih horního středu, plynule 0 až +8 dB na kmitočtu High Frequency.",
+    "in_out": "In/Out: vyřadí nebo zařadí filtr bez lupnutí a změny hlasitosti. Elektronkový zesilovač zůstává v cestě i při Out – hodí se na férové A/B."
+   }
   }
  }
 }

@@ -2,6 +2,14 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-31 03:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Tube-Tech ME 1B Midrange Equalizer (`tubetech.me1b`, 1kanálový pasivní středový EQ, 7 ovladačů): Low Frequency 0.2/0.3/0.5/0.7/1 kHz + Peak 0 až +10 dB; Mid Frequency 0.2, 0.3, 0.5, 0.7, 1, 1.5, 2, 3, 4, 5, 7 kHz + Dip 0 až −10 dB; High Frequency 1.5/2/3/4/5 kHz + Peak 0 až +8 dB (všechny zvonové, šířka pevná); In/Out (zesilovač zůstává v cestě). Zdroj: manuál „TUBE-TECH ME 1B mid equalizer“ (LYDKRAFT ApS, kód 040319), s. 1–2, kopie manualsdir.com/manuals/742810/tube-tech-me-1b-midrange-equalizer.html, ověřeno proti www.tube-tech.com/me-1b-midrange-equalizer/. Výška v U, síťový vypínač a přesné rozmístění → openQuestions (zdroj říká jen pořadí sekcí a „přepínač vlevo od knobu“).
+- Builder `Tools/build_gear_2026_12_31b.py`, nápovědy ke všem 7 ovladačům, Data/hardware_db.json (nová položka tubetech.me1b), testy v Tests.cpp (profilů 63 → 64, polohy kmitočtů, rozsahy, hledání „me 1b“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 23199 kontrol OK, 0 selhalo (předchozí záznam 23124; číslo zahrnuje i nové kontroly); nápověda 909/909 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: Tube-Tech SMC 2B, kompresor Portico II Channel (jiná kopie manuálu), Shadow Hills (hardware manuál); ladění čtení, až bude Mac připojený.
+
 ## 2026-12-31 02:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Tube-Tech PE 1C Program Equalizer (`tubetech.pe1c`, 1kanálový pasivní EQ ve stylu Pultec, 9 ovladačů): LF Boost 0 až +14 dB, LF Atten 0 až −18 dB, Low Frequency 20/30/60/100 Hz; HF Boost (zvon) 0 až +18 dB při SHARP / 0 až +10 dB při BROAD, Bandwidth SHARP–BROAD, High Frequency 1, 1.5, 2, 3, 4, 5, 8, 10, 12, 16 kHz; HF Atten 0 až −18 dB, Atten Sel 5/10/20 kHz; In/Out (páčka, zesilovač zůstává v cestě). Zdroj: manuál „TUBE-TECH PE 1C program equalizer“ (LYDKRAFT ApS, kód 030507), s. 1–3, kopie manualsdir.com/manuals/742809/tube-tech-pe-1c-program-equalizer.html, ověřeno proti www.tube-tech.com/pe-1c-program-equalizer/. Výška v U (Tech Spec Sheet PDF nešel načíst), pořadí na panelu a síťový vypínač → openQuestions; formFactor jen „19"“.
 - Builder `Tools/build_gear_2026_12_31a.py`, nápovědy ke všem 9 ovladačům, Data/hardware_db.json (nová položka tubetech.pe1c), testy v Tests.cpp (profilů 62 → 63, polohy LF/HF/Atten Sel, rozsahy, hledání „pe 1c“).
