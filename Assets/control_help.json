@@ -1235,6 +1235,19 @@
     "balance": "Balance: jemné vyrovnání úrovně kanálu 1 proti kanálu 2 v rozsahu ±1,5 dB.",
     "comp_in": "COMP in/out: relé, které celý přístroj obejde (bypass) – rychlé A/B porovnání."
    }
+  },
+  "tubetech.mp1a": {
+   "source": "Manuál TUBE-TECH MP 1A (Lydkraft ApS, 040902), s. 1–2 (manualsdir.com/manuals/742806/tube-tech-mp-1a-mic-preamplifier-and-di.html)",
+   "controls": {
+    "ch1_gain": "Kanál 1 – Gain: stupňový přepínač zisku +20 až +70 dB po 5 dB (11 poloh). Kanály se mezi sebou liší méně než o 0,5 dB, takže stejné polohy dají stereo pár.",
+    "ch1_lf_cut": "Kanál 1 – LF Cut: dolní propust (hornopropustný filtr) Off, 20 Hz se strmostí 12 dB/okt nebo 40 Hz se strmostí 6 dB/okt. Platí pro mikrofonní i DI vstup.",
+    "ch1_phantom": "Kanál 1 – +48V: zapíná fantomové napájení +48 V pro kondenzátorové mikrofony (přes dva odpory 6,81 kΩ).",
+    "ch1_pad": "Kanál 1 – Pad: útlum −20 dB před mikrofonním transformátorem. Bez Padu snese vstup až +6 dBu (při 40 Hz), s Padem až +26 dBu – na hlasité zdroje.",
+    "ch2_gain": "Kanál 2 – Gain: stupňový přepínač zisku +20 až +70 dB po 5 dB (11 poloh). Kanály se mezi sebou liší méně než o 0,5 dB, takže stejné polohy dají stereo pár.",
+    "ch2_lf_cut": "Kanál 2 – LF Cut: dolní propust (hornopropustný filtr) Off, 20 Hz se strmostí 12 dB/okt nebo 40 Hz se strmostí 6 dB/okt. Platí pro mikrofonní i DI vstup.",
+    "ch2_phantom": "Kanál 2 – +48V: zapíná fantomové napájení +48 V pro kondenzátorové mikrofony (přes dva odpory 6,81 kΩ).",
+    "ch2_pad": "Kanál 2 – Pad: útlum −20 dB před mikrofonním transformátorem. Bez Padu snese vstup až +6 dBu (při 40 Hz), s Padem až +26 dBu – na hlasité zdroje."
+   }
   }
  }
 }

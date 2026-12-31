@@ -26485,6 +26485,251 @@
      }
     }
    ]
+  },
+  {
+   "id": "tubetech.mp1a",
+   "name": "Tube-Tech MP 1A",
+   "manufacturer": "Tube-Tech (Lydkraft)",
+   "formFactor": "19\"",
+   "kind": "preamp",
+   "category": "mixing",
+   "w": 2400,
+   "h": 442,
+   "image": "mp1a.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle manuálu MP 1A, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "TUBE-TECH MP 1A microphone pre-amplifier – manuál (Lydkraft ApS, kód 040902), s. 1 (popis) a s. 2 (CONTROLS), kopie manualsdir.com/manuals/742806/tube-tech-mp-1a-mic-preamplifier-and-di.html (čteno 31. 12. 2026; oficiální stránka tube-tech.com nešla načíst)"
+   ],
+   "openQuestions": [
+    "Rozpor v zisku: s. 2 „gain switch +20 dB až +70 dB po 5 dB“ (uloženo) × s. 1 „DI input +10 dB až +60 dB“; manuál neříká, zda stupnice přepínače platí i pro DI.",
+    "Přepnutí na DI: manuál jen uvádí, že při použití DI je mikrofonní vstup odpojen; jak se DI volí (jack/přepínač), neuvádí → neukládá se.",
+    "Fáze, LED, síťový vypínač, výška v U a rozmístění na panelu manuál neuvádí; kód dokumentu na s. 1 „040902“, na s. 2 v kopii „040092“. Stránku tube-tech.com načíst nešlo."
+   ],
+   "controls": [
+    {
+     "id": "ch1_gain",
+     "name": "Gain",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "+20 dB",
+      "+25 dB",
+      "+30 dB",
+      "+35 dB",
+      "+40 dB",
+      "+45 dB",
+      "+50 dB",
+      "+55 dB",
+      "+60 dB",
+      "+65 dB",
+      "+70 dB"
+     ],
+     "verified": true,
+     "note": "Kanál 1 GAIN: stupňový přepínač +20 až +70 dB po 5 dB (manuál s. 2).",
+     "x": 640,
+     "y": 240,
+     "r": 50,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_lf_cut",
+     "name": "LF Cut",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Off",
+      "20 Hz",
+      "40 Hz"
+     ],
+     "verified": true,
+     "note": "Kanál 1 LF cut: Off, 20 Hz (12 dB/okt), 40 Hz (6 dB/okt), pro mikrofon i DI (s. 1–2).",
+     "x": 860,
+     "y": 240,
+     "r": 36,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_phantom",
+     "name": "+48V",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "Kanál 1: přepínač fantomového napájení +48 V (s. 2).",
+     "verified": true,
+     "x": 1040,
+     "y": 240,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1040,
+        240
+       ]
+      ],
+      "w": 40,
+      "h": 70,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ch1_pad",
+     "name": "Pad",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "Kanál 1: útlum −20 dB před mikrofonním transformátorem (s. 1–2).",
+     "verified": true,
+     "x": 1160,
+     "y": 240,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1160,
+        240
+       ]
+      ],
+      "w": 40,
+      "h": 70,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ch2_gain",
+     "name": "Gain",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "+20 dB",
+      "+25 dB",
+      "+30 dB",
+      "+35 dB",
+      "+40 dB",
+      "+45 dB",
+      "+50 dB",
+      "+55 dB",
+      "+60 dB",
+      "+65 dB",
+      "+70 dB"
+     ],
+     "verified": true,
+     "note": "Kanál 2 GAIN: stupňový přepínač +20 až +70 dB po 5 dB (manuál s. 2).",
+     "x": 1540,
+     "y": 240,
+     "r": 50,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_lf_cut",
+     "name": "LF Cut",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Off",
+      "20 Hz",
+      "40 Hz"
+     ],
+     "verified": true,
+     "note": "Kanál 2 LF cut: Off, 20 Hz (12 dB/okt), 40 Hz (6 dB/okt), pro mikrofon i DI (s. 1–2).",
+     "x": 1760,
+     "y": 240,
+     "r": 36,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_phantom",
+     "name": "+48V",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "Kanál 2: přepínač fantomového napájení +48 V (s. 2).",
+     "verified": true,
+     "x": 1940,
+     "y": 240,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1940,
+        240
+       ]
+      ],
+      "w": 40,
+      "h": 70,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ch2_pad",
+     "name": "Pad",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "Kanál 2: útlum −20 dB před mikrofonním transformátorem (s. 1–2).",
+     "verified": true,
+     "x": 2060,
+     "y": 240,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2060,
+        240
+       ]
+      ],
+      "w": 40,
+      "h": 70,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }

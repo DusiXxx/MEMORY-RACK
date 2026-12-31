@@ -2,6 +2,15 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-31 07:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Tube-Tech MP 1A (`tubetech.mp1a`, 2kanálový elektronkový mikrofonní předzesilovač + DI, 8 ovladačů): na kanál Gain +20 až +70 dB po 5 dB (11 poloh), LF Cut Off / 20 Hz (12 dB/okt) / 40 Hz (6 dB/okt), +48V, Pad −20 dB. Zdroj: manuál „TUBE-TECH MP 1A microphone pre-amplifier“ (Lydkraft ApS, kód 040902), s. 1–2, kopie manualsdir.com/manuals/742806/tube-tech-mp-1a-mic-preamplifier-and-di.html. Oficiální stránka tube-tech.com nešla načíst (oprávnění).
+- **openQuestions:** rozpor zisku s. 2 (+20 až +70 dB, uloženo) × s. 1 (DI +10 až +60 dB); jak se volí DI, fáze, LED, síťový vypínač, výška v U a rozmístění manuál neuvádí → neukládá se.
+- Builder `Tools/build_gear_2026_12_31d.py`, nápovědy ke všem 8 ovladačům, Data/hardware_db.json (nová položka tubetech.mp1a), testy v Tests.cpp (profilů 65 → 66, předzesilovačů 13 → 14, polohy Gain/LF Cut, hledání „mp 1a“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: nezkoušeno (domény stále blokované podle minulých běhů).
+- Celý běh testů: 23781 kontrol OK, 0 selhalo (předchozí záznam 23689; číslo zahrnuje i nové kontroly); nápověda 938/938 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: Tube-Tech SSA 2B / MEC 1A, kompresor Portico II Channel (jiná kopie manuálu), Shadow Hills; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-31 05:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Tube-Tech SMC 2B Stereo Multiband Compressor (`tubetech.smc2b`, 19" 2U, 3pásmový optický kompresor, 21 ovladačů): na pásmo Low/Mid/High Threshold off až −20 dBu, Ratio 1,5:1–10:1, Attack 3–200 ms, Release 0,06–2 s, Gain off až +10 dB; X-Over Low 60–300 Hz (×4 = 240–1200 Hz) + násobič ×1/×4, X-Over High 1,2–6 kHz, Output Gain off až +10 dB, Balance ±1,5 dB, COMP in/out (relé, bypass). Zdroj: manuál SMC 2B (Lydkraft ApS), s. 1–2, 4–5, 7–8, kopie manualsdir.com/manuals/742815/tube-tech-smc-2b-multiband-opto-compressor.html; starší revize 030318 mat.our.dmu.ac.uk/…/Tube_Tech_ManSMC2B-1.pdf; www.tube-tech.com/smc-2b-multiband-opto-compressor/.
 - **Rozpor (openQuestions):** Attack/Release 3–200 ms / 0,06–2 s (rev. 131113 a specifikace s. 7, uloženo) × 1–100 ms / 0,07–2,5 s (rev. 030318). Oficiální PDF Manual-SMC-2B-230227 a Tech Spec Sheet načíst nešlo (žádost o oprávnění bez odpovědi). Rozmístění, počet LED displeje, typ prvků ×1/×4 a COMP in → openQuestions; displej se neukládá. Mastering SMC 2BM (stupňované děliče) nebráno.

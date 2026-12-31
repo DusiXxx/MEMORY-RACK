@@ -661,6 +661,16 @@
    "status": "profil tubetech.smc2b hotový – běh 31. 12. 06:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Manuál SMC 2B (Lydkraft), kopie manualsdir.com/manuals/742815/tube-tech-smc-2b-multiband-opto-compressor.html; www.tube-tech.com/smc-2b-multiband-opto-compressor/; oficiální PDF Manual-SMC-2B-230227 nenačteno",
    "note": "21 ovladačů (3 pásma × Threshold/Ratio/Attack/Release/Gain, X-Over Low + ×1/×4, X-Over High, Output Gain, Balance, Comp In); rozpor Attack/Release mezi revizemi v openQuestions; SMC 2BM nebráno."
+  },
+  {
+   "id": "tubetech.mp1a",
+   "manufacturer": "Tube-Tech",
+   "model": "MP 1A",
+   "kind": "preamp",
+   "format": "19\"",
+   "status": "profil tubetech.mp1a hotový – běh 31. 12. 07:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Manuál MP 1A (Lydkraft ApS, 040902), kopie manualsdir.com/manuals/742806/tube-tech-mp-1a-mic-preamplifier-and-di.html",
+   "note": "2 kanály × 4 ovladače (Gain, LF Cut, +48V, Pad); přepínání DI, fáze, výška v U v openQuestions."
   }
  ]
 }

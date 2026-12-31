@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 65 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 66 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -660,6 +660,16 @@ int main (int argc, char** argv)
             CHECK (sm != nullptr && sm->find ("low_threshold") != nullptr && sm->find ("mid_ratio") != nullptr && sm->find ("high_release") != nullptr && sm->find ("mid_gain") != nullptr);
             CHECK (sm != nullptr && sm->find ("high_ratio")->maxLabel == "10:1" && sm->find ("low_attack")->maxLabel == "200 ms" && sm->find ("xo_high")->minLabel == "1.2 kHz");
             CHECK (sm != nullptr && sm->find ("output_gain")->maxLabel == "+10 dB" && sm->find ("balance") != nullptr && sm->find ("comp_in") != nullptr && sm->find ("xo_mult") != nullptr);
+        }
+        // beh 31. 12. 07:16: Tube-Tech MP 1A (manual Lydkraft 040902, manualsdir), jen rucni zadani
+        {
+            auto* mp = rm::findProfile ("tubetech.mp1a");
+            CHECK (mp != nullptr && ! mp->layoutVerified && mp->sources.size() == 1 && rm::loadAsset (mp->image).isValid() && mp->controls.size() == 8);
+            CHECK (mp != nullptr && mp->find ("ch1_gain")->steps == 11 && mp->find ("ch2_lf_cut")->steps == 3 && mp->find ("ch2_pad") != nullptr && mp->find ("ch1_phase") == nullptr);
+            rm::ControlValue v; v.known = true; v.pos = 0;
+            CHECK (mp != nullptr && rm::entryText (*mp->find ("ch1_gain"), v) == "+20 dB");
+            v.pos = 10; CHECK (mp != nullptr && rm::entryText (*mp->find ("ch2_gain"), v) == "+70 dB");
+            v.pos = 2; CHECK (mp != nullptr && rm::entryText (*mp->find ("ch1_lf_cut"), v) == "40 Hz");
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -1971,11 +1981,13 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.me1b"));
         e->browser.search.setText ("smc 2b", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.smc2b"));
+        e->browser.search.setText ("mp 1a", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.mp1a"));
         e->browser.search.setText ("wa73", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("warmaudio.wa73"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
-        CHECK (e->browser.visibleIds().size() == 13 && e->browser.visibleIds().contains ("focusrite.isa428") && e->browser.visibleIds().contains ("warmaudio.wa73") && e->browser.visibleIds().contains ("rupertneve.portico2.ch") && e->browser.visibleIds().contains ("focusrite.isatwo") && e->browser.visibleIds().contains ("ua.2610") && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
+        CHECK (e->browser.visibleIds().size() == 14 && e->browser.visibleIds().contains ("tubetech.mp1a") && e->browser.visibleIds().contains ("focusrite.isa428") && e->browser.visibleIds().contains ("warmaudio.wa73") && e->browser.visibleIds().contains ("rupertneve.portico2.ch") && e->browser.visibleIds().contains ("focusrite.isatwo") && e->browser.visibleIds().contains ("ua.2610") && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
         e->browser.kindBox.setSelectedId (1, juce::sendNotificationSync);
         e->browser.formatBox.setSelectedId (4, juce::sendNotificationSync);     // patchbaye (Samson, Neutrik, dbx PB-48, Behringer PX3000)
         CHECK (e->browser.visibleIds().size() == 4 && e->browser.visibleIds().contains ("dbx.pb48") && e->browser.visibleIds().contains ("behringer.px3000"));
