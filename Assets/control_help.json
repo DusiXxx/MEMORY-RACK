@@ -1350,6 +1350,42 @@
     "ch2_link": "Link (kanál 2): propojí kompresory na sběrnici Link 1 nebo Link 2 – oba kanály na Link 1 stahují úplně stejně (stereo). Off = kanál pracuje samostatně.",
     "ch2_in_out": "In/Bypass (kanál 2): In zařadí kompresor do cesty; v Bypass je celý přístroj vyřazen."
    }
+  },
+  "tubetech.hlt2a": {
+   "source": "Manuál TUBE-TECH HLT 2A (Lydkraft ApS), s. 1–3, 5 (r2.gear4music.com/media/37/373655/download_373655.pdf)",
+   "controls": {
+    "low_cut": "Low Cut: hornopropustný filtr 18, 25, 40, 60 nebo 85 Hz se strmostí 6 dB/okt, nebo Off. Mírná strmost – odřízne jen rachot pod zvoleným kmitočtem.",
+    "ls_freq": "Low Shelf Freq: kmitočet basového shelfu 18, 37, 80, 180, 370 nebo 800 Hz. Je to kmitočet, kde je zdvih nebo útlum 9 dB při maximálním zisku.",
+    "ls_gain": "Low Shelf Gain: zdvih nebo útlum basů plynule −12 až +12 dB (střed 0). Působí jen při zapnutém Low Shelf In.",
+    "ls_in": "Low Shelf In/Out: zapíná basový shelf; v Out je jeho zisk 0 dB.",
+    "t_freq": "T-Filter Freq: středový kmitočet T-filtru 0,5, 1 nebo 2 kHz – kolem něj se „houpačka“ naklání.",
+    "t_gain": "T-Filter: houpačka (tilt). Doprava zvedá výšky a zároveň tlumí basy, doleva zvedá basy a tlumí výšky. Zdvih až +4 dB, útlum až −7 dB.",
+    "high_cut": "High Cut: dolnopropustný filtr 12, 15, 18, 20 nebo 25 kHz se strmostí 6 dB/okt, nebo Off. Jemně zjemní nejvyšší výšky.",
+    "t_hc_in": "T-Filter/High Cut In/Out: jedním spínačem zapíná T-filtr i High Cut; v Out je zisk 0 dB.",
+    "hs_freq": "High Shelf Freq: kmitočet výškového shelfu 1, 2, 5, 10, 15 nebo 22 kHz (bod 9 dB při maximálním zisku).",
+    "hs_gain": "High Shelf Gain: zdvih nebo útlum výšek plynule −12 až +12 dB (střed 0). Působí jen při zapnutém High Shelf In.",
+    "hs_in": "High Shelf In/Out: zapíná výškový shelf; v Out je jeho zisk 0 dB.",
+    "bypass": "In/Out (Bypass): vyřadí celou filtrovou sekci, elektronkové zesilovače a výstupní stupeň zůstanou v cestě – na porovnání s EQ a bez něj."
+   }
+  },
+  "tubetech.mp2a": {
+   "source": "Manuál TUBE-TECH MP 2A (Lydkraft ApS, 130530/130815), s. 1–2 (manualsdir.com/manuals/742800/tube-tech-mp2a-microphone-preamplifier-and-di.html)",
+   "controls": {
+    "ch1_gain": "Kanál 1 – Gain: hrubý zisk +20, +30, +40, +50 nebo +60 dB (po 10 dB). Spolu s Fine dává celkem +10 až +70 dB; kanály se liší méně než o 0,5 dB.",
+    "ch1_gain_fine": "Kanál 1 – Fine: jemný zisk −10 až +10 dB po 2 dB, přičítá se k hrubému Gain.",
+    "ch1_lf_cut": "Kanál 1 – LF Cut: Off, 20 Hz (12 dB/okt) nebo 40 Hz (6 dB/okt), pro mikrofonní i DI vstup – hodí se při silném hluku nízkých kmitočtů.",
+    "ch1_impedance": "Kanál 1 – Impedance: vstupní impedance mikrofonního vstupu 600, 1200 nebo 2400 Ω – mění, jak se mikrofon „zatíží“ a jak zní.",
+    "ch1_phantom": "Kanál 1 – +48V: zapíná fantomové napájení +48 V pro kondenzátorové mikrofony (přes dva odpory 6,81 kΩ).",
+    "ch1_pad": "Kanál 1 – Pad: útlum −20 dB mezi mikrofonem a vstupním transformátorem. Bez Padu snese vstup +6 dBu (40 Hz), s Padem +26 dBu.",
+    "ch1_phase": "Kanál 1 – Phase: otočí fázi mikrofonního vstupu o 180°; DI vstup se nemění.",
+    "ch2_gain": "Kanál 2 – Gain: hrubý zisk +20, +30, +40, +50 nebo +60 dB (po 10 dB). Spolu s Fine dává celkem +10 až +70 dB; kanály se liší méně než o 0,5 dB.",
+    "ch2_gain_fine": "Kanál 2 – Fine: jemný zisk −10 až +10 dB po 2 dB, přičítá se k hrubému Gain.",
+    "ch2_lf_cut": "Kanál 2 – LF Cut: Off, 20 Hz (12 dB/okt) nebo 40 Hz (6 dB/okt), pro mikrofonní i DI vstup – hodí se při silném hluku nízkých kmitočtů.",
+    "ch2_impedance": "Kanál 2 – Impedance: vstupní impedance mikrofonního vstupu 600, 1200 nebo 2400 Ω – mění, jak se mikrofon „zatíží“ a jak zní.",
+    "ch2_phantom": "Kanál 2 – +48V: zapíná fantomové napájení +48 V pro kondenzátorové mikrofony (přes dva odpory 6,81 kΩ).",
+    "ch2_pad": "Kanál 2 – Pad: útlum −20 dB mezi mikrofonem a vstupním transformátorem. Bez Padu snese vstup +6 dBu (40 Hz), s Padem +26 dBu.",
+    "ch2_phase": "Kanál 2 – Phase: otočí fázi mikrofonního vstupu o 180°; DI vstup se nemění."
+   }
   }
  }
 }

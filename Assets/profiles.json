@@ -28738,6 +28738,732 @@
      }
     }
    ]
+  },
+  {
+   "id": "tubetech.hlt2a",
+   "name": "Tube-Tech HLT 2A",
+   "manufacturer": "Tube-Tech (Lydkraft)",
+   "formFactor": "19\" 2U",
+   "kind": "eq",
+   "category": "mixing",
+   "w": 2400,
+   "h": 442,
+   "image": "hlt2a.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle manuálu HLT 2A, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "TUBE-TECH HLT 2A Stereo High- and Low shelving, T-filter & Low- and High cut – manuál (Lydkraft ApS, bez kódu dokumentu), s. 1 (popis), 2–3 (CONTROLS), 5 (SPECIFICATIONS), kopie r2.gear4music.com/media/37/373655/download_373655.pdf (čteno 31. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Manuál popisuje ovladače jen jednou pro stereo přístroj („stereo unit“, kalibrace P1/CH1 a P101/CH2); zda má každý kanál vlastní sadu ovladačů, neuvádí → uložena jedna sada. Pošli fotku zepředu.",
+    "Typ prvků (stupňový přepínač / knob / páčka), pořadí poloh Off u Low Cut a High Cut a rozmístění na panelu manuál neuvádí. T-filtr: zda je potenciometr plynulý, neuvedeno (uložen jako plynulý, střed 0).",
+    "Q, strmost shelfů a LED manuál neuvádí. Kopie manuálu (gear4music) nemá kód dokumentu ani datum."
+   ],
+   "controls": [
+    {
+     "id": "low_cut",
+     "name": "Low Cut",
+     "group": "Low",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "Off",
+      "18 Hz",
+      "25 Hz",
+      "40 Hz",
+      "60 Hz",
+      "85 Hz"
+     ],
+     "verified": true,
+     "note": "Low cut 18/25/40/60/85 Hz nebo Off, 6 dB/okt (s. 2, 5).",
+     "x": 560,
+     "y": 230,
+     "r": 36,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ls_freq",
+     "name": "Low Shelf Freq",
+     "group": "Low",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "18 Hz",
+      "37 Hz",
+      "80 Hz",
+      "180 Hz",
+      "370 Hz",
+      "800 Hz"
+     ],
+     "verified": true,
+     "note": "Kmitočet low shelf 18–800 Hz; je to bod, kde je zdvih/útlum 9 dB při max. zisku (s. 2).",
+     "x": 740,
+     "y": 230,
+     "r": 36,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ls_gain",
+     "name": "Low Shelf Gain",
+     "group": "Low",
+     "type": "knob",
+     "minLabel": "-12 dB",
+     "maxLabel": "+12 dB",
+     "verified": true,
+     "note": "Zisk low shelf plynule −12 až +12 dB (s. 2, 5).",
+     "x": 920,
+     "y": 230,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "ls_in",
+     "name": "Low Shelf In",
+     "group": "Low",
+     "type": "button",
+     "note": "LOW SHELVING / OUT: zapíná low shelf; Out = zisk 0 dB (s. 2).",
+     "verified": true,
+     "x": 1060,
+     "y": 220,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1060,
+        220
+       ]
+      ],
+      "w": 30,
+      "h": 54,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "t_freq",
+     "name": "T-Filter Freq",
+     "group": "T-Filter",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "0.5 kHz",
+      "1 kHz",
+      "2 kHz"
+     ],
+     "verified": true,
+     "note": "Středový kmitočet T-filtru 0,5 / 1 / 2 kHz (s. 2, 5).",
+     "x": 1220,
+     "y": 230,
+     "r": 30,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "t_gain",
+     "name": "T-Filter",
+     "group": "T-Filter",
+     "type": "knob",
+     "minLabel": "Lows",
+     "maxLabel": "Highs",
+     "verified": true,
+     "note": "T-filtr (houpačka): doprava zdvih výšek a útlum basů, doleva naopak; zdvih +4 dB, útlum −7 dB (s. 1–2, 5).",
+     "x": 1380,
+     "y": 230,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "high_cut",
+     "name": "High Cut",
+     "group": "T-Filter",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "12 kHz",
+      "15 kHz",
+      "18 kHz",
+      "20 kHz",
+      "25 kHz",
+      "Off"
+     ],
+     "verified": true,
+     "note": "High cut 12/15/18/20/25 kHz nebo Off, 6 dB/okt (s. 3, 5).",
+     "x": 1540,
+     "y": 230,
+     "r": 36,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "t_hc_in",
+     "name": "T-Filter/High Cut In",
+     "group": "T-Filter",
+     "type": "button",
+     "note": "T_FILTER HIGH CUT / OUT: zapíná T-filtr a high cut (s. 3).",
+     "verified": true,
+     "x": 1680,
+     "y": 220,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1680,
+        220
+       ]
+      ],
+      "w": 30,
+      "h": 54,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "hs_freq",
+     "name": "High Shelf Freq",
+     "group": "High",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "1 kHz",
+      "2 kHz",
+      "5 kHz",
+      "10 kHz",
+      "15 kHz",
+      "22 kHz"
+     ],
+     "verified": true,
+     "note": "Kmitočet high shelf 1–22 kHz; bod 9 dB při max. zisku (s. 2).",
+     "x": 1840,
+     "y": 230,
+     "r": 36,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "hs_gain",
+     "name": "High Shelf Gain",
+     "group": "High",
+     "type": "knob",
+     "minLabel": "-12 dB",
+     "maxLabel": "+12 dB",
+     "verified": true,
+     "note": "Zisk high shelf plynule −12 až +12 dB (s. 2, 5).",
+     "x": 2020,
+     "y": 230,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "hs_in",
+     "name": "High Shelf In",
+     "group": "High",
+     "type": "button",
+     "note": "HIGH SHELVING / OUT: zapíná high shelf; Out = zisk 0 dB (s. 2).",
+     "verified": true,
+     "x": 2150,
+     "y": 220,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2150,
+        220
+       ]
+      ],
+      "w": 30,
+      "h": 54,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "bypass",
+     "name": "In/Out (Bypass)",
+     "group": "Bypass",
+     "type": "button",
+     "note": "IN / OUT: vyřadí celou filtrovou sekci, zesilovače zůstanou v cestě (s. 1, 3).",
+     "verified": true,
+     "x": 2260,
+     "y": 220,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2260,
+        220
+       ]
+      ],
+      "w": 30,
+      "h": 54,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "tubetech.mp2a",
+   "name": "Tube-Tech MP 2A",
+   "manufacturer": "Tube-Tech (Lydkraft)",
+   "formFactor": "19\"",
+   "kind": "preamp",
+   "category": "mixing",
+   "w": 2400,
+   "h": 442,
+   "image": "mp2a.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle manuálu MP 2A, rozmístění orientační – z fotky se nečte. LED přebuzení (cca +26 dBu) se neukládá.",
+   "sources": [
+    "TUBE-TECH MP 2A microphone pre-amplifier – manuál (Lydkraft ApS, zápatí 130530 / 130815), s. 1 (popis) a s. 2 (CONTROLS), kopie manualsdir.com/manuals/742800/tube-tech-mp2a-microphone-preamplifier-and-di.html (čteno 31. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Celkový zisk +10 až +70 dB (s. 2) = hrubý +20 až +60 dB po 10 dB a jemný −10 až +10 dB po 2 dB; DI má podle s. 1 rozsah 0 až +60 dB. Tisk „20-60ddB“ na s. 2 je překlep.",
+    "Typ prvků (přepínač/tlačítko), výška v U, síťový vypínač a rozmístění manuál neuvádí. Jak se volí DI (jack/přepínač), neuvedeno → neukládá se. Specifikace v kopii chybí."
+   ],
+   "controls": [
+    {
+     "id": "ch1_gain",
+     "name": "Gain",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "+20 dB",
+      "+30 dB",
+      "+40 dB",
+      "+50 dB",
+      "+60 dB"
+     ],
+     "verified": true,
+     "note": "Kanál 1: hrubý zisk +20 až +60 dB po 10 dB (s. 2).",
+     "x": 600,
+     "y": 230,
+     "r": 46,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_gain_fine",
+     "name": "Fine",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "-10 dB",
+      "-8 dB",
+      "-6 dB",
+      "-4 dB",
+      "-2 dB",
+      "0 dB",
+      "+2 dB",
+      "+4 dB",
+      "+6 dB",
+      "+8 dB",
+      "+10 dB"
+     ],
+     "verified": true,
+     "note": "Kanál 1: jemný zisk −10 až +10 dB po 2 dB (s. 2).",
+     "x": 760,
+     "y": 230,
+     "r": 34,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_lf_cut",
+     "name": "LF Cut",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Off",
+      "20 Hz",
+      "40 Hz"
+     ],
+     "verified": true,
+     "note": "Kanál 1: Off, 20 Hz (12 dB/okt), 40 Hz (6 dB/okt), pro mikrofon i DI (s. 1–2).",
+     "x": 900,
+     "y": 230,
+     "r": 30,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_impedance",
+     "name": "Impedance",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "600 Ω",
+      "1200 Ω",
+      "2400 Ω"
+     ],
+     "verified": true,
+     "note": "Kanál 1: vstupní impedance 600 / 1200 / 2400 Ω (s. 1–2).",
+     "x": 1030,
+     "y": 230,
+     "r": 30,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_phantom",
+     "name": "+48V",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "Kanál 1: fantomové napájení +48 V (s. 2).",
+     "verified": true,
+     "x": 1150,
+     "y": 220,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1150,
+        220
+       ]
+      ],
+      "w": 36,
+      "h": 64,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ch1_pad",
+     "name": "Pad",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "Kanál 1: útlum −20 dB před vstupním transformátorem (s. 1–2).",
+     "verified": true,
+     "x": 1240,
+     "y": 220,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1240,
+        220
+       ]
+      ],
+      "w": 36,
+      "h": 64,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ch1_phase",
+     "name": "Phase",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "Kanál 1: otočení fáze o 180° na mikrofonním vstupu, DI beze změny (s. 2).",
+     "verified": true,
+     "x": 1330,
+     "y": 220,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1330,
+        220
+       ]
+      ],
+      "w": 36,
+      "h": 64,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ch2_gain",
+     "name": "Gain",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "+20 dB",
+      "+30 dB",
+      "+40 dB",
+      "+50 dB",
+      "+60 dB"
+     ],
+     "verified": true,
+     "note": "Kanál 2: hrubý zisk +20 až +60 dB po 10 dB (s. 2).",
+     "x": 1520,
+     "y": 230,
+     "r": 46,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_gain_fine",
+     "name": "Fine",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "-10 dB",
+      "-8 dB",
+      "-6 dB",
+      "-4 dB",
+      "-2 dB",
+      "0 dB",
+      "+2 dB",
+      "+4 dB",
+      "+6 dB",
+      "+8 dB",
+      "+10 dB"
+     ],
+     "verified": true,
+     "note": "Kanál 2: jemný zisk −10 až +10 dB po 2 dB (s. 2).",
+     "x": 1680,
+     "y": 230,
+     "r": 34,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_lf_cut",
+     "name": "LF Cut",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Off",
+      "20 Hz",
+      "40 Hz"
+     ],
+     "verified": true,
+     "note": "Kanál 2: Off, 20 Hz (12 dB/okt), 40 Hz (6 dB/okt), pro mikrofon i DI (s. 1–2).",
+     "x": 1820,
+     "y": 230,
+     "r": 30,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_impedance",
+     "name": "Impedance",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "600 Ω",
+      "1200 Ω",
+      "2400 Ω"
+     ],
+     "verified": true,
+     "note": "Kanál 2: vstupní impedance 600 / 1200 / 2400 Ω (s. 1–2).",
+     "x": 1950,
+     "y": 230,
+     "r": 30,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_phantom",
+     "name": "+48V",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "Kanál 2: fantomové napájení +48 V (s. 2).",
+     "verified": true,
+     "x": 2070,
+     "y": 220,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2070,
+        220
+       ]
+      ],
+      "w": 36,
+      "h": 64,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ch2_pad",
+     "name": "Pad",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "Kanál 2: útlum −20 dB před vstupním transformátorem (s. 1–2).",
+     "verified": true,
+     "x": 2160,
+     "y": 220,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2160,
+        220
+       ]
+      ],
+      "w": 36,
+      "h": 64,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ch2_phase",
+     "name": "Phase",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "Kanál 2: otočení fáze o 180° na mikrofonním vstupu, DI beze změny (s. 2).",
+     "verified": true,
+     "x": 2250,
+     "y": 220,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2250,
+        220
+       ]
+      ],
+      "w": 36,
+      "h": 64,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }

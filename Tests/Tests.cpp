@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 70 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 72 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -715,6 +715,23 @@ int main (int argc, char** argv)
             CHECK (lc != nullptr && rm::entryText (*lc->find ("ch2_att_rel"), v) == "Manual");
             v.pos = 6; CHECK (lc != nullptr && rm::entryText (*lc->find ("ch1_att_rel"), v) == "6");
             v.pos = 1; CHECK (lc != nullptr && rm::entryText (*lc->find ("ch1_link"), v) == "Link 1");
+        }
+        // beh 31. 12. 21:16: Tube-Tech HLT 2A (manual Lydkraft, kopie gear4music) a MP 2A (Lydkraft 130530/130815, manualsdir), jen rucni zadani
+        {
+            auto* hl = rm::findProfile ("tubetech.hlt2a");
+            CHECK (hl != nullptr && ! hl->layoutVerified && hl->sources.size() == 1 && rm::loadAsset (hl->image).isValid() && hl->controls.size() == 12);
+            CHECK (hl != nullptr && hl->find ("low_cut")->steps == 6 && hl->find ("ls_freq")->steps == 6 && hl->find ("t_freq")->steps == 3 && hl->find ("high_cut")->steps == 6);
+            CHECK (hl != nullptr && hl->find ("ls_gain")->maxLabel == "+12 dB" && hl->find ("hs_gain")->minLabel == "-12 dB");
+            rm::ControlValue v; v.known = true; v.pos = 0;
+            CHECK (hl != nullptr && rm::entryText (*hl->find ("low_cut"), v) == "Off");
+            v.pos = 5; CHECK (hl != nullptr && rm::entryText (*hl->find ("hs_freq"), v) == "22 kHz");
+            v.pos = 2; CHECK (hl != nullptr && rm::entryText (*hl->find ("t_freq"), v) == "2 kHz");
+            auto* mp = rm::findProfile ("tubetech.mp2a");
+            CHECK (mp != nullptr && ! mp->layoutVerified && mp->sources.size() == 1 && rm::loadAsset (mp->image).isValid() && mp->controls.size() == 14);
+            CHECK (mp != nullptr && mp->find ("ch1_gain")->steps == 5 && mp->find ("ch2_gain_fine")->steps == 11 && mp->find ("ch1_impedance")->steps == 3);
+            v.pos = 4; CHECK (mp != nullptr && rm::entryText (*mp->find ("ch2_gain"), v) == "+60 dB");
+            v.pos = 0; CHECK (mp != nullptr && rm::entryText (*mp->find ("ch1_gain_fine"), v) == "-10 dB");
+            v.pos = 2; CHECK (mp != nullptr && rm::entryText (*mp->find ("ch1_impedance"), v) == juce::String::fromUTF8 ("2400 Ω"));
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -2034,13 +2051,17 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.lca2b"));
         e->browser.search.setText ("cl 2a", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.cl2a"));
+        e->browser.search.setText ("hlt 2a", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.hlt2a"));
+        e->browser.search.setText ("mp 2a", true); pump (10);
+        CHECK (e->browser.visibleIds().contains ("tubetech.mp2a") && ! e->browser.visibleIds().contains ("tubetech.mp1a"));   // "mp" sedi i na Compressor (CL 2A)
         e->browser.search.setText ("6176", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("ua.6176"));
         e->browser.search.setText ("wa73", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("warmaudio.wa73"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
-        CHECK (e->browser.visibleIds().size() == 16 && e->browser.visibleIds().contains ("tubetech.mec1a") && e->browser.visibleIds().contains ("ua.6176") && e->browser.visibleIds().contains ("tubetech.mp1a") && e->browser.visibleIds().contains ("focusrite.isa428") && e->browser.visibleIds().contains ("warmaudio.wa73") && e->browser.visibleIds().contains ("rupertneve.portico2.ch") && e->browser.visibleIds().contains ("focusrite.isatwo") && e->browser.visibleIds().contains ("ua.2610") && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
+        CHECK (e->browser.visibleIds().size() == 17 && e->browser.visibleIds().contains ("tubetech.mp2a") && e->browser.visibleIds().contains ("tubetech.mec1a") && e->browser.visibleIds().contains ("ua.6176") && e->browser.visibleIds().contains ("tubetech.mp1a") && e->browser.visibleIds().contains ("focusrite.isa428") && e->browser.visibleIds().contains ("warmaudio.wa73") && e->browser.visibleIds().contains ("rupertneve.portico2.ch") && e->browser.visibleIds().contains ("focusrite.isatwo") && e->browser.visibleIds().contains ("ua.2610") && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
         e->browser.kindBox.setSelectedId (1, juce::sendNotificationSync);
         e->browser.formatBox.setSelectedId (4, juce::sendNotificationSync);     // patchbaye (Samson, Neutrik, dbx PB-48, Behringer PX3000)
         CHECK (e->browser.visibleIds().size() == 4 && e->browser.visibleIds().contains ("dbx.pb48") && e->browser.visibleIds().contains ("behringer.px3000"));

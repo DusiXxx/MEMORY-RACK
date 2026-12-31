@@ -711,6 +711,26 @@
    "status": "profil tubetech.lca2b hotový – běh 31. 12. 19:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Manuál LCA 2B (Lydkraft ApS, 150205/940530/150130), kopie manualsdir.com/manuals/742814/tube-tech-lca-2b-dual-channel-tube-vca-compressor.html",
    "note": "2 kanály × 10 ovladačů; rozpory Threshold −10 × −20 dBu, Attack, Release (openQuestions)."
+  },
+  {
+   "id": "tubetech.hlt2a",
+   "manufacturer": "Tube-Tech",
+   "model": "HLT 2A",
+   "kind": "eq",
+   "format": "19\" 2U",
+   "status": "profil tubetech.hlt2a hotový – běh 31. 12. 21:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Manuál HLT 2A (Lydkraft ApS), kopie r2.gear4music.com/media/37/373655/download_373655.pdf",
+   "note": "12 ovladačů (Low Cut, Low/High Shelf Freq+Gain+In, T-filtr Freq+Gain, High Cut, T/HC In, Bypass); jedna sada pro stereo – rozdělení na kanály neověřeno."
+  },
+  {
+   "id": "tubetech.mp2a",
+   "manufacturer": "Tube-Tech",
+   "model": "MP 2A",
+   "kind": "preamp",
+   "format": "19\"",
+   "status": "profil tubetech.mp2a hotový – běh 31. 12. 21:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Manuál MP 2A (Lydkraft ApS, 130530/130815), kopie manualsdir.com/manuals/742800/tube-tech-mp2a-microphone-preamplifier-and-di.html",
+   "note": "2 kanály × 7 ovladačů (Gain, Fine, LF Cut, Impedance, +48V, Pad, Phase); volba DI a výška v U neověřeny."
   }
  ]
 }

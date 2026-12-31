@@ -2,6 +2,16 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-31 21:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Tube-Tech HLT 2A (`tubetech.hlt2a`, stereo elektronkový EQ 19" 2U, 12 ovladačů): Low Cut Off/18/25/40/60/85 Hz (6 dB/okt), Low Shelf 18/37/80/180/370/800 Hz + Gain ±12 dB + In, T-filtr (tilt) 0,5/1/2 kHz + Gain +4/−7 dB, High Cut 12/15/18/20/25 kHz/Off (6 dB/okt), T-Filter/High Cut In, High Shelf 1/2/5/10/15/22 kHz + Gain ±12 dB + In, Bypass. Zdroj: manuál HLT 2A (Lydkraft ApS), s. 1–3, 5, kopie r2.gear4music.com/media/37/373655/download_373655.pdf.
+- **Nový přístroj (jen ruční zadání):** Tube-Tech MP 2A (`tubetech.mp2a`, 2kanálový elektronkový mic pre + DI, 2 × 7 = 14 ovladačů): Gain +20 až +60 dB po 10 dB, Fine −10 až +10 dB po 2 dB, LF Cut Off/20 Hz (12 dB/okt)/40 Hz (6 dB/okt), Impedance 600/1200/2400 Ω, +48V, Pad −20 dB, Phase. Zdroj: manuál MP 2A (Lydkraft ApS, zápatí 130530/130815), s. 1–2, kopie manualsdir.com/manuals/742800/tube-tech-mp2a-microphone-preamplifier-and-di.html.
+- **openQuestions:** HLT 2A – manuál popisuje jednu sadu ovladačů pro stereo přístroj (uložena jedna sada), typ prvků a pořadí poloh Off neuvedeny; MP 2A – volba DI, výška v U, specifikace v kopii chybí.
+- Builder `Tools/build_gear_2026_12_31i.py`, nápovědy ke všem 26 ovladačům, Data/hardware_db.json (2 nové položky), testy v Tests.cpp (profilů 70 → 72, předzesilovačů 16 → 17, polohy, hledání „hlt 2a“, „mp 2a“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 26176 kontrol OK, 0 selhalo (předchozí záznam 25754; zahrnuje i nové kontroly); nápověda 1046/1046 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: Shadow Hills jen s hardwarovým manuálem, Tube-Tech SSA 2A (manualsdir 742819); ladění čtení, až bude Mac připojený.
+
 ## 2026-12-31 19:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Tube-Tech LCA 2B (`tubetech.lca2b`, 19" 2U, 2 nezávislé kanály × 10 ovladačů = 20): na kanál Threshold off až −10 dBu, Ratio 1,6:1–20:1, Attack 0,3–70 ms, Release 0,07–2 s, Gain −6 až +10 dB, Att/Rel Manual + předvolby 1–6 (1,5 ms/0,25 s … 1,5 ms/0,5–4–20 s), Limiter Threshold off až 0 dBu (limiter pevně 0,6 ms / 0,5 s / 20:1), Limiter On/Off, Link Off/Link 1/Link 2, In/Bypass. LED stažení (0–20 dB) a LED limiteru se neukládají. Zdroj: manuál LCA 2B (Lydkraft ApS, zápatí 150205 / 940530 / 941010 / 150130 JGP), s. 1–3 a 7, kopie manualsdir.com/manuals/742814/tube-tech-lca-2b-dual-channel-tube-vca-compressor.html, ověřeno proti www.tube-tech.com/lca-2b-dual-channel-tube-vca-compressor/.
 - **openQuestions:** Threshold −10 dBu (manuál) × −20 dBu (web); Attack 0,3–70 (s. 2) × 0,3–10 (s. 3) × 0,2–70 ms (s. 7); Release 0,07 × 0,1 s; attack limiteru 0,6 × 0,8 ms (web); Att/Rel uložen jako jeden přepínač Manual/1–6 (manuál fyzickou podobu neuvádí); rozmístění a typ prvků neuvedeny.
