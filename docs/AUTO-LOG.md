@@ -2,6 +2,14 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-31 02:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Tube-Tech PE 1C Program Equalizer (`tubetech.pe1c`, 1kanálový pasivní EQ ve stylu Pultec, 9 ovladačů): LF Boost 0 až +14 dB, LF Atten 0 až −18 dB, Low Frequency 20/30/60/100 Hz; HF Boost (zvon) 0 až +18 dB při SHARP / 0 až +10 dB při BROAD, Bandwidth SHARP–BROAD, High Frequency 1, 1.5, 2, 3, 4, 5, 8, 10, 12, 16 kHz; HF Atten 0 až −18 dB, Atten Sel 5/10/20 kHz; In/Out (páčka, zesilovač zůstává v cestě). Zdroj: manuál „TUBE-TECH PE 1C program equalizer“ (LYDKRAFT ApS, kód 030507), s. 1–3, kopie manualsdir.com/manuals/742809/tube-tech-pe-1c-program-equalizer.html, ověřeno proti www.tube-tech.com/pe-1c-program-equalizer/. Výška v U (Tech Spec Sheet PDF nešel načíst), pořadí na panelu a síťový vypínač → openQuestions; formFactor jen „19"“.
+- Builder `Tools/build_gear_2026_12_31a.py`, nápovědy ke všem 9 ovladačům, Data/hardware_db.json (nová položka tubetech.pe1c), testy v Tests.cpp (profilů 62 → 63, polohy LF/HF/Atten Sel, rozsahy, hledání „pe 1c“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos 0 nových.
+- Celý běh testů: 23124 kontrol OK, 0 selhalo (předchozí záznam 23013; číslo zahrnuje i nové kontroly); nápověda 902/902 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: Tube-Tech ME 1B / SMC 2B, kompresor Portico II Channel (jiná kopie manuálu), Shadow Hills (hardware manuál); ladění čtení, až bude Mac připojený.
+
 ## 2026-12-30 23:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Cranborne Audio 500R8 (`cranborne.500r8`, USB rozhraní + sumační mixer + 8slotový 500 series rack, 44 ovladačů): na slot Source (C.A.S.T. / ANLG / USB), Chain, Mix Level −∞ až +10 dB, Pan (aretace, pan law −4,5 dB); monitor sekce Aux Blend, Monitor Blend (Mix ↔ DAW), DAW Select Aux / Monitor, Aux Level, Monitor Level, Talkback Level (30 dB), Talk (stisk = drží, podržení = push-to-talk, −12 dB Aux + Dim), SPKR A/B, Mono, Mute, Dim (−12 dB). Zdroj: 500R8 User Manual (© 2024 Cranborne Audio Ltd), s. 6, 12–13, 17–27, 42–43, kmraudio.com/cdn/shop/files/500R8_User_Manual_30_04_24.pdf. Výška 4U (s. 56 nečtena doslovně), typy přepínačů, Slot Bypass (rozpor čelní panel × backplane → neukládá se), počet DAW Select → openQuestions.
 - **Zkoumáno a odloženo:** Dangerous BAX EQ – User Guide rev. 4.0 (duben 2013) ani Chop Shop PDF neuvádí kmitočty filtrů/shelfů ani rozsah zisku (jsou jen na potisku); Front Panel PDF / Recall Sheet z dangerousmusic.com/bax-eq-downloads bez odkazu → nebráno, poznámka v Data/hardware_db.json.

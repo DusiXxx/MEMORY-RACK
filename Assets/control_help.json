@@ -1183,6 +1183,20 @@
     "mute": "Mute: vypne výstupy Speaker A i B. Sluchátka zůstanou hrát, Talkback a Mono fungují dál.",
     "dim": "Dim: ztlumí Monitor sběrnici o 12 dB (reproduktory i sluchátka), např. na rychlou domluvu v režii."
    }
+  },
+  "tubetech.pe1c": {
+   "source": "Manuál TUBE-TECH PE 1C (LYDKRAFT, 030507), s. 1–3 (manualsdir.com/manuals/742809/tube-tech-pe-1c-program-equalizer.html); www.tube-tech.com/pe-1c-program-equalizer/",
+   "controls": {
+    "lf_boost": "LF Boost: zdvih basů typu shelf, plynule 0 až +14 dB na kmitočtu zvoleném přepínačem Low Frequency. Jako u Pultecu jde kombinovat s LF Atten (stránka výrobce: kmitočty zdvihu jsou uvnitř o kousek níž než útlumu).",
+    "lf_atten": "LF Atten: útlum basů typu shelf, plynule 0 až −18 dB na kmitočtu Low Frequency. Současně s Boost vytvoří typický „Pultec“ průběh.",
+    "lf_freq": "Low Frequency: kmitočet, kde LF Boost i LF Atten působí nejvíc – 20, 30, 60 nebo 100 Hz.",
+    "hf_boost": "HF Boost: zvonový zdvih výšek, plynule; rozsah závisí na Bandwidth – při SHARP 0 až +18 dB, při BROAD 0 až +10 dB.",
+    "bandwidth": "Bandwidth: šířka zvonu HF Boost, plynule od SHARP (úzký) po BROAD (široký).",
+    "hf_freq": "High Frequency: kmitočet HF Boost – 1, 1.5, 2, 3, 4, 5, 8, 10, 12 nebo 16 kHz.",
+    "hf_atten": "HF Atten: útlum výšek typu shelf, plynule 0 až −18 dB na kmitočtu Atten Sel.",
+    "atten_sel": "Atten Sel: kmitočet HF Atten – 5, 10 nebo 20 kHz.",
+    "in_out": "In/Out: páčkový spínač, vyřadí nebo zařadí filtr bez lupnutí a změny hlasitosti. Elektronkový zesilovač zůstává v cestě i při Out – hodí se na férové A/B."
+   }
   }
  }
 }

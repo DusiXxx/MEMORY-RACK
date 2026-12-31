@@ -631,6 +631,16 @@
    "status": "profil hotový – běh 30. 12. 19:16 (warmaudio.wa73, jen ruční zadání, rozmístění neověřené)",
    "manual": "Warm Audio WA73 manual (© 2018), kopie manuals.online/warm-audio/amplifier/wa73/user-manual/1nduj",
    "note": "9 ovladačů (bez EQ); dB kroků zisku, rozsah Output a výška v U neověřeny. WA73-EQ (warmaudio.wa73eq) zůstává v plánu – manuál nenalezen."
+  },
+  {
+   "id": "tubetech.pe1c",
+   "manufacturer": "Tube-Tech",
+   "model": "PE 1C",
+   "kind": "eq",
+   "format": "19\"",
+   "status": "profil tubetech.pe1c hotový – běh 31. 12. 02:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Manuál PE 1C (LYDKRAFT, 030507), kopie manualsdir.com/manuals/742809/tube-tech-pe-1c-program-equalizer.html; www.tube-tech.com/pe-1c-program-equalizer/",
+   "note": "9 ovladačů (LF Boost/Atten/Freq, HF Boost/Bandwidth/Freq, HF Atten/Sel, In/Out); výška v U a pořadí na panelu v openQuestions."
   }
  ]
 }

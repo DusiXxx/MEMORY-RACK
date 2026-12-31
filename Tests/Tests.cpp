@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 62 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 63 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -630,6 +630,17 @@ int main (int argc, char** argv)
             CHECK (cr != nullptr && cr->find ("s8_source") != nullptr && cr->find ("s8_source")->steps == 3 && cr->find ("s9_mix") == nullptr && cr->find ("mon_level") != nullptr && cr->find ("dim") != nullptr);
             rm::ControlValue v; v.known = true; v.pos = 2;
             CHECK (cr != nullptr && rm::entryText (*cr->find ("s1_source"), v) == "USB");
+        }
+        // beh 31. 12. 02:16: Tube-Tech PE 1C (manual LYDKRAFT 030507 + tube-tech.com), jen rucni zadani
+        {
+            auto* pe = rm::findProfile ("tubetech.pe1c");
+            CHECK (pe != nullptr && ! pe->layoutVerified && pe->sources.size() == 1 && rm::loadAsset (pe->image).isValid() && pe->controls.size() == 9);
+            CHECK (pe != nullptr && pe->find ("lf_freq")->steps == 4 && pe->find ("hf_freq")->steps == 10 && pe->find ("atten_sel")->steps == 3 && pe->find ("power") == nullptr);
+            CHECK (pe != nullptr && pe->find ("lf_boost")->maxLabel == "+14 dB" && pe->find ("hf_atten")->maxLabel == juce::String::fromUTF8 ("\u221218 dB"));
+            rm::ControlValue v; v.known = true; v.pos = 1;
+            CHECK (pe != nullptr && rm::entryText (*pe->find ("hf_freq"), v) == "1.5 kHz");
+            v.pos = 3; CHECK (pe != nullptr && rm::entryText (*pe->find ("lf_freq"), v) == "100 Hz");
+            v.pos = 2; CHECK (pe != nullptr && rm::entryText (*pe->find ("atten_sel"), v) == "20 kHz");
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -1935,6 +1946,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("cranborne.500r8"));
         e->browser.search.setText ("isa 428", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("focusrite.isa428"));
+        e->browser.search.setText ("pe 1c", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.pe1c"));
         e->browser.search.setText ("wa73", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("warmaudio.wa73"));
         e->browser.search.setText ("", true);
