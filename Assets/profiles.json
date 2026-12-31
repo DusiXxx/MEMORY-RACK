@@ -26730,6 +26730,447 @@
      }
     }
    ]
+  },
+  {
+   "id": "ua.6176",
+   "name": "Universal Audio 6176",
+   "manufacturer": "Universal Audio",
+   "formFactor": "19\" 2U",
+   "kind": "preamp",
+   "category": "mixing",
+   "w": 2400,
+   "h": 442,
+   "image": "ua6176.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle manuálu 6176, rozmístění orientační (manuál uvádí jen levá strana = předzesilovač, střed = +48V/Power/Join-Split, pravá = kompresor) – z fotky se nečte.",
+   "sources": [
+    "Universal Audio „Model 6176 Channel Strip“ – manuál PN 65-40634 Rev 01 (© 2009 Universal Audio, Inc.), s. 1–8 (Front Panel, položky 1–20), kmraudio.com/cdn/shop/files/6176_Manual.pdf (čteno 31. 12. 2026)"
+   ],
+   "openQuestions": [
+    "Gain: manuál říká jen „po 5 dB“, popisky poloh (v textu zmínka „-10 nebo -5“ u Level) neuvádí → ukládá se poloha, ne dB.",
+    "Impedance: Mic 500 Ω / 2.0K Ω a Hi-Z 47K / 2.2M Ω – manuál nepojmenovává ovladač, kterým se volí → neukládá se.",
+    "Trimr GR Zero Set (s. 27) nečten; síťový vypínač a měřák se neukládají; přesné pořadí ovladačů zleva doprava manuál neuvádí."
+   ],
+   "controls": [
+    {
+     "id": "gain",
+     "name": "Gain",
+     "group": "Preamp",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": true,
+     "note": "Zisk vstupního stupně, stupňový po 5 dB, doprava = víc (s. 3). Popisky poloh manuál v textu neuvádí – ukládá se poloha.",
+     "x": 220,
+     "y": 170,
+     "r": 55,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "input_select",
+     "name": "Input Select",
+     "group": "Preamp",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Mic",
+      "Line",
+      "Hi-Z"
+     ],
+     "verified": true,
+     "note": "Volba vstupu Mic / Line / Hi-Z (s. 3–4).",
+     "x": 400,
+     "y": 170,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "level",
+     "name": "Level",
+     "group": "Preamp",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": true,
+     "note": "Úroveň do výstupního stupně předzesilovače; čísla nejsou dB, obvykle 7–10 (s. 4, 10).",
+     "x": 220,
+     "y": 340,
+     "r": 45,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "pad",
+     "name": "-15 dB Pad",
+     "group": "Preamp",
+     "type": "button",
+     "note": "Útlum mikrofonního vstupu −15 dB, na Line a Hi-Z nepůsobí (s. 4).",
+     "verified": true,
+     "x": 400,
+     "y": 320,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        400,
+        320
+       ]
+      ],
+      "w": 34,
+      "h": 60,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "polarity",
+     "name": "Polarity",
+     "group": "Preamp",
+     "type": "button",
+     "note": "Otočení fáze: dole = IN ø (pin 2 hot), nahoře = OUT ø (pin 3 hot) (s. 4).",
+     "verified": true,
+     "x": 500,
+     "y": 320,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        500,
+        320
+       ]
+      ],
+      "w": 34,
+      "h": 60,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "hf_freq",
+     "name": "High Frequency",
+     "group": "Preamp",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "4.5 kHz",
+      "7 kHz",
+      "10 kHz"
+     ],
+     "verified": true,
+     "note": "Kmitočet horního shelfu 4.5K / 7K / 10K (s. 4).",
+     "x": 640,
+     "y": 170,
+     "r": 36,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "hf_gain",
+     "name": "High Boost/Cut",
+     "group": "Preamp",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "-9 dB",
+      "-6 dB",
+      "-4.5 dB",
+      "-3 dB",
+      "-1.5 dB",
+      "0 dB",
+      "+1.5 dB",
+      "+3 dB",
+      "+4.5 dB",
+      "+6 dB",
+      "+9 dB"
+     ],
+     "verified": true,
+     "note": "Zesílení/útlum horního shelfu −9 až +9 dB (s. 5).",
+     "x": 640,
+     "y": 330,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "lf_freq",
+     "name": "Low Frequency",
+     "group": "Preamp",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "70 Hz",
+      "100 Hz",
+      "200 Hz"
+     ],
+     "verified": true,
+     "note": "Kmitočet dolního shelfu 70 / 100 / 200 Hz (s. 5).",
+     "x": 820,
+     "y": 170,
+     "r": 36,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "lf_gain",
+     "name": "Low Boost/Cut",
+     "group": "Preamp",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "-9 dB",
+      "-6 dB",
+      "-4.5 dB",
+      "-3 dB",
+      "-1.5 dB",
+      "0 dB",
+      "+1.5 dB",
+      "+3 dB",
+      "+4.5 dB",
+      "+6 dB",
+      "+9 dB"
+     ],
+     "verified": true,
+     "note": "Zesílení/útlum dolního shelfu −9 až +9 dB (s. 5).",
+     "x": 820,
+     "y": 330,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "phantom",
+     "name": "+48v",
+     "group": "Center",
+     "type": "button",
+     "note": "Fantomové napájení 48 V na MIC INPUT, nahoře = ON (s. 5).",
+     "verified": true,
+     "x": 1060,
+     "y": 200,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1060,
+        200
+       ]
+      ],
+      "w": 34,
+      "h": 60,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "join_split",
+     "name": "Join / Split",
+     "group": "Center",
+     "type": "button",
+     "note": "Nahoře = JOIN (předzesilovač vnitřně do kompresoru), dole = SPLIT (obě části samostatně) (s. 2, 5).",
+     "verified": true,
+     "x": 1200,
+     "y": 200,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1200,
+        200
+       ]
+      ],
+      "w": 34,
+      "h": 60,
+      "colour": "#d8d8d8",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "input",
+     "name": "Input",
+     "group": "Limiter / Compressor",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": true,
+     "note": "Vstup do kompresoru = práh, doprava = víc komprese (s. 6). Čísla stupnice manuál neuvádí – ukládá se poloha.",
+     "x": 1420,
+     "y": 230,
+     "r": 60,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "attack",
+     "name": "Attack",
+     "group": "Limiter / Compressor",
+     "type": "knob",
+     "minLabel": "800 µs",
+     "maxLabel": "20 µs",
+     "verified": true,
+     "note": "20 µs (FAST) až 800 µs (SLOW), doprava = rychleji; zcela doleva za cvaknutím = poměr 1 (s. 6).",
+     "x": 1600,
+     "y": 150,
+     "r": 36,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "release",
+     "name": "Release",
+     "group": "Limiter / Compressor",
+     "type": "knob",
+     "minLabel": "1100 ms",
+     "maxLabel": "50 ms",
+     "verified": true,
+     "note": "50 ms (FAST) až 1100 ms (SLOW), doprava = rychleji (s. 6).",
+     "x": 1600,
+     "y": 330,
+     "r": 36,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "output",
+     "name": "Output",
+     "group": "Limiter / Compressor",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": true,
+     "note": "Výstupní úroveň / vyrovnání zisku, jednotka přibližně na „5“ (s. 7–8). Čísla stupnice manuál neuvádí – ukládá se poloha.",
+     "x": 1790,
+     "y": 230,
+     "r": 60,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ratio",
+     "name": "Ratio",
+     "group": "Limiter / Compressor",
+     "type": "stepped",
+     "steps": 7,
+     "options": [
+      "BP",
+      "1",
+      "4",
+      "8",
+      "12",
+      "20",
+      "All"
+     ],
+     "verified": true,
+     "note": "BP (bypass), 1, 4, 8, 12, 20, All („all-button“) (s. 7).",
+     "x": 1960,
+     "y": 170,
+     "r": 40,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "meter",
+     "name": "Meter Function",
+     "group": "Limiter / Compressor",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "PRE",
+      "GR",
+      "COMP"
+     ],
+     "verified": true,
+     "note": "Co ukazuje VU měřák: PRE / GR / COMP (s. 6).",
+     "x": 1960,
+     "y": 340,
+     "r": 34,
+     "angleMin": -135,
+     "angleMax": 135,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    }
+   ]
   }
  ]
 }

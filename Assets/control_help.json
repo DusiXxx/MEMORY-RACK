@@ -1248,6 +1248,28 @@
     "ch2_phantom": "Kanál 2 – +48V: zapíná fantomové napájení +48 V pro kondenzátorové mikrofony (přes dva odpory 6,81 kΩ).",
     "ch2_pad": "Kanál 2 – Pad: útlum −20 dB před mikrofonním transformátorem. Bez Padu snese vstup až +6 dBu (při 40 Hz), s Padem až +26 dBu – na hlasité zdroje."
    }
+  },
+  "ua.6176": {
+   "source": "Manuál Universal Audio Model 6176 Channel Strip (PN 65-40634 Rev 01, © 2009), s. 1–8 (kmraudio.com/cdn/shop/files/6176_Manual.pdf)",
+   "controls": {
+    "gain": "Gain: zisk vstupního stupně předzesilovače, stupňový po 5 dB, doprava = víc. Vyšší Gain s nižším Level = víc barvy a zkreslení, nižší Gain s vyšším Level = čistší zvuk.",
+    "input_select": "Input Select: volí aktivní vstup – Mic (zadní XLR), Line (zadní, cca 13 kΩ) nebo Hi-Z (přední jack pro kytaru/baskytaru). Vždy připoj jen jeden vstup.",
+    "level": "Level: kolik signálu jde do výstupního stupně předzesilovače. Čísla nejsou dB; manuál doporučuje pracovat zhruba mezi 7 a 10.",
+    "pad": "-15 dB Pad: útlum mikrofonního vstupu o 15 dB pro hlasité zdroje. Na Line a Hi-Z vstup nepůsobí.",
+    "polarity": "Polarity: otočí fázi. Dole = IN ø (pin 2 hot), nahoře = OUT ø (pin 3 hot).",
+    "hf_freq": "High Frequency: kmitočet horního shelf ekvalizéru – 4.5 kHz, 7 kHz nebo 10 kHz.",
+    "hf_gain": "High Boost/Cut: zesílení nebo útlum horního shelfu −9, −6, −4.5, −3, −1.5, 0, +1.5, +3, +4.5, +6, +9 dB. Na 0 je EQ neutrální.",
+    "lf_freq": "Low Frequency: kmitočet dolního shelf ekvalizéru – 70 Hz, 100 Hz nebo 200 Hz.",
+    "lf_gain": "Low Boost/Cut: zesílení nebo útlum dolního shelfu −9 až +9 dB (stejné kroky jako High). Na 0 je EQ neutrální.",
+    "phantom": "+48v: nahoře = ON, pouští 48 V na mikrofonní vstup pro kondenzátorové mikrofony. Jinak nech vypnuté.",
+    "join_split": "Join / Split: nahoře JOIN – předzesilovač jde vnitřně rovnou do kompresoru (zadní Preamp LINE OUT a Limiter LINE IN se odpojí). Dole SPLIT – obě části fungují samostatně s vlastními vstupy a výstupy.",
+    "input": "Input (kompresor): úroveň do limiteru/kompresoru a zároveň práh – čím víc doprava, tím víc komprese.",
+    "attack": "Attack: náběh 20 µs (FAST, doprava) až 800 µs (SLOW, doleva). Úplně doleva za cvaknutí = poměr 1 (bez komprese, signál jde přes zesilovač).",
+    "release": "Release: uvolnění 50 ms (FAST, doprava) až 1100 ms (SLOW, doleva).",
+    "output": "Output: výstupní úroveň a vyrovnání zisku po kompresi. Jednotkový zisk je přibližně na „5“.",
+    "ratio": "Ratio: BP = bypass (kompresor obejitý, ostatní jeho ovladače nepůsobí), 1 = 1:1, 4 a 8 = komprese, 12 a 20 = limiting, All = „všechna tlačítka“ (British mode) jako u 1176 se stisknutými 4 tlačítky – měřák pak „šílí“.",
+    "meter": "Meter Function: co ukazuje VU měřák – PRE (výstup předzesilovače, 0 = +4 dBm), GR (míra stažení) nebo COMP (výstup kompresoru)."
+   }
   }
  }
 }

@@ -2,6 +2,15 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-31 09:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Universal Audio 6176 (`ua.6176`, kanálový pás 19" 2U: elektronkový předzesilovač 610 + shelf EQ + kompresor 1176LN, 17 ovladačů): Gain (po 5 dB, ukládá se poloha), Input Select Mic/Line/Hi-Z, Level, −15 dB Pad, Polarity, High Frequency 4.5K/7K/10K, Low Frequency 70/100/200 Hz, High/Low Boost/Cut −9 až +9 dB (11 kroků), +48v, Join/Split; kompresor Input, Attack 20–800 µs, Release 50–1100 ms, Output, Ratio BP/1/4/8/12/20/All, Meter Function PRE/GR/COMP. Zdroj: „Model 6176 Channel Strip“ PN 65-40634 Rev 01 (© 2009 Universal Audio), s. 1–8, kopie kmraudio.com/cdn/shop/files/6176_Manual.pdf.
+- **openQuestions:** popisky poloh Gain, ovladač volby impedance (Mic 500 Ω/2.0K, Hi-Z 47K/2.2M), trimr GR Zero Set (s. 27 nečtena), přesné pořadí zleva doprava. Stránky manualsdir (s. 4, 6) načíst nešlo (oprávnění).
+- Builder `Tools/build_gear_2026_12_31e.py`, nápovědy ke všem 17 ovladačům, Data/hardware_db.json (nová položka ua.6176, poznámka u ua.610b), testy v Tests.cpp (profilů 66 → 67, předzesilovačů 14 → 15, polohy Ratio/EQ, hledání „6176“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: nezkoušeno (domény blokované podle minulých běhů).
+- Celý běh testů: 24121 kontrol OK, 0 selhalo (předchozí záznam 23781; číslo zahrnuje i nové kontroly); nápověda 955/955 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: Tube-Tech SSA 2B / MEC 1A, kompresor Portico II Channel, Shadow Hills; ladění čtení, až bude Mac připojený.
+
 ## 2026-12-31 07:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Tube-Tech MP 1A (`tubetech.mp1a`, 2kanálový elektronkový mikrofonní předzesilovač + DI, 8 ovladačů): na kanál Gain +20 až +70 dB po 5 dB (11 poloh), LF Cut Off / 20 Hz (12 dB/okt) / 40 Hz (6 dB/okt), +48V, Pad −20 dB. Zdroj: manuál „TUBE-TECH MP 1A microphone pre-amplifier“ (Lydkraft ApS, kód 040902), s. 1–2, kopie manualsdir.com/manuals/742806/tube-tech-mp-1a-mic-preamplifier-and-di.html. Oficiální stránka tube-tech.com nešla načíst (oprávnění).
 - **openQuestions:** rozpor zisku s. 2 (+20 až +70 dB, uloženo) × s. 1 (DI +10 až +60 dB); jak se volí DI, fáze, LED, síťový vypínač, výška v U a rozmístění manuál neuvádí → neukládá se.

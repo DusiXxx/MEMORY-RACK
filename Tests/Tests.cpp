@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 66 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 67 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -670,6 +670,18 @@ int main (int argc, char** argv)
             CHECK (mp != nullptr && rm::entryText (*mp->find ("ch1_gain"), v) == "+20 dB");
             v.pos = 10; CHECK (mp != nullptr && rm::entryText (*mp->find ("ch2_gain"), v) == "+70 dB");
             v.pos = 2; CHECK (mp != nullptr && rm::entryText (*mp->find ("ch1_lf_cut"), v) == "40 Hz");
+        }
+        // beh 31. 12. 09:16: Universal Audio 6176 (manual PN 65-40634 Rev 01, kmraudio), jen rucni zadani
+        {
+            auto* ua = rm::findProfile ("ua.6176");
+            CHECK (ua != nullptr && ! ua->layoutVerified && ua->sources.size() == 1 && rm::loadAsset (ua->image).isValid() && ua->controls.size() == 17);
+            CHECK (ua != nullptr && ua->find ("ratio")->steps == 7 && ua->find ("hf_gain")->steps == 11 && ua->find ("input_select")->steps == 3 && ua->find ("join_split") != nullptr);
+            CHECK (ua != nullptr && ua->find ("attack")->maxLabel.startsWith ("20 ") && ua->find ("release")->minLabel == "1100 ms");
+            rm::ControlValue v; v.known = true; v.pos = 0;
+            CHECK (ua != nullptr && rm::entryText (*ua->find ("ratio"), v) == "BP");
+            v.pos = 6; CHECK (ua != nullptr && rm::entryText (*ua->find ("ratio"), v) == "All");
+            v.pos = 1; CHECK (ua != nullptr && rm::entryText (*ua->find ("lf_freq"), v) == "100 Hz");
+            v.pos = 10; CHECK (ua != nullptr && rm::entryText (*ua->find ("hf_gain"), v) == "+9 dB");
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -1983,11 +1995,13 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.smc2b"));
         e->browser.search.setText ("mp 1a", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.mp1a"));
+        e->browser.search.setText ("6176", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("ua.6176"));
         e->browser.search.setText ("wa73", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("warmaudio.wa73"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
-        CHECK (e->browser.visibleIds().size() == 14 && e->browser.visibleIds().contains ("tubetech.mp1a") && e->browser.visibleIds().contains ("focusrite.isa428") && e->browser.visibleIds().contains ("warmaudio.wa73") && e->browser.visibleIds().contains ("rupertneve.portico2.ch") && e->browser.visibleIds().contains ("focusrite.isatwo") && e->browser.visibleIds().contains ("ua.2610") && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
+        CHECK (e->browser.visibleIds().size() == 15 && e->browser.visibleIds().contains ("ua.6176") && e->browser.visibleIds().contains ("tubetech.mp1a") && e->browser.visibleIds().contains ("focusrite.isa428") && e->browser.visibleIds().contains ("warmaudio.wa73") && e->browser.visibleIds().contains ("rupertneve.portico2.ch") && e->browser.visibleIds().contains ("focusrite.isatwo") && e->browser.visibleIds().contains ("ua.2610") && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
         e->browser.kindBox.setSelectedId (1, juce::sendNotificationSync);
         e->browser.formatBox.setSelectedId (4, juce::sendNotificationSync);     // patchbaye (Samson, Neutrik, dbx PB-48, Behringer PX3000)
         CHECK (e->browser.visibleIds().size() == 4 && e->browser.visibleIds().contains ("dbx.pb48") && e->browser.visibleIds().contains ("behringer.px3000"));

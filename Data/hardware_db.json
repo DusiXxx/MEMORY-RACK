@@ -470,7 +470,7 @@
    "format": "19\" 2U",
    "status": "plán",
    "manual": "",
-   "note": "SOLO/610 (manuál Part 65-00055 Rev. B, © 2011, mcgill.ca) je stolní „lunchbox“ 5¾\" šířky, do racku jen na polici (3 kusy = 3U) → zatím nebráno, panel 19\" by nebyl pravdivý (běh 30. 12. 11:16). SSL 500 G Comp: user guide V2.0 (2020) nemá hodnoty Attack/Release/Ratio v textu, recall sheet nepřečten."
+   "note": "SOLO/610 (manuál Part 65-00055 Rev. B, © 2011, mcgill.ca) je stolní „lunchbox“ 5¾\" šířky, do racku jen na polici (3 kusy = 3U) → zatím nebráno, panel 19\" by nebyl pravdivý (běh 30. 12. 11:16). SSL 500 G Comp: user guide V2.0 (2020) nemá hodnoty Attack/Release/Ratio v textu, recall sheet nepřečten. Běh 31. 12. 09:16: 6176 (19\" 2U) přidán jako ua.6176."
   },
   {
    "id": "focusrite.isa",
@@ -671,6 +671,16 @@
    "status": "profil tubetech.mp1a hotový – běh 31. 12. 07:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Manuál MP 1A (Lydkraft ApS, 040902), kopie manualsdir.com/manuals/742806/tube-tech-mp-1a-mic-preamplifier-and-di.html",
    "note": "2 kanály × 4 ovladače (Gain, LF Cut, +48V, Pad); přepínání DI, fáze, výška v U v openQuestions."
+  },
+  {
+   "id": "ua.6176",
+   "manufacturer": "Universal Audio",
+   "model": "6176 Channel Strip",
+   "kind": "preamp",
+   "format": "19\" 2U",
+   "status": "profil ua.6176 hotový – běh 31. 12. 09:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Model 6176 Channel Strip, PN 65-40634 Rev 01 (© 2009), kopie kmraudio.com/cdn/shop/files/6176_Manual.pdf",
+   "note": "17 ovladačů (předzesilovač 610 + EQ + 1176LN); popisky Gain, volba impedance a GR Zero Set v openQuestions."
   }
  ]
 }
