@@ -1,3 +1,4 @@
+#include <cstdlib>
 #include <functional>
 #include <deque>
 #include <mutex>
@@ -412,10 +413,25 @@ Cap fitCap (const Plane& g, double cx0, double cy0, double R0)
 }
 
 // Uhel zareza ve stupnich v souradnicich FOTKY (0 = nahoru, po smeru hodin) + duveryhodnost.
+static double envD (const char* n, double d) { if (const char* v = std::getenv (n)) return std::atof (v); return d; }
+
+bool findNotchBand (const Plane& g, const Cap& cap, double f0, double f1, double& angleOut, double& confOut);
+
 bool findNotch (const Plane& g, const Cap& cap, double& angleOut, double& confOut)
 {
+    const bool ok = findNotchBand (g, cap, envD ("RM_NF0", 0.80), envD ("RM_NF1", 0.965), angleOut, confOut);
+    const double s0 = envD ("RM_SF0", 0.0), s1 = envD ("RM_SF1", 0.0);
+    if (s1 > s0 && confOut < envD ("RM_SKIRT_IF", 1.0))
+    {
+        double a2 = 0, c2 = 0;
+        if (findNotchBand (g, cap, s0, s1, a2, c2) && c2 * envD ("RM_SKIRT_W", 1.0) > confOut) { angleOut = a2; confOut = c2 * envD ("RM_SKIRT_W", 1.0); }
+    }
+    return ok;
+}
+
+bool findNotchBand (const Plane& g, const Cap& cap, double f0, double f1, double& angleOut, double& confOut)
+{
     const int N = 360, bands = 3;
-    const double f0 = 0.80, f1 = 0.965;
     std::vector<std::vector<float>> P ((size_t) bands, std::vector<float> ((size_t) N, 0.0f));
     for (int b = 0; b < bands; ++b)
     {

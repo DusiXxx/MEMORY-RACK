@@ -2,6 +2,14 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2026-12-31 17:16 – naplánovaný běh
+- **Nový přístroj: nic.** Čtení stránek (manuál Tube-Tech LCA 2B) v tomto běhu zablokoval automatický režim → bez manuálu se profil nepřidává. Zdroje pro příští běh: manualmachine.com/tubetech/lca2b/1807596-user-manual, manualshive.com/manual/tube-tech/lca-2b/1179163, www.tube-tech.com/lca-2b-dual-channel-tube-vca-compressor/.
+- **Ladění čtení (jen větev auto/2026-12-31-1716, NE main):** RM_DUMP umělé sady: u xfilter 1U/ME 114 nečtených zářezů, zhruba polovina by byla dobře a polovina špatně → nižší práh nepomůže. Příčina: kresba knobu (Tools/build_elysia.py) má tmavou značku na SUKNI za okrajem čela (≈1,08–1,33 poloměru čela), čtení hledá jen v pásu 0,80–0,965. Přidán záložní pokus v pásu sukně, jen přes proměnné prostředí (výchozí vypnuto, chování beze změny): RM_SF0/RM_SF1 (pás sukně), RM_SKIRT_IF (zkusit jen pod touto jistotou), RM_SKIRT_W (váha), RM_NF0/RM_NF1 (pás čela).
+- Umělá sada: výchozí 761/910, 1 špatně → s RM_SF0=1.04 RM_SF1=1.18: **902/910, 1 špatně** (xfilter 1U 79→139, ME 86→140, xmax 133→150, nvelope 156→160, xfilter 500 134→140). Pás 1,06–1,25: 832; 1,08–1,35: 785 / 2 špatně; 1,02–1,14: 902; s RM_SKIRT_IF=0.6: 888.
+- **Skutečné fotky neměřeny (Mac nepřipojený)** → napevno nenastaveno, kAlgorithmVersion beze změny (rmcv-0.14.0). Značka na sukni je vlastnost kresby – na skutečných fotkách nutno změřit: RM_SF0=1.04 RM_SF1=1.18 RackMemoryTests photoset catalog.json local.
+- Celý běh testů: 25301 kontrol OK, 0 selhalo (výchozí i se zapnutým RM_SF0/1); nápověda 1000/1000. Fotky z internetu: commons.wikimedia.org 403 od proxy.
+- Další běh: s Macem změřit pás sukně na skutečných fotkách; LCA 2B, Portico II Channel kompresor, Shadow Hills.
+
 ## 2026-12-31 15:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Tube-Tech CL 2A Dual Opto Compressor (`tubetech.cl2a`, 19" 2U, 2 nezávislé kanály × 9 ovladačů = 18): na kanál Gain off až +10 dB (za obvodem stažení), Ratio 1,5:1–10:1, Threshold off až −20 dBu, Attack 1–60 ms, Release 0,06–2 s, Att/Rel Fixed (3 ms / 60 ms) / Manual, Meter Comp/Output (0 VU = +4 dBu), Link Off/Link 1/Link 2, In/Out (celý bypass, relé); VU na kanál. Zdroj: manuál CL 2A (Lydkraft ApS, zápatí 150203 / 981214 / 150130), s. 1–3 a 7, kopie manualsdir.com/manuals/742813/tube-tech-cl-2a-dual-opto-compressor.html (+ manualmachine.com/tubetech/cl2a/1807595-user-manual), ověřeno proti www.tube-tech.com/cl-2a-dual-opto-compressor/.
 - **openQuestions:** manuál popisuje ovladače jen jednou – rozdělení na 2 kanály a VU na kanál podle webu výrobce („two independent, linkable channels“, „VU meters“); Attack 1 ms (s. 3) × 3 ms (spec s. 7); popisek Comp × Compression; polohy Link odvozeny z textu; síťový vypínač a LED neuvedeny. Oficiální PDF (brožura, spec sheet) nešlo načíst (přesměrování 302).
