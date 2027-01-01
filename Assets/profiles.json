@@ -32224,6 +32224,1092 @@
      }
     }
    ]
+  },
+  {
+   "id": "drawmer.1973",
+   "name": "Drawmer 1973",
+   "manufacturer": "Drawmer Electronics",
+   "formFactor": "19\" 2U",
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 2400,
+   "h": 442,
+   "image": "drawmer_1973.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle Operator's Manual Drawmer 1973 (2014); manuál uvádí jen hrubé rozložení (pásma vlevo, X-Over mezi nimi, měřidla a výstup vpravo, Bypass vpravo dole), přesné pořadí orientační – z fotky se nečte. Měřidla GR a VU a vypínač Power se neukládají.",
+   "sources": [
+    "Drawmer 1973 – „Three-Band Stereo FET Compressor Operator's Manual“ (© 2014 Drawmer Electronics Ltd., schéma „1973 ver 01 D 23/05/23“), Control Description s. 7–9, Quick Setup s. 10, Technical Specification s. 11, oficiální PDF www.drawmer.com/uploads/manuals/1973_operator_manual.pdf (čteno 1. 1. 2027)"
+   ],
+   "openQuestions": [
+    "Attack: 6 poloh, ale popisky a časy jsou jen v obrázku manuálu (text je nemá); uloženo jako 1–6. Ověř na fotce.",
+    "Release: manuál píše „první tři polohy pevné“ a polohy F, M, S; celkem 6 poloh a popisky 1/2/3 jsou odvozené.",
+    "Přesné pořadí ovladačů v pásmu a poloha Big/Air/Status na panelu neověřená (obrázek panelu bez textu). Pošli fotku zepředu.",
+    "Typ přepínačů Status, Big, Air, Pad, Peak VU a Bypass (páčka / tlačítko) manuál neuvádí."
+   ],
+   "controls": [
+    {
+     "id": "low_threshold",
+     "name": "Threshold",
+     "group": "Low Band",
+     "type": "knob",
+     "minLabel": "∞",
+     "maxLabel": "-32 dB",
+     "verified": false,
+     "note": "THRESHOLD (Low Band): „infinity“ až −32 dB, úroveň, pod kterou začíná komprese; poměr (Ratio) přístroj nemá (s. 8).",
+     "x": 230,
+     "y": 170,
+     "r": 26,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "low_attack",
+     "name": "Attack",
+     "group": "Low Band",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "verified": false,
+     "note": "ATTACK (Low Band): přepínač se 6 polohami, časy jen nominální a uvedené v obrázku manuálu (s. 8). Popisky poloh 1–6 neověřené.",
+     "x": 340,
+     "y": 170,
+     "r": 22,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "low_release",
+     "name": "Release",
+     "group": "Low Band",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "1",
+      "2",
+      "3",
+      "F",
+      "M",
+      "S"
+     ],
+     "verified": false,
+     "note": "RELEASE (Low Band): první tři polohy pevné (stále delší), F/M/S = programově závislé časy (s. 8). Počet a popisky poloh odvozené.",
+     "x": 450,
+     "y": 170,
+     "r": 22,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "low_gain",
+     "name": "Gain",
+     "group": "Low Band",
+     "type": "knob",
+     "minLabel": "-10 dB",
+     "maxLabel": "+20 dB",
+     "verified": false,
+     "note": "GAIN (Low Band): −10 až +20 dB, úroveň pásma (s. 8).",
+     "x": 560,
+     "y": 170,
+     "r": 26,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "low_status",
+     "name": "Status",
+     "group": "Low Band",
+     "type": "selector",
+     "options": [
+      "Mute",
+      "On",
+      "Bypass"
+     ],
+     "verified": false,
+     "note": "STATUS (Low Band): Mute / On / Bypass – ztlumení, normální provoz nebo obejití pásma (s. 9).",
+     "x": 340,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        340,
+        304
+       ],
+       [
+        340,
+        330
+       ],
+       [
+        340,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "mid_threshold",
+     "name": "Threshold",
+     "group": "Mid Band",
+     "type": "knob",
+     "minLabel": "∞",
+     "maxLabel": "-32 dB",
+     "verified": false,
+     "note": "THRESHOLD (Mid Band): „infinity“ až −32 dB, úroveň, pod kterou začíná komprese; poměr (Ratio) přístroj nemá (s. 8).",
+     "x": 760,
+     "y": 170,
+     "r": 26,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "mid_attack",
+     "name": "Attack",
+     "group": "Mid Band",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "verified": false,
+     "note": "ATTACK (Mid Band): přepínač se 6 polohami, časy jen nominální a uvedené v obrázku manuálu (s. 8). Popisky poloh 1–6 neověřené.",
+     "x": 870,
+     "y": 170,
+     "r": 22,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "mid_release",
+     "name": "Release",
+     "group": "Mid Band",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "1",
+      "2",
+      "3",
+      "F",
+      "M",
+      "S"
+     ],
+     "verified": false,
+     "note": "RELEASE (Mid Band): první tři polohy pevné (stále delší), F/M/S = programově závislé časy (s. 8). Počet a popisky poloh odvozené.",
+     "x": 980,
+     "y": 170,
+     "r": 22,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "mid_gain",
+     "name": "Gain",
+     "group": "Mid Band",
+     "type": "knob",
+     "minLabel": "-10 dB",
+     "maxLabel": "+20 dB",
+     "verified": false,
+     "note": "GAIN (Mid Band): −10 až +20 dB, úroveň pásma (s. 8).",
+     "x": 1090,
+     "y": 170,
+     "r": 26,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "mid_status",
+     "name": "Status",
+     "group": "Mid Band",
+     "type": "selector",
+     "options": [
+      "Mute",
+      "On",
+      "Bypass"
+     ],
+     "verified": false,
+     "note": "STATUS (Mid Band): Mute / On / Bypass – ztlumení, normální provoz nebo obejití pásma (s. 9).",
+     "x": 870,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        870,
+        304
+       ],
+       [
+        870,
+        330
+       ],
+       [
+        870,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "high_threshold",
+     "name": "Threshold",
+     "group": "High Band",
+     "type": "knob",
+     "minLabel": "∞",
+     "maxLabel": "-32 dB",
+     "verified": false,
+     "note": "THRESHOLD (High Band): „infinity“ až −32 dB, úroveň, pod kterou začíná komprese; poměr (Ratio) přístroj nemá (s. 8).",
+     "x": 1290,
+     "y": 170,
+     "r": 26,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "high_attack",
+     "name": "Attack",
+     "group": "High Band",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "verified": false,
+     "note": "ATTACK (High Band): přepínač se 6 polohami, časy jen nominální a uvedené v obrázku manuálu (s. 8). Popisky poloh 1–6 neověřené.",
+     "x": 1400,
+     "y": 170,
+     "r": 22,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "high_release",
+     "name": "Release",
+     "group": "High Band",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "1",
+      "2",
+      "3",
+      "F",
+      "M",
+      "S"
+     ],
+     "verified": false,
+     "note": "RELEASE (High Band): první tři polohy pevné (stále delší), F/M/S = programově závislé časy (s. 8). Počet a popisky poloh odvozené.",
+     "x": 1510,
+     "y": 170,
+     "r": 22,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "high_gain",
+     "name": "Gain",
+     "group": "High Band",
+     "type": "knob",
+     "minLabel": "-10 dB",
+     "maxLabel": "+20 dB",
+     "verified": false,
+     "note": "GAIN (High Band): −10 až +20 dB, úroveň pásma (s. 8).",
+     "x": 1620,
+     "y": 170,
+     "r": 26,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "high_status",
+     "name": "Status",
+     "group": "High Band",
+     "type": "selector",
+     "options": [
+      "Mute",
+      "On",
+      "Bypass"
+     ],
+     "verified": false,
+     "note": "STATUS (High Band): Mute / On / Bypass – ztlumení, normální provoz nebo obejití pásma (s. 9).",
+     "x": 1400,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1400,
+        304
+       ],
+       [
+        1400,
+        330
+       ],
+       [
+        1400,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "low_big",
+     "name": "Big",
+     "group": "Low Band",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "BIG (jen Low Band): Off / On, sníží citlivost postranního řetězce na nízké kmitočty (s. 9).",
+     "x": 230,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        230,
+        304
+       ],
+       [
+        230,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "high_air",
+     "name": "Air",
+     "group": "High Band",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "AIR (jen High Band): Off / On, znovu přidá vysoké kmitočty (s. 9).",
+     "x": 1290,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1290,
+        304
+       ],
+       [
+        1290,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "xover_low",
+     "name": "Low X-Over",
+     "group": "X-Over",
+     "type": "knob",
+     "minLabel": "50 Hz",
+     "maxLabel": "1.3 kHz",
+     "verified": false,
+     "note": "LOW X-OVER FREQUENCY: 50 Hz až 1,3 kHz, dělicí bod mezi pásmy Low a Mid, strmost 6 dB/okt (s. 4, 7).",
+     "x": 645,
+     "y": 250,
+     "r": 26,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "xover_high",
+     "name": "High X-Over",
+     "group": "X-Over",
+     "type": "knob",
+     "minLabel": "1 kHz",
+     "maxLabel": "14 kHz",
+     "verified": false,
+     "note": "HIGH X-OVER FREQUENCY: 1 kHz až 14 kHz, dělicí bod mezi pásmy Mid a High (s. 7).",
+     "x": 1175,
+     "y": 250,
+     "r": 26,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "meter_pad",
+     "name": "Pad",
+     "group": "Meters",
+     "type": "selector",
+     "options": [
+      "VU",
+      "+10 dB"
+     ],
+     "verified": false,
+     "note": "PAD: VU / +10 dB – měřidla ukazují normální výstupní úroveň, nebo o 10 dB posunutou (s. 9).",
+     "x": 2170,
+     "y": 130,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2170,
+        104
+       ],
+       [
+        2170,
+        156
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "meter_peak",
+     "name": "Peak VU",
+     "group": "Meters",
+     "type": "selector",
+     "options": [
+      "Peak VU",
+      "VU"
+     ],
+     "verified": false,
+     "note": "PEAK VU / VU: Peak VU dává přesnější údaj u rychlých dynamických signálů (s. 9).",
+     "x": 2265,
+     "y": 130,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2265,
+        104
+       ],
+       [
+        2265,
+        156
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "mix",
+     "name": "Mix",
+     "group": "Output",
+     "type": "knob",
+     "minLabel": "Wet",
+     "maxLabel": "Dry",
+     "verified": false,
+     "note": "MIX: plynule WET – DRY (paralelní komprese), číselná stupnice neuvedena; Quick Setup: „Mix at 0 (Wet)“ (s. 9–10).",
+     "x": 1830,
+     "y": 330,
+     "r": 26,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "output_gain",
+     "name": "Output Gain",
+     "group": "Output",
+     "type": "knob",
+     "minLabel": "-12 dB",
+     "maxLabel": "+12 dB",
+     "verified": false,
+     "note": "OUTPUT GAIN: −12 až +12 dB, úroveň sečteného stereo výstupu (s. 9).",
+     "x": 1990,
+     "y": 330,
+     "r": 26,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "bypass",
+     "name": "Bypass",
+     "group": "Output",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "BYPASS: Off / On, tvrdý (hard-wire) bypass celého přístroje – vstup přímo na výstup; vpravo dole (s. 9–10).",
+     "x": 2220,
+     "y": 340,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2220,
+        314
+       ],
+       [
+        2220,
+        366
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drawmer.1968",
+   "name": "Drawmer 1968 MkII",
+   "manufacturer": "Drawmer Electronics",
+   "formFactor": "19\" 1U",
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 2400,
+   "h": 221,
+   "image": "drawmer_1968.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle Operator's Manual Drawmer 1968 MkII (2011), rozmístění a pořadí orientační – z fotky se nečte. VU měřidla se neukládají.",
+   "sources": [
+    "Drawmer 1968 MkII – „Dual Channel Vacuum Tube Compressor Operator's Manual“ (© 2011 Drawmer Electronics Ltd., schéma „1968mkII ver 02 A 03/05/11“), úvod s. 4, Control Description s. 7–8, Quick Setup, Technical Specification, oficiální PDF www.drawmer.com/uploads/manuals/1968mkii_operators_manual.pdf (čteno 1. 1. 2027)"
+   ],
+   "openQuestions": [
+    "Rozmístění manuál neuvádí. Pošli fotku zepředu.",
+    "Přepínač Meter a Side Chain/Norm/Bypass manuál popisuje v jednotném čísle; uloženo zvlášť pro každý kanál (dva měřidla, dual mono) – ověř.",
+    "Big/Bigger: počet a popisky poloh neuvedeny, uloženo Off / Big / Bigger.",
+    "Threshold: manuál uvádí jen „−30 dB to infinity“, směr stupnice neuveden; Attack poloha 2 = 8 ms (tabulka) × 9 ms (úvod).",
+    "Typ ovladače Stereo Link (páčka / tlačítko) neuveden."
+   ],
+   "controls": [
+    {
+     "id": "ch1_threshold",
+     "name": "Threshold",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "∞",
+     "maxLabel": "-30 dB",
+     "verified": false,
+     "note": "THRESHOLD: −30 dB až „infinity“, úroveň, nad kterou začíná redukce zisku (s. 7). Směr stupnice neuveden.",
+     "x": 300,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_big",
+     "name": "Big",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "Big",
+      "Bigger"
+     ],
+     "verified": false,
+     "note": "BIG / BIGGER: sníží citlivost postranního řetězce na basy, Bigger víc (s. 4, 7). Počet a popisky poloh neuvedeny.",
+     "x": 390,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        390,
+        99
+       ],
+       [
+        390,
+        125
+       ],
+       [
+        390,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_attack",
+     "name": "Attack",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "2 ms",
+      "8 ms",
+      "15 ms",
+      "25 ms",
+      "30 ms",
+      "50 ms"
+     ],
+     "verified": false,
+     "note": "ATTACK: 6 poloh 2 / 8 / 15 / 25 / 30 / 50 ms (úvod uvádí 9 ms u polohy 2); skutečný čas mění i Release (s. 7).",
+     "x": 500,
+     "y": 125,
+     "r": 18,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_release",
+     "name": "Release",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "100 ms",
+      "500 ms",
+      "1 s",
+      "200 ms-2 s",
+      "500 ms-5 s",
+      "1-10 s"
+     ],
+     "verified": false,
+     "note": "RELEASE: 1–3 pevné 100 ms / 500 ms / 1 s, 4–5 semi-auto 200 ms–2 s a 500 ms–5 s, 6 automatic 1–10 s (s. 7).",
+     "x": 590,
+     "y": 125,
+     "r": 18,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_output",
+     "name": "Output",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "-20 dB",
+     "maxLabel": "+20 dB",
+     "verified": false,
+     "note": "OUTPUT (Gain): zesílení nebo zeslabení až o 20 dB (s. 8).",
+     "x": 680,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "ch1_meter",
+     "name": "Meter",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "VU +10 dB",
+      "VU",
+      "GR"
+     ],
+     "verified": false,
+     "note": "METER: VU +10 dB / VU / GR – výstupní úroveň, posunutá o 10 dB, nebo redukce zisku (s. 8).",
+     "x": 1000,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1000,
+        99
+       ],
+       [
+        1000,
+        125
+       ],
+       [
+        1000,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_mode",
+     "name": "Mode",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Side Chain",
+      "Norm",
+      "Bypass"
+     ],
+     "verified": false,
+     "note": "SIDE CHAIN / NORM / BYPASS: poslech postranního řetězce, normální provoz, nebo vyřazení kompresoru i elektronek (s. 8).",
+     "x": 1100,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1100,
+        99
+       ],
+       [
+        1100,
+        125
+       ],
+       [
+        1100,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_threshold",
+     "name": "Threshold",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "∞",
+     "maxLabel": "-30 dB",
+     "verified": false,
+     "note": "THRESHOLD: −30 dB až „infinity“, úroveň, nad kterou začíná redukce zisku (s. 7). Směr stupnice neuveden.",
+     "x": 1320,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_big",
+     "name": "Big",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "Big",
+      "Bigger"
+     ],
+     "verified": false,
+     "note": "BIG / BIGGER: sníží citlivost postranního řetězce na basy, Bigger víc (s. 4, 7). Počet a popisky poloh neuvedeny.",
+     "x": 1410,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1410,
+        99
+       ],
+       [
+        1410,
+        125
+       ],
+       [
+        1410,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_attack",
+     "name": "Attack",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "2 ms",
+      "8 ms",
+      "15 ms",
+      "25 ms",
+      "30 ms",
+      "50 ms"
+     ],
+     "verified": false,
+     "note": "ATTACK: 6 poloh 2 / 8 / 15 / 25 / 30 / 50 ms (úvod uvádí 9 ms u polohy 2); skutečný čas mění i Release (s. 7).",
+     "x": 1520,
+     "y": 125,
+     "r": 18,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_release",
+     "name": "Release",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "100 ms",
+      "500 ms",
+      "1 s",
+      "200 ms-2 s",
+      "500 ms-5 s",
+      "1-10 s"
+     ],
+     "verified": false,
+     "note": "RELEASE: 1–3 pevné 100 ms / 500 ms / 1 s, 4–5 semi-auto 200 ms–2 s a 500 ms–5 s, 6 automatic 1–10 s (s. 7).",
+     "x": 1610,
+     "y": 125,
+     "r": 18,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_output",
+     "name": "Output",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "-20 dB",
+     "maxLabel": "+20 dB",
+     "verified": false,
+     "note": "OUTPUT (Gain): zesílení nebo zeslabení až o 20 dB (s. 8).",
+     "x": 1700,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "ch2_meter",
+     "name": "Meter",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "VU +10 dB",
+      "VU",
+      "GR"
+     ],
+     "verified": false,
+     "note": "METER: VU +10 dB / VU / GR – výstupní úroveň, posunutá o 10 dB, nebo redukce zisku (s. 8).",
+     "x": 2020,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2020,
+        99
+       ],
+       [
+        2020,
+        125
+       ],
+       [
+        2020,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_mode",
+     "name": "Mode",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Side Chain",
+      "Norm",
+      "Bypass"
+     ],
+     "verified": false,
+     "note": "SIDE CHAIN / NORM / BYPASS: poslech postranního řetězce, normální provoz, nebo vyřazení kompresoru i elektronek (s. 8).",
+     "x": 2120,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2120,
+        99
+       ],
+       [
+        2120,
+        125
+       ],
+       [
+        2120,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "stereo_link",
+     "name": "Stereo Link",
+     "group": "Stereo",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "STEREO LINK: kanál 1 se stane masterem, kompresní stupeň kanálu 2 se vypne (s. 8). Typ ovladače neuveden.",
+     "x": 2250,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2250,
+        99
+       ],
+       [
+        2250,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    }
+   ]
   }
  ]
 }

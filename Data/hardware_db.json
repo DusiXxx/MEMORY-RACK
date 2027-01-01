@@ -801,6 +801,26 @@
    "status": "profil drawmer.ds201 hotový – běh 1. 1. 2027 11:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Drawmer DS201 Operator's Manual (© 2008), kopie vintageking.com/cdn/shop/files/drawmer-ds201-manual.pdf",
    "note": "2 kanály × 10 ovladačů + Stereo Link; zdvojení po kanálech a rozmístění odvozené (openQuestions)."
+  },
+  {
+   "id": "drawmer.1973",
+   "manufacturer": "Drawmer",
+   "model": "1973",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "profil drawmer.1973 hotový – běh 1. 1. 2027 13:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Drawmer 1973 Operator's Manual (© 2014), oficiální PDF www.drawmer.com/uploads/manuals/1973_operator_manual.pdf",
+   "note": "3 pásma × 5 ovladačů + Big, Air, 2 × X-Over, Pad, Peak VU, Mix, Output Gain, Bypass = 24; polohy Attack/Release odvozené (openQuestions)."
+  },
+  {
+   "id": "drawmer.1968",
+   "manufacturer": "Drawmer",
+   "model": "1968 MkII",
+   "kind": "compressor",
+   "format": "19\" 1U",
+   "status": "profil drawmer.1968 hotový – běh 1. 1. 2027 13:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Drawmer 1968 MkII Operator's Manual (© 2011), oficiální PDF www.drawmer.com/uploads/manuals/1968mkii_operators_manual.pdf",
+   "note": "2 kanály × 7 ovladačů + Stereo Link = 15; zdvojení Meter/Mode a popisky Big odvozené (openQuestions)."
   }
  ]
 }
