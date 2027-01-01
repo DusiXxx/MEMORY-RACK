@@ -34359,6 +34359,953 @@
      }
     }
    ]
+  },
+  {
+   "id": "drawmer.1974",
+   "name": "Drawmer 1974",
+   "manufacturer": "Drawmer Electronics",
+   "formFactor": "19\" 1U",
+   "kind": "eq",
+   "category": "mixing",
+   "w": 2400,
+   "h": 221,
+   "image": "drawmer_1974.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle Operator's Manual Drawmer 1974 (2019), rozmístění a pořadí orientační – z fotky se nečte. LED O/L a Power se neukládají.",
+   "sources": [
+    "Drawmer 1974 – „Stereo Parametric Equaliser Operator's Manual“ (© 2019 Drawmer Electronics Ltd., schéma „1974 ver 01 A 25/04/19“), Control Description s. 8–10 (±1), Tips, oficiální manuál, kopie u prodejce vintageking.com/cdn/shop/files/drawmer-1974-eq-manual.pdf (čteno 1. 1. 2027)"
+   ],
+   "openQuestions": [
+    "Rozmístění a pořadí manuál neuvádí (čísla popisků v PDF nejdou přiřadit). Pošli fotku zepředu.",
+    "Manuál zmiňuje „21 position indented“ potenciometry, ale neříká, které ovladače; uloženo jako plynulé knoby.",
+    "Typy ovladačů Low/High Slope a Power Bypass neuvedeny (uloženo jako přepínače).",
+    "Směr stupnic neuveden (uloženo vlevo = min)."
+   ],
+   "controls": [
+    {
+     "id": "input_gain",
+     "name": "Input Gain",
+     "group": "Input",
+     "type": "knob",
+     "minLabel": "-15 dB",
+     "maxLabel": "+15 dB",
+     "verified": false,
+     "note": "INPUT GAIN: −15 až +15 dB, přizpůsobí úroveň předchozího přístroje vstupu EQ (Control Description).",
+     "x": 300,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "lowcut_freq",
+     "name": "Low Cut Freq",
+     "group": "Low Cut",
+     "type": "knob",
+     "minLabel": "10 Hz",
+     "maxLabel": "225 Hz",
+     "verified": false,
+     "note": "LOW CUT FREQUENCY: 10 Hz–225 Hz, plynule; strmost nastavuje Low Slope.",
+     "x": 400,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "lowcut_in",
+     "name": "Low Cut In",
+     "group": "Low Cut",
+     "type": "selector",
+     "options": [
+      "Off",
+      "In"
+     ],
+     "verified": false,
+     "note": "LOW CUT IN: stisknuté = filtr v cestě, svítí LED.",
+     "x": 480,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        480,
+        99
+       ],
+       [
+        480,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "low_freq",
+     "name": "Low Freq",
+     "group": "Low",
+     "type": "knob",
+     "minLabel": "35 Hz",
+     "maxLabel": "700 Hz",
+     "verified": false,
+     "note": "LOW FREQUENCY: 35 Hz–700 Hz, plynule; kmitočet dolního pásma.",
+     "x": 580,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "low_slope",
+     "name": "Low Slope",
+     "group": "Low",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "6 dB",
+      "9 dB",
+      "12 dB",
+      "Peak"
+     ],
+     "verified": false,
+     "note": "LOW SLOPE: 6 / 9 / 12 dB na oktávu pro Low Cut; PEAK přidá k 12 dB/okt. úzký zdvih na kmitočtu zlomu (kopák).",
+     "x": 670,
+     "y": 125,
+     "r": 18,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "low_gain",
+     "name": "Low Cut/Boost",
+     "group": "Low",
+     "type": "knob",
+     "minLabel": "-12 dB",
+     "maxLabel": "+12 dB",
+     "verified": false,
+     "note": "LOW CUT/BOOST: −12 až +12 dB, nelineární stupnice.",
+     "x": 760,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "lowmid_freq",
+     "name": "Low-Mid Freq",
+     "group": "Low-Mid",
+     "type": "knob",
+     "minLabel": "55 Hz",
+     "maxLabel": "2.1 kHz",
+     "verified": false,
+     "note": "LOW-MID FREQUENCY: 55 Hz–2,1 kHz.",
+     "x": 860,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "lowmid_bw",
+     "name": "Low-Mid Bandwidth",
+     "group": "Low-Mid",
+     "type": "knob",
+     "minLabel": "0.33 oct",
+     "maxLabel": "3.3 oct",
+     "verified": false,
+     "note": "LOW-MID BANDWIDTH: 0,33 až 3,3 oktávy, plně parametrické.",
+     "x": 950,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "lowmid_gain",
+     "name": "Low-Mid Cut/Boost",
+     "group": "Low-Mid",
+     "type": "knob",
+     "minLabel": "-12 dB",
+     "maxLabel": "+12 dB",
+     "verified": false,
+     "note": "LOW-MID CUT/BOOST: −12 až +12 dB.",
+     "x": 1040,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "highmid_freq",
+     "name": "High-Mid Freq",
+     "group": "High-Mid",
+     "type": "knob",
+     "minLabel": "400 Hz",
+     "maxLabel": "14 kHz",
+     "verified": false,
+     "note": "HIGH-MID FREQUENCY: 400 Hz–14 kHz.",
+     "x": 1140,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "highmid_bw",
+     "name": "High-Mid Bandwidth",
+     "group": "High-Mid",
+     "type": "knob",
+     "minLabel": "0.33 oct",
+     "maxLabel": "3.3 oct",
+     "verified": false,
+     "note": "HIGH-MID BANDWIDTH: 0,33 až 3,3 oktávy.",
+     "x": 1230,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "highmid_gain",
+     "name": "High-Mid Cut/Boost",
+     "group": "High-Mid",
+     "type": "knob",
+     "minLabel": "-12 dB",
+     "maxLabel": "+12 dB",
+     "verified": false,
+     "note": "HIGH-MID CUT/BOOST: −12 až +12 dB.",
+     "x": 1320,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "high_freq",
+     "name": "High Freq",
+     "group": "High",
+     "type": "knob",
+     "minLabel": "1.2 kHz",
+     "maxLabel": "20 kHz",
+     "verified": false,
+     "note": "HIGH FREQUENCY: 1,2 kHz–20 kHz.",
+     "x": 1420,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "high_slope",
+     "name": "High Slope",
+     "group": "High",
+     "type": "stepped",
+     "steps": 2,
+     "options": [
+      "6 dB",
+      "12 dB"
+     ],
+     "verified": false,
+     "note": "HIGH SLOPE: 6 / 12 dB na oktávu pro High Cut.",
+     "x": 1510,
+     "y": 125,
+     "r": 18,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "high_gain",
+     "name": "High Cut/Boost",
+     "group": "High",
+     "type": "knob",
+     "minLabel": "-12 dB",
+     "maxLabel": "+12 dB",
+     "verified": false,
+     "note": "HIGH CUT/BOOST: −12 až +12 dB.",
+     "x": 1600,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "highcut_freq",
+     "name": "High Cut Freq",
+     "group": "High Cut",
+     "type": "knob",
+     "minLabel": "4 kHz",
+     "maxLabel": "32 kHz",
+     "verified": false,
+     "note": "HIGH CUT FREQUENCY: 4 kHz–32 kHz, plynule; strmost nastavuje High Slope.",
+     "x": 1700,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "highcut_in",
+     "name": "High Cut In",
+     "group": "High Cut",
+     "type": "selector",
+     "options": [
+      "Off",
+      "In"
+     ],
+     "verified": false,
+     "note": "HIGH CUT IN: stisknuté = filtr v cestě, svítí LED.",
+     "x": 1780,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1780,
+        99
+       ],
+       [
+        1780,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "bypass",
+     "name": "Bypass",
+     "group": "Output",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "POWER BYPASS: Off – On, hard-wire bypass celého 1974.",
+     "x": 1900,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1900,
+        99
+       ],
+       [
+        1900,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drawmer.1976",
+   "name": "Drawmer 1976",
+   "manufacturer": "Drawmer Electronics",
+   "formFactor": "19\" 1U",
+   "kind": "other",
+   "category": "mixing",
+   "w": 2400,
+   "h": 221,
+   "image": "drawmer_1976.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle Operator's Manual Drawmer 1976 (2019), rozmístění a pořadí orientační – z fotky se nečte. Vstupní LED měřidlo, výstupní 16-LED VU a Power LED se neukládají.",
+   "sources": [
+    "Drawmer 1976 – „Stereo 3 Band Saturation and Width Processor Operator's Manual“ (© 2019 Drawmer Electronics Ltd., schéma „1976 ver 01 A 04/04/19“), Control Description s. 6–7, Quick Setup s. 8, Tips s. 9–11, oficiální manuál, kopie u prodejce vintageking.com/cdn/shop/files/drawmer-1976-manual.pdf (čteno 1. 1. 2027)"
+   ],
+   "openQuestions": [
+    "Rozmístění a pořadí manuál neuvádí. Pošli fotku zepředu.",
+    "Level pásem: rozsah „OFF – +6“ bez jednotky; Quick Setup přitom mluví o „0dB“ ve svislé poloze – ověř stupnici.",
+    "Zda jsou knoby aretované a kolik mají poloh, manuál neuvádí (uloženo jako plynulé).",
+    "Typy přepínačů Bypass/Mute/Mono neuvedeny (manuál jen „ON – OFF“)."
+   ],
+   "controls": [
+    {
+     "id": "input_trim",
+     "name": "Input",
+     "group": "Input",
+     "type": "knob",
+     "minLabel": "Off",
+     "maxLabel": "+15 dB",
+     "verified": false,
+     "note": "INPUT LEVEL TRIM: OFF až +15 dB; víc = víc budí saturační pásma (s. 6).",
+     "x": 300,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "xover_low",
+     "name": "Low X-Over",
+     "group": "Crossover",
+     "type": "knob",
+     "minLabel": "70 Hz",
+     "maxLabel": "1.5 kHz",
+     "verified": false,
+     "note": "LOW X-OVER FREQUENCY: 70 Hz–1,5 kHz, dělicí kmitočet Low/Mid, 6 dB/okt. (s. 6).",
+     "x": 540,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "xover_high",
+     "name": "High X-Over",
+     "group": "Crossover",
+     "type": "knob",
+     "minLabel": "800 Hz",
+     "maxLabel": "15 kHz",
+     "verified": false,
+     "note": "HIGH X-OVER FREQUENCY: 800 Hz–15 kHz, dělicí kmitočet Mid/High (s. 6).",
+     "x": 630,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "low_saturate",
+     "name": "Low Saturate",
+     "group": "Low",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "10",
+     "verified": false,
+     "note": "SATURATE (Low): 0–10, doprava víc harmonického zkreslení (s. 7).",
+     "x": 750,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "low_width",
+     "name": "Low Width",
+     "group": "Low",
+     "type": "knob",
+     "minLabel": "-5",
+     "maxLabel": "+5",
+     "verified": false,
+     "note": "WIDTH (Low): −5 (MONO) až +5 (WIDE), 0 = beze změny (s. 7).",
+     "x": 840,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "low_level",
+     "name": "Low Level",
+     "group": "Low",
+     "type": "knob",
+     "minLabel": "Off",
+     "maxLabel": "+6",
+     "verified": false,
+     "note": "LEVEL (Low): OFF až +6 (jednotka neuvedena), vyrovná změnu úrovně po Saturate/Width (s. 7).",
+     "x": 930,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "low_bypass",
+     "name": "Low Bypass",
+     "group": "Low",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "BYPASS (Low): ON = pásmo jde do součtu bez saturace, šířky a zisku (s. 7).",
+     "x": 1010,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1010,
+        99
+       ],
+       [
+        1010,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "low_mute",
+     "name": "Low Mute",
+     "group": "Low",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "MUTE (Low): ON = pásmo na výstupu umlčeno (s. 7).",
+     "x": 1070,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1070,
+        99
+       ],
+       [
+        1070,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "mid_saturate",
+     "name": "Mid Saturate",
+     "group": "Mid",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "10",
+     "verified": false,
+     "note": "SATURATE (Mid): 0–10, doprava víc harmonického zkreslení (s. 7).",
+     "x": 1150,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "mid_width",
+     "name": "Mid Width",
+     "group": "Mid",
+     "type": "knob",
+     "minLabel": "-5",
+     "maxLabel": "+5",
+     "verified": false,
+     "note": "WIDTH (Mid): −5 (MONO) až +5 (WIDE), 0 = beze změny (s. 7).",
+     "x": 1240,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "mid_level",
+     "name": "Mid Level",
+     "group": "Mid",
+     "type": "knob",
+     "minLabel": "Off",
+     "maxLabel": "+6",
+     "verified": false,
+     "note": "LEVEL (Mid): OFF až +6 (jednotka neuvedena), vyrovná změnu úrovně po Saturate/Width (s. 7).",
+     "x": 1330,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "mid_bypass",
+     "name": "Mid Bypass",
+     "group": "Mid",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "BYPASS (Mid): ON = pásmo jde do součtu bez saturace, šířky a zisku (s. 7).",
+     "x": 1410,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1410,
+        99
+       ],
+       [
+        1410,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "mid_mute",
+     "name": "Mid Mute",
+     "group": "Mid",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "MUTE (Mid): ON = pásmo na výstupu umlčeno (s. 7).",
+     "x": 1470,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1470,
+        99
+       ],
+       [
+        1470,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "high_saturate",
+     "name": "High Saturate",
+     "group": "High",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "10",
+     "verified": false,
+     "note": "SATURATE (High): 0–10, doprava víc harmonického zkreslení (s. 7).",
+     "x": 1550,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "high_width",
+     "name": "High Width",
+     "group": "High",
+     "type": "knob",
+     "minLabel": "-5",
+     "maxLabel": "+5",
+     "verified": false,
+     "note": "WIDTH (High): −5 (MONO) až +5 (WIDE), 0 = beze změny (s. 7).",
+     "x": 1640,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "high_level",
+     "name": "High Level",
+     "group": "High",
+     "type": "knob",
+     "minLabel": "Off",
+     "maxLabel": "+6",
+     "verified": false,
+     "note": "LEVEL (High): OFF až +6 (jednotka neuvedena), vyrovná změnu úrovně po Saturate/Width (s. 7).",
+     "x": 1730,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "high_bypass",
+     "name": "High Bypass",
+     "group": "High",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "BYPASS (High): ON = pásmo jde do součtu bez saturace, šířky a zisku (s. 7).",
+     "x": 1810,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1810,
+        99
+       ],
+       [
+        1810,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "high_mute",
+     "name": "High Mute",
+     "group": "High",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "MUTE (High): ON = pásmo na výstupu umlčeno (s. 7).",
+     "x": 1870,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1870,
+        99
+       ],
+       [
+        1870,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "output_trim",
+     "name": "Output",
+     "group": "Output",
+     "type": "knob",
+     "minLabel": "Off",
+     "maxLabel": "+12 dB",
+     "verified": false,
+     "note": "OUTPUT LEVEL TRIM: OFF až +12 dB, výstupní úroveň po sečtení pásem (s. 7).",
+     "x": 1980,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "mono",
+     "name": "Mono",
+     "group": "Output",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "MONO: ON sečte L a P – kontrola mono kompatibility, ne nástroj pro nahrávání (s. 7).",
+     "x": 2080,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2080,
+        99
+       ],
+       [
+        2080,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "bypass",
+     "name": "Bypass",
+     "group": "Output",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "BYPASS: ON = hard-wire bypass celého přístroje (s. 7).",
+     "x": 2160,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2160,
+        99
+       ],
+       [
+        2160,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    }
+   ]
   }
  ]
 }

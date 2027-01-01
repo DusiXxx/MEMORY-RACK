@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 83 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 85 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -828,6 +828,22 @@ int main (int argc, char** argv)
             CHECK (d0 != nullptr && d0->find ("select")->options.size() == 6 && d0->find ("select")->options[0] == "+48V" && d0->find ("gain")->options.size() == 12 && d0->find ("gain")->options[11] == "66 dB");
             CHECK (d0 != nullptr && d0->find ("low_cut")->options[3] == "110 Hz" && d0->find ("threshold")->minLabel == "-30 dB" && d0->find ("ratio")->maxLabel == "20:1" && d0->find ("out_gain")->maxLabel == "+20 dB");
             CHECK (d0 != nullptr && d0->find ("mid_bw") != nullptr && d0->find ("swap") != nullptr && d0->openQuestions.size() >= 3);
+        }
+        // beh 1. 1. 2027 17:16: Drawmer 1974 (Operator's Manual 2019), jen rucni zadani
+        {
+            auto* e4 = rm::findProfile ("drawmer.1974");
+            CHECK (e4 != nullptr && ! e4->layoutVerified && e4->sources.size() == 1 && rm::loadAsset (e4->image).isValid() && e4->controls.size() == 18);
+            CHECK (e4 != nullptr && e4->find ("input_gain")->minLabel == "-15 dB" && e4->find ("lowcut_freq")->maxLabel == "225 Hz" && e4->find ("highcut_freq")->maxLabel == "32 kHz" && e4->find ("lowmid_bw")->maxLabel == "3.3 oct");
+            CHECK (e4 != nullptr && e4->find ("low_slope")->options.size() == 4 && e4->find ("low_slope")->options[3] == "Peak" && e4->find ("high_slope")->options.size() == 2 && e4->find ("highmid_freq")->minLabel == "400 Hz");
+            CHECK (e4 != nullptr && e4->openQuestions.size() >= 3);
+        }
+        // beh 1. 1. 2027 17:16: Drawmer 1976 (Operator's Manual 2019), jen rucni zadani
+        {
+            auto* e6 = rm::findProfile ("drawmer.1976");
+            CHECK (e6 != nullptr && ! e6->layoutVerified && e6->sources.size() == 1 && rm::loadAsset (e6->image).isValid() && e6->controls.size() == 21);
+            CHECK (e6 != nullptr && e6->find ("xover_low")->minLabel == "70 Hz" && e6->find ("xover_high")->maxLabel == "15 kHz" && e6->find ("input_trim")->maxLabel == "+15 dB" && e6->find ("output_trim")->maxLabel == "+12 dB");
+            CHECK (e6 != nullptr && e6->find ("mid_width")->minLabel == "-5" && e6->find ("high_saturate")->maxLabel == "10" && e6->find ("low_mute") != nullptr && e6->find ("mono") != nullptr);
+            CHECK (e6 != nullptr && e6->openQuestions.size() >= 3);
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -2173,6 +2189,10 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().contains ("drawmer.1978"));
         e->browser.search.setText ("1979", true); pump (10);
         CHECK (e->browser.visibleIds().contains ("drawmer.1979"));
+        e->browser.search.setText ("1974", true); pump (10);
+        CHECK (e->browser.visibleIds().contains ("drawmer.1974"));
+        e->browser.search.setText ("1976", true); pump (10);
+        CHECK (e->browser.visibleIds().contains ("drawmer.1976"));
         e->browser.search.setText ("6176", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("ua.6176"));
         e->browser.search.setText ("wa73", true); pump (10);

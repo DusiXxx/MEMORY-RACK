@@ -841,6 +841,26 @@
    "status": "profil drawmer.1979 hotový – běh 1. 1. 2027 15:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Drawmer 1979 Operator's Manual (© 2025), oficiální PDF www.drawmer.com/uploads/manuals/1979_operators_manual.pdf",
    "note": "předzesilovač + 3pásmový EQ + kompresor, 23 ovladačů; Low Cut = 2 spínače uložené jako jeden výběr."
+  },
+  {
+   "id": "drawmer.1974",
+   "manufacturer": "Drawmer",
+   "model": "1974",
+   "kind": "eq",
+   "format": "19\" 1U",
+   "status": "profil drawmer.1974 hotový – běh 1. 1. 2027 17:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Drawmer 1974 Operator's Manual (© 2019), kopie u prodejce vintageking.com/cdn/shop/files/drawmer-1974-eq-manual.pdf",
+   "note": "stereo parametrický EQ, 4 pásma + Low/High Cut, 18 ovladačů; „21 position“ aretace nepřiřazená (openQuestions)."
+  },
+  {
+   "id": "drawmer.1976",
+   "manufacturer": "Drawmer",
+   "model": "1976",
+   "kind": "other",
+   "format": "19\" 1U",
+   "status": "profil drawmer.1976 hotový – běh 1. 1. 2027 17:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Drawmer 1976 Operator's Manual (© 2019), kopie u prodejce vintageking.com/cdn/shop/files/drawmer-1976-manual.pdf",
+   "note": "stereo 3pásmová saturace a šířka, 21 ovladačů; jednotka Level pásem neuvedena."
   }
  ]
 }

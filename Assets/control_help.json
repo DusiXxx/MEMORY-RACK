@@ -1633,6 +1633,55 @@
     "bypass": "Bypass: hard-wire bypass – předzesilovač jde rovnou na výstup (bez EQ a kompresoru).",
     "meter_pad": "+10dB Pad: ve VU +10 dB znamená 0 na měřidle skutečnou úroveň +10 dB."
    }
+  },
+  "drawmer.1974": {
+   "source": "Drawmer 1974 Operator's Manual (© 2019), Control Description a Tips (vintageking.com/cdn/shop/files/drawmer-1974-eq-manual.pdf)",
+   "controls": {
+    "input_gain": "Input Gain: −15 až +15 dB. Přizpůsobí úroveň vstupu – příliš nízko a pásma musí víc zdvihat, příliš vysoko a ubude rezervy. Když svítí O/L, stáhni Input Gain.",
+    "lowcut_freq": "Low Cut Freq: dolní propust 10–225 Hz (plynule), strmost dává Low Slope. Manuál: na zpěv kolem 100 Hz při 12 dB/okt.",
+    "lowcut_in": "Low Cut In: zapne dolní propust (svítí LED).",
+    "low_freq": "Low Freq: 35–700 Hz, kmitočet dolního pásma.",
+    "low_slope": "Low Slope: strmost Low Cut 6 / 9 / 12 dB na oktávu; Peak = 12 dB/okt. s úzkým zdvihem na kmitočtu zlomu. Manuál: Peak zkus na kopák.",
+    "low_gain": "Low Cut/Boost: ±12 dB v dolním pásmu (nelineární stupnice – jemnější kolem nuly).",
+    "lowmid_freq": "Low-Mid Freq: 55 Hz–2,1 kHz, plně parametrické pásmo.",
+    "lowmid_bw": "Low-Mid Bandwidth: šířka 0,33–3,3 oktávy. Manuál: úzká na potlačení problému, široká s mírným zdvihem na tvarování barvy.",
+    "lowmid_gain": "Low-Mid Cut/Boost: ±12 dB.",
+    "highmid_freq": "High-Mid Freq: 400 Hz–14 kHz. Manuál: kytara 1,2 / 2 / 3 kHz, začni s šířkou kolem 1 oktávy.",
+    "highmid_bw": "High-Mid Bandwidth: šířka 0,33–3,3 oktávy. Hledání problému: úzká šířka, velký zdvih, projeď kmitočet a pak ho potlač.",
+    "highmid_gain": "High-Mid Cut/Boost: ±12 dB.",
+    "high_freq": "High Freq: 1,2–20 kHz, kmitočet horního pásma.",
+    "high_slope": "High Slope: strmost High Cut 6 nebo 12 dB na oktávu.",
+    "high_gain": "High Cut/Boost: ±12 dB v horním pásmu.",
+    "highcut_freq": "High Cut Freq: horní propust 4–32 kHz (plynule), strmost dává High Slope. Manuál: na zpěv kolem 10 kHz při 12 dB/okt.",
+    "highcut_in": "High Cut In: zapne horní propust (svítí LED).",
+    "bypass": "Bypass (Power Bypass): hard-wire bypass celého přístroje – porovnání s/bez EQ."
+   }
+  },
+  "drawmer.1976": {
+   "source": "Drawmer 1976 Operator's Manual (© 2019), s. 6–11 (vintageking.com/cdn/shop/files/drawmer-1976-manual.pdf)",
+   "controls": {
+    "input_trim": "Input: OFF až +15 dB. Víc vstupu = víc saturace ve všech pásmech. Manuál: nastav, aby většinu času svítila prostřední žlutá LED; přednostně dolaď vstup, ne tři Saturate.",
+    "xover_low": "Low X-Over: 70 Hz–1,5 kHz, hranice mezi pásmy Low a Mid (6 dB/okt.). Manuál: začni úplně vlevo a posouvej podle materiálu, pásma poslouchej přes Mute a Bypass.",
+    "xover_high": "High X-Over: 800 Hz–15 kHz, hranice mezi pásmy Mid a High. Manuál: začni úplně vpravo.",
+    "output_trim": "Output: OFF až +12 dB, výstupní úroveň po sečtení pásem.",
+    "mono": "Mono: sečte L a P – jen kontrola, co se v mono ztratí; manuál doporučuje ho na konci zapnout a zase vypnout.",
+    "bypass": "Bypass: hard-wire bypass celého přístroje – porovnání s/bez zpracování. Výstupní VU pak ukazuje vstup.",
+    "low_saturate": "Saturate (pásmo Low): 0–10, 0 = žádná saturace. Přidávej, až je slyšet, a trochu uber; pak vyrovnej Level.",
+    "low_width": "Width (pásmo Low): −5 (mono) až +5 (široké), 0 = beze změny. Užší zvedá úroveň pásma, širší ji snižuje. Manuál: basy drž v mono (Low úplně vlevo), důležité hlavně pro vinyl.",
+    "low_level": "Level (pásmo Low): OFF až +6, vyrovná změnu hlasitosti po Saturate a Width.",
+    "low_bypass": "Bypass (pásmo Low): ON = pásmo jde do součtu nezpracované (bez saturace, šířky a zisku).",
+    "low_mute": "Mute (pásmo Low): ON = pásmo se umlčí – poslech ostatních pásem při hledání dělicích kmitočtů.",
+    "mid_saturate": "Saturate (pásmo Mid): 0–10, 0 = žádná saturace. Přidávej, až je slyšet, a trochu uber; pak vyrovnej Level.",
+    "mid_width": "Width (pásmo Mid): −5 (mono) až +5 (široké), 0 = beze změny. Užší zvedá úroveň pásma, širší ji snižuje.",
+    "mid_level": "Level (pásmo Mid): OFF až +6, vyrovná změnu hlasitosti po Saturate a Width.",
+    "mid_bypass": "Bypass (pásmo Mid): ON = pásmo jde do součtu nezpracované (bez saturace, šířky a zisku).",
+    "mid_mute": "Mute (pásmo Mid): ON = pásmo se umlčí – poslech ostatních pásem při hledání dělicích kmitočtů.",
+    "high_saturate": "Saturate (pásmo High): 0–10, 0 = žádná saturace. Přidávej, až je slyšet, a trochu uber; pak vyrovnej Level.",
+    "high_width": "Width (pásmo High): −5 (mono) až +5 (široké), 0 = beze změny. Užší zvedá úroveň pásma, širší ji snižuje.",
+    "high_level": "Level (pásmo High): OFF až +6, vyrovná změnu hlasitosti po Saturate a Width.",
+    "high_bypass": "Bypass (pásmo High): ON = pásmo jde do součtu nezpracované (bez saturace, šířky a zisku).",
+    "high_mute": "Mute (pásmo High): ON = pásmo se umlčí – poslech ostatních pásem při hledání dělicích kmitočtů."
+   }
   }
  }
 }
