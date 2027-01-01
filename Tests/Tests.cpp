@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 76 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 77 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -767,6 +767,15 @@ int main (int argc, char** argv)
             CHECK (dx != nullptr && dx->find ("ch1_comp_threshold")->minLabel == "-40 dB" && dx->find ("ch1_comp_threshold")->maxLabel == "+20 dB");
             CHECK (dx != nullptr && dx->find ("ch2_output_gain")->minLabel == "-20 dB" && dx->find ("ch2_ratio")->minLabel == "1:1" && dx->find ("ch1_gate_threshold")->minLabel == "Off");
             CHECK (dx != nullptr && dx->openQuestions.size() >= 3);
+        }
+        // beh 1. 1. 2027 09:16: dbx 166xs (User Manual PN 5055035-A), jen rucni zadani
+        {
+            auto* dy = rm::findProfile ("dbx.166xs");
+            CHECK (dy != nullptr && ! dy->layoutVerified && dy->sources.size() == 1 && rm::loadAsset (dy->image).isValid() && dy->controls.size() == 27);
+            CHECK (dy != nullptr && dy->find ("stereo_couple") != nullptr && dy->find ("ch1_peakstop") != nullptr && dy->find ("ch2_contour") != nullptr && dy->find ("ch2_sc_enable") != nullptr && dy->find ("ch1_gate_release") != nullptr);
+            CHECK (dy != nullptr && dy->find ("ch1_comp_threshold")->minLabel == "-40 dBu" && dy->find ("ch2_peakstop")->maxLabel == "+20 dBu" && dy->find ("ch1_gate_threshold")->maxLabel == "+15 dBu");
+            CHECK (dy != nullptr && dy->find ("ch2_output_gain")->minLabel == "-20 dB" && dy->find ("ch1_ratio")->maxLabel == juce::String::fromUTF8 ("∞:1"));
+            CHECK (dy != nullptr && dy->openQuestions.size() >= 3);
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -2098,6 +2107,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("ssl.uveq500"));
         e->browser.search.setText ("266xs", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("dbx.266xs"));
+        e->browser.search.setText ("166xs", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("dbx.166xs"));
         e->browser.search.setText ("6176", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("ua.6176"));
         e->browser.search.setText ("wa73", true); pump (10);

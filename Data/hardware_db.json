@@ -771,6 +771,16 @@
    "status": "profil dbx.266xs hotový – běh 1. 1. 2027 07:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "User Manual dbx 266xs (18-0806-C), kopie www.adorama.com/col/productManuals/DBX266XS.pdf",
    "note": "2 kanály × 10 ovladačů + Stereo Couple; Attack/Release bez ms, rozpory gate threshold/ratio (openQuestions)."
+  },
+  {
+   "id": "dbx.166xs",
+   "manufacturer": "dbx",
+   "model": "166xs",
+   "kind": "compressor",
+   "format": "19\" 1U",
+   "status": "profil dbx.166xs hotový – běh 1. 1. 2027 09:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "User Manual dbx 166xs (PN 5055035-A), kopie r2.gear4music.com/media/47/478716/download_478716.pdf",
+   "note": "2 kanály × 13 ovladačů + Stereo Couple; Attack/Release bez ms na panelu, rozpory Hard Knee / PeakStop gain (openQuestions)."
   }
  ]
 }

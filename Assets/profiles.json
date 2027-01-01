@@ -30868,6 +30868,649 @@
      }
     }
    ]
+  },
+  {
+   "id": "dbx.166xs",
+   "name": "dbx 166xs",
+   "manufacturer": "dbx (Harman)",
+   "formFactor": "19\" 1U",
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 2400,
+   "h": 221,
+   "image": "dbx166xs.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle User Manual dbx 166xs, rozmístění orientační – z fotky se nečte. Měřidla GAIN REDUCTION, LED prahů a LED PeakStop se neukládají.",
+   "sources": [
+    "dbx 166xs – User Manual „Dual Compressor/Limiter/Gate“ (Harman, 166XS Owner's Manual, PN 5055035-A, © 2015), kap. 2.2 Front Panel s. 5–9, Appendix A.1 Specifications s. 22, kopie r2.gear4music.com/media/47/478716/download_478716.pdf (čteno 1. 1. 2027)"
+   ],
+   "openQuestions": [
+    "Rozmístění na panelu manuál neuvádí (chybí obrázek panelu; pořadí v kresbě = pořadí popisu v manuálu). Pošli fotku zepředu.",
+    "Attack a Release: na panelu jen FAST–SLOW; milisekundy jen ve specifikaci (3–340 ms, 200–3 dB/s), poloha ↔ hodnota neznámá.",
+    "Kapitola 4 mluví o „Hard Knee On/Off“, na panelu je ale jen tlačítko OverEasy (vysunuto = tvrdé koleno).",
+    "Specifikace s. 22 uvádí u PeakStop „Gain Adjustment −20 až +20 dB“, text s. 8–9 dává zisk do Output Gain a PeakStop jen jako práh."
+   ],
+   "controls": [
+    {
+     "id": "ch1_gate_threshold",
+     "name": "Gate Threshold",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Off",
+     "maxLabel": "+15 dBu",
+     "verified": false,
+     "note": "EXPANDER/GATE THRESHOLD: úplně vlevo OFF (gate vyřazen), vpravo +15 dBu (s. 5, spec. s. 22). LED BELOW/ABOVE se neukládají.",
+     "x": 250,
+     "y": 120,
+     "r": 17,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_sc_enable",
+     "name": "SC Enable",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "SIDECHAIN ENABLE: zapne smyčku sidechain (TRS vzadu); LED svítí i bez zapojeného kabelu (s. 6).",
+     "verified": false,
+     "x": 320,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        320,
+        120
+       ]
+      ],
+      "w": 30,
+      "h": 24,
+      "colour": "#ffb000",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ch1_gate_release",
+     "name": "Gate Release",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Slow",
+     "maxLabel": "Fast",
+     "verified": false,
+     "note": "Expander/Gate RELEASE: SLOW až FAST (s. 6); spec. 30 ms až 3 s (s. 22).",
+     "x": 390,
+     "y": 120,
+     "r": 17,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_contour",
+     "name": "Contour",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "CONTOUR: detektor méně citlivý na nízké kmitočty (s. 6).",
+     "verified": false,
+     "x": 460,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        460,
+        120
+       ]
+      ],
+      "w": 30,
+      "h": 24,
+      "colour": "#ffb000",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ch1_comp_threshold",
+     "name": "Threshold",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "-40 dBu",
+     "maxLabel": "+20 dBu",
+     "verified": false,
+     "note": "Compressor THRESHOLD: −40 dBu až +20 dBu (s. 6, spec. s. 22). LED BELOW/OVEREASY/ABOVE se neukládají.",
+     "x": 540,
+     "y": 120,
+     "r": 17,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_overeasy",
+     "name": "OverEasy",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "OVEREASY: stisknuto = měkké koleno OverEasy, vysunuto = tvrdé koleno (s. 7).",
+     "verified": false,
+     "x": 610,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        610,
+        120
+       ]
+      ],
+      "w": 30,
+      "h": 24,
+      "colour": "#ffb000",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ch1_ratio",
+     "name": "Ratio",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "1:1",
+     "maxLabel": "∞:1",
+     "verified": false,
+     "note": "Compressor RATIO: 1:1 (bez komprese) až ∞:1 (s. 7, spec. s. 22).",
+     "x": 680,
+     "y": 120,
+     "r": 17,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_attack",
+     "name": "Attack",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Fast",
+     "maxLabel": "Slow",
+     "verified": false,
+     "note": "ATTACK: FAST až SLOW (s. 7); spec. 3 až 340 ms pro 15 dB stažení (s. 22).",
+     "x": 750,
+     "y": 120,
+     "r": 17,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_release",
+     "name": "Release",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Fast",
+     "maxLabel": "Slow",
+     "verified": false,
+     "note": "RELEASE: FAST až SLOW (s. 7–8); spec. 200 dB/s až 3 dB/s (s. 22).",
+     "x": 820,
+     "y": 120,
+     "r": 17,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_auto",
+     "name": "Auto",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "AUTO: vyřadí knoby Attack/Release, časy programově závislé (s. 8).",
+     "verified": false,
+     "x": 885,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        885,
+        120
+       ]
+      ],
+      "w": 30,
+      "h": 24,
+      "colour": "#ffb000",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ch1_output_gain",
+     "name": "Output Gain",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "-20 dB",
+     "maxLabel": "+20 dB",
+     "verified": false,
+     "note": "OUTPUT GAIN: pevný zisk −20 až +20 dB, působí před PeakStop (s. 8).",
+     "x": 955,
+     "y": 120,
+     "r": 17,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_peakstop",
+     "name": "PeakStop Level",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "0 dBu",
+     "maxLabel": "+20 dBu",
+     "verified": false,
+     "note": "PEAKSTOP LEVEL: práh limiteru +0 až +20 dBu; LED svítí při omezování špiček (s. 9, spec. s. 22).",
+     "x": 1035,
+     "y": 120,
+     "r": 17,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_bypass",
+     "name": "Bypass",
+     "group": "Channel 1",
+     "type": "button",
+     "note": "BYPASS: pevně zapojený bypass, pro každý kanál zvlášť (s. 8).",
+     "verified": false,
+     "x": 1105,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1105,
+        120
+       ]
+      ],
+      "w": 30,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ch2_gate_threshold",
+     "name": "Gate Threshold",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Off",
+     "maxLabel": "+15 dBu",
+     "verified": false,
+     "note": "EXPANDER/GATE THRESHOLD: úplně vlevo OFF (gate vyřazen), vpravo +15 dBu (s. 5, spec. s. 22). LED BELOW/ABOVE se neukládají.",
+     "x": 1250,
+     "y": 120,
+     "r": 17,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_sc_enable",
+     "name": "SC Enable",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "SIDECHAIN ENABLE: zapne smyčku sidechain (TRS vzadu); LED svítí i bez zapojeného kabelu (s. 6).",
+     "verified": false,
+     "x": 1320,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1320,
+        120
+       ]
+      ],
+      "w": 30,
+      "h": 24,
+      "colour": "#ffb000",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ch2_gate_release",
+     "name": "Gate Release",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Slow",
+     "maxLabel": "Fast",
+     "verified": false,
+     "note": "Expander/Gate RELEASE: SLOW až FAST (s. 6); spec. 30 ms až 3 s (s. 22).",
+     "x": 1390,
+     "y": 120,
+     "r": 17,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_contour",
+     "name": "Contour",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "CONTOUR: detektor méně citlivý na nízké kmitočty (s. 6).",
+     "verified": false,
+     "x": 1460,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1460,
+        120
+       ]
+      ],
+      "w": 30,
+      "h": 24,
+      "colour": "#ffb000",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ch2_comp_threshold",
+     "name": "Threshold",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "-40 dBu",
+     "maxLabel": "+20 dBu",
+     "verified": false,
+     "note": "Compressor THRESHOLD: −40 dBu až +20 dBu (s. 6, spec. s. 22). LED BELOW/OVEREASY/ABOVE se neukládají.",
+     "x": 1540,
+     "y": 120,
+     "r": 17,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_overeasy",
+     "name": "OverEasy",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "OVEREASY: stisknuto = měkké koleno OverEasy, vysunuto = tvrdé koleno (s. 7).",
+     "verified": false,
+     "x": 1610,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1610,
+        120
+       ]
+      ],
+      "w": 30,
+      "h": 24,
+      "colour": "#ffb000",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ch2_ratio",
+     "name": "Ratio",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "1:1",
+     "maxLabel": "∞:1",
+     "verified": false,
+     "note": "Compressor RATIO: 1:1 (bez komprese) až ∞:1 (s. 7, spec. s. 22).",
+     "x": 1680,
+     "y": 120,
+     "r": 17,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_attack",
+     "name": "Attack",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Fast",
+     "maxLabel": "Slow",
+     "verified": false,
+     "note": "ATTACK: FAST až SLOW (s. 7); spec. 3 až 340 ms pro 15 dB stažení (s. 22).",
+     "x": 1750,
+     "y": 120,
+     "r": 17,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_release",
+     "name": "Release",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Fast",
+     "maxLabel": "Slow",
+     "verified": false,
+     "note": "RELEASE: FAST až SLOW (s. 7–8); spec. 200 dB/s až 3 dB/s (s. 22).",
+     "x": 1820,
+     "y": 120,
+     "r": 17,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_auto",
+     "name": "Auto",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "AUTO: vyřadí knoby Attack/Release, časy programově závislé (s. 8).",
+     "verified": false,
+     "x": 1885,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1885,
+        120
+       ]
+      ],
+      "w": 30,
+      "h": 24,
+      "colour": "#ffb000",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ch2_output_gain",
+     "name": "Output Gain",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "-20 dB",
+     "maxLabel": "+20 dB",
+     "verified": false,
+     "note": "OUTPUT GAIN: pevný zisk −20 až +20 dB, působí před PeakStop (s. 8).",
+     "x": 1955,
+     "y": 120,
+     "r": 17,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_peakstop",
+     "name": "PeakStop Level",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "0 dBu",
+     "maxLabel": "+20 dBu",
+     "verified": false,
+     "note": "PEAKSTOP LEVEL: práh limiteru +0 až +20 dBu; LED svítí při omezování špiček (s. 9, spec. s. 22).",
+     "x": 2035,
+     "y": 120,
+     "r": 17,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_bypass",
+     "name": "Bypass",
+     "group": "Channel 2",
+     "type": "button",
+     "note": "BYPASS: pevně zapojený bypass, pro každý kanál zvlášť (s. 8).",
+     "verified": false,
+     "x": 2105,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2105,
+        120
+       ]
+      ],
+      "w": 30,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "stereo_couple",
+     "name": "Stereo Couple",
+     "group": "Stereo",
+     "type": "button",
+     "note": "STEREO COUPLE: jedno tlačítko pro celý přístroj; stisknuto = stereo, kanál 1 řídí oba, ovladače kanálu 2 nefungují kromě Bypass, SC Enable, Contour a měřidla GR (s. 9).",
+     "verified": false,
+     "x": 2265,
+     "y": 120,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2265,
+        120
+       ]
+      ],
+      "w": 30,
+      "h": 24,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }

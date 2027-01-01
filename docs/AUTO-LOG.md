@@ -2,6 +2,15 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2027-01-01 09:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** dbx 166xs (`dbx.166xs`, 2kanálový kompresor/limiter/gate, 19" 1U, 2 × 13 + 1 = 27 ovladačů): na kanál Gate Threshold OFF až +15 dBu, SC Enable, Gate Release SLOW–FAST (30 ms–3 s), Contour, Threshold −40 až +20 dBu, OverEasy, Ratio 1:1 až ∞:1, Attack FAST–SLOW (3–340 ms), Release FAST–SLOW (200–3 dB/s), Auto, Output Gain ±20 dB, PeakStop Level 0 až +20 dBu, Bypass; jedno Stereo Couple pro celý přístroj. Měřidla GR, LED prahů a LED PeakStop se neukládají. Zdroj: User Manual dbx 166xs „Dual Compressor/Limiter/Gate“ (PN 5055035-A, © 2015 Harman), s. 5–9, 14–19, 22, kopie r2.gear4music.com/media/47/478716/download_478716.pdf.
+- **openQuestions:** rozmístění (manuál nemá obrázek panelu); Attack/Release na panelu bez ms; „Hard Knee On/Off“ v kap. 4 × jen tlačítko OverEasy; PeakStop „Gain Adjustment ±20 dB“ ve specifikaci × text.
+- Builder `Tools/build_gear_2027_01_01e.py`, nápovědy ke všem 27 ovladačům (vč. tipů z manuálu: zpěv ~4:1, kopák 6:1, line amp PeakStop +20), Data/hardware_db.json (dbx.166xs), testy v Tests.cpp (profilů 76 → 77, rozsahy, hledání „166xs“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos „dbx 166xs“ 0 nových.
+- Celý běh testů: 28001 kontrol OK, 0 selhalo (předchozí záznam 27210; zahrnuje i nové kontroly); nápověda 1130/1130 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: API 512v / SSL G Comp 500 až půjdou oficiální PDF, dbx 160x/160xt; ladění čtení, až bude Mac připojený.
+
 ## 2027-01-01 07:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** dbx 266xs (`dbx.266xs`, 2kanálový kompresor/gate, 19" 1U, 2 × 10 + 1 = 21 ovladačů): na kanál Gate Threshold OFF až +15 dBu, Gate Ratio (jemná expanze až MAX), Threshold −40 až +20 dB, OverEasy (měkké/tvrdé koleno), Ratio 1:1 až ∞:1, Attack FAST–SLOW, Release FAST–SLOW, Auto (AutoDynamic), Output Gain −20 až +20 dB, Bypass; společný Stereo Couple. Měřidla GR a LED prahů se neukládají. Zdroj: User Manual dbx 266xs „Dual Compressor/Gate“ (tiskové číslo 18-0806-C), s. 5–8 a 10, kopie www.adorama.com/col/productManuals/DBX266XS.pdf.
 - **openQuestions:** rozmístění; Stereo Couple jednou × u každého kanálu; Gate Threshold +15 dBu (text) × −60 až +10 dBu (spec.); Gate Ratio MAX × 1:1–4:1; Attack/Release bez ms.

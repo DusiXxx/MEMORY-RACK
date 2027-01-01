@@ -1463,6 +1463,38 @@
     "ch2_output_gain": "Output Gain (kanál 2): výstupní zisk −20 až +20 dB. Tip z manuálu: přidej tolik, kolik je průměrné stažení (např. 10 dB stažení → +10 dB).",
     "ch2_bypass": "Bypass (kanál 2): vyřadí kompresi, gate i Output Gain, signál jde beze změny (svítí červeně). Ve stereu ovládá obě strany Bypass kanálu 1."
    }
+  },
+  "dbx.166xs": {
+   "source": "dbx 166xs User Manual (PN 5055035-A), s. 5–9, 14–19, 22 (r2.gear4music.com/media/47/478716/download_478716.pdf)",
+   "controls": {
+    "stereo_couple": "STEREO COUPLE: jedno tlačítko pro celý přístroj. Zapnuto = stereo, kanál 1 řídí oba kanály; u kanálu 2 dál fungují jen Bypass, SC Enable, Contour a měřidlo stažení. Na stereo bus nebo stereo stopy.",
+    "ch1_gate_threshold": "Gate Threshold (kanál 1): práh expanderu/gatu. Úplně vlevo OFF = gate vyřazený, doprava až +15 dBu – signál pod prahem se tlumí (poměr 10:1, hloubka přes 60 dB). Červená LED BELOW = pod prahem, zelená ABOVE = nad.",
+    "ch1_sc_enable": "SC Enable (kanál 1): zapne sidechain smyčku (TRS konektor vzadu) – detektor pak poslouchá externí nebo upravený signál (např. de-essing přes EQ). LED svítí i bez zapojeného kabelu.",
+    "ch1_gate_release": "Gate Release (kanál 1): jak rychle gate zavírá, 30 ms až 3 s. SLOW pro šum za zpěvem, FAST pro bicí. Tip z manuálu: proti drnčení nastav delší než jedna perioda základního tónu.",
+    "ch1_contour": "Contour (kanál 1): detektor kompresoru méně reaguje na basy – komprese se tolik „nepumpuje“ od basových tónů. Manuál: u zpěvu, když hlas zeslábne/ztenčí se.",
+    "ch1_comp_threshold": "Threshold (kanál 1): práh kompresoru −40 dBu až +20 dBu. Zelená LED = pod prahem, červená = nad, žlutá = v oblasti OverEasy (jen se zapnutým OverEasy).",
+    "ch1_overeasy": "OverEasy (kanál 1): zapnuto = měkké koleno dbx OverEasy (komprese nastupuje postupně), vypnuto = tvrdé koleno. Manuál: nejhladší komprese = OverEasy + Auto.",
+    "ch1_ratio": "Ratio (kanál 1): poměr komprese 1:1 (bez komprese, např. jen gate) až ∞:1 (limiter). Tipy z manuálu: zpěv ~4:1, basa ~4:1, kopák 6:1, limitace 10:1 a víc.",
+    "ch1_attack": "Attack (kanál 1): náběh komprese FAST až SLOW (specifikace 3 až 340 ms pro 15 dB stažení). Nepůsobí, když je zapnuté Auto.",
+    "ch1_release": "Release (kanál 1): uvolnění FAST až SLOW (specifikace 200 dB/s až 3 dB/s). Nepůsobí, když je zapnuté Auto.",
+    "ch1_auto": "Auto (kanál 1): vyřadí knoby Attack a Release, časy se řídí podle signálu (programově závislé).",
+    "ch1_output_gain": "Output Gain (kanál 1): pevný výstupní zisk −20 až +20 dB, působí před limiterem PeakStop. Doplň jím hlasitost ubranou kompresí.",
+    "ch1_peakstop": "PeakStop Level (kanál 1): práh výstupního limiteru špiček 0 až +20 dBu. LED svítí, když omezuje; když svítí i na +20 dBu, dochází k tvrdému ořezu. Jako „line amp“ nastav +20.",
+    "ch1_bypass": "Bypass (kanál 1): pevně zapojený bypass, signál jde beze změny; pro každý kanál zvlášť (i ve stereu). LED svítí v bypassu při zapnutém napájení.",
+    "ch2_gate_threshold": "Gate Threshold (kanál 2): práh expanderu/gatu. Úplně vlevo OFF = gate vyřazený, doprava až +15 dBu – signál pod prahem se tlumí (poměr 10:1, hloubka přes 60 dB). Červená LED BELOW = pod prahem, zelená ABOVE = nad.",
+    "ch2_sc_enable": "SC Enable (kanál 2): zapne sidechain smyčku (TRS konektor vzadu) – detektor pak poslouchá externí nebo upravený signál (např. de-essing přes EQ). LED svítí i bez zapojeného kabelu.",
+    "ch2_gate_release": "Gate Release (kanál 2): jak rychle gate zavírá, 30 ms až 3 s. SLOW pro šum za zpěvem, FAST pro bicí. Tip z manuálu: proti drnčení nastav delší než jedna perioda základního tónu.",
+    "ch2_contour": "Contour (kanál 2): detektor kompresoru méně reaguje na basy – komprese se tolik „nepumpuje“ od basových tónů. Manuál: u zpěvu, když hlas zeslábne/ztenčí se.",
+    "ch2_comp_threshold": "Threshold (kanál 2): práh kompresoru −40 dBu až +20 dBu. Zelená LED = pod prahem, červená = nad, žlutá = v oblasti OverEasy (jen se zapnutým OverEasy).",
+    "ch2_overeasy": "OverEasy (kanál 2): zapnuto = měkké koleno dbx OverEasy (komprese nastupuje postupně), vypnuto = tvrdé koleno. Manuál: nejhladší komprese = OverEasy + Auto.",
+    "ch2_ratio": "Ratio (kanál 2): poměr komprese 1:1 (bez komprese, např. jen gate) až ∞:1 (limiter). Tipy z manuálu: zpěv ~4:1, basa ~4:1, kopák 6:1, limitace 10:1 a víc.",
+    "ch2_attack": "Attack (kanál 2): náběh komprese FAST až SLOW (specifikace 3 až 340 ms pro 15 dB stažení). Nepůsobí, když je zapnuté Auto.",
+    "ch2_release": "Release (kanál 2): uvolnění FAST až SLOW (specifikace 200 dB/s až 3 dB/s). Nepůsobí, když je zapnuté Auto.",
+    "ch2_auto": "Auto (kanál 2): vyřadí knoby Attack a Release, časy se řídí podle signálu (programově závislé).",
+    "ch2_output_gain": "Output Gain (kanál 2): pevný výstupní zisk −20 až +20 dB, působí před limiterem PeakStop. Doplň jím hlasitost ubranou kompresí.",
+    "ch2_peakstop": "PeakStop Level (kanál 2): práh výstupního limiteru špiček 0 až +20 dBu. LED svítí, když omezuje; když svítí i na +20 dBu, dochází k tvrdému ořezu. Jako „line amp“ nastav +20.",
+    "ch2_bypass": "Bypass (kanál 2): pevně zapojený bypass, signál jde beze změny; pro každý kanál zvlášť (i ve stereu). LED svítí v bypassu při zapnutém napájení."
+   }
   }
  }
 }
