@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 89 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 90 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -876,6 +876,14 @@ int main (int argc, char** argv)
             CHECK (f7 != nullptr && f7->find ("select")->options.size() == 6 && f7->find ("gain")->options.size() == 12 && f7->find ("low_slope")->options[3] == "Peak" && f7->find ("order")->options.size() == 2);
             CHECK (f7 != nullptr && f7->find ("hpf_freq")->minLabel == "16 Hz" && f7->find ("mid_bw")->maxLabel == "2.75 oct" && f7->find ("release")->maxLabel == "2 s" && f7->find ("makeup_gain")->maxLabel == "+20 dB" && f7->find ("fade")->maxLabel == "+12 dB");
             CHECK (f7 != nullptr && f7->find ("preamp_direct") != nullptr && f7->find ("sat_type2") != nullptr && f7->openQuestions.size() >= 3);
+        }
+        // beh 1. 1. 2027 23:16: Drawmer 1961 Vacuum Tube Equaliser (Operators Manual 1995), jen rucni zadani
+        {
+            auto* f9 = rm::findProfile ("drawmer.1961");
+            CHECK (f9 != nullptr && ! f9->layoutVerified && f9->sources.size() == 1 && rm::loadAsset (f9->image).isValid() && f9->controls.size() == 44);
+            CHECK (f9 != nullptr && f9->find ("ch1_bass_freq")->options.size() == 6 && f9->find ("ch1_bass_freq")->options[0] == "20 Hz" && f9->find ("ch2_treble_freq")->options[5] == "25 kHz" && f9->find ("ch1_highmid_freq")->options[2] == "1.2 kHz" && f9->find ("ch2_lowmid_freq")->options[5] == "1 kHz");
+            CHECK (f9 != nullptr && f9->find ("ch1_input")->minLabel == "-20 dB" && f9->find ("ch2_hpf_freq")->maxLabel == "500 Hz" && f9->find ("ch1_lpf_freq")->maxLabel == "56 kHz" && f9->find ("ch2_treble_gain")->maxLabel == "+18 dB" && f9->find ("ch1_lowmid_oct")->minLabel == "0.3 oct");
+            CHECK (f9 != nullptr && f9->find ("ch2_eq_out") != nullptr && f9->find ("ch1_bass_in") != nullptr && f9->openQuestions.size() >= 3);
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -2233,6 +2241,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().contains ("drawmer.1971"));
         e->browser.search.setText ("1977", true); pump (10);
         CHECK (e->browser.visibleIds().contains ("drawmer.1977"));
+        e->browser.search.setText ("1961", true); pump (10);
+        CHECK (e->browser.visibleIds().contains ("drawmer.1961"));
         e->browser.search.setText ("6176", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("ua.6176"));
         e->browser.search.setText ("wa73", true); pump (10);

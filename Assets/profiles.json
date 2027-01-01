@@ -39256,6 +39256,1104 @@
      }
     }
    ]
+  },
+  {
+   "id": "drawmer.1961",
+   "name": "Drawmer 1961 Vacuum Tube Equaliser",
+   "manufacturer": "Drawmer Electronics",
+   "formFactor": "19\" 2U",
+   "kind": "eq",
+   "category": "mixing",
+   "w": 2400,
+   "h": 442,
+   "image": "drawmer_1961.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle Operators Manual Drawmer 1961 (1995), pořadí zleva doprava podle manuálu, přesné rozmístění orientační – z fotky se nečte. LED měřidla, O/L, Soft a Power se neukládají.",
+   "sources": [
+    "Drawmer 1961 – „Vacuum Tube Equaliser Operators Manual“ (© 1995 Drawmer Electronics Ltd.), popis ovladačů s. 5–7, tipy s. 7–9, oficiální manuál, kopie u prodejce r2.gear4music.com/media/18/182858/download_182858.pdf (čteno 1. 1. 2027)"
+   ],
+   "openQuestions": [
+    "Přesné rozmístění manuál v textu neuvádí (jen pořadí zleva doprava). Pošli fotku zepředu.",
+    "Ovladače jsou popsané jednou pro oba identické kanály – ověř, zda je EQ Out a Input na každém kanálu zvlášť (uloženo na kanál).",
+    "Typ ovladače Input (plynulý × s aretací) manuál neuvádí (uloženo jako plynulý, střed 0 dB).",
+    "Směr stupnic neuveden (uloženo vlevo = min)."
+   ],
+   "controls": [
+    {
+     "id": "ch1_input",
+     "name": "Input",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "-20 dB",
+     "maxLabel": "+20 dB",
+     "verified": false,
+     "note": "INPUT: vstupní zisk −20 dB až +20 dB; 5-LED měřidlo −10 až +10 dB (s. 5).",
+     "x": 360,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "ch1_hpf_freq",
+     "name": "High-Pass",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "15 Hz",
+     "maxLabel": "500 Hz",
+     "verified": false,
+     "note": "HIGH-PASS: plynule 15 Hz – 500 Hz, 12 dB/okt. (s. 5).",
+     "x": 460,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_hpf_in",
+     "name": "In",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "HIGH-PASS IN: tlačítko, zamáčknuté = filtr v cestě, svítí červená LED (s. 5).",
+     "x": 530,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        530,
+        114
+       ],
+       [
+        530,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_bass_freq",
+     "name": "Bass Hz",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "20 Hz",
+      "32 Hz",
+      "50 Hz",
+      "80 Hz",
+      "125 Hz",
+      "200 Hz"
+     ],
+     "verified": false,
+     "note": "BASS Hz: přepínač 6 poloh 20 Hz, 32 Hz, 50 Hz, 80 Hz, 125 Hz, 200 Hz (s. 6).",
+     "x": 640,
+     "y": 140,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_bass_oct",
+     "name": "Octave",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "0.3 oct",
+     "maxLabel": "3 oct",
+     "verified": false,
+     "note": "OCTAVE (Bass): šířka pásma plynule 0,3 – 3 oktávy; úplně vlevo nejužší (s. 6).",
+     "x": 730,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_bass_gain",
+     "name": "Cut/Boost",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "-18 dB",
+     "maxLabel": "+18 dB",
+     "verified": false,
+     "note": "CUT/BOOST (Bass): ±18 dB (s. 6).",
+     "x": 825,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "ch1_bass_in",
+     "name": "In",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "BASS IN: tlačítko, zamáčknuté = sekce v cestě, svítí červená LED (s. 6).",
+     "x": 890,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        890,
+        114
+       ],
+       [
+        890,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_lowmid_freq",
+     "name": "Low-Mid Hz",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "100 Hz",
+      "160 Hz",
+      "250 Hz",
+      "400 Hz",
+      "650 Hz",
+      "1 kHz"
+     ],
+     "verified": false,
+     "note": "LOW-MID Hz: přepínač 6 poloh 100 Hz, 160 Hz, 250 Hz, 400 Hz, 650 Hz, 1 kHz (s. 6).",
+     "x": 980,
+     "y": 140,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_lowmid_oct",
+     "name": "Octave",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "0.3 oct",
+     "maxLabel": "3 oct",
+     "verified": false,
+     "note": "OCTAVE (Low-Mid): šířka pásma plynule 0,3 – 3 oktávy; úplně vlevo nejužší (s. 6).",
+     "x": 1070,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_lowmid_gain",
+     "name": "Cut/Boost",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "-18 dB",
+     "maxLabel": "+18 dB",
+     "verified": false,
+     "note": "CUT/BOOST (Low-Mid): ±18 dB (s. 6).",
+     "x": 1165,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "ch1_lowmid_in",
+     "name": "In",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "LOW-MID IN: tlačítko, zamáčknuté = sekce v cestě, svítí červená LED (s. 6).",
+     "x": 1230,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1230,
+        114
+       ],
+       [
+        1230,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_highmid_freq",
+     "name": "High-Mid Hz",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "500 Hz",
+      "800 Hz",
+      "1.2 kHz",
+      "2 kHz",
+      "3.2 kHz",
+      "5 kHz"
+     ],
+     "verified": false,
+     "note": "HIGH-MID Hz: přepínač 6 poloh 500 Hz, 800 Hz, 1.2 kHz, 2 kHz, 3.2 kHz, 5 kHz (s. 6).",
+     "x": 1320,
+     "y": 140,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_highmid_oct",
+     "name": "Octave",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "0.3 oct",
+     "maxLabel": "3 oct",
+     "verified": false,
+     "note": "OCTAVE (High-Mid): šířka pásma plynule 0,3 – 3 oktávy; úplně vlevo nejužší (s. 6).",
+     "x": 1410,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_highmid_gain",
+     "name": "Cut/Boost",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "-18 dB",
+     "maxLabel": "+18 dB",
+     "verified": false,
+     "note": "CUT/BOOST (High-Mid): ±18 dB (s. 6).",
+     "x": 1505,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "ch1_highmid_in",
+     "name": "In",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "HIGH-MID IN: tlačítko, zamáčknuté = sekce v cestě, svítí červená LED (s. 6).",
+     "x": 1570,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1570,
+        114
+       ],
+       [
+        1570,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_treble_freq",
+     "name": "Treble Hz",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "2.5 kHz",
+      "4 kHz",
+      "6 kHz",
+      "10 kHz",
+      "15 kHz",
+      "25 kHz"
+     ],
+     "verified": false,
+     "note": "TREBLE Hz: přepínač 6 poloh 2.5 kHz, 4 kHz, 6 kHz, 10 kHz, 15 kHz, 25 kHz (s. 6).",
+     "x": 1660,
+     "y": 140,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_treble_oct",
+     "name": "Octave",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "0.3 oct",
+     "maxLabel": "3 oct",
+     "verified": false,
+     "note": "OCTAVE (Treble): šířka pásma plynule 0,3 – 3 oktávy; úplně vlevo nejužší (s. 6).",
+     "x": 1750,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_treble_gain",
+     "name": "Cut/Boost",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "-18 dB",
+     "maxLabel": "+18 dB",
+     "verified": false,
+     "note": "CUT/BOOST (Treble): ±18 dB (s. 6).",
+     "x": 1845,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "ch1_treble_in",
+     "name": "In",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "TREBLE IN: tlačítko, zamáčknuté = sekce v cestě, svítí červená LED (s. 6).",
+     "x": 1910,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1910,
+        114
+       ],
+       [
+        1910,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_lpf_freq",
+     "name": "Low-Pass",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "2.5 kHz",
+     "maxLabel": "56 kHz",
+     "verified": false,
+     "note": "LOW-PASS: plynule 2,5 kHz – 56 kHz, 12 dB/okt. (s. 6).",
+     "x": 2030,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_lpf_in",
+     "name": "In",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "LOW-PASS IN: tlačítko, zamáčknuté = filtr v cestě, svítí červená LED (s. 6).",
+     "x": 2100,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2100,
+        114
+       ],
+       [
+        2100,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_eq_out",
+     "name": "EQ Out",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "EQ OUT: hlavní bypass; zamáčknuté = všechny sekce EQ včetně filtrů mimo cestu, svítí LED Out; elektronkový výstupní stupeň zůstává (s. 6).",
+     "x": 2210,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2210,
+        114
+       ],
+       [
+        2210,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_input",
+     "name": "Input",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "-20 dB",
+     "maxLabel": "+20 dB",
+     "verified": false,
+     "note": "INPUT: vstupní zisk −20 dB až +20 dB; 5-LED měřidlo −10 až +10 dB (s. 5).",
+     "x": 360,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "ch2_hpf_freq",
+     "name": "High-Pass",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "15 Hz",
+     "maxLabel": "500 Hz",
+     "verified": false,
+     "note": "HIGH-PASS: plynule 15 Hz – 500 Hz, 12 dB/okt. (s. 5).",
+     "x": 460,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_hpf_in",
+     "name": "In",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "HIGH-PASS IN: tlačítko, zamáčknuté = filtr v cestě, svítí červená LED (s. 5).",
+     "x": 530,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        530,
+        304
+       ],
+       [
+        530,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_bass_freq",
+     "name": "Bass Hz",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "20 Hz",
+      "32 Hz",
+      "50 Hz",
+      "80 Hz",
+      "125 Hz",
+      "200 Hz"
+     ],
+     "verified": false,
+     "note": "BASS Hz: přepínač 6 poloh 20 Hz, 32 Hz, 50 Hz, 80 Hz, 125 Hz, 200 Hz (s. 6).",
+     "x": 640,
+     "y": 330,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_bass_oct",
+     "name": "Octave",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "0.3 oct",
+     "maxLabel": "3 oct",
+     "verified": false,
+     "note": "OCTAVE (Bass): šířka pásma plynule 0,3 – 3 oktávy; úplně vlevo nejužší (s. 6).",
+     "x": 730,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_bass_gain",
+     "name": "Cut/Boost",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "-18 dB",
+     "maxLabel": "+18 dB",
+     "verified": false,
+     "note": "CUT/BOOST (Bass): ±18 dB (s. 6).",
+     "x": 825,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "ch2_bass_in",
+     "name": "In",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "BASS IN: tlačítko, zamáčknuté = sekce v cestě, svítí červená LED (s. 6).",
+     "x": 890,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        890,
+        304
+       ],
+       [
+        890,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_lowmid_freq",
+     "name": "Low-Mid Hz",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "100 Hz",
+      "160 Hz",
+      "250 Hz",
+      "400 Hz",
+      "650 Hz",
+      "1 kHz"
+     ],
+     "verified": false,
+     "note": "LOW-MID Hz: přepínač 6 poloh 100 Hz, 160 Hz, 250 Hz, 400 Hz, 650 Hz, 1 kHz (s. 6).",
+     "x": 980,
+     "y": 330,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_lowmid_oct",
+     "name": "Octave",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "0.3 oct",
+     "maxLabel": "3 oct",
+     "verified": false,
+     "note": "OCTAVE (Low-Mid): šířka pásma plynule 0,3 – 3 oktávy; úplně vlevo nejužší (s. 6).",
+     "x": 1070,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_lowmid_gain",
+     "name": "Cut/Boost",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "-18 dB",
+     "maxLabel": "+18 dB",
+     "verified": false,
+     "note": "CUT/BOOST (Low-Mid): ±18 dB (s. 6).",
+     "x": 1165,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "ch2_lowmid_in",
+     "name": "In",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "LOW-MID IN: tlačítko, zamáčknuté = sekce v cestě, svítí červená LED (s. 6).",
+     "x": 1230,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1230,
+        304
+       ],
+       [
+        1230,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_highmid_freq",
+     "name": "High-Mid Hz",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "500 Hz",
+      "800 Hz",
+      "1.2 kHz",
+      "2 kHz",
+      "3.2 kHz",
+      "5 kHz"
+     ],
+     "verified": false,
+     "note": "HIGH-MID Hz: přepínač 6 poloh 500 Hz, 800 Hz, 1.2 kHz, 2 kHz, 3.2 kHz, 5 kHz (s. 6).",
+     "x": 1320,
+     "y": 330,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_highmid_oct",
+     "name": "Octave",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "0.3 oct",
+     "maxLabel": "3 oct",
+     "verified": false,
+     "note": "OCTAVE (High-Mid): šířka pásma plynule 0,3 – 3 oktávy; úplně vlevo nejužší (s. 6).",
+     "x": 1410,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_highmid_gain",
+     "name": "Cut/Boost",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "-18 dB",
+     "maxLabel": "+18 dB",
+     "verified": false,
+     "note": "CUT/BOOST (High-Mid): ±18 dB (s. 6).",
+     "x": 1505,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "ch2_highmid_in",
+     "name": "In",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "HIGH-MID IN: tlačítko, zamáčknuté = sekce v cestě, svítí červená LED (s. 6).",
+     "x": 1570,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1570,
+        304
+       ],
+       [
+        1570,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_treble_freq",
+     "name": "Treble Hz",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "2.5 kHz",
+      "4 kHz",
+      "6 kHz",
+      "10 kHz",
+      "15 kHz",
+      "25 kHz"
+     ],
+     "verified": false,
+     "note": "TREBLE Hz: přepínač 6 poloh 2.5 kHz, 4 kHz, 6 kHz, 10 kHz, 15 kHz, 25 kHz (s. 6).",
+     "x": 1660,
+     "y": 330,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_treble_oct",
+     "name": "Octave",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "0.3 oct",
+     "maxLabel": "3 oct",
+     "verified": false,
+     "note": "OCTAVE (Treble): šířka pásma plynule 0,3 – 3 oktávy; úplně vlevo nejužší (s. 6).",
+     "x": 1750,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_treble_gain",
+     "name": "Cut/Boost",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "-18 dB",
+     "maxLabel": "+18 dB",
+     "verified": false,
+     "note": "CUT/BOOST (Treble): ±18 dB (s. 6).",
+     "x": 1845,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "ch2_treble_in",
+     "name": "In",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "TREBLE IN: tlačítko, zamáčknuté = sekce v cestě, svítí červená LED (s. 6).",
+     "x": 1910,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1910,
+        304
+       ],
+       [
+        1910,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_lpf_freq",
+     "name": "Low-Pass",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "2.5 kHz",
+     "maxLabel": "56 kHz",
+     "verified": false,
+     "note": "LOW-PASS: plynule 2,5 kHz – 56 kHz, 12 dB/okt. (s. 6).",
+     "x": 2030,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_lpf_in",
+     "name": "In",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "LOW-PASS IN: tlačítko, zamáčknuté = filtr v cestě, svítí červená LED (s. 6).",
+     "x": 2100,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2100,
+        304
+       ],
+       [
+        2100,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_eq_out",
+     "name": "EQ Out",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "EQ OUT: hlavní bypass; zamáčknuté = všechny sekce EQ včetně filtrů mimo cestu, svítí LED Out; elektronkový výstupní stupeň zůstává (s. 6).",
+     "x": 2210,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2210,
+        304
+       ],
+       [
+        2210,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    }
+   ]
   }
  ]
 }

@@ -2,6 +2,16 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2027-01-01 23:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Drawmer 1961 Vacuum Tube Equaliser (`drawmer.1961`, dvoukanálový elektronkový EQ, 19" 2U, 2 × 22 = 44 ovladačů): na kanál Input −20 až +20 dB; High-Pass 15–500 Hz + In; Bass / Low-Mid / High-Mid / Treble – Hz přepínač 6 poloh (20–200 Hz, 100 Hz–1 kHz, 500 Hz–5 kHz, 2,5–25 kHz), Octave 0,3–3 okt., Cut/Boost ±18 dB, In; Low-Pass 2,5–56 kHz + In; EQ Out. Zdroj: Operators Manual (© 1995), s. 5–7 (pořadí zleva doprava), tipy s. 7–9, kopie u prodejce r2.gear4music.com/media/18/182858/download_182858.pdf.
+- **openQuestions:** přesné rozmístění, Input/EQ Out na kanál (manuál popisuje ovladače jednou pro oba identické kanály), typ Input, směr stupnic.
+- Builder `Tools/build_gear_2027_01_01n.py`, nápovědy ke všem 44 ovladačům (tipy z manuálu: Input do rozsvícení LED Soft, hledání problému max. zdvihem, nejužší Octave na brum 50/100 Hz, Low-Pass proti šumu), Data/hardware_db.json, testy v Tests.cpp (profilů 89 → 90, polohy Hz, rozsahy, hledání „1961“).
+- **Shadow Hills Mastering Compressor zatím NE:** dohledán jen manuál pluginu (media.uaudio.com), bez úplného seznamu poloh Ratio/Attack/Recover a bez hardwarového manuálu → nic nevymýšleno. Drawmer DS404: stránka výrobce bez rozsahů, odkaz na PDF se nepodařilo získat.
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos „Drawmer 1961“ 0 nových.
+- Celý běh testů: 40011 kontrol OK, 0 selhalo (předchozí záznam 37958; zahrnuje i nové kontroly); nápověda 1474/1474 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: Drawmer DS404 (manuál PDF), 1960/1962; Shadow Hills jen s hardwarovým manuálem; ladění čtení, až bude Mac připojený.
+
 ## 2027-01-01 21:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Drawmer 1971 (`drawmer.1971`, dvoukanálový 4pásmový parametrický EQ, 19" 2U, 2 × 27 = 54 ovladačů): na kanál Input ±15 dB; Low Cut 10–240 Hz + In; Low 35–700 Hz, Slope 6/9/12 dB/Peak, ±12 dB, Crush, In; Low-Mid 60 Hz–2,1 kHz a High-Mid 450 Hz–13,7 kHz, BW 0,33–3,3 okt., ±12 dB, Crush, In; High 1,2–20 kHz, Slope 6/12 dB, ±12 dB, Crush, In; High Cut 4–31 kHz + In; Output ±15 dB; Bypass. Zdroj: Operator's Manual (© 2024, „1971 ver 01 B 25/3/24“), Control Description s. 8–10 + Tips, kopie u prodejce api.meleven.de/out/sea/6d.f0.87.1971manualen.PDF.
 - **Nový přístroj (jen ruční zadání):** Drawmer 1977 Channel Strip (`drawmer.1977`, jednokanálový, 19" 2U, 32 ovladačů): Select (+48V / 200 Ω / 600 Ω / 2,4 kΩ / Line / Instrument), Gain 12 poloh 0–66 dB, Phase, HPF 16–130 Hz + In, EQ>Comp/Comp>EQ; EQ Low 40–725 Hz + Slope, Mid 140 Hz–13 kHz + BW 0,25–2,75 okt., High 530 Hz–20 kHz + Slope, vše ±12 dB, E.Q. In; Threshold −40 až +20 dB, Ratio 1:1–10:1, Attack 0,2–100 ms, Release 0,05–2 s, Big, Air, PGM, Comp In; Saturate 0–10 + Type 1/2; Make Up Gain −10 až +20 dB, Mix, Fade Off–+12 dB, Preamp Direct, +10dB Pad. Zdroj: Operator's Manual (© 2023, „1977 ver 01 A 23/05/23“), s. 6–9, kopie u distributora www.soundhouse.co.jp/download/drawmer/1977operatorsmanual.pdf.

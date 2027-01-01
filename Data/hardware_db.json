@@ -901,6 +901,16 @@
    "status": "profil drawmer.1977 hotový – běh 1. 1. 2027 21:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Drawmer 1977 Operator's Manual (© 2023), kopie u distributora www.soundhouse.co.jp/download/drawmer/1977operatorsmanual.pdf",
    "note": "jednokanálový channel strip (předzesilovač, 3pásmový EQ, FET kompresor, saturace), 32 ovladačů."
+  },
+  {
+   "id": "drawmer.1961",
+   "manufacturer": "Drawmer",
+   "model": "1961",
+   "kind": "eq",
+   "format": "19\" 2U",
+   "status": "profil drawmer.1961 hotový – běh 1. 1. 2027 23:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Drawmer 1961 Operators Manual (© 1995), kopie u prodejce r2.gear4music.com/media/18/182858/download_182858.pdf",
+   "note": "dvoukanálový elektronkový 4pásmový EQ (stupňované kmitočty), 44 ovladačů."
   }
  ]
 }
