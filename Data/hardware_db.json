@@ -761,6 +761,16 @@
    "status": "profil ssl.uveq500 hotový – běh 1. 1. 2027 05:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "User Guide www.solidstatelogic.com/assets/uploads/downloads/500_UltraViolet_User_Guide.pdf, stránka solidstatelogic.com/products/uv-eq",
    "note": "15 ovladačů: HPF OFF/30/40/50, Trim ±12, HMF a LMF (Freq, Q, Gain ±9, Focus), IN, LF 30–90 Hz ±9, HF 8–20 kHz ±9; šířka ve slotech neuvedena."
+  },
+  {
+   "id": "dbx.266xs",
+   "manufacturer": "dbx",
+   "model": "266xs",
+   "kind": "compressor",
+   "format": "19\" 1U",
+   "status": "profil dbx.266xs hotový – běh 1. 1. 2027 07:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "User Manual dbx 266xs (18-0806-C), kopie www.adorama.com/col/productManuals/DBX266XS.pdf",
+   "note": "2 kanály × 10 ovladačů + Stereo Couple; Attack/Release bez ms, rozpory gate threshold/ratio (openQuestions)."
   }
  ]
 }

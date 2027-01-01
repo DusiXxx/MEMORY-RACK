@@ -1437,6 +1437,32 @@
     "hf_freq": "HF FREQ: kmitočet výškového shelfu, 4 polohy 8 / 12 / 16 / 20 kHz.",
     "hf_gain": "HF GAIN: zdvih/útlum výškového shelfu ±9 dB, aretace 0 dB ve 12 hodin."
    }
+  },
+  "dbx.266xs": {
+   "source": "dbx 266xs User Manual (18-0806-C), s. 5–8, 10 (www.adorama.com/col/productManuals/DBX266XS.pdf)",
+   "controls": {
+    "stereo_couple": "STEREO COUPLE: zapnuto (svítí červeně) = stereo, kanál 1 řídí oba kanály a ovladače kanálu 2 jsou vyřazené (kromě měřidla stažení). Vypnuto = dva nezávislé mono kompresory/gaty. Na stereo bus nebo stereo stopy.",
+    "ch1_gate_threshold": "Gate Threshold (kanál 1): práh expanderu/gatu. Úplně vlevo OFF = gate propouští vše (prakticky vyřazen); doprava tlumí signál pod prahem až do +15 dBu (specifikace: −60 až +10 dBu). Červená LED = pod prahem, zelená = nad.",
+    "ch1_gate_ratio": "Gate Ratio (kanál 1): jak silně se tlumí signál pod prahem – od jemné expanze po tvrdé gatování (MAX; specifikace 1:1 až 4:1).",
+    "ch1_comp_threshold": "Threshold (kanál 1): práh kompresoru −40 až +20 dB. Zelená LED = pod prahem, červená = nad, žlutá = v oblasti OverEasy (jen se zapnutým OverEasy).",
+    "ch1_overeasy": "OverEasy (kanál 1): zapnuto = měkké koleno dbx OverEasy (komprese nastupuje postupně), vypnuto = tvrdé koleno.",
+    "ch1_ratio": "Ratio (kanál 1): poměr komprese od 1:1 (bez komprese) po ∞:1 (limiter). Doprava víc komprese.",
+    "ch1_attack": "Attack (kanál 1): náběh komprese od FAST po SLOW (hodnoty v ms manuál neuvádí). Manuál: 12 hodin ≈ klasický zvuk dbx. Nepůsobí, když je zapnuté Auto.",
+    "ch1_release": "Release (kanál 1): uvolnění od FAST po SLOW (bez hodnot v ms). Manuál: pro basu kolem 14 hodin a pomaleji. Nepůsobí, když je zapnuté Auto.",
+    "ch1_auto": "Auto (kanál 1): AutoDynamic – vyřadí knoby Attack a Release a časy se řídí podle vstupního signálu.",
+    "ch1_output_gain": "Output Gain (kanál 1): výstupní zisk −20 až +20 dB. Tip z manuálu: přidej tolik, kolik je průměrné stažení (např. 10 dB stažení → +10 dB).",
+    "ch1_bypass": "Bypass (kanál 1): vyřadí kompresi, gate i Output Gain, signál jde beze změny (svítí červeně). Ve stereu ovládá obě strany Bypass kanálu 1.",
+    "ch2_gate_threshold": "Gate Threshold (kanál 2): práh expanderu/gatu. Úplně vlevo OFF = gate propouští vše (prakticky vyřazen); doprava tlumí signál pod prahem až do +15 dBu (specifikace: −60 až +10 dBu). Červená LED = pod prahem, zelená = nad.",
+    "ch2_gate_ratio": "Gate Ratio (kanál 2): jak silně se tlumí signál pod prahem – od jemné expanze po tvrdé gatování (MAX; specifikace 1:1 až 4:1).",
+    "ch2_comp_threshold": "Threshold (kanál 2): práh kompresoru −40 až +20 dB. Zelená LED = pod prahem, červená = nad, žlutá = v oblasti OverEasy (jen se zapnutým OverEasy).",
+    "ch2_overeasy": "OverEasy (kanál 2): zapnuto = měkké koleno dbx OverEasy (komprese nastupuje postupně), vypnuto = tvrdé koleno.",
+    "ch2_ratio": "Ratio (kanál 2): poměr komprese od 1:1 (bez komprese) po ∞:1 (limiter). Doprava víc komprese.",
+    "ch2_attack": "Attack (kanál 2): náběh komprese od FAST po SLOW (hodnoty v ms manuál neuvádí). Manuál: 12 hodin ≈ klasický zvuk dbx. Nepůsobí, když je zapnuté Auto.",
+    "ch2_release": "Release (kanál 2): uvolnění od FAST po SLOW (bez hodnot v ms). Manuál: pro basu kolem 14 hodin a pomaleji. Nepůsobí, když je zapnuté Auto.",
+    "ch2_auto": "Auto (kanál 2): AutoDynamic – vyřadí knoby Attack a Release a časy se řídí podle vstupního signálu.",
+    "ch2_output_gain": "Output Gain (kanál 2): výstupní zisk −20 až +20 dB. Tip z manuálu: přidej tolik, kolik je průměrné stažení (např. 10 dB stažení → +10 dB).",
+    "ch2_bypass": "Bypass (kanál 2): vyřadí kompresi, gate i Output Gain, signál jde beze změny (svítí červeně). Ve stereu ovládá obě strany Bypass kanálu 1."
+   }
   }
  }
 }

@@ -2,6 +2,15 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2027-01-01 07:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** dbx 266xs (`dbx.266xs`, 2kanálový kompresor/gate, 19" 1U, 2 × 10 + 1 = 21 ovladačů): na kanál Gate Threshold OFF až +15 dBu, Gate Ratio (jemná expanze až MAX), Threshold −40 až +20 dB, OverEasy (měkké/tvrdé koleno), Ratio 1:1 až ∞:1, Attack FAST–SLOW, Release FAST–SLOW, Auto (AutoDynamic), Output Gain −20 až +20 dB, Bypass; společný Stereo Couple. Měřidla GR a LED prahů se neukládají. Zdroj: User Manual dbx 266xs „Dual Compressor/Gate“ (tiskové číslo 18-0806-C), s. 5–8 a 10, kopie www.adorama.com/col/productManuals/DBX266XS.pdf.
+- **openQuestions:** rozmístění; Stereo Couple jednou × u každého kanálu; Gate Threshold +15 dBu (text) × −60 až +10 dBu (spec.); Gate Ratio MAX × 1:1–4:1; Attack/Release bez ms.
+- Builder `Tools/build_gear_2027_01_01d.py`, nápovědy ke všem 21 ovladačům, Data/hardware_db.json (dbx.266xs), testy v Tests.cpp (profilů 75 → 76, rozsahy, hledání „266xs“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: nezkoušeno (domény blokované podle minulých běhů).
+- Celý běh testů: 27210 kontrol OK, 0 selhalo (předchozí záznam 26719; zahrnuje i nové kontroly); nápověda 1103/1103 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: dbx 166xs (stejná rodina), SSL G Comp 500 / B-Dyn 500 až půjde recall sheet, API 512v; ladění čtení, až bude Mac připojený.
+
 ## 2027-01-01 05:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** SSL UltraViolet Stereo EQ 500 (`ssl.uveq500`, stereo EQ, 15 ovladačů): HPF OFF/30/40/50 Hz (18 dB/okt), Trim ±12 dB, HMF Freq 600 Hz–9 kHz + Q + Gain ±9 dB + Focus, LMF Freq 100 Hz–1,1 kHz + Q + Gain ±9 dB + Focus, IN (oba kanály, fialová LED), LF 30/50/70/90 Hz + Gain ±9 dB, HF 8/12/16/20 kHz + Gain ±9 dB. Zdroj: User Guide SSL Part 82BPHM01B, Rev. V2.0 (prosinec 2022), s. 4 a 6 – www.solidstatelogic.com/assets/uploads/downloads/500_UltraViolet_User_Guide.pdf; stránka solidstatelogic.com/products/uv-eq.
 - **openQuestions:** rozmístění (ilustrace bez textu), šířka ve slotech neuvedena (uloženo 1), HMF 600 Hz (guide) × 400 Hz (stránka), rozsah Q a zúžení Focus neuvedeny (Focus ±18 dB jen stránka).
