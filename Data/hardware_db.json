@@ -821,6 +821,26 @@
    "status": "profil drawmer.1968 hotový – běh 1. 1. 2027 13:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Drawmer 1968 MkII Operator's Manual (© 2011), oficiální PDF www.drawmer.com/uploads/manuals/1968mkii_operators_manual.pdf",
    "note": "2 kanály × 7 ovladačů + Stereo Link = 15; zdvojení Meter/Mode a popisky Big odvozené (openQuestions)."
+  },
+  {
+   "id": "drawmer.1978",
+   "manufacturer": "Drawmer",
+   "model": "1978",
+   "kind": "compressor",
+   "format": "19\" 1U",
+   "status": "profil drawmer.1978 hotový – běh 1. 1. 2027 15:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Drawmer 1978 Operator's Manual (© 2015), www.avc-group.com/assets/products/Drawmer/pdf/drawmer-um-1978.pdf",
+   "note": "stereo FET kompresor s tvarováním side chain, 18 ovladačů; Threshold dolní mez a Shelf/Bell nejasné (openQuestions)."
+  },
+  {
+   "id": "drawmer.1979",
+   "manufacturer": "Drawmer",
+   "model": "1979 Channel Strip",
+   "kind": "preamp",
+   "format": "19\" 1U",
+   "status": "profil drawmer.1979 hotový – běh 1. 1. 2027 15:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Drawmer 1979 Operator's Manual (© 2025), oficiální PDF www.drawmer.com/uploads/manuals/1979_operators_manual.pdf",
+   "note": "předzesilovač + 3pásmový EQ + kompresor, 23 ovladačů; Low Cut = 2 spínače uložené jako jeden výběr."
   }
  ]
 }

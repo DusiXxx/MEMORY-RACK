@@ -1582,6 +1582,57 @@
     "ch2_meter": "Meter (kanál 2): VU = výstupní úroveň, VU +10 dB = 0 na stupnici znamená +10 dB, GR = redukce zisku. Při nastavování manuál doporučuje GR.",
     "ch2_mode": "Side Chain / Norm / Bypass (kanál 2): Side Chain = na výstupu slyšíš signál postranního řetězce (např. de-esser s EQ zasunutým do side chain), Norm = normální provoz, Bypass = kompresor i elektronky mimo cestu."
    }
+  },
+  "drawmer.1978": {
+   "source": "Drawmer 1978 Operator's Manual (© 2015), s. 6–8 (www.avc-group.com/assets/products/Drawmer/pdf/drawmer-um-1978.pdf)",
+   "controls": {
+    "threshold": "Threshold: práh, nad kterým kompresor začne stlačovat; horní mez +20 dB. Nižší práh = víc komprese.",
+    "ratio": "Ratio: 1:1 (bez komprese) až 10:1. Kompresor má „soft knee“, takže přechod do komprese je plynulý.",
+    "attack": "Attack: 0,2–100 ms. Rychlý attack chytí špičky, pomalejší nechá projít transienty.",
+    "release": "Release: 0,05–3,5 s, návrat zisku po poklesu pod práh.",
+    "release_curve": "Release Curve: vypnuto = klasický logaritmický release, zapnuto = lineární.",
+    "channel_link": "Channel Link: Normal = plné spojení kanálů; Wide = L a P se před postranním řetězcem sčítají jen částečně, stereo obraz zůstane širší.",
+    "pgm": "PGM: režim pro celý mix, omezí „pumpování“ při silné kompresi.",
+    "smooth": "Smooth: zpomalí počátek release – hladší, méně slyšitelná komprese.",
+    "saturation": "Saturation: 0–10, přidává 2. a 3. harmonickou (barva, „teplo“). Při přebuzení se podsvícení VU mění ze žluté na červenou.",
+    "lf_freq": "L.F. Frequency: kmitočet, na který míří L.F. Level – Shelf 60/125/250/500 nebo Bell 200/400 Hz.",
+    "lf_level": "L.F. Level: 0–10; čím víc, tím méně kompresor reaguje na basy (kopák ho tolik nestáhne).",
+    "hf_freq": "H.F. Frequency: kmitočet, na který míří H.F. Level – Bell 3/6 nebo Shelf 2/4/8/16 kHz.",
+    "hf_level": "H.F. Level: 0–10; čím víc, tím méně kompresor reaguje na výšky.",
+    "shaping_in": "Shaping In: zapne tvarování postranního řetězce; vypnutím porovnáš A/B.",
+    "mix": "Mix: poměr suchého (nekomprimovaného) a komprimovaného signálu – paralelní komprese.",
+    "gain": "Gain: výstupní zisk −20 až +10 dB, vrátí úroveň ztracenou kompresí.",
+    "bypass": "Bypass: hard-wire bypass, vstup jde rovnou na výstup. VU pak ukazují vstupní úroveň.",
+    "meter_pad": "+10dB Pad: VU ukazují normální výstupní úroveň, nebo posunutou o 10 dB (pro horké signály)."
+   }
+  },
+  "drawmer.1979": {
+   "source": "Drawmer 1979 Operator's Manual (© 2025), s. 6–9 (www.drawmer.com/uploads/manuals/1979_operators_manual.pdf)",
+   "controls": {
+    "select": "Select: zdroj +48V / Mic 200 Ω / 600 Ω / 2,4 kΩ / Line / Instrument (nástrojový jack vpředu). U mikrofonu mění zatěžovací impedanci = barvu. +48V zapínej jen u mikrofonu, který fantom potřebuje.",
+    "phase": "Phase Reverse: otočí polaritu signálu.",
+    "gain": "Gain: zesílení po 6 dB, 0 až +66 dB pro mikrofon; u Instrument/Line je automatický pad 24 dB (−24 až +42 dB).",
+    "low_cut": "Low Cut: dolní propust Off / 30 / 80 / 110 Hz, 6 dB/okt. (dva spínače; oba = 110 Hz).",
+    "lift": "Lift: zdvihne tiché pasáže až o 10 dB, signál nad 0 dB nechá být. Parametry jsou pevné.",
+    "low_freq": "Low Freq: 50–700 Hz, střed dolního pásma EQ.",
+    "low_gain": "Low Cut/Boost: ±12 dB v dolním pásmu; jemně pro mastering i výrazně.",
+    "mid_freq": "Mid Freq: 75 Hz–10 kHz, střed středního pásma.",
+    "mid_bw": "Mid Bandwidth: vypnuto = velmi úzké pásmo (chirurgické zásahy), zapnuto = široké.",
+    "mid_gain": "Mid Cut/Boost: ±12 dB ve středním pásmu.",
+    "high_freq": "High Freq: 1,25–12 kHz, střed horního pásma.",
+    "high_gain": "High Cut/Boost: ±12 dB v horním pásmu.",
+    "eq_in": "EQ: hard-wire zapnutí/vyřazení celé sekce EQ.",
+    "swap": "Swap: vypnuto = Gain → EQ → Comp → Output; zapnuto = kompresor před EQ.",
+    "threshold": "Threshold: −30 až +20 dB, práh, nad kterým kompresor stlačuje.",
+    "ratio": "Ratio: 1:1 až 20:1 (manuál: 4:1 mírná, 8:1 silná, 10:1 blízko limiteru).",
+    "attack": "Attack: 0,2–200 ms, rychlost reakce na signál nad prahem.",
+    "release": "Release: 0,01–2,5 s, návrat zisku po poklesu pod práh.",
+    "comp_in": "Comp: hard-wire zapnutí/vyřazení kompresoru.",
+    "mix": "Mix: poměr suchého a komprimovaného signálu (paralelní komprese).",
+    "out_gain": "Gain (výstup): −10 až +20 dB; manuál: nastav, aby se výstup požadované úrovni blížil jen ve špičkách.",
+    "bypass": "Bypass: hard-wire bypass – předzesilovač jde rovnou na výstup (bez EQ a kompresoru).",
+    "meter_pad": "+10dB Pad: ve VU +10 dB znamená 0 na měřidle skutečnou úroveň +10 dB."
+   }
   }
  }
 }

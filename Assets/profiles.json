@@ -33310,6 +33310,1055 @@
      }
     }
    ]
+  },
+  {
+   "id": "drawmer.1978",
+   "name": "Drawmer 1978",
+   "manufacturer": "Drawmer Electronics",
+   "formFactor": "19\" 1U",
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 2400,
+   "h": 221,
+   "image": "drawmer_1978.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle Operator's Manual Drawmer 1978, rozmístění a pořadí orientační – z fotky se nečte. VU měřidla a LED GR se neukládají.",
+   "sources": [
+    "Drawmer 1978 – „Stereo Tone Shaping FET Compressor Operator's Manual“ (© 2015 Drawmer Electronics Ltd., schéma „1978 ver 01 B 22/03/16“), Control Description s. 6–8, oficiální manuál, kopie u distributora www.avc-group.com/assets/products/Drawmer/pdf/drawmer-um-1978.pdf (čteno 1. 1. 2027)"
+   ],
+   "openQuestions": [
+    "Rozmístění a pořadí manuál neuvádí. Pošli fotku zepředu.",
+    "Threshold: dolní mez v PDF čtena jako „40.0dB“ bez jasného znaménka – ověř na panelu.",
+    "L.F./H.F. Frequency: nejasné, zda Shelf/Bell je jeden přepínač se 6 polohami, nebo zvlášť; jednotky u Shelf 60–500 a Bell 3/6 neuvedeny.",
+    "Typy potenciometrů a směr stupnic manuál neuvádí (uloženo vlevo = min)."
+   ],
+   "controls": [
+    {
+     "id": "threshold",
+     "name": "Threshold",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "+20 dB",
+     "verified": false,
+     "note": "THRESHOLD: úroveň, nad kterou se uplatní redukce zisku; rozsah v textu PDF „40.0dB – +20dB“ (znaménko dolní meze nečitelné), s. 6.",
+     "x": 300,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ratio",
+     "name": "Ratio",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "1:1",
+     "maxLabel": "10:1",
+     "verified": false,
+     "note": "RATIO: 1:1 až 10:1, míra komprese po překročení oblasti „soft knee“ (s. 6).",
+     "x": 390,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "attack",
+     "name": "Attack",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "0.2 ms",
+     "maxLabel": "100 ms",
+     "verified": false,
+     "note": "ATTACK: 0,2 ms až 100 ms, jak rychle kompresor reaguje na signál nad prahem (s. 6).",
+     "x": 480,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "release",
+     "name": "Release",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "0.05 s",
+     "maxLabel": "3.5 s",
+     "verified": false,
+     "note": "RELEASE: 0,05 s až 3,5 s, jak rychle se zisk po poklesu pod práh vrací (s. 6).",
+     "x": 570,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "release_curve",
+     "name": "Release Curve",
+     "group": "Character",
+     "type": "selector",
+     "options": [
+      "Log",
+      "Linear"
+     ],
+     "verified": false,
+     "note": "RELEASE CURVE: v poloze ven klasický logaritmický release, zapnuto lineární (s. 7).",
+     "x": 680,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        680,
+        99
+       ],
+       [
+        680,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "channel_link",
+     "name": "Channel Link",
+     "group": "Character",
+     "type": "selector",
+     "options": [
+      "Normal",
+      "Wide"
+     ],
+     "verified": false,
+     "note": "CHANNEL LINK: Wide = před postranním řetězcem se L a P sečtou jen částečně – širší stereo (s. 7).",
+     "x": 760,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        760,
+        99
+       ],
+       [
+        760,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "pgm",
+     "name": "PGM",
+     "group": "Character",
+     "type": "selector",
+     "options": [
+      "Off",
+      "PGM"
+     ],
+     "verified": false,
+     "note": "PGM: omezí „pumpování“ při silné kompresi (s. 7).",
+     "x": 840,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        840,
+        99
+       ],
+       [
+        840,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "smooth",
+     "name": "Smooth",
+     "group": "Character",
+     "type": "selector",
+     "options": [
+      "Off",
+      "Smooth"
+     ],
+     "verified": false,
+     "note": "SMOOTH: přidá obvod, který zpomalí počátek release (s. 7).",
+     "x": 920,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        920,
+        99
+       ],
+       [
+        920,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "saturation",
+     "name": "Saturation",
+     "group": "Saturation",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "10",
+     "verified": false,
+     "note": "SATURATION LEVEL: 0 až 10, přidává 2. a 3. harmonickou (s. 7).",
+     "x": 1020,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "lf_freq",
+     "name": "L.F. Frequency",
+     "group": "Shaping",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "Shelf 60",
+      "Shelf 125",
+      "Shelf 250",
+      "Shelf 500",
+      "Bell 200 Hz",
+      "Bell 400 Hz"
+     ],
+     "verified": false,
+     "note": "L.F. FREQUENCY: Shelf 60 / 125 / 250 / 500, Bell 200 / 400 Hz – kmitočet, na kterém působí L.F. Level (s. 7). Jednotky u Shelf v manuálu neuvedeny.",
+     "x": 1120,
+     "y": 125,
+     "r": 18,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "lf_level",
+     "name": "L.F. Level",
+     "group": "Shaping",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "10",
+     "verified": false,
+     "note": "L.F. LEVEL: 0 až 10; čím víc, tím méně postranní řetězec reaguje na basy (s. 7).",
+     "x": 1210,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "hf_freq",
+     "name": "H.F. Frequency",
+     "group": "Shaping",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "Bell 3",
+      "Bell 6",
+      "Shelf 2 kHz",
+      "Shelf 4 kHz",
+      "Shelf 8 kHz",
+      "Shelf 16 kHz"
+     ],
+     "verified": false,
+     "note": "H.F. FREQUENCY: Bell 3 / 6, Shelf 2 / 4 / 8 / 16 kHz (s. 7–8). Jednotky u Bell v manuálu neuvedeny.",
+     "x": 1300,
+     "y": 125,
+     "r": 18,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "hf_level",
+     "name": "H.F. Level",
+     "group": "Shaping",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "10",
+     "verified": false,
+     "note": "H.F. LEVEL: 0 až 10; čím víc, tím méně postranní řetězec reaguje na výšky (s. 8).",
+     "x": 1390,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "shaping_in",
+     "name": "Shaping In",
+     "group": "Shaping",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "IN: zapíná/vypíná tvarování (obchází postranní řetězec) pro porovnání A/B (s. 8).",
+     "x": 1470,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1470,
+        99
+       ],
+       [
+        1470,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "mix",
+     "name": "Mix",
+     "group": "Output",
+     "type": "knob",
+     "minLabel": "Dry",
+     "maxLabel": "Wet",
+     "verified": false,
+     "note": "MIX: plynule mísí nekomprimovaný (Dry) a komprimovaný (Wet) signál – paralelní komprese (s. 8).",
+     "x": 1570,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "gain",
+     "name": "Gain",
+     "group": "Output",
+     "type": "knob",
+     "minLabel": "-20 dB",
+     "maxLabel": "+10 dB",
+     "verified": false,
+     "note": "GAIN: výstupní zisk −20 až +10 dB (s. 8).",
+     "x": 1660,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "bypass",
+     "name": "Bypass",
+     "group": "Output",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "BYPASS: plně symetrický „hard-wire“ bypass, vstup přímo na výstup (s. 8).",
+     "x": 1740,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1740,
+        99
+       ],
+       [
+        1740,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "meter_pad",
+     "name": "+10dB Pad",
+     "group": "Meters",
+     "type": "selector",
+     "options": [
+      "VU",
+      "+10 dB"
+     ],
+     "verified": false,
+     "note": "+10dB PAD: VU měřidla ukazují normální výstupní úroveň, nebo posunutou o 10 dB (s. 8).",
+     "x": 2210,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2210,
+        99
+       ],
+       [
+        2210,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drawmer.1979",
+   "name": "Drawmer 1979 Channel Strip",
+   "manufacturer": "Drawmer Electronics",
+   "formFactor": "19\" 1U",
+   "kind": "preamp",
+   "category": "mixing",
+   "w": 2400,
+   "h": 221,
+   "image": "drawmer_1979.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle Operator's Manual Drawmer 1979 (2025), rozmístění a pořadí orientační – z fotky se nečte. VU měřidlo, LED GR a +48V se neukládají.",
+   "sources": [
+    "Drawmer 1979 – „Channel Strip Operator's Manual“ (© 2025 Drawmer Electronics Ltd., schéma „1979 ver 01 A 27/10/25“), Control Description s. 6–9, oficiální PDF www.drawmer.com/uploads/manuals/1979_operators_manual.pdf (čteno 1. 1. 2027)"
+   ],
+   "openQuestions": [
+    "Rozmístění a pořadí manuál neuvádí (jen čísla popisků bez obrázku). Pošli fotku zepředu.",
+    "Low Cut: manuál popisuje dva spínače, jejichž kombinace dá Off/30/80/110 Hz; uloženo jako jeden výběr se 4 polohami.",
+    "Gain: popisky poloh uloženy v režimu Mic (0–66 dB); v Instrument/Line je o 24 dB méně.",
+    "Typy potenciometrů Threshold/Ratio/Attack/Release/Gain a směr stupnic manuál neuvádí (uloženo vlevo = min)."
+   ],
+   "controls": [
+    {
+     "id": "select",
+     "name": "Select",
+     "group": "Preamp",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "+48V",
+      "Mic 200 Ω",
+      "Mic 600 Ω",
+      "Mic 2.4 kΩ",
+      "Line",
+      "Instrument"
+     ],
+     "verified": false,
+     "note": "SELECT: šestipolohový přepínač zdroje +48V / Mic 200 Ω / Mic 600 Ω / Mic 2,4 kΩ / Line / Instrument; u mikrofonu nastavuje zatěžovací impedanci (s. 6). +48V rozsvítí červenou LED.",
+     "x": 300,
+     "y": 125,
+     "r": 18,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "phase",
+     "name": "Phase Reverse",
+     "group": "Preamp",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "PHASE REVERSE: otočí polaritu signálu (s. 6).",
+     "x": 390,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        390,
+        99
+       ],
+       [
+        390,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "gain",
+     "name": "Gain",
+     "group": "Preamp",
+     "type": "stepped",
+     "steps": 12,
+     "options": [
+      "0 dB",
+      "6 dB",
+      "12 dB",
+      "18 dB",
+      "24 dB",
+      "30 dB",
+      "36 dB",
+      "42 dB",
+      "48 dB",
+      "54 dB",
+      "60 dB",
+      "66 dB"
+     ],
+     "verified": false,
+     "note": "GAIN: dvanáctipolohový přepínač po 6 dB, 0 až +66 dB (Mic); Instrument/Line má automatický pad 24 dB, tj. −24 až +42 dB (s. 6).",
+     "x": 480,
+     "y": 125,
+     "r": 18,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "low_cut",
+     "name": "Low Cut",
+     "group": "Preamp",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "Off",
+      "30 Hz",
+      "80 Hz",
+      "110 Hz"
+     ],
+     "verified": false,
+     "note": "LOW CUT: dva spínače nastaví Off / 30 / 80 / 110 Hz, 6 dB/okt.; oba zapnuté = 110 Hz (s. 7).",
+     "x": 570,
+     "y": 125,
+     "r": 18,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "lift",
+     "name": "Lift",
+     "group": "Preamp",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "LIFT: přidá zisk tichým signálům (do 10 dB mezi 0 a −30 dB, pod −30 dB 10 dB), nad 0 dB bez vlivu; pevné parametry (s. 7).",
+     "x": 650,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        650,
+        99
+       ],
+       [
+        650,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "low_freq",
+     "name": "Low Freq",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "50 Hz",
+     "maxLabel": "700 Hz",
+     "verified": false,
+     "note": "LOW BAND FREQUENCY: 50 Hz–700 Hz, plynule; střed pásma zdvihu/potlačení (s. 7).",
+     "x": 750,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "low_gain",
+     "name": "Low Cut/Boost",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "-12 dB",
+     "maxLabel": "+12 dB",
+     "verified": false,
+     "note": "LOW BAND CUT/BOOST: −12 až +12 dB (s. 7).",
+     "x": 840,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "mid_freq",
+     "name": "Mid Freq",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "75 Hz",
+     "maxLabel": "10 kHz",
+     "verified": false,
+     "note": "MID BAND FREQUENCY: 75 Hz–10 kHz (s. 7).",
+     "x": 930,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "mid_bw",
+     "name": "Mid Bandwidth",
+     "group": "EQ",
+     "type": "selector",
+     "options": [
+      "Narrow",
+      "Wide"
+     ],
+     "verified": false,
+     "note": "MID BAND BANDWIDTH: spínač neaktivní = velmi úzké, aktivní = široké (s. 7–8).",
+     "x": 1010,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1010,
+        99
+       ],
+       [
+        1010,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "mid_gain",
+     "name": "Mid Cut/Boost",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "-12 dB",
+     "maxLabel": "+12 dB",
+     "verified": false,
+     "note": "MID BAND CUT/BOOST: −12 až +12 dB (s. 8).",
+     "x": 1090,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "high_freq",
+     "name": "High Freq",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "1.25 kHz",
+     "maxLabel": "12 kHz",
+     "verified": false,
+     "note": "HIGH BAND FREQUENCY: 1,25 kHz–12 kHz (s. 8).",
+     "x": 1180,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "high_gain",
+     "name": "High Cut/Boost",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "-12 dB",
+     "maxLabel": "+12 dB",
+     "verified": false,
+     "note": "HIGH BAND CUT/BOOST: −12 až +12 dB (s. 8).",
+     "x": 1270,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "eq_in",
+     "name": "EQ",
+     "group": "EQ",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "EQ: hard-wire bypass sekce EQ (s. 8).",
+     "x": 1350,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1350,
+        99
+       ],
+       [
+        1350,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "swap",
+     "name": "Swap",
+     "group": "EQ",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "SWAP: pořadí Gain–EQ–Comp–Output, nebo kompresor před EQ (s. 8).",
+     "x": 1420,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1420,
+        99
+       ],
+       [
+        1420,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "threshold",
+     "name": "Threshold",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "-30 dB",
+     "maxLabel": "+20 dB",
+     "verified": false,
+     "note": "THRESHOLD: −30 dB až +20 dB, úroveň, nad kterou se uplatní redukce zisku (s. 8).",
+     "x": 1510,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ratio",
+     "name": "Ratio",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "1:1",
+     "maxLabel": "20:1",
+     "verified": false,
+     "note": "RATIO: 1:1 až 20:1 (s. 8).",
+     "x": 1600,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "attack",
+     "name": "Attack",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "0.2 ms",
+     "maxLabel": "200 ms",
+     "verified": false,
+     "note": "ATTACK: 0,2 ms až 200 ms (s. 8).",
+     "x": 1690,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "release",
+     "name": "Release",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "0.01 s",
+     "maxLabel": "2.5 s",
+     "verified": false,
+     "note": "RELEASE: 0,01 s až 2,5 s (s. 8–9).",
+     "x": 1780,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "comp_in",
+     "name": "Comp",
+     "group": "Compressor",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "COMP: hard-wire bypass sekce kompresoru (s. 9).",
+     "x": 1860,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1860,
+        99
+       ],
+       [
+        1860,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "mix",
+     "name": "Mix",
+     "group": "Output",
+     "type": "knob",
+     "minLabel": "Dry",
+     "maxLabel": "Wet",
+     "verified": false,
+     "note": "MIX: plynule mísí nekomprimovaný (Dry) a komprimovaný (Wet) signál (s. 9).",
+     "x": 1950,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "out_gain",
+     "name": "Gain",
+     "group": "Output",
+     "type": "knob",
+     "minLabel": "-10 dB",
+     "maxLabel": "+20 dB",
+     "verified": false,
+     "note": "GAIN (Output): −10 dB až +20 dB (s. 9).",
+     "x": 2040,
+     "y": 125,
+     "r": 20,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "bypass",
+     "name": "Bypass",
+     "group": "Output",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "BYPASS: plně symetrický hard-wire bypass, předzesilovač přímo na výstup (s. 9).",
+     "x": 2120,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2120,
+        99
+       ],
+       [
+        2120,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "meter_pad",
+     "name": "+10dB Pad",
+     "group": "Meter",
+     "type": "selector",
+     "options": [
+      "VU",
+      "VU +10 dB"
+     ],
+     "verified": false,
+     "note": "+10dB PAD: při VU +10 dB znamená 0 na měřidle skutečnou úroveň +10 dB (s. 9).",
+     "x": 2200,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2200,
+        99
+       ],
+       [
+        2200,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    }
+   ]
   }
  ]
 }
