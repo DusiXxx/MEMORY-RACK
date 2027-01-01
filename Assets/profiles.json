@@ -35306,6 +35306,1817 @@
      }
     }
    ]
+  },
+  {
+   "id": "drawmer.1969",
+   "name": "Drawmer 1969",
+   "manufacturer": "Drawmer Electronics",
+   "formFactor": "19\" 2U",
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 2400,
+   "h": 442,
+   "image": "drawmer_1969.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle Operators Manual Drawmer 1969 (2008), rozmístění a pořadí orientační – z fotky se nečte. VU měřidla, LED +48V a Clip se neukládají.",
+   "sources": [
+    "Drawmer 1969 – „Dual Vacuum Tube Compressor Operators Manual“ (© 2008 Drawmer Electronics Ltd.), Control Description s. 5–8 (±1), Quick Set Up s. 8, oficiální manuál, kopie u prodejce r2.gear4music.com/media/18/182890/download_182890.pdf (čteno 1. 1. 2027)"
+   ],
+   "openQuestions": [
+    "Rozmístění a pořadí manuál neuvádí. Pošli fotku zepředu.",
+    "Source Select: manuál jmenuje Line, Mic, Mic s/bez +48V a Aux, ale nevypisuje počet ani pořadí poloh.",
+    "Aux předzesilovač je podle manuálu jen u jednoho kanálu (ostatní je u obou stejné) – uloženo jednou; zda má Aux i Source kanálu 2, ověř.",
+    "Stupnice Aux Bass/Treble/Gain neuvedeny (uloženo 0 – max).",
+    "Big Link: zda je jeden pro přístroj, nebo na kanál, a jeho polohy manuál neuvádí.",
+    "Typy ovladačů Threshold, Output, Phase, Stereo Link neuvedeny; směr stupnice Threshold neuveden."
+   ],
+   "controls": [
+    {
+     "id": "aux_bass",
+     "name": "Aux Bass",
+     "group": "Aux",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "max",
+     "verified": false,
+     "note": "BASS (Aux): pasivní EQ, až 15 dB zdvihu basů na 40 Hz (s. 8).",
+     "x": 300,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "aux_treble",
+     "name": "Aux Treble",
+     "group": "Aux",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "max",
+     "verified": false,
+     "note": "TREBLE (Aux): pasivní EQ, až 18 dB zdvihu výšek na 16 kHz (s. 8).",
+     "x": 390,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "aux_gain",
+     "name": "Aux Gain",
+     "group": "Aux",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "max",
+     "verified": false,
+     "note": "GAIN (Aux): až 30 dB zisku v poloze Low, 40 dB v poloze High (s. 8).",
+     "x": 480,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "aux_sens",
+     "name": "Low/High",
+     "group": "Aux",
+     "type": "selector",
+     "options": [
+      "Low",
+      "High"
+     ],
+     "verified": false,
+     "note": "LOW / HIGH (Aux): citlivost, High přidá 10 dB (s. 8).",
+     "x": 300,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        300,
+        304
+       ],
+       [
+        300,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "aux_eq",
+     "name": "Flat/EQ",
+     "group": "Aux",
+     "type": "selector",
+     "options": [
+      "Flat",
+      "EQ"
+     ],
+     "verified": false,
+     "note": "FLAT / EQ (Aux): Flat vyřadí Bass a Treble – rovná odezva nebo porovnání A/B (s. 8).",
+     "x": 390,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        390,
+        304
+       ],
+       [
+        390,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "aux_bright",
+     "name": "Norm/Bright",
+     "group": "Aux",
+     "type": "selector",
+     "options": [
+      "Norm",
+      "Bright"
+     ],
+     "verified": false,
+     "note": "NORM / BRIGHT (Aux): Bright přidá 10 dB na 2 kHz, je-li zapnuté EQ (s. 8).",
+     "x": 480,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        480,
+        304
+       ],
+       [
+        480,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_source",
+     "name": "Source",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "Line",
+      "Mic",
+      "Mic +48V",
+      "Aux"
+     ],
+     "verified": false,
+     "note": "SOURCE SELECT: volba vstupu Line / Mic / Mic +48V / Aux, při +48V svítí červená LED (s. 5). Počet a pořadí poloh manuál nevypisuje.",
+     "x": 600,
+     "y": 140,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_mic_gain",
+     "name": "Mic Gain",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 12,
+     "options": [
+      "0 dB",
+      "6 dB",
+      "12 dB",
+      "18 dB",
+      "24 dB",
+      "30 dB",
+      "36 dB",
+      "42 dB",
+      "48 dB",
+      "54 dB",
+      "60 dB",
+      "66 dB"
+     ],
+     "verified": false,
+     "note": "MIC INPUT GAIN: 0 až 66 dB po 6 dB (s. 7); počet poloh (12) odvozen z kroku.",
+     "x": 700,
+     "y": 140,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_phase",
+     "name": "Phase",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "PHASE REVERSE: otočí fázi zvoleného vstupu (s. 5).",
+     "x": 790,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        790,
+        114
+       ],
+       [
+        790,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_hpf",
+     "name": "High Pass",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "50 Hz",
+      "100 Hz"
+     ],
+     "verified": false,
+     "note": "HIGH PASS: Off / 50 Hz / 100 Hz, potlačí hukot a rumble (s. 5).",
+     "x": 870,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        870,
+        114
+       ],
+       [
+        870,
+        140
+       ],
+       [
+        870,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_threshold",
+     "name": "Threshold",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "-20 dB",
+     "maxLabel": "∞",
+     "verified": false,
+     "note": "THRESHOLD: −20 dB až „infinity“; nad prahem začíná redukce zisku. Ratio nemá – kompresor má měkké koleno (s. 5). Směr stupnice neuveden.",
+     "x": 980,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_attack",
+     "name": "Attack",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "2 ms",
+      "8 ms",
+      "15 ms",
+      "25 ms",
+      "30 ms",
+      "50 ms"
+     ],
+     "verified": false,
+     "note": "ATTACK: 6 poloh 2 / 8 / 15 / 25 / 30 / 50 ms; skutečný čas mění i Release (s. 6).",
+     "x": 1080,
+     "y": 140,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_release",
+     "name": "Release",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "100 ms",
+      "500 ms",
+      "1 s",
+      "200 ms-2 s",
+      "500 ms-5 s",
+      "1-10 s"
+     ],
+     "verified": false,
+     "note": "RELEASE: 1–3 pevně 100 ms / 500 ms / 1 s, 4–5 semi-auto 200 ms–2 s a 500 ms–5 s, 6 automatic 1–10 s (s. 6).",
+     "x": 1170,
+     "y": 140,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_output",
+     "name": "Output",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "-20 dB",
+     "maxLabel": "+20 dB",
+     "verified": false,
+     "note": "OUTPUT (Gain): zesílení nebo zeslabení až o 20 dB – vyrovná kompresi (s. 6).",
+     "x": 1270,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "ch1_meter",
+     "name": "VU/GR",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "VU",
+      "GR"
+     ],
+     "verified": false,
+     "note": "VU / GR: měřidlo ukazuje výstupní úroveň (−10 až +10 dB vůči +4 dBu) nebo redukci zisku (s. 6).",
+     "x": 1590,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1590,
+        114
+       ],
+       [
+        1590,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_mode",
+     "name": "Norm/Bypass",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Norm",
+      "Bypass"
+     ],
+     "verified": false,
+     "note": "NORM / BYPASS: Bypass vyřadí kompresor i elektronky, výstup se bere z insert return (s. 6).",
+     "x": 1680,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1680,
+        114
+       ],
+       [
+        1680,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_sc_listen",
+     "name": "S/C Listen",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "S/C LISTEN: na výstup pustí signál postranního řetězce – kontrola EQ v side chain (s. 6).",
+     "x": 1770,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1770,
+        114
+       ],
+       [
+        1770,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_source",
+     "name": "Source",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "Line",
+      "Mic",
+      "Mic +48V",
+      "Aux"
+     ],
+     "verified": false,
+     "note": "SOURCE SELECT: volba vstupu Line / Mic / Mic +48V / Aux, při +48V svítí červená LED (s. 5). Počet a pořadí poloh manuál nevypisuje.",
+     "x": 600,
+     "y": 330,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_mic_gain",
+     "name": "Mic Gain",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 12,
+     "options": [
+      "0 dB",
+      "6 dB",
+      "12 dB",
+      "18 dB",
+      "24 dB",
+      "30 dB",
+      "36 dB",
+      "42 dB",
+      "48 dB",
+      "54 dB",
+      "60 dB",
+      "66 dB"
+     ],
+     "verified": false,
+     "note": "MIC INPUT GAIN: 0 až 66 dB po 6 dB (s. 7); počet poloh (12) odvozen z kroku.",
+     "x": 700,
+     "y": 330,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_phase",
+     "name": "Phase",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "PHASE REVERSE: otočí fázi zvoleného vstupu (s. 5).",
+     "x": 790,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        790,
+        304
+       ],
+       [
+        790,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_hpf",
+     "name": "High Pass",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "50 Hz",
+      "100 Hz"
+     ],
+     "verified": false,
+     "note": "HIGH PASS: Off / 50 Hz / 100 Hz, potlačí hukot a rumble (s. 5).",
+     "x": 870,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        870,
+        304
+       ],
+       [
+        870,
+        330
+       ],
+       [
+        870,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_threshold",
+     "name": "Threshold",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "-20 dB",
+     "maxLabel": "∞",
+     "verified": false,
+     "note": "THRESHOLD: −20 dB až „infinity“; nad prahem začíná redukce zisku. Ratio nemá – kompresor má měkké koleno (s. 5). Směr stupnice neuveden.",
+     "x": 980,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_attack",
+     "name": "Attack",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "2 ms",
+      "8 ms",
+      "15 ms",
+      "25 ms",
+      "30 ms",
+      "50 ms"
+     ],
+     "verified": false,
+     "note": "ATTACK: 6 poloh 2 / 8 / 15 / 25 / 30 / 50 ms; skutečný čas mění i Release (s. 6).",
+     "x": 1080,
+     "y": 330,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_release",
+     "name": "Release",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "100 ms",
+      "500 ms",
+      "1 s",
+      "200 ms-2 s",
+      "500 ms-5 s",
+      "1-10 s"
+     ],
+     "verified": false,
+     "note": "RELEASE: 1–3 pevně 100 ms / 500 ms / 1 s, 4–5 semi-auto 200 ms–2 s a 500 ms–5 s, 6 automatic 1–10 s (s. 6).",
+     "x": 1170,
+     "y": 330,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_output",
+     "name": "Output",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "-20 dB",
+     "maxLabel": "+20 dB",
+     "verified": false,
+     "note": "OUTPUT (Gain): zesílení nebo zeslabení až o 20 dB – vyrovná kompresi (s. 6).",
+     "x": 1270,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "ch2_meter",
+     "name": "VU/GR",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "VU",
+      "GR"
+     ],
+     "verified": false,
+     "note": "VU / GR: měřidlo ukazuje výstupní úroveň (−10 až +10 dB vůči +4 dBu) nebo redukci zisku (s. 6).",
+     "x": 1590,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1590,
+        304
+       ],
+       [
+        1590,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_mode",
+     "name": "Norm/Bypass",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Norm",
+      "Bypass"
+     ],
+     "verified": false,
+     "note": "NORM / BYPASS: Bypass vyřadí kompresor i elektronky, výstup se bere z insert return (s. 6).",
+     "x": 1680,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1680,
+        304
+       ],
+       [
+        1680,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_sc_listen",
+     "name": "S/C Listen",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "S/C LISTEN: na výstup pustí signál postranního řetězce – kontrola EQ v side chain (s. 6).",
+     "x": 1770,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1770,
+        304
+       ],
+       [
+        1770,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "stereo_link",
+     "name": "Stereo Link",
+     "group": "Stereo",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "STEREO LINK: kanál 1 se stane masterem, kompresor kanálu 2 se vypne (s. 7).",
+     "x": 2150,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2150,
+        114
+       ],
+       [
+        2150,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "big_link",
+     "name": "Big Link",
+     "group": "Stereo",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "BIG LINK: postranní řetězec méně citlivý na hluboké basy – basy méně „dusí“ (s. 7). Počet a popisky poloh neuvedeny.",
+     "x": 2150,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2150,
+        304
+       ],
+       [
+        2150,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "drawmer.1970",
+   "name": "Drawmer 1970",
+   "manufacturer": "Drawmer Electronics",
+   "formFactor": "19\" 2U",
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 2400,
+   "h": 442,
+   "image": "drawmer_1970.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle Operator's Manual Drawmer 1970 (2019), rozmístění a pořadí orientační – z fotky se nečte. VU měřidla, 8-LED GR měřidla a LED +48V se neukládají.",
+   "sources": [
+    "Drawmer 1970 – „Dual FET Compressor & Pre-Amplifier Operator's Manual“ (© 2019 Drawmer Electronics Ltd., schéma „1970 ver 01 A 08/01/20“), Control Description s. 6–8, Tips s. 9 (±1), oficiální manuál, kopie u prodejce vintageking.com/cdn/shop/files/drawmer-1970-manual.pdf (čteno 1. 1. 2027)"
+   ],
+   "openQuestions": [
+    "Rozmístění a pořadí manuál neuvádí. Pošli fotku zepředu.",
+    "Výstupní Gain: manuál uvádí jen „Off – On“, rozsah v dB chybí (uloženo bez popisků).",
+    "Mix Wet/Dry: stupnice neuvedena (tip manuálu mluví o poloze „3 nebo 4“).",
+    "Instrument Bass 0–10 × Treble 1–10 podle textu – ověř na panelu.",
+    "+10dB Pad: zda je jeden pro obě měřidla, nebo na kanál, neuvedeno (uloženo jednou).",
+    "Typy ovladačů Threshold/Ratio/Attack/Release/Mix/Gain neuvedeny (uloženo jako plynulé knoby)."
+   ],
+   "controls": [
+    {
+     "id": "inst_gain",
+     "name": "Inst Gain",
+     "group": "Instrument",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "10",
+     "verified": false,
+     "note": "GAIN (Instrument): 0–10 (bez jednotky), až 25 dB zisku, s Boost 45 dB (s. 6).",
+     "x": 300,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "inst_bass",
+     "name": "Inst Bass",
+     "group": "Instrument",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "10",
+     "verified": false,
+     "note": "BASS (Instrument): pasivní EQ 0–10, ubírá i přidává kolem 50–100 Hz, 5 = rovně (s. 6).",
+     "x": 390,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "5"
+    },
+    {
+     "id": "inst_treble",
+     "name": "Inst Treble",
+     "group": "Instrument",
+     "type": "knob",
+     "minLabel": "1",
+     "maxLabel": "10",
+     "verified": false,
+     "note": "TREBLE (Instrument): pasivní EQ 1–10, ubírá i přidává kolem 5 kHz, 5 = rovně (s. 6).",
+     "x": 480,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "5"
+    },
+    {
+     "id": "inst_boost",
+     "name": "Boost",
+     "group": "Instrument",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "BOOST (Instrument): přidá 20 dB zisku (s. 6).",
+     "x": 300,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        300,
+        304
+       ],
+       [
+        300,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "inst_eq",
+     "name": "E.Q",
+     "group": "Instrument",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "E.Q (Instrument): Off vyřadí Bass a Treble – rovná odezva nebo A/B (s. 6).",
+     "x": 390,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        390,
+        304
+       ],
+       [
+        390,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "inst_bright",
+     "name": "Bright",
+     "group": "Instrument",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "BRIGHT (Instrument): přidá 12 dB kolem 2–8 kHz, napodobí kytarový zesilovač (s. 6).",
+     "x": 480,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        480,
+        304
+       ],
+       [
+        480,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_mic_gain",
+     "name": "Mic Gain",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 12,
+     "options": [
+      "0 dB",
+      "6 dB",
+      "12 dB",
+      "18 dB",
+      "24 dB",
+      "30 dB",
+      "36 dB",
+      "42 dB",
+      "48 dB",
+      "54 dB",
+      "60 dB",
+      "66 dB"
+     ],
+     "verified": false,
+     "note": "MIC GAIN: 12polohový přepínač 0 až +66 dB po 6 dB (s. 6).",
+     "x": 600,
+     "y": 140,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_select",
+     "name": "Select",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "Mic +48V",
+      "Mic 200 Ω",
+      "Mic 600 Ω",
+      "Mic 2.4 kΩ",
+      "Line",
+      "Instrument"
+     ],
+     "verified": false,
+     "note": "SOURCE SELECT: Mic +48V / Mic 200 Ω / Mic 600 Ω / Mic 2,4 kΩ / Line / Instrument – vstup a zátěž mikrofonu; při +48V svítí LED (s. 6).",
+     "x": 695,
+     "y": 140,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_phase",
+     "name": "Phase",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "PHASE REVERSE: Off – On, otočí fázi (s. 7).",
+     "x": 780,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        780,
+        114
+       ],
+       [
+        780,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_hpf",
+     "name": "High Pass",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "HIGH PASS FILTER: Off – On, 70 Hz, 12 dB/okt. (s. 7).",
+     "x": 850,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        850,
+        114
+       ],
+       [
+        850,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_threshold",
+     "name": "Threshold",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "-40 dB",
+     "maxLabel": "+20 dB",
+     "verified": false,
+     "note": "THRESHOLD: −40 dB až +20 dB, práh komprese (s. 7).",
+     "x": 950,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_ratio",
+     "name": "Ratio",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "1:1",
+     "maxLabel": "10:1",
+     "verified": false,
+     "note": "RATIO: 1:1 až 10:1 (s. 7).",
+     "x": 1040,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_attack",
+     "name": "Attack",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "0.2 ms",
+     "maxLabel": "100 ms",
+     "verified": false,
+     "note": "ATTACK: 0,2 ms až 100 ms (s. 7).",
+     "x": 1130,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_release",
+     "name": "Release",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "0.05 s",
+     "maxLabel": "3.5 s",
+     "verified": false,
+     "note": "RELEASE: 0,05 s až 3,5 s (s. 7).",
+     "x": 1220,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_pgm",
+     "name": "PGM",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "PGM: release se přizpůsobuje signálu (s. 7).",
+     "x": 1300,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1300,
+        114
+       ],
+       [
+        1300,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_big",
+     "name": "Big",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "BIG: postranní řetězec méně citlivý na basy – basy zní větší (s. 7).",
+     "x": 1370,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1370,
+        114
+       ],
+       [
+        1370,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_air",
+     "name": "Air",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "AIR: vrátí výšky ztracené silnou kompresí (s. 7).",
+     "x": 1440,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1440,
+        114
+       ],
+       [
+        1440,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_mix",
+     "name": "Mix",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Dry",
+     "maxLabel": "Wet",
+     "verified": false,
+     "note": "MIX WET/DRY: paralelní komprese, míchá suchý a komprimovaný signál (s. 8). Stupnice neuvedena.",
+     "x": 1540,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_gain",
+     "name": "Gain",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "GAIN (Output): výstupní úroveň; rozsah manuál uvádí jen „Off – On“ (s. 8).",
+     "x": 1630,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_bypass",
+     "name": "Bypass",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "BYPASS: hard-wire bypass ze vstupu na výstup, mimo FET, Mix a Gain (s. 8).",
+     "x": 1710,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1710,
+        114
+       ],
+       [
+        1710,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_mic_gain",
+     "name": "Mic Gain",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 12,
+     "options": [
+      "0 dB",
+      "6 dB",
+      "12 dB",
+      "18 dB",
+      "24 dB",
+      "30 dB",
+      "36 dB",
+      "42 dB",
+      "48 dB",
+      "54 dB",
+      "60 dB",
+      "66 dB"
+     ],
+     "verified": false,
+     "note": "MIC GAIN: 12polohový přepínač 0 až +66 dB po 6 dB (s. 6).",
+     "x": 600,
+     "y": 330,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_select",
+     "name": "Select",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "Mic +48V",
+      "Mic 200 Ω",
+      "Mic 600 Ω",
+      "Mic 2.4 kΩ",
+      "Line",
+      "Instrument"
+     ],
+     "verified": false,
+     "note": "SOURCE SELECT: Mic +48V / Mic 200 Ω / Mic 600 Ω / Mic 2,4 kΩ / Line / Instrument – vstup a zátěž mikrofonu; při +48V svítí LED (s. 6).",
+     "x": 695,
+     "y": 330,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_phase",
+     "name": "Phase",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "PHASE REVERSE: Off – On, otočí fázi (s. 7).",
+     "x": 780,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        780,
+        304
+       ],
+       [
+        780,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_hpf",
+     "name": "High Pass",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "HIGH PASS FILTER: Off – On, 70 Hz, 12 dB/okt. (s. 7).",
+     "x": 850,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        850,
+        304
+       ],
+       [
+        850,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_threshold",
+     "name": "Threshold",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "-40 dB",
+     "maxLabel": "+20 dB",
+     "verified": false,
+     "note": "THRESHOLD: −40 dB až +20 dB, práh komprese (s. 7).",
+     "x": 950,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_ratio",
+     "name": "Ratio",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "1:1",
+     "maxLabel": "10:1",
+     "verified": false,
+     "note": "RATIO: 1:1 až 10:1 (s. 7).",
+     "x": 1040,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_attack",
+     "name": "Attack",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "0.2 ms",
+     "maxLabel": "100 ms",
+     "verified": false,
+     "note": "ATTACK: 0,2 ms až 100 ms (s. 7).",
+     "x": 1130,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_release",
+     "name": "Release",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "0.05 s",
+     "maxLabel": "3.5 s",
+     "verified": false,
+     "note": "RELEASE: 0,05 s až 3,5 s (s. 7).",
+     "x": 1220,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_pgm",
+     "name": "PGM",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "PGM: release se přizpůsobuje signálu (s. 7).",
+     "x": 1300,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1300,
+        304
+       ],
+       [
+        1300,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_big",
+     "name": "Big",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "BIG: postranní řetězec méně citlivý na basy – basy zní větší (s. 7).",
+     "x": 1370,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1370,
+        304
+       ],
+       [
+        1370,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_air",
+     "name": "Air",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "AIR: vrátí výšky ztracené silnou kompresí (s. 7).",
+     "x": 1440,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1440,
+        304
+       ],
+       [
+        1440,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_mix",
+     "name": "Mix",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Dry",
+     "maxLabel": "Wet",
+     "verified": false,
+     "note": "MIX WET/DRY: paralelní komprese, míchá suchý a komprimovaný signál (s. 8). Stupnice neuvedena.",
+     "x": 1540,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_gain",
+     "name": "Gain",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "GAIN (Output): výstupní úroveň; rozsah manuál uvádí jen „Off – On“ (s. 8).",
+     "x": 1630,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_bypass",
+     "name": "Bypass",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "BYPASS: hard-wire bypass ze vstupu na výstup, mimo FET, Mix a Gain (s. 8).",
+     "x": 1710,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1710,
+        304
+       ],
+       [
+        1710,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "comp_link",
+     "name": "Comp Link",
+     "group": "Link",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "LINK (Compressor): oba kanály sdílí řídicí napětí, kanál 1 je master, ovladače kompresoru kanálu 2 se neuplatní (s. 7).",
+     "x": 2150,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2150,
+        114
+       ],
+       [
+        2150,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "output_link",
+     "name": "Output Link",
+     "group": "Link",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "LINK (Output): spojí Mix, Gain a Bypass obou kanálů (s. 8).",
+     "x": 2150,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2150,
+        304
+       ],
+       [
+        2150,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "vu_pad",
+     "name": "+10dB Pad",
+     "group": "Link",
+     "type": "selector",
+     "options": [
+      "VU",
+      "+10 dB"
+     ],
+     "verified": false,
+     "note": "+10dB PAD: posune VU měřidla, 0 dB na stupnici = +10 dB (s. 8).",
+     "x": 2260,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2260,
+        114
+       ],
+       [
+        2260,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    }
+   ]
   }
  ]
 }

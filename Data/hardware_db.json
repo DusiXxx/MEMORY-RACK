@@ -861,6 +861,26 @@
    "status": "profil drawmer.1976 hotový – běh 1. 1. 2027 17:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Drawmer 1976 Operator's Manual (© 2019), kopie u prodejce vintageking.com/cdn/shop/files/drawmer-1976-manual.pdf",
    "note": "stereo 3pásmová saturace a šířka, 21 ovladačů; jednotka Level pásem neuvedena."
+  },
+  {
+   "id": "drawmer.1969",
+   "manufacturer": "Drawmer",
+   "model": "1969",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "profil drawmer.1969 hotový – běh 1. 1. 2027 19:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Drawmer 1969 Operators Manual (© 2008), kopie u prodejce r2.gear4music.com/media/18/182890/download_182890.pdf",
+   "note": "dvoukanálový elektronkový kompresor s mic a Aux předzesilovačem, 30 ovladačů; Source polohy a Aux kanál odvozené (openQuestions)."
+  },
+  {
+   "id": "drawmer.1970",
+   "manufacturer": "Drawmer",
+   "model": "1970",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "profil drawmer.1970 hotový – běh 1. 1. 2027 19:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Drawmer 1970 Operator's Manual (© 2019), kopie u prodejce vintageking.com/cdn/shop/files/drawmer-1970-manual.pdf",
+   "note": "dvoukanálový FET kompresor + předzesilovač + nástrojový vstup, 37 ovladačů; rozsah výstupního Gain neuveden."
   }
  ]
 }
