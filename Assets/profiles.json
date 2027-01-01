@@ -31511,6 +31511,719 @@
      }
     }
    ]
+  },
+  {
+   "id": "dbx.160x",
+   "name": "dbx 160X / 160XT",
+   "manufacturer": "dbx (AKG Acoustics / Harman)",
+   "formFactor": "19\" 1U",
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 2400,
+   "h": 221,
+   "image": "dbx160x.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle manuálů dbx 160X a 160XT, pořadí podle písmen A–I v manuálu, rozmístění orientační – z fotky se nečte. LED prahu (BELOW / OverEasy / ABOVE), měřidla LEVEL (19 LED) a GAIN REDUCTION (12 LED) se neukládají.",
+   "sources": [
+    "dbx 160X – „Professional Single-Channel Compressor/Limiter Instruction Manual“ (AKG Acoustics), odd. 1.2 Front Panel (položky A–I) a 1.4 Specifications, kopie www.technicalaudio.com/pdf/dbx/dbx_160x.pdf (čteno 1. 1. 2027)",
+    "dbx 160XT – „Model 160X/XT Single-Channel Compressor/Limiter“ (PN 96010-000-02, © 1993 AKG Acoustics), kap. Front Panel a Installation, kopie manuals.plus/dbx/160x-compressor-and-limiter-manual (čteno 1. 1. 2027)"
+   ],
+   "openQuestions": [
+    "Rozmístění na panelu: manuál má jen obrázek s písmeny A–I bez rozměrů; pořadí v kresbě = pořadí písmen. Pošli fotku zepředu.",
+    "Threshold: 160XT uvádí −40 až +20 dBu, 160X −40 až +20 dBm; v kapitole o line amplifieru 160XT je u pravé krajní polohy „(+10)“.",
+    "Compression Ratio: stupnice potisku mezi 1:1, ∞:1 a −1:1 (kde přesně začíná INFINITY+) v textu není.",
+    "Attack a Release nejsou na panelu (programově závislé); čísla release se mezi kopiemi liší (0–600 ms × 8/80/400 ms).",
+    "Přední panel 160X a 160XT je podle textu stejný; liší se zadní konektory (160XT XLR, vyvážený výstup). Kdyby se lišil, napiš."
+   ],
+   "controls": [
+    {
+     "id": "bypass",
+     "name": "Bypass",
+     "group": "Compressor",
+     "type": "button",
+     "note": "A. BYPASS: pevně zapojený bypass, vstup spojen přímo s výstupem; červená LED nad tlačítkem svítí v bypassu (160X odd. 1.2 A).",
+     "verified": false,
+     "x": 420,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        420,
+        125
+       ]
+      ],
+      "w": 34,
+      "h": 26,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "slave",
+     "name": "Slave",
+     "group": "Compressor",
+     "type": "button",
+     "note": "B. SLAVE: tento přístroj se stane podřízeným, druhý je Master; v režimu slave nefungují ovladače kromě BYPASS a DISPLAY; žlutá LED (160X odd. 1.2 B).",
+     "verified": false,
+     "x": 520,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        520,
+        125
+       ]
+      ],
+      "w": 34,
+      "h": 26,
+      "colour": "#ffb000",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "threshold",
+     "name": "Threshold",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "-40 dBu",
+     "maxLabel": "+20 dBu",
+     "verified": false,
+     "note": "C. THRESHOLD: −40 dBu (7,8 mV) až +20 dBu (7,8 V) (160XT Front Panel; 160X uvádí dBm).",
+     "x": 660,
+     "y": 120,
+     "r": 22,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "overeasy",
+     "name": "OverEasy",
+     "group": "Compressor",
+     "type": "button",
+     "note": "D. OverEasy: stisknuto = OverEasy (měkké koleno), vysunuto = tvrdé koleno (160X odd. 1.2 D).",
+     "verified": false,
+     "x": 800,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        800,
+        125
+       ]
+      ],
+      "w": 34,
+      "h": 26,
+      "colour": "#ffb000",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ratio",
+     "name": "Compression Ratio",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "1:1",
+     "maxLabel": "-1:1",
+     "verified": false,
+     "note": "F. COMPRESSION RATIO: 1:1 až ∞:1 a dál oblast INFINITY+ až −1:1 (160X odd. 1.2 F, 1.4).",
+     "x": 1080,
+     "y": 120,
+     "r": 22,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "output_gain",
+     "name": "Output Gain",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "-20 dB",
+     "maxLabel": "+20 dB",
+     "verified": false,
+     "note": "G. OUTPUT GAIN: pevný zisk −20 až +20 dB, neovlivňuje práh (160X odd. 1.2 G, 1.4).",
+     "x": 1240,
+     "y": 120,
+     "r": 22,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "display",
+     "name": "Display",
+     "group": "Compressor",
+     "type": "button",
+     "note": "H. DISPLAY: stisknuto = měřidlo ukazuje INPUT, vysunuto = OUTPUT; dvě LED nad tlačítkem (160X odd. 1.2 H).",
+     "verified": false,
+     "x": 1380,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        1380,
+        125
+       ]
+      ],
+      "w": 34,
+      "h": 26,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "drawmer.ds201",
+   "name": "Drawmer DS201",
+   "manufacturer": "Drawmer Electronics",
+   "formFactor": "19\" 1U",
+   "kind": "gate",
+   "category": "mixing",
+   "w": 2400,
+   "h": 221,
+   "image": "drawmer_ds201.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle Operator's Manual Drawmer DS201 (2008), rozmístění a pořadí orientační – z fotky se nečte. Semafor (Gate Closed / Hold Time / Gate Open) se neukládá.",
+   "sources": [
+    "Drawmer DS201 – „Dual Noise Gate Operator's Manual“ (© 2008 Drawmer Electronics Ltd.), Control Descriptions s. 6–7, Installation s. 3, Technical Specification s. 13, kopie vintageking.com/cdn/shop/files/drawmer-ds201-manual.pdf (čteno 1. 1. 2027)"
+   ],
+   "openQuestions": [
+    "Manuál popisuje ovladače jen jednou; že je má každý kanál zvlášť, je odvozeno z názvu „Dual“, ze Stereo Link (kanál 1 master) a z poznámky u Range. Ověř na fotce.",
+    "Rozmístění a pořadí na panelu manuál v textu neuvádí (obrázek panelu bez textu). Pošli fotku zepředu.",
+    "Threshold: manuál píše „−50 dBFs – infinate“; uloženo −50 dB až ∞, stupnice potisku neznámá.",
+    "Typ přepínačů (páčka / tlačítko) a počet a barvy LED semaforu manuál neuvádí; barvy v kresbě jen orientační."
+   ],
+   "controls": [
+    {
+     "id": "ch1_lf",
+     "name": "L.F.",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "25 Hz",
+     "maxLabel": "4 kHz",
+     "verified": false,
+     "note": "L.F. filtr (key): 25 Hz až 4 kHz, silně tlumí pod zvoleným kmitočtem (s. 6).",
+     "x": 290,
+     "y": 125,
+     "r": 18,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_hf",
+     "name": "H.F.",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "250 Hz",
+     "maxLabel": "35 kHz",
+     "verified": false,
+     "note": "H.F. filtr (key): 250 Hz až 35 kHz, tlumí nad zvoleným kmitočtem (s. 6).",
+     "x": 370,
+     "y": 125,
+     "r": 18,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_key_listen",
+     "name": "Key Listen",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Key Listen",
+      "Gate",
+      "Bypass"
+     ],
+     "verified": false,
+     "note": "KEY LISTEN / GATE / BYPASS: Key Listen = na výstupu je slyšet filtrovaný key, Gate = normální provoz, Bypass = vstup přímo na výstup (s. 6–7).",
+     "x": 450,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        450,
+        99
+       ],
+       [
+        450,
+        125
+       ],
+       [
+        450,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_threshold",
+     "name": "Threshold",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "-50 dB",
+     "maxLabel": "inf",
+     "verified": false,
+     "note": "THRESHOLD: −50 dB až „nekonečno“ (manuál píše −50 dBFs – infinate), úroveň otevření gatu (s. 6).",
+     "x": 560,
+     "y": 125,
+     "r": 18,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_attack",
+     "name": "Attack",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "10 us",
+     "maxLabel": "1 s",
+     "verified": false,
+     "note": "ATTACK: 10 µs až 1 s, jak rychle gate otevře (s. 6).",
+     "x": 640,
+     "y": 125,
+     "r": 18,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_hold",
+     "name": "Hold",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "2 ms",
+     "maxLabel": "2 s",
+     "verified": false,
+     "note": "HOLD: 2 ms až 2 s, doba otevření po poklesu pod práh (s. 6).",
+     "x": 720,
+     "y": 125,
+     "r": 18,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_decay",
+     "name": "Decay",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "2 ms",
+     "maxLabel": "4 s",
+     "verified": false,
+     "note": "DECAY: 2 ms až 4 s, rychlost zavírání po uplynutí Hold (s. 6).",
+     "x": 800,
+     "y": 125,
+     "r": 18,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_range",
+     "name": "Range",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "0 dB",
+     "maxLabel": "90 dB",
+     "verified": false,
+     "note": "RANGE: 0 až 90 dB, útlum při zavřeném gatu; platí pro každý kanál i ve stereu (s. 7).",
+     "x": 880,
+     "y": 125,
+     "r": 18,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_ext_int",
+     "name": "Ext / Int",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Ext",
+      "Int"
+     ],
+     "verified": false,
+     "note": "EXT/INT: Int = gate řídí vlastní signál, Ext = řídí signál z key vstupu (s. 7).",
+     "x": 960,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        960,
+        99
+       ],
+       [
+        960,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_gate_duck",
+     "name": "Gate / Duck",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Gate",
+      "Duck"
+     ],
+     "verified": false,
+     "note": "GATE/DUCK: normální gating, nebo ducking (s. 7).",
+     "x": 1050,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1050,
+        99
+       ],
+       [
+        1050,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_lf",
+     "name": "L.F.",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "25 Hz",
+     "maxLabel": "4 kHz",
+     "verified": false,
+     "note": "L.F. filtr (key): 25 Hz až 4 kHz, silně tlumí pod zvoleným kmitočtem (s. 6).",
+     "x": 1320,
+     "y": 125,
+     "r": 18,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_hf",
+     "name": "H.F.",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "250 Hz",
+     "maxLabel": "35 kHz",
+     "verified": false,
+     "note": "H.F. filtr (key): 250 Hz až 35 kHz, tlumí nad zvoleným kmitočtem (s. 6).",
+     "x": 1400,
+     "y": 125,
+     "r": 18,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_key_listen",
+     "name": "Key Listen",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Key Listen",
+      "Gate",
+      "Bypass"
+     ],
+     "verified": false,
+     "note": "KEY LISTEN / GATE / BYPASS: Key Listen = na výstupu je slyšet filtrovaný key, Gate = normální provoz, Bypass = vstup přímo na výstup (s. 6–7).",
+     "x": 1480,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1480,
+        99
+       ],
+       [
+        1480,
+        125
+       ],
+       [
+        1480,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_threshold",
+     "name": "Threshold",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "-50 dB",
+     "maxLabel": "inf",
+     "verified": false,
+     "note": "THRESHOLD: −50 dB až „nekonečno“ (manuál píše −50 dBFs – infinate), úroveň otevření gatu (s. 6).",
+     "x": 1590,
+     "y": 125,
+     "r": 18,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_attack",
+     "name": "Attack",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "10 us",
+     "maxLabel": "1 s",
+     "verified": false,
+     "note": "ATTACK: 10 µs až 1 s, jak rychle gate otevře (s. 6).",
+     "x": 1670,
+     "y": 125,
+     "r": 18,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_hold",
+     "name": "Hold",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "2 ms",
+     "maxLabel": "2 s",
+     "verified": false,
+     "note": "HOLD: 2 ms až 2 s, doba otevření po poklesu pod práh (s. 6).",
+     "x": 1750,
+     "y": 125,
+     "r": 18,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_decay",
+     "name": "Decay",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "2 ms",
+     "maxLabel": "4 s",
+     "verified": false,
+     "note": "DECAY: 2 ms až 4 s, rychlost zavírání po uplynutí Hold (s. 6).",
+     "x": 1830,
+     "y": 125,
+     "r": 18,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_range",
+     "name": "Range",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "0 dB",
+     "maxLabel": "90 dB",
+     "verified": false,
+     "note": "RANGE: 0 až 90 dB, útlum při zavřeném gatu; platí pro každý kanál i ve stereu (s. 7).",
+     "x": 1910,
+     "y": 125,
+     "r": 18,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_ext_int",
+     "name": "Ext / Int",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Ext",
+      "Int"
+     ],
+     "verified": false,
+     "note": "EXT/INT: Int = gate řídí vlastní signál, Ext = řídí signál z key vstupu (s. 7).",
+     "x": 1990,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1990,
+        99
+       ],
+       [
+        1990,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_gate_duck",
+     "name": "Gate / Duck",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Gate",
+      "Duck"
+     ],
+     "verified": false,
+     "note": "GATE/DUCK: normální gating, nebo ducking (s. 7).",
+     "x": 2080,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2080,
+        99
+       ],
+       [
+        2080,
+        151
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "stereo_link",
+     "name": "Stereo Link",
+     "group": "Stereo",
+     "type": "button",
+     "note": "STEREO LINK: spojí kanály, kanál 1 je master a jeho spouštění řídí obě obálky (s. 7).",
+     "verified": false,
+     "x": 2220,
+     "y": 125,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        2220,
+        125
+       ]
+      ],
+      "w": 30,
+      "h": 50,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }

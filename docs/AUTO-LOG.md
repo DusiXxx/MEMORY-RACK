@@ -2,6 +2,16 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2027-01-01 11:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** dbx 160X / 160XT (`dbx.160x`, jednokanálový kompresor/limiter, 19" 1U, 7 ovladačů): Bypass, Slave (stereo spojení dvou kusů), Threshold −40 až +20 dBu, OverEasy, Compression Ratio 1:1 – ∞:1 – INFINITY+ až −1:1, Output Gain ±20 dB, Display (INPUT/OUTPUT). LED prahu a měřidla LEVEL (19 LED) / GAIN REDUCTION (12 LED) se neukládají. Zdroje: 160X Instruction Manual (AKG Acoustics), odd. 1.2 a 1.4, kopie www.technicalaudio.com/pdf/dbx/dbx_160x.pdf; 160XT manual PN 96010-000-02 (© 1993), kopie manuals.plus/dbx/160x-compressor-and-limiter-manual.
+- **Nový přístroj (jen ruční zadání):** Drawmer DS201 (`drawmer.ds201`, dvoukanálový gate, 19" 1U, 2 × 10 + 1 = 21 ovladačů): na kanál L.F. 25 Hz–4 kHz, H.F. 250 Hz–35 kHz, Key Listen/Gate/Bypass, Threshold −50 dB až ∞, Attack 10 µs–1 s, Hold 2 ms–2 s, Decay 2 ms–4 s, Range 0–90 dB, Ext/Int, Gate/Duck; Stereo Link. Semafor se neukládá. Zdroj: Operator's Manual (© 2008 Drawmer Electronics), s. 3, 6–7, 13, kopie vintageking.com/cdn/shop/files/drawmer-ds201-manual.pdf.
+- **openQuestions:** 160X – rozmístění (jen obrázek A–I), dBu × dBm, stupnice Ratio, release 0–600 ms × 8/80/400 ms; DS201 – zdvojení ovladačů po kanálech odvozené (manuál je popisuje jednou), rozmístění, typ přepínačů a LED.
+- Buildery `Tools/build_gear_2027_01_01f.py` a `…g.py`, nápovědy ke všem 28 ovladačům, Data/hardware_db.json (2 položky), testy v Tests.cpp (profilů 77 → 79, rozsahy, polohy Key Listen, hledání „160xt“, „ds201“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos „Drawmer DS201“ 0 nových.
+- Celý běh testů: 28569 kontrol OK, 0 selhalo (předchozí záznam 28001; zahrnuje i nové kontroly); nápověda 1158/1158 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: Drawmer 1968/1973 nebo DS404 (oficiální PDF), dbx 160SL; ladění čtení, až bude Mac připojený.
+
 ## 2027-01-01 09:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** dbx 166xs (`dbx.166xs`, 2kanálový kompresor/limiter/gate, 19" 1U, 2 × 13 + 1 = 27 ovladačů): na kanál Gate Threshold OFF až +15 dBu, SC Enable, Gate Release SLOW–FAST (30 ms–3 s), Contour, Threshold −40 až +20 dBu, OverEasy, Ratio 1:1 až ∞:1, Attack FAST–SLOW (3–340 ms), Release FAST–SLOW (200–3 dB/s), Auto, Output Gain ±20 dB, PeakStop Level 0 až +20 dBu, Bypass; jedno Stereo Couple pro celý přístroj. Měřidla GR, LED prahů a LED PeakStop se neukládají. Zdroj: User Manual dbx 166xs „Dual Compressor/Limiter/Gate“ (PN 5055035-A, © 2015 Harman), s. 5–9, 14–19, 22, kopie r2.gear4music.com/media/47/478716/download_478716.pdf.
 - **openQuestions:** rozmístění (manuál nemá obrázek panelu); Attack/Release na panelu bez ms; „Hard Knee On/Off“ v kap. 4 × jen tlačítko OverEasy; PeakStop „Gain Adjustment ±20 dB“ ve specifikaci × text.

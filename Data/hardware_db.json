@@ -781,6 +781,26 @@
    "status": "profil dbx.166xs hotový – běh 1. 1. 2027 09:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "User Manual dbx 166xs (PN 5055035-A), kopie r2.gear4music.com/media/47/478716/download_478716.pdf",
    "note": "2 kanály × 13 ovladačů + Stereo Couple; Attack/Release bez ms na panelu, rozpory Hard Knee / PeakStop gain (openQuestions)."
+  },
+  {
+   "id": "dbx.160x",
+   "manufacturer": "dbx",
+   "model": "160X / 160XT",
+   "kind": "compressor",
+   "format": "19\" 1U",
+   "status": "profil dbx.160x hotový – běh 1. 1. 2027 11:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "160X Instruction Manual (kopie www.technicalaudio.com/pdf/dbx/dbx_160x.pdf); 160XT PN 96010-000-02 (kopie manuals.plus/dbx/160x-compressor-and-limiter-manual)",
+   "note": "7 ovladačů (Bypass, Slave, Threshold, OverEasy, Compression Ratio, Output Gain, Display); Attack/Release programově závislé, rozpor dBu/dBm (openQuestions)."
+  },
+  {
+   "id": "drawmer.ds201",
+   "manufacturer": "Drawmer",
+   "model": "DS201",
+   "kind": "gate",
+   "format": "19\" 1U",
+   "status": "profil drawmer.ds201 hotový – běh 1. 1. 2027 11:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Drawmer DS201 Operator's Manual (© 2008), kopie vintageking.com/cdn/shop/files/drawmer-ds201-manual.pdf",
+   "note": "2 kanály × 10 ovladačů + Stereo Link; zdvojení po kanálech a rozmístění odvozené (openQuestions)."
   }
  ]
 }

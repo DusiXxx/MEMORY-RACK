@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 77 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 79 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -776,6 +776,24 @@ int main (int argc, char** argv)
             CHECK (dy != nullptr && dy->find ("ch1_comp_threshold")->minLabel == "-40 dBu" && dy->find ("ch2_peakstop")->maxLabel == "+20 dBu" && dy->find ("ch1_gate_threshold")->maxLabel == "+15 dBu");
             CHECK (dy != nullptr && dy->find ("ch2_output_gain")->minLabel == "-20 dB" && dy->find ("ch1_ratio")->maxLabel == juce::String::fromUTF8 ("∞:1"));
             CHECK (dy != nullptr && dy->openQuestions.size() >= 3);
+        }
+        // beh 1. 1. 2027 11:16: dbx 160X / 160XT (160X Instruction Manual, 160XT PN 96010-000-02), jen rucni zadani
+        {
+            auto* dz = rm::findProfile ("dbx.160x");
+            CHECK (dz != nullptr && ! dz->layoutVerified && dz->sources.size() == 2 && rm::loadAsset (dz->image).isValid() && dz->controls.size() == 7);
+            CHECK (dz != nullptr && dz->find ("bypass") != nullptr && dz->find ("slave") != nullptr && dz->find ("overeasy") != nullptr && dz->find ("display") != nullptr);
+            CHECK (dz != nullptr && dz->find ("threshold")->minLabel == "-40 dBu" && dz->find ("threshold")->maxLabel == "+20 dBu" && dz->find ("ratio")->minLabel == "1:1" && dz->find ("ratio")->maxLabel == "-1:1");
+            CHECK (dz != nullptr && dz->find ("output_gain")->minLabel == "-20 dB" && dz->find ("output_gain")->maxLabel == "+20 dB");
+            CHECK (dz != nullptr && dz->openQuestions.size() >= 3);
+        }
+        // beh 1. 1. 2027 11:16: Drawmer DS201 (Operator's Manual 2008), jen rucni zadani
+        {
+            auto* dw = rm::findProfile ("drawmer.ds201");
+            CHECK (dw != nullptr && ! dw->layoutVerified && dw->sources.size() == 1 && rm::loadAsset (dw->image).isValid() && dw->controls.size() == 21);
+            CHECK (dw != nullptr && dw->find ("stereo_link") != nullptr && dw->find ("ch1_key_listen") != nullptr && dw->find ("ch2_gate_duck") != nullptr && dw->find ("ch2_ext_int") != nullptr);
+            CHECK (dw != nullptr && dw->find ("ch1_lf")->minLabel == "25 Hz" && dw->find ("ch2_hf")->maxLabel == "35 kHz" && dw->find ("ch1_range")->maxLabel == "90 dB" && dw->find ("ch2_decay")->maxLabel == "4 s");
+            CHECK (dw != nullptr && dw->find ("ch1_key_listen")->options.size() == 3 && dw->find ("ch1_key_listen")->options[2] == "Bypass");
+            CHECK (dw != nullptr && dw->openQuestions.size() >= 3);
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -2109,6 +2127,10 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("dbx.266xs"));
         e->browser.search.setText ("166xs", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("dbx.166xs"));
+        e->browser.search.setText ("160xt", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("dbx.160x"));
+        e->browser.search.setText ("ds201", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("drawmer.ds201"));
         e->browser.search.setText ("6176", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("ua.6176"));
         e->browser.search.setText ("wa73", true); pump (10);

@@ -1495,6 +1495,44 @@
     "ch2_peakstop": "PeakStop Level (kanál 2): práh výstupního limiteru špiček 0 až +20 dBu. LED svítí, když omezuje; když svítí i na +20 dBu, dochází k tvrdému ořezu. Jako „line amp“ nastav +20.",
     "ch2_bypass": "Bypass (kanál 2): pevně zapojený bypass, signál jde beze změny; pro každý kanál zvlášť (i ve stereu). LED svítí v bypassu při zapnutém napájení."
    }
+  },
+  "dbx.160x": {
+   "source": "dbx 160X Instruction Manual, odd. 1.2 a 1.4 (www.technicalaudio.com/pdf/dbx/dbx_160x.pdf); dbx 160XT manual PN 96010-000-02 (manuals.plus/dbx/160x-compressor-and-limiter-manual)",
+   "controls": {
+    "bypass": "Bypass: pevně zapojený bypass – vstup jde rovnou na výstup, přístroj nic nedělá. Červená LED nad tlačítkem svítí v bypassu. Při stisknutém SLAVE na obou přístrojích jsou oba v bypassu.",
+    "slave": "Slave: spojení dvou 160X/160XT do sterea – stiskni SLAVE na jednom, ten druhý se stane Master a řídí oba. V režimu slave nefungují ovladače kromě Bypass a Display. Žlutá LED svítí.",
+    "threshold": "Threshold: práh kompresoru −40 dBu (7,8 mV) až +20 dBu (7,8 V). LED pod knobem: zelená BELOW = pod prahem, jantarová = oblast OverEasy (jen se zapnutým OverEasy), červená ABOVE = nad prahem.",
+    "overeasy": "OverEasy: stisknuto = měkké koleno dbx OverEasy (komprese nastupuje postupně kolem prahu), vysunuto = tvrdé koleno – poměr z knobu Ratio platí přesně od prahu.",
+    "ratio": "Compression Ratio: poměr komprese od 1:1 (bez komprese) přes ∞:1 (limiter) až do oblasti INFINITY+ k −1:1 – tam výstup nad prahem s rostoucím vstupem klesá. Doprava = víc komprese, maximum přes 60 dB.",
+    "output_gain": "Output Gain: pevný výstupní zisk −20 až +20 dB, neovlivňuje práh. Doplň jím hlasitost ubranou kompresí; změna zisku se na měřidle stažení neukazuje.",
+    "display": "Display: přepíná horní měřidlo LEVEL (19 LED, 0 dB = +4 dBu) – stisknuto ukazuje vstup (INPUT), vysunuto výstup (OUTPUT). Spodní řada 12 LED vždy ukazuje stažení až 40 dB."
+   }
+  },
+  "drawmer.ds201": {
+   "source": "Drawmer DS201 Operator's Manual (© 2008), s. 3, 6–7, 13 (vintageking.com/cdn/shop/files/drawmer-ds201-manual.pdf)",
+   "controls": {
+    "stereo_link": "Stereo Link: spojí oba kanály pro stereo. Kanál 1 je master – jeho spouštěcí signál řídí obálky obou kanálů. Range ale dál platí pro každý kanál zvlášť.",
+    "ch1_lf": "L.F. (kanál 1): filtr klíčovacího signálu 25 Hz až 4 kHz – silně potlačí basy pod nastaveným kmitočtem, aby gate nespouštěly (např. u virblu přeslech kopáku). S H.F. tvoří pásmo, na které gate reaguje.",
+    "ch1_hf": "H.F. (kanál 1): filtr klíčovacího signálu 250 Hz až 35 kHz – potlačí výšky nad nastaveným kmitočtem (např. přeslech činelů). Filtry mění jen to, co gate „slyší“, ne výstup (kromě Key Listen).",
+    "ch1_key_listen": "Key Listen / Gate / Bypass (kanál 1): Key Listen = na výstupu slyšíš signál po filtrech (pro nastavení L.F./H.F.; tak jde přístroj použít i jen jako filtr), Gate = normální provoz, Bypass = vstup jde beze změny na výstup.",
+    "ch1_threshold": "Threshold (kanál 1): práh, nad kterým se gate otevře, od −50 dB až po „nekonečno“ (gate se neotevře). Nastav těsně nad úroveň šumu nebo přeslechu.",
+    "ch1_attack": "Attack (kanál 1): jak rychle se gate otevře, 10 µs až 1 s. Nejrychlejší nastavení nezařízne náběh rychlých transientů (bicí); pomalejší dá měkký nástup.",
+    "ch1_hold": "Hold (kanál 1): jak dlouho gate zůstane otevřený po poklesu signálu pod práh, 2 ms až 2 s.",
+    "ch1_decay": "Decay (kanál 1): jak rychle se gate po uplynutí Hold zavře, 2 ms až 4 s. Delší decay = přirozený dozvuk nástroje.",
+    "ch1_range": "Range (kanál 1): o kolik se signál ztlumí, když je gate zavřený, 0 až 90 dB. Menší range nechá trochu prostoru/přeslechu, 90 dB = úplné ticho. Platí pro každý kanál i při Stereo Link.",
+    "ch1_ext_int": "Ext / Int (kanál 1): Int = gate řídí dynamika vlastního signálu, Ext = gate řídí signál z key vstupu (jack vzadu) – např. basu spouští kopák.",
+    "ch1_gate_duck": "Gate / Duck (kanál 1): Gate = normální gate, Duck = obráceně – signál se ztlumí, když key překročí práh (např. hudba pod mluveným slovem; manuál zmiňuje i odstranění lupanců).",
+    "ch2_lf": "L.F. (kanál 2): filtr klíčovacího signálu 25 Hz až 4 kHz – silně potlačí basy pod nastaveným kmitočtem, aby gate nespouštěly (např. u virblu přeslech kopáku). S H.F. tvoří pásmo, na které gate reaguje.",
+    "ch2_hf": "H.F. (kanál 2): filtr klíčovacího signálu 250 Hz až 35 kHz – potlačí výšky nad nastaveným kmitočtem (např. přeslech činelů). Filtry mění jen to, co gate „slyší“, ne výstup (kromě Key Listen).",
+    "ch2_key_listen": "Key Listen / Gate / Bypass (kanál 2): Key Listen = na výstupu slyšíš signál po filtrech (pro nastavení L.F./H.F.; tak jde přístroj použít i jen jako filtr), Gate = normální provoz, Bypass = vstup jde beze změny na výstup.",
+    "ch2_threshold": "Threshold (kanál 2): práh, nad kterým se gate otevře, od −50 dB až po „nekonečno“ (gate se neotevře). Nastav těsně nad úroveň šumu nebo přeslechu.",
+    "ch2_attack": "Attack (kanál 2): jak rychle se gate otevře, 10 µs až 1 s. Nejrychlejší nastavení nezařízne náběh rychlých transientů (bicí); pomalejší dá měkký nástup.",
+    "ch2_hold": "Hold (kanál 2): jak dlouho gate zůstane otevřený po poklesu signálu pod práh, 2 ms až 2 s.",
+    "ch2_decay": "Decay (kanál 2): jak rychle se gate po uplynutí Hold zavře, 2 ms až 4 s. Delší decay = přirozený dozvuk nástroje.",
+    "ch2_range": "Range (kanál 2): o kolik se signál ztlumí, když je gate zavřený, 0 až 90 dB. Menší range nechá trochu prostoru/přeslechu, 90 dB = úplné ticho. Platí pro každý kanál i při Stereo Link.",
+    "ch2_ext_int": "Ext / Int (kanál 2): Int = gate řídí dynamika vlastního signálu, Ext = gate řídí signál z key vstupu (jack vzadu) – např. basu spouští kopák.",
+    "ch2_gate_duck": "Gate / Duck (kanál 2): Gate = normální gate, Duck = obráceně – signál se ztlumí, když key překročí práh (např. hudba pod mluveným slovem; manuál zmiňuje i odstranění lupanců)."
+   }
   }
  }
 }
