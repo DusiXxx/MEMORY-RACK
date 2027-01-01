@@ -1386,6 +1386,22 @@
     "ch2_pad": "Kanál 2 – Pad: útlum −20 dB mezi mikrofonem a vstupním transformátorem. Bez Padu snese vstup +6 dBu (40 Hz), s Padem +26 dBu.",
     "ch2_phase": "Kanál 2 – Phase: otočí fázi mikrofonního vstupu o 180°; DI vstup se nemění."
    }
+  },
+  "api.560": {
+   "source": "API 560 – brožura (www.apiaudio.com/docs/brochures/br560.pdf), specifikace (apiaudio.com/product/560-graphic-eq/), list 560 (www.barryrudolph.com/recall/manuals/br560.pdf)",
+   "controls": {
+    "band_31": "31 Hz: posuvník zdvihu/útlumu pásma 31 Hz (oktávová pásma), ±12 dB, plynule, ve středu aretace „klik“ = 0 dB. Proportional Q: při malém zdvihu je pásmo široké, při velkém užší. Zdvih a útlum mají stejný průběh, takže stejná poloha opačným směrem úpravu zruší. V okolí ±4 dB je jemnější rozlišení.",
+    "band_63": "63 Hz: posuvník zdvihu/útlumu pásma 63 Hz (oktávová pásma), ±12 dB, plynule, ve středu aretace „klik“ = 0 dB. Proportional Q: při malém zdvihu je pásmo široké, při velkém užší. Zdvih a útlum mají stejný průběh, takže stejná poloha opačným směrem úpravu zruší. V okolí ±4 dB je jemnější rozlišení.",
+    "band_125": "125 Hz: posuvník zdvihu/útlumu pásma 125 Hz (oktávová pásma), ±12 dB, plynule, ve středu aretace „klik“ = 0 dB. Proportional Q: při malém zdvihu je pásmo široké, při velkém užší. Zdvih a útlum mají stejný průběh, takže stejná poloha opačným směrem úpravu zruší. V okolí ±4 dB je jemnější rozlišení.",
+    "band_250": "250 Hz: posuvník zdvihu/útlumu pásma 250 Hz (oktávová pásma), ±12 dB, plynule, ve středu aretace „klik“ = 0 dB. Proportional Q: při malém zdvihu je pásmo široké, při velkém užší. Zdvih a útlum mají stejný průběh, takže stejná poloha opačným směrem úpravu zruší. V okolí ±4 dB je jemnější rozlišení.",
+    "band_500": "500 Hz: posuvník zdvihu/útlumu pásma 500 Hz (oktávová pásma), ±12 dB, plynule, ve středu aretace „klik“ = 0 dB. Proportional Q: při malém zdvihu je pásmo široké, při velkém užší. Zdvih a útlum mají stejný průběh, takže stejná poloha opačným směrem úpravu zruší. V okolí ±4 dB je jemnější rozlišení.",
+    "band_1k": "1 kHz: posuvník zdvihu/útlumu pásma 1 kHz (oktávová pásma), ±12 dB, plynule, ve středu aretace „klik“ = 0 dB. Proportional Q: při malém zdvihu je pásmo široké, při velkém užší. Zdvih a útlum mají stejný průběh, takže stejná poloha opačným směrem úpravu zruší. V okolí ±4 dB je jemnější rozlišení.",
+    "band_2k": "2 kHz: posuvník zdvihu/útlumu pásma 2 kHz (oktávová pásma), ±12 dB, plynule, ve středu aretace „klik“ = 0 dB. Proportional Q: při malém zdvihu je pásmo široké, při velkém užší. Zdvih a útlum mají stejný průběh, takže stejná poloha opačným směrem úpravu zruší. V okolí ±4 dB je jemnější rozlišení.",
+    "band_4k": "4 kHz: posuvník zdvihu/útlumu pásma 4 kHz (oktávová pásma), ±12 dB, plynule, ve středu aretace „klik“ = 0 dB. Proportional Q: při malém zdvihu je pásmo široké, při velkém užší. Zdvih a útlum mají stejný průběh, takže stejná poloha opačným směrem úpravu zruší. V okolí ±4 dB je jemnější rozlišení.",
+    "band_8k": "8 kHz: posuvník zdvihu/útlumu pásma 8 kHz (oktávová pásma), ±12 dB, plynule, ve středu aretace „klik“ = 0 dB. Proportional Q: při malém zdvihu je pásmo široké, při velkém užší. Zdvih a útlum mají stejný průběh, takže stejná poloha opačným směrem úpravu zruší. V okolí ±4 dB je jemnější rozlišení.",
+    "band_16k": "16 kHz: posuvník zdvihu/útlumu pásma 16 kHz (oktávová pásma), ±12 dB, plynule, ve středu aretace „klik“ = 0 dB. Proportional Q: při malém zdvihu je pásmo široké, při velkém užší. Zdvih a útlum mají stejný průběh, takže stejná poloha opačným směrem úpravu zruší. V okolí ±4 dB je jemnější rozlišení.",
+    "eq_in": "IN: tichý spínač zapnutí/vypnutí EQ (bypass); při zapnutí svítí LED IN. Na porovnání zvuku s EQ a bez něj."
+   }
   }
  }
 }

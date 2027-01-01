@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 72 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 73 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -732,6 +732,13 @@ int main (int argc, char** argv)
             v.pos = 4; CHECK (mp != nullptr && rm::entryText (*mp->find ("ch2_gain"), v) == "+60 dB");
             v.pos = 0; CHECK (mp != nullptr && rm::entryText (*mp->find ("ch1_gain_fine"), v) == "-10 dB");
             v.pos = 2; CHECK (mp != nullptr && rm::entryText (*mp->find ("ch1_impedance"), v) == juce::String::fromUTF8 ("2400 Ω"));
+        }
+        // beh 1. 1. 2027 01:16: API 560 (brozura + spec apiaudio.com), jen rucni zadani
+        {
+            auto* ap = rm::findProfile ("api.560");
+            CHECK (ap != nullptr && ! ap->layoutVerified && ap->sources.size() == 1 && rm::loadAsset (ap->image).isValid() && ap->controls.size() == 11);
+            CHECK (ap != nullptr && ap->find ("band_31") != nullptr && ap->find ("band_16k") != nullptr && ap->find ("eq_in") != nullptr);
+            CHECK (ap != nullptr && ap->find ("band_1k")->minLabel == "-12 dB" && ap->find ("band_1k")->maxLabel == "+12 dB" && ap->find ("band_63")->centreLabel == "0");
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -2055,6 +2062,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("tubetech.hlt2a"));
         e->browser.search.setText ("mp 2a", true); pump (10);
         CHECK (e->browser.visibleIds().contains ("tubetech.mp2a") && ! e->browser.visibleIds().contains ("tubetech.mp1a"));   // "mp" sedi i na Compressor (CL 2A)
+        e->browser.search.setText ("api 560", true); pump (10);
+        CHECK (e->browser.visibleIds().contains ("api.560"));
         e->browser.search.setText ("6176", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("ua.6176"));
         e->browser.search.setText ("wa73", true); pump (10);

@@ -731,6 +731,16 @@
    "status": "profil tubetech.mp2a hotový – běh 31. 12. 21:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Manuál MP 2A (Lydkraft ApS, 130530/130815), kopie manualsdir.com/manuals/742800/tube-tech-mp2a-microphone-preamplifier-and-di.html",
    "note": "2 kanály × 7 ovladačů (Gain, Fine, LF Cut, Impedance, +48V, Pad, Phase); volba DI a výška v U neověřeny."
+  },
+  {
+   "id": "api.560",
+   "manufacturer": "API",
+   "model": "560",
+   "kind": "eq",
+   "format": "500 series, 1 slot",
+   "status": "profil api.560 hotový – běh 1. 1. 2027 01:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Brožura www.apiaudio.com/docs/brochures/br560.pdf, specifikace apiaudio.com/product/560-graphic-eq/, list www.barryrudolph.com/recall/manuals/br560.pdf",
+   "note": "11 ovladačů: 10 posuvníků ±12 dB (31 Hz–16 kHz) + IN; recall sheet setup560.pdf nenačten – pořadí posuvníků neověřeno."
   }
  ]
 }

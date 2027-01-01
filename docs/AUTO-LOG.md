@@ -2,6 +2,15 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2027-01-01 01:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** API 560 (`api.560`, 10pásmový grafický EQ, 500 series, 1 slot, 11 ovladačů): posuvníky 31 / 63 / 125 / 250 / 500 Hz / 1 / 2 / 4 / 8 / 16 kHz, každý ±12 dB plynule se středovou aretací 0 (Proportional Q, 12 dB/okt při plném zdvihu, jemnější rozlišení v pásmu ±4 dB), tichý spínač IN/OUT s LED IN. Posuvníky uloženy jako plynulý ovladač −12…+12 dB. Zdroj: brožura www.apiaudio.com/docs/brochures/br560.pdf, specifikace apiaudio.com/product/560-graphic-eq/, list „560 Ten Band Graphic Equalizer“ (kopie www.barryrudolph.com/recall/manuals/br560.pdf).
+- **openQuestions:** pořadí a orientace posuvníků a potisk stupnice v textu nejsou (recall sheet apiaudio.com/docs/files/setup560.pdf načíst nešlo – oprávnění); nejnižší pásmo 31 Hz × jednou 32 Hz v listu.
+- Builder `Tools/build_gear_2027_01_01.py`, nápovědy ke všem 11 ovladačům, Data/hardware_db.json (nová položka api.560), testy v Tests.cpp (profilů 72 → 73, rozsahy pásem, hledání „api 560“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: nezkoušeno (domény blokované podle minulých běhů).
+- Celý běh testů: 26325 kontrol OK, 0 selhalo (předchozí záznam 26176; zahrnuje i nové kontroly); nápověda 1057/1057 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: API 525 / 512v, Tube-Tech SSA 2A, recall sheet 560 (pořadí posuvníků); ladění čtení, až bude Mac připojený.
+
 ## 2026-12-31 21:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Tube-Tech HLT 2A (`tubetech.hlt2a`, stereo elektronkový EQ 19" 2U, 12 ovladačů): Low Cut Off/18/25/40/60/85 Hz (6 dB/okt), Low Shelf 18/37/80/180/370/800 Hz + Gain ±12 dB + In, T-filtr (tilt) 0,5/1/2 kHz + Gain +4/−7 dB, High Cut 12/15/18/20/25 kHz/Off (6 dB/okt), T-Filter/High Cut In, High Shelf 1/2/5/10/15/22 kHz + Gain ±12 dB + In, Bypass. Zdroj: manuál HLT 2A (Lydkraft ApS), s. 1–3, 5, kopie r2.gear4music.com/media/37/373655/download_373655.pdf.
 - **Nový přístroj (jen ruční zadání):** Tube-Tech MP 2A (`tubetech.mp2a`, 2kanálový elektronkový mic pre + DI, 2 × 7 = 14 ovladačů): Gain +20 až +60 dB po 10 dB, Fine −10 až +10 dB po 2 dB, LF Cut Off/20 Hz (12 dB/okt)/40 Hz (6 dB/okt), Impedance 600/1200/2400 Ω, +48V, Pad −20 dB, Phase. Zdroj: manuál MP 2A (Lydkraft ApS, zápatí 130530/130815), s. 1–2, kopie manualsdir.com/manuals/742800/tube-tech-mp2a-microphone-preamplifier-and-di.html.
