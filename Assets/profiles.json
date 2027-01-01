@@ -29727,6 +29727,283 @@
      }
     }
    ]
+  },
+  {
+   "id": "api.525",
+   "name": "API 525",
+   "manufacturer": "API",
+   "formFactor": "500 series, 1 slot",
+   "slots500": 1,
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 450,
+   "h": 2300,
+   "image": "api525.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle materiálů API, rozmístění orientační – z fotky se nečte. VU metr stažení se neukládá.",
+   "sources": [
+    "API 525 – produktová stránka „525 Compressor“ s popisem a specifikacemi (apiaudio.com/product/525-compressor/), brožura (www.apiaudio.com/docs/brochures/br525.pdf) a list „525 Discrete Compressor“ s popisem ovladačů (kopie www.barryrudolph.com/recall/manuals/br525.pdf), čteno 1. 1. 2027"
+   ],
+   "openQuestions": [
+    "Rozmístění prvků a potisk panelu nejsou v textu materiálů API. Pošli fotku zepředu.",
+    "Release: popis v textu „0.1s, 0.5s, 1.5s, & 2.0s“ × spec. tabulka a list „0.1, 0.5, 2.0, 2.5 s“ (uloženo podle spec. a listu); list u „1 In“ uvádí .05 s (zřejmě překlep).",
+    "Brožura mluví o jednom „compression/limit switch“, list o dvou spínačích Compression a Limit – uloženo jako dva spínače; co platí, když nejsou zapnuté oba/žádný, materiály neuvádějí.",
+    "Rozsahy Input, Output a Ceiling v dB materiály neuvádějí (jen max. stažení 25 dB, attack pevně 15 µs).",
+    "Starší list a dnešní stránka se liší ve specifikacích (vstupní impedance >30k × 60k Ω, výstupní 100 × 75 Ω)."
+   ],
+   "controls": [
+    {
+     "id": "input",
+     "name": "Input",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Input: nastavuje práh (threshold) kompresoru (list 525). Rozsah v dB materiály neuvádějí.",
+     "x": 225.0,
+     "y": 560,
+     "r": 60,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "output",
+     "name": "Output",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Output: výstupní úroveň / make-up gain (list 525). Rozsah v dB materiály neuvádějí.",
+     "x": 225.0,
+     "y": 860,
+     "r": 60,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ceiling",
+     "name": "Ceiling",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "Ceiling: funguje jako současné otočení Input i Output stejným směrem (list 525). Rozsah materiály neuvádějí.",
+     "x": 225.0,
+     "y": 1160,
+     "r": 60,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "rel_1",
+     "name": "REL 1",
+     "group": "Release",
+     "type": "button",
+     "note": "Spínač Release 1. Release se volí dvěma spínači: oba vypnuté 0,1 s, 1 zapnutý 0,5 s, 2 zapnutý 2,0 s, 1 i 2 zapnuté 2,5 s (spec. apiaudio.com; list uvádí u „1 In“ překlep .05 s).",
+     "verified": false,
+     "x": 140,
+     "y": 1440.0,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        140,
+        1440.0
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "rel_2",
+     "name": "REL 2",
+     "group": "Release",
+     "type": "button",
+     "note": "Spínač Release 2 – viz Release 1 (0,1 / 0,5 / 2,0 / 2,5 s).",
+     "verified": false,
+     "x": 310,
+     "y": 1440.0,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        310,
+        1440.0
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "compression",
+     "name": "COMP",
+     "group": "Switches",
+     "type": "button",
+     "note": "Compression: poměr 2:1 (list 525, spec. „Slopes: Compression 2:1“).",
+     "verified": false,
+     "x": 140,
+     "y": 1605.0,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        140,
+        1605.0
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "limit",
+     "name": "LIMIT",
+     "group": "Switches",
+     "type": "button",
+     "note": "Limit: poměr 20:1 (list 525, spec. „Limit 20:1“).",
+     "verified": false,
+     "x": 310,
+     "y": 1605.0,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        310,
+        1605.0
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "off",
+     "name": "OFF",
+     "group": "Switches",
+     "type": "button",
+     "note": "OFF: vypne stahování zisku, přístroj zůstává v cestě signálu (list 525).",
+     "verified": false,
+     "x": 140,
+     "y": 1770.0,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        140,
+        1770.0
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "ds",
+     "name": "D-S",
+     "group": "Switches",
+     "type": "button",
+     "note": "D-S: de-esser, potlačí sykavky (list 525, „De-Ess function“).",
+     "verified": false,
+     "x": 310,
+     "y": 1770.0,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        310,
+        1770.0
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "bypass",
+     "name": "BYP",
+     "group": "Switches",
+     "type": "button",
+     "note": "Bypass: přemostění relé (hardwire), přemostí i při výpadku napájení (list 525).",
+     "verified": false,
+     "x": 140,
+     "y": 1935.0,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        140,
+        1935.0
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#ff3b2a",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    }
+   ]
   }
  ]
 }

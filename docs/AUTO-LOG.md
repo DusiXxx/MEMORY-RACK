@@ -2,6 +2,16 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2027-01-01 03:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** API 525 (`api.525`, kompresor/limiter, 500 series, 1 slot, 10 ovladačů): Input (práh), Output (make-up), Ceiling (Input i Output najednou), Release 1 a 2 (oba vyp. 0,1 s / 1 = 0,5 s / 2 = 2,0 s / 1+2 = 2,5 s), Compression 2:1, Limit 20:1, OFF (bez stahování, signál prochází), D-S (de-esser), Bypass (relé). Attack pevně 15 µs, max. stažení 25 dB; VU stažení se neukládá. Zdroj: stránka apiaudio.com/product/525-compressor/ (spec. tabulka), brožura www.apiaudio.com/docs/brochures/br525.pdf, list „525 Discrete Compressor“ (kopie www.barryrudolph.com/recall/manuals/br525.pdf).
+- **openQuestions:** release v popisu 0,1/0,5/1,5/2,0 s × spec. a list 0,1/0,5/2,0/2,5 s (uloženo podle spec.); jeden „compression/limit switch“ (brožura) × dva spínače (list); rozsahy knobů v dB neuvedeny; rozmístění neuvedeno.
+- **Odloženo:** API 512v – oficiální manuál apiaudio.com/docs/manuals/512v_user_2021-04-29.pdf se nepodařilo načíst (oprávnění), samotná produktová stránka nestačí na přesné popisky.
+- Builder `Tools/build_gear_2027_01_01b.py`, nápovědy ke všem 10 ovladačům, Data/hardware_db.json (api.525), testy v Tests.cpp (profilů 73 → 74, ovladače, hledání „api 525“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: nezkoušeno (domény blokované podle minulých běhů).
+- Celý běh testů: 26452 kontrol OK, 0 selhalo (předchozí záznam 26325; zahrnuje i nové kontroly); nápověda 1067/1067 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: API 512v (až půjde manuál), API 550A/B verze 500 hotové – zvážit Tube-Tech SSA 2A, recall sheet 560; ladění čtení, až bude Mac připojený.
+
 ## 2027-01-01 01:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** API 560 (`api.560`, 10pásmový grafický EQ, 500 series, 1 slot, 11 ovladačů): posuvníky 31 / 63 / 125 / 250 / 500 Hz / 1 / 2 / 4 / 8 / 16 kHz, každý ±12 dB plynule se středovou aretací 0 (Proportional Q, 12 dB/okt při plném zdvihu, jemnější rozlišení v pásmu ±4 dB), tichý spínač IN/OUT s LED IN. Posuvníky uloženy jako plynulý ovladač −12…+12 dB. Zdroj: brožura www.apiaudio.com/docs/brochures/br560.pdf, specifikace apiaudio.com/product/560-graphic-eq/, list „560 Ten Band Graphic Equalizer“ (kopie www.barryrudolph.com/recall/manuals/br560.pdf).
 - **openQuestions:** pořadí a orientace posuvníků a potisk stupnice v textu nejsou (recall sheet apiaudio.com/docs/files/setup560.pdf načíst nešlo – oprávnění); nejnižší pásmo 31 Hz × jednou 32 Hz v listu.

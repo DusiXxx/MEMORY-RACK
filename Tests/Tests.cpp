@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 73 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 74 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -739,6 +739,14 @@ int main (int argc, char** argv)
             CHECK (ap != nullptr && ! ap->layoutVerified && ap->sources.size() == 1 && rm::loadAsset (ap->image).isValid() && ap->controls.size() == 11);
             CHECK (ap != nullptr && ap->find ("band_31") != nullptr && ap->find ("band_16k") != nullptr && ap->find ("eq_in") != nullptr);
             CHECK (ap != nullptr && ap->find ("band_1k")->minLabel == "-12 dB" && ap->find ("band_1k")->maxLabel == "+12 dB" && ap->find ("band_63")->centreLabel == "0");
+        }
+        // beh 1. 1. 2027 03:16: API 525 (stranka + list apiaudio.com), jen rucni zadani
+        {
+            auto* ac = rm::findProfile ("api.525");
+            CHECK (ac != nullptr && ! ac->layoutVerified && ac->sources.size() == 1 && rm::loadAsset (ac->image).isValid() && ac->controls.size() == 10);
+            CHECK (ac != nullptr && ac->find ("input") != nullptr && ac->find ("output") != nullptr && ac->find ("ceiling") != nullptr);
+            CHECK (ac != nullptr && ac->find ("rel_1") != nullptr && ac->find ("rel_2") != nullptr && ac->find ("limit") != nullptr && ac->find ("ds") != nullptr && ac->find ("bypass") != nullptr);
+            CHECK (ac != nullptr && ac->openQuestions.size() >= 3);
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -2064,6 +2072,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().contains ("tubetech.mp2a") && ! e->browser.visibleIds().contains ("tubetech.mp1a"));   // "mp" sedi i na Compressor (CL 2A)
         e->browser.search.setText ("api 560", true); pump (10);
         CHECK (e->browser.visibleIds().contains ("api.560"));
+        e->browser.search.setText ("api 525", true); pump (10);
+        CHECK (e->browser.visibleIds().contains ("api.525") && ! e->browser.visibleIds().contains ("api.560"));
         e->browser.search.setText ("6176", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("ua.6176"));
         e->browser.search.setText ("wa73", true); pump (10);

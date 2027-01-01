@@ -741,6 +741,16 @@
    "status": "profil api.560 hotový – běh 1. 1. 2027 01:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Brožura www.apiaudio.com/docs/brochures/br560.pdf, specifikace apiaudio.com/product/560-graphic-eq/, list www.barryrudolph.com/recall/manuals/br560.pdf",
    "note": "11 ovladačů: 10 posuvníků ±12 dB (31 Hz–16 kHz) + IN; recall sheet setup560.pdf nenačten – pořadí posuvníků neověřeno."
+  },
+  {
+   "id": "api.525",
+   "manufacturer": "API",
+   "model": "525",
+   "kind": "compressor",
+   "format": "500 series, 1 slot",
+   "status": "profil api.525 hotový – běh 1. 1. 2027 03:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Stránka apiaudio.com/product/525-compressor/, brožura www.apiaudio.com/docs/brochures/br525.pdf, list www.barryrudolph.com/recall/manuals/br525.pdf",
+   "note": "10 ovladačů: Input, Output, Ceiling, Release 1/2, Compression 2:1, Limit 20:1, OFF, D-S, Bypass; VU stažení se neukládá; rozsahy knobů v dB neuvedeny."
   }
  ]
 }

@@ -1402,6 +1402,21 @@
     "band_16k": "16 kHz: posuvník zdvihu/útlumu pásma 16 kHz (oktávová pásma), ±12 dB, plynule, ve středu aretace „klik“ = 0 dB. Proportional Q: při malém zdvihu je pásmo široké, při velkém užší. Zdvih a útlum mají stejný průběh, takže stejná poloha opačným směrem úpravu zruší. V okolí ±4 dB je jemnější rozlišení.",
     "eq_in": "IN: tichý spínač zapnutí/vypnutí EQ (bypass); při zapnutí svítí LED IN. Na porovnání zvuku s EQ a bez něj."
    }
+  },
+  "api.525": {
+   "source": "API 525 – stránka apiaudio.com/product/525-compressor/, brožura www.apiaudio.com/docs/brochures/br525.pdf, list 525 (www.barryrudolph.com/recall/manuals/br525.pdf)",
+   "controls": {
+    "input": "Input: nastavuje práh (threshold) – čím víc, tím dřív kompresor začne stahovat. Stažení ukazuje VU metr (max. 25 dB). Rozsah v dB manuál neuvádí. Attack je pevný, velmi rychlý (15 µs), volit se nedá.",
+    "output": "Output: výstupní úroveň (make-up gain) – dorovná hlasitost po stažení. Rozsah v dB manuál neuvádí.",
+    "ceiling": "Ceiling: jedním knobem posouvá zároveň práh (Input) i výstup (Output) – jako byste otočili oběma najednou stejným směrem. Tip: rychlé doladění míry komprese bez velké změny hlasitosti.",
+    "rel_1": "Release 1: jeden ze dvou spínačů doby uvolnění. Oba vypnuté 0,1 s, jen 1 = 0,5 s, jen 2 = 2,0 s, 1 i 2 = 2,5 s. Release navíc závisí na kmitočtu: výšky/plné pásmo se uvolňují rychleji než samotné basy.",
+    "rel_2": "Release 2: druhý spínač doby uvolnění. Oba vypnuté 0,1 s, jen 1 = 0,5 s, jen 2 = 2,0 s, 1 i 2 = 2,5 s.",
+    "compression": "Compression: režim komprese s poměrem 2:1 – jemnější zhutnění.",
+    "limit": "Limit: režim limiteru s poměrem 20:1 – tvrdé hlídání špiček.",
+    "off": "OFF: vypne stahování zisku, ale signál dál prochází obvody přístroje (i Output). Na porovnání zvuku bez komprese.",
+    "ds": "D-S: de-esser – potlačí sykavky („s“) v signálu, typicky u zpěvu.",
+    "bypass": "Bypass: přemostí celý 525 relé (hardwire); přemostí se i při výpadku napájení."
+   }
   }
  }
 }
