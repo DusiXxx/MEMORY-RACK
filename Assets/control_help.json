@@ -1417,6 +1417,26 @@
     "ds": "D-S: de-esser – potlačí sykavky („s“) v signálu, typicky u zpěvu.",
     "bypass": "Bypass: přemostí celý 525 relé (hardwire); přemostí se i při výpadku napájení."
    }
+  },
+  "ssl.uveq500": {
+   "source": "SSL UltraViolet User Guide V2.0 (www.solidstatelogic.com/assets/uploads/downloads/500_UltraViolet_User_Guide.pdf), stránka solidstatelogic.com/products/uv-eq",
+   "controls": {
+    "hpf": "HPF: stereo horní propust 18 dB/okt. Polohy OFF / 30 / 40 / 50 Hz; OFF filtr úplně vyřadí z cesty. Tip: 30–50 Hz na uklizení sub-basu na sběrnici.",
+    "trim": "TRIM: výstupní úroveň pro oba kanály, ±12 dB, aretace 0 dB ve 12 hodin. Dorovná hlasitost po ekvalizaci.",
+    "hmf_focus": "FOCUS (HMF): tlačítko, které zúží nastavené Q a rozšíří rozsah zisku pásma HMF nad normálních ±9 dB (stránka SSL: až ±18 dB). Na přesné zásahy do úzkého pásma.",
+    "hmf_gain": "HMF GAIN: zdvih/útlum horního středu ±9 dB (s Focus víc), aretace 0 dB.",
+    "hmf_freq": "HMF FREQ: plynule laditelný kmitočet horního středu 600 Hz – 9 kHz (stránka SSL uvádí 400 Hz – 9 kHz).",
+    "hmf_q": "HMF Q: šířka pásma horního středu, plynule. Číselný rozsah manuál neuvádí. Focus ji ještě zúží.",
+    "lmf_focus": "FOCUS (LMF): tlačítko, které zúží nastavené Q a rozšíří rozsah zisku pásma LMF nad normálních ±9 dB (stránka SSL: až ±18 dB).",
+    "lmf_gain": "LMF GAIN: zdvih/útlum dolního středu ±9 dB (s Focus víc), aretace 0 dB.",
+    "lmf_freq": "LMF FREQ: plynule laditelný kmitočet dolního středu 100 Hz – 1,1 kHz.",
+    "lmf_q": "LMF Q: šířka pásma dolního středu, plynule. Číselný rozsah manuál neuvádí. Focus ji ještě zúží.",
+    "eq_in": "IN: zapne/vypne celý modul (levý i pravý kanál současně). Když je zapnutý, svítí fialová LED u nápisu ULTRAVIOLET. Na porovnání s/bez EQ.",
+    "lf_freq": "LF FREQ: kmitočet basového shelfu, 4 polohy 30 / 50 / 70 / 90 Hz.",
+    "lf_gain": "LF GAIN: zdvih/útlum basového shelfu ±9 dB, aretace 0 dB ve 12 hodin.",
+    "hf_freq": "HF FREQ: kmitočet výškového shelfu, 4 polohy 8 / 12 / 16 / 20 kHz.",
+    "hf_gain": "HF GAIN: zdvih/útlum výškového shelfu ±9 dB, aretace 0 dB ve 12 hodin."
+   }
   }
  }
 }

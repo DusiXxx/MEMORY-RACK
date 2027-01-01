@@ -30004,6 +30004,375 @@
      }
     }
    ]
+  },
+  {
+   "id": "ssl.uveq500",
+   "name": "SSL UltraViolet Stereo EQ (500)",
+   "manufacturer": "Solid State Logic",
+   "formFactor": "500 series, 1 slot",
+   "slots500": 1,
+   "kind": "eq",
+   "category": "mixing",
+   "w": 450,
+   "h": 2300,
+   "image": "ssluveq.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a rozsahy podle User Guide SSL, rozmístění orientační – z fotky se nečte.",
+   "sources": [
+    "SSL – User Guide „UltraViolet Stereo Equaliser Module for 500 Series Racks“ (SSL Part 82BPHM01B, Revision V2.0, December 2022), s. 4 a 6 (www.solidstatelogic.com/assets/uploads/downloads/500_UltraViolet_User_Guide.pdf); produktová stránka UV EQ, Tech spec (solidstatelogic.com/products/uv-eq), čteno 1. 1. 2027"
+   ],
+   "openQuestions": [
+    "Rozmístění prvků: guide má jen ilustraci bez textového popisu, pořadí v kresbě je podle pořadí popisků v ilustraci a nemusí sedět. Pošli fotku zepředu.",
+    "Šířka modulu ve slotech 500 není v guide ani na stránce uvedena (uloženo 1 slot).",
+    "HMF: guide 600 Hz – 9 kHz (revize V2.0 „Correct HMF“) × stránka 400 Hz – 9 kHz – uloženo podle guide.",
+    "Q u HMF a LMF: číselný rozsah ani stupnice nejsou v textu uvedeny; Focus: hodnota zúžení Q neuvedena, zisk ±18 dB jen podle stránky.",
+    "Modul je stereo s jednou sadou ovladačů pro L i P (guide: IN přepíná oba kanály současně)."
+   ],
+   "controls": [
+    {
+     "id": "hpf",
+     "name": "HPF",
+     "group": "HPF / Trim",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "OFF",
+      "30 Hz",
+      "40 Hz",
+      "50 Hz"
+     ],
+     "verified": false,
+     "note": "HPF: stereo filtr 18 dB/okt, OFF / 30 / 40 / 50 Hz; OFF filtr úplně vyřadí (guide s. 6).",
+     "x": 130,
+     "y": 300,
+     "r": 40,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "trim",
+     "name": "Trim",
+     "group": "HPF / Trim",
+     "type": "knob",
+     "minLabel": "-12 dB",
+     "maxLabel": "+12 dB",
+     "verified": false,
+     "note": "TRIM: stereo výstupní trim ±12 dB, aretace 0 dB ve 12 h (guide s. 6).",
+     "x": 320,
+     "y": 300,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "hmf_focus",
+     "name": "HMF Focus",
+     "group": "HMF",
+     "type": "button",
+     "note": "FOCUS (HMF): zúží nastavené Q a rozšíří rozsah zisku nad ±9 dB (guide s. 6; stránka: až ±18 dB).",
+     "verified": false,
+     "x": 130,
+     "y": 500,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        130,
+        500
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#9b6cff",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "hmf_gain",
+     "name": "HMF Gain",
+     "group": "HMF",
+     "type": "knob",
+     "minLabel": "-9 dB",
+     "maxLabel": "+9 dB",
+     "verified": false,
+     "note": "HMF GAIN: ±9 dB, aretace 0 dB (guide s. 6).",
+     "x": 320,
+     "y": 520,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "hmf_freq",
+     "name": "HMF Freq",
+     "group": "HMF",
+     "type": "knob",
+     "minLabel": "0.6 kHz",
+     "maxLabel": "9 kHz",
+     "verified": false,
+     "note": "HMF FREQ: plynule 600 Hz – 9 kHz (guide s. 6; stránka uvádí 400 Hz – 9 kHz).",
+     "x": 130,
+     "y": 720,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "hmf_q",
+     "name": "HMF Q",
+     "group": "HMF",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "HMF Q: proměnné Q; číselný rozsah guide neuvádí (s. 6).",
+     "x": 320,
+     "y": 720,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "lmf_focus",
+     "name": "LMF Focus",
+     "group": "LMF",
+     "type": "button",
+     "note": "FOCUS (LMF): zúží nastavené Q a rozšíří rozsah zisku nad ±9 dB (guide s. 6; stránka: až ±18 dB).",
+     "verified": false,
+     "x": 130,
+     "y": 940,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        130,
+        940
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#9b6cff",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "lmf_gain",
+     "name": "LMF Gain",
+     "group": "LMF",
+     "type": "knob",
+     "minLabel": "-9 dB",
+     "maxLabel": "+9 dB",
+     "verified": false,
+     "note": "LMF GAIN: ±9 dB, aretace 0 dB (guide s. 6).",
+     "x": 320,
+     "y": 960,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "lmf_freq",
+     "name": "LMF Freq",
+     "group": "LMF",
+     "type": "knob",
+     "minLabel": "0.1 kHz",
+     "maxLabel": "1.1 kHz",
+     "verified": false,
+     "note": "LMF FREQ: plynule 100 Hz – 1,1 kHz (guide s. 6).",
+     "x": 130,
+     "y": 1160,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "lmf_q",
+     "name": "LMF Q",
+     "group": "LMF",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "LMF Q: proměnné Q; číselný rozsah guide neuvádí (s. 6).",
+     "x": 320,
+     "y": 1160,
+     "r": 40,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "eq_in",
+     "name": "In",
+     "group": "Bypass",
+     "type": "button",
+     "note": "IN: zapíná/vypíná celý modul pro L i P současně; svítí fialová LED u nápisu ULTRAVIOLET (guide s. 4).",
+     "verified": false,
+     "x": 225.0,
+     "y": 1380,
+     "r": 30,
+     "draw": {
+      "kind": "vbuttons",
+      "points": [
+       [
+        225.0,
+        1380
+       ]
+      ],
+      "w": 60,
+      "h": 44,
+      "colour": "#9b6cff",
+      "map": [
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "id": "lf_freq",
+     "name": "LF Freq",
+     "group": "LF",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "30 Hz",
+      "50 Hz",
+      "70 Hz",
+      "90 Hz"
+     ],
+     "verified": false,
+     "note": "LF shelf: 30 / 50 / 70 / 90 Hz, stupňový (guide s. 4).",
+     "x": 130,
+     "y": 1620,
+     "r": 40,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "lf_gain",
+     "name": "LF Gain",
+     "group": "LF",
+     "type": "knob",
+     "minLabel": "-9 dB",
+     "maxLabel": "+9 dB",
+     "verified": false,
+     "note": "LF GAIN: ±9 dB, aretace 0 dB ve 12 h (guide s. 4).",
+     "x": 320,
+     "y": 1620,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "hf_freq",
+     "name": "HF Freq",
+     "group": "HF",
+     "type": "stepped",
+     "steps": 4,
+     "options": [
+      "8 kHz",
+      "12 kHz",
+      "16 kHz",
+      "20 kHz"
+     ],
+     "verified": false,
+     "note": "HF shelf: 8 / 12 / 16 / 20 kHz, stupňový (guide s. 4).",
+     "x": 130,
+     "y": 1880,
+     "r": 40,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "hf_gain",
+     "name": "HF Gain",
+     "group": "HF",
+     "type": "knob",
+     "minLabel": "-9 dB",
+     "maxLabel": "+9 dB",
+     "verified": false,
+     "note": "HF GAIN: ±9 dB, aretace 0 dB ve 12 h (guide s. 4).",
+     "x": 320,
+     "y": 1880,
+     "r": 44,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    }
+   ]
   }
  ]
 }

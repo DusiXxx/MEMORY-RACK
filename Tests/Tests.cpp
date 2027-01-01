@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 74 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 75 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -747,6 +747,17 @@ int main (int argc, char** argv)
             CHECK (ac != nullptr && ac->find ("input") != nullptr && ac->find ("output") != nullptr && ac->find ("ceiling") != nullptr);
             CHECK (ac != nullptr && ac->find ("rel_1") != nullptr && ac->find ("rel_2") != nullptr && ac->find ("limit") != nullptr && ac->find ("ds") != nullptr && ac->find ("bypass") != nullptr);
             CHECK (ac != nullptr && ac->openQuestions.size() >= 3);
+        }
+        // beh 1. 1. 2027 05:16: SSL UltraViolet Stereo EQ 500 (User Guide V2.0 + stranka SSL), jen rucni zadani
+        {
+            auto* uv = rm::findProfile ("ssl.uveq500");
+            CHECK (uv != nullptr && ! uv->layoutVerified && uv->sources.size() == 1 && rm::loadAsset (uv->image).isValid() && uv->controls.size() == 15);
+            CHECK (uv != nullptr && uv->find ("hpf")->steps == 4 && uv->find ("lf_freq")->steps == 4 && uv->find ("hf_freq")->steps == 4);
+            CHECK (uv != nullptr && uv->find ("trim")->maxLabel == "+12 dB" && uv->find ("lmf_gain")->minLabel == "-9 dB" && uv->find ("hmf_freq")->maxLabel == "9 kHz");
+            rm::ControlValue v; v.known = true; v.pos = 0;
+            CHECK (uv != nullptr && rm::entryText (*uv->find ("hpf"), v) == "OFF");
+            v.pos = 3; CHECK (uv != nullptr && rm::entryText (*uv->find ("hf_freq"), v) == "20 kHz");
+            v.pos = 1; CHECK (uv != nullptr && rm::entryText (*uv->find ("lf_freq"), v) == "50 Hz");
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -2074,6 +2085,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().contains ("api.560"));
         e->browser.search.setText ("api 525", true); pump (10);
         CHECK (e->browser.visibleIds().contains ("api.525") && ! e->browser.visibleIds().contains ("api.560"));
+        e->browser.search.setText ("ultraviolet", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("ssl.uveq500"));
         e->browser.search.setText ("6176", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("ua.6176"));
         e->browser.search.setText ("wa73", true); pump (10);

@@ -2,6 +2,16 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2027-01-01 05:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** SSL UltraViolet Stereo EQ 500 (`ssl.uveq500`, stereo EQ, 15 ovladačů): HPF OFF/30/40/50 Hz (18 dB/okt), Trim ±12 dB, HMF Freq 600 Hz–9 kHz + Q + Gain ±9 dB + Focus, LMF Freq 100 Hz–1,1 kHz + Q + Gain ±9 dB + Focus, IN (oba kanály, fialová LED), LF 30/50/70/90 Hz + Gain ±9 dB, HF 8/12/16/20 kHz + Gain ±9 dB. Zdroj: User Guide SSL Part 82BPHM01B, Rev. V2.0 (prosinec 2022), s. 4 a 6 – www.solidstatelogic.com/assets/uploads/downloads/500_UltraViolet_User_Guide.pdf; stránka solidstatelogic.com/products/uv-eq.
+- **openQuestions:** rozmístění (ilustrace bez textu), šířka ve slotech neuvedena (uloženo 1), HMF 600 Hz (guide) × 400 Hz (stránka), rozsah Q a zúžení Focus neuvedeny (Focus ±18 dB jen stránka).
+- **Zkoumáno a odloženo:** SSL 500 G Comp (Bus Compressor) – guide V2.0 (2020) i starší 82BPDM02A (2014) neuvádějí polohy Attack/Ratio/Release ani rozsahy Threshold/Make-up; recall sheet (…/500-mods/Bus-Compressor_500-Module-Recall-Sheet.pdf) načíst nešlo (oprávnění). SSL B-Dyn 500 – guide V2.1 neuvádí rozsahy Thresh/Range, mezipolohy Release kompresoru ani typ HPF. Tube-Tech SSA 2A – manuál (3 s.) nepopisuje čelní panel.
+- Builder `Tools/build_gear_2027_01_01c.py`, nápovědy ke všem 15 ovladačům, Data/hardware_db.json (ssl.uveq500), testy v Tests.cpp (profilů 74 → 75, polohy HPF/LF/HF, rozsahy, hledání „ultraviolet“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: nezkoušeno (domény blokované podle minulých běhů).
+- Celý běh testů: 26719 kontrol OK, 0 selhalo (předchozí záznam 26452; zahrnuje i nové kontroly); nápověda 1082/1082 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: SSL G Comp 500 a B-Dyn 500, až půjde recall sheet; API 512v; ladění čtení, až bude Mac připojený.
+
 ## 2027-01-01 03:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** API 525 (`api.525`, kompresor/limiter, 500 series, 1 slot, 10 ovladačů): Input (práh), Output (make-up), Ceiling (Input i Output najednou), Release 1 a 2 (oba vyp. 0,1 s / 1 = 0,5 s / 2 = 2,0 s / 1+2 = 2,5 s), Compression 2:1, Limit 20:1, OFF (bez stahování, signál prochází), D-S (de-esser), Bypass (relé). Attack pevně 15 µs, max. stažení 25 dB; VU stažení se neukládá. Zdroj: stránka apiaudio.com/product/525-compressor/ (spec. tabulka), brožura www.apiaudio.com/docs/brochures/br525.pdf, list „525 Discrete Compressor“ (kopie www.barryrudolph.com/recall/manuals/br525.pdf).
 - **openQuestions:** release v popisu 0,1/0,5/1,5/2,0 s × spec. a list 0,1/0,5/2,0/2,5 s (uloženo podle spec.); jeden „compression/limit switch“ (brožura) × dva spínače (list); rozsahy knobů v dB neuvedeny; rozmístění neuvedeno.
