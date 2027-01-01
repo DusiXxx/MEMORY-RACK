@@ -881,6 +881,26 @@
    "status": "profil drawmer.1970 hotový – běh 1. 1. 2027 19:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Drawmer 1970 Operator's Manual (© 2019), kopie u prodejce vintageking.com/cdn/shop/files/drawmer-1970-manual.pdf",
    "note": "dvoukanálový FET kompresor + předzesilovač + nástrojový vstup, 37 ovladačů; rozsah výstupního Gain neuveden."
+  },
+  {
+   "id": "drawmer.1971",
+   "manufacturer": "Drawmer",
+   "model": "1971",
+   "kind": "eq",
+   "format": "19\" 2U",
+   "status": "profil drawmer.1971 hotový – běh 1. 1. 2027 21:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Drawmer 1971 Operator's Manual (© 2024), kopie u prodejce api.meleven.de/out/sea/6d.f0.87.1971manualen.PDF",
+   "note": "dvoukanálový 4pásmový parametrický EQ s Crush v každém pásmu, 54 ovladačů; zdvojení po kanálech odvozené (openQuestions)."
+  },
+  {
+   "id": "drawmer.1977",
+   "manufacturer": "Drawmer",
+   "model": "1977",
+   "kind": "preamp",
+   "format": "19\" 2U",
+   "status": "profil drawmer.1977 hotový – běh 1. 1. 2027 21:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Drawmer 1977 Operator's Manual (© 2023), kopie u distributora www.soundhouse.co.jp/download/drawmer/1977operatorsmanual.pdf",
+   "note": "jednokanálový channel strip (předzesilovač, 3pásmový EQ, FET kompresor, saturace), 32 ovladačů."
   }
  ]
 }

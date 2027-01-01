@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 87 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 89 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -860,6 +860,22 @@ int main (int argc, char** argv)
             CHECK (f0 != nullptr && f0->find ("ch1_select")->options.size() == 6 && f0->find ("ch2_select")->options[5] == "Instrument" && f0->find ("ch1_mic_gain")->options.size() == 12);
             CHECK (f0 != nullptr && f0->find ("ch1_threshold")->minLabel == "-40 dB" && f0->find ("ch2_ratio")->maxLabel == "10:1" && f0->find ("ch1_attack")->minLabel == "0.2 ms" && f0->find ("ch2_release")->maxLabel == "3.5 s");
             CHECK (f0 != nullptr && f0->find ("inst_treble")->minLabel == "1" && f0->find ("output_link") != nullptr && f0->openQuestions.size() >= 3);
+        }
+        // beh 1. 1. 2027 21:16: Drawmer 1971 (Operator's Manual 2024), jen rucni zadani
+        {
+            auto* f1 = rm::findProfile ("drawmer.1971");
+            CHECK (f1 != nullptr && ! f1->layoutVerified && f1->sources.size() == 1 && rm::loadAsset (f1->image).isValid() && f1->controls.size() == 54);
+            CHECK (f1 != nullptr && f1->find ("ch1_input_gain")->minLabel == "-15 dB" && f1->find ("ch2_lowcut_freq")->maxLabel == "240 Hz" && f1->find ("ch1_highcut_freq")->maxLabel == "31 kHz" && f1->find ("ch2_highmid_freq")->maxLabel == "13.7 kHz");
+            CHECK (f1 != nullptr && f1->find ("ch1_low_slope")->options.size() == 4 && f1->find ("ch2_low_slope")->options[3] == "Peak" && f1->find ("ch1_high_slope")->options.size() == 2 && f1->find ("ch2_lowmid_crush") != nullptr && f1->find ("ch1_bypass") != nullptr);
+            CHECK (f1 != nullptr && f1->openQuestions.size() >= 3);
+        }
+        // beh 1. 1. 2027 21:16: Drawmer 1977 Channel Strip (Operator's Manual 2023), jen rucni zadani
+        {
+            auto* f7 = rm::findProfile ("drawmer.1977");
+            CHECK (f7 != nullptr && ! f7->layoutVerified && f7->sources.size() == 1 && rm::loadAsset (f7->image).isValid() && f7->controls.size() == 32);
+            CHECK (f7 != nullptr && f7->find ("select")->options.size() == 6 && f7->find ("gain")->options.size() == 12 && f7->find ("low_slope")->options[3] == "Peak" && f7->find ("order")->options.size() == 2);
+            CHECK (f7 != nullptr && f7->find ("hpf_freq")->minLabel == "16 Hz" && f7->find ("mid_bw")->maxLabel == "2.75 oct" && f7->find ("release")->maxLabel == "2 s" && f7->find ("makeup_gain")->maxLabel == "+20 dB" && f7->find ("fade")->maxLabel == "+12 dB");
+            CHECK (f7 != nullptr && f7->find ("preamp_direct") != nullptr && f7->find ("sat_type2") != nullptr && f7->openQuestions.size() >= 3);
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -2213,13 +2229,17 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().contains ("drawmer.1969"));
         e->browser.search.setText ("1970", true); pump (10);
         CHECK (e->browser.visibleIds().contains ("drawmer.1970"));
+        e->browser.search.setText ("1971", true); pump (10);
+        CHECK (e->browser.visibleIds().contains ("drawmer.1971"));
+        e->browser.search.setText ("1977", true); pump (10);
+        CHECK (e->browser.visibleIds().contains ("drawmer.1977"));
         e->browser.search.setText ("6176", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("ua.6176"));
         e->browser.search.setText ("wa73", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("warmaudio.wa73"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
-        CHECK (e->browser.visibleIds().size() == 18 && e->browser.visibleIds().contains ("drawmer.1979") && e->browser.visibleIds().contains ("tubetech.mp2a") && e->browser.visibleIds().contains ("tubetech.mec1a") && e->browser.visibleIds().contains ("ua.6176") && e->browser.visibleIds().contains ("tubetech.mp1a") && e->browser.visibleIds().contains ("focusrite.isa428") && e->browser.visibleIds().contains ("warmaudio.wa73") && e->browser.visibleIds().contains ("rupertneve.portico2.ch") && e->browser.visibleIds().contains ("focusrite.isatwo") && e->browser.visibleIds().contains ("ua.2610") && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
+        CHECK (e->browser.visibleIds().size() == 19 && e->browser.visibleIds().contains ("drawmer.1977") && e->browser.visibleIds().contains ("drawmer.1979") && e->browser.visibleIds().contains ("tubetech.mp2a") && e->browser.visibleIds().contains ("tubetech.mec1a") && e->browser.visibleIds().contains ("ua.6176") && e->browser.visibleIds().contains ("tubetech.mp1a") && e->browser.visibleIds().contains ("focusrite.isa428") && e->browser.visibleIds().contains ("warmaudio.wa73") && e->browser.visibleIds().contains ("rupertneve.portico2.ch") && e->browser.visibleIds().contains ("focusrite.isatwo") && e->browser.visibleIds().contains ("ua.2610") && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
         e->browser.kindBox.setSelectedId (1, juce::sendNotificationSync);
         e->browser.formatBox.setSelectedId (4, juce::sendNotificationSync);     // patchbaye (Samson, Neutrik, dbx PB-48, Behringer PX3000)
         CHECK (e->browser.visibleIds().size() == 4 && e->browser.visibleIds().contains ("dbx.pb48") && e->browser.visibleIds().contains ("behringer.px3000"));
