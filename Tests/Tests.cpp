@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 99 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 100 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -957,6 +957,17 @@ int main (int argc, char** argv)
             CHECK (entry ("manley.varimu.mastering", "l_attack", "35 ms", v) && v.pos == 6);
             CHECK (entry ("manley.varimu.mastering", "r_output", "-6 dB", v) && v.pos == 11);
             CHECK (! entry ("manley.varimu.mastering", "l_attack", "45 ms", v));
+        }
+        // beh 2. 1. 2027 15:16: Manley SLAM! Mastering (oficialni Owner's Manual rev4/21/11 - 7/29/22, dodatek s. 25-27), jen rucni zadani
+        {
+            auto* sm = rm::findProfile ("manley.slam.mastering");
+            CHECK (sm != nullptr && ! sm->layoutVerified && sm->sources.size() == 1 && rm::loadAsset (sm->image).isValid() && sm->controls.size() == 24 && sm->category == "mastering");
+            CHECK (sm != nullptr && sm->find ("ch1_ratio")->options.size() == 5 && sm->find ("ch1_ratio")->options[0] == "10:1" && sm->find ("ch2_ratio")->options[4] == "AUTO HF" && sm->find ("ch1_fet_mode")->options.size() == 5);
+            CHECK (sm != nullptr && sm->find ("ch1_source") == nullptr && sm->find ("ch1_limit") == nullptr && sm->find ("bypass") != nullptr && sm->find ("limiter_bypass") != nullptr && sm->find ("ch2_output")->maxLabel == "+20 dB");
+            CHECK (sm != nullptr && sm->find ("stereo_link")->options[2] == "Both & Ext" && sm->find ("ch2_sc_hz")->options[2] == "200" && sm->find ("ch1_attack")->options[0] == "VF" && sm->openQuestions.size() >= 3);
+            rm::ControlValue v;
+            CHECK (entry ("manley.slam.mastering", "ch2_ratio", "3:1", v) && v.pos == 2);
+            CHECK (! entry ("manley.slam.mastering", "ch1_ratio", "4:1", v));
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -2323,7 +2334,7 @@ int main (int argc, char** argv)
         e->browser.search.setText ("elop+", true); pump (10);
         CHECK (e->browser.visibleIds().contains ("manley.elopplus") && ! e->browser.visibleIds().contains ("manley.varimu"));
         e->browser.search.setText ("slam", true); pump (10);
-        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("manley.slam"));
+        CHECK (e->browser.visibleIds().size() == 2 && e->browser.visibleIds().contains ("manley.slam") && e->browser.visibleIds().contains ("manley.slam.mastering"));
         e->browser.search.setText ("voxbox", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("manley.voxbox"));
         e->browser.search.setText ("nu mu", true); pump (10);

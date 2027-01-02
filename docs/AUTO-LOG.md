@@ -2,6 +2,16 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2027-01-02 15:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Manley SLAM! – Mastering verze (`manley.slam.mastering`, 19" 2U, 24 ovladačů): na kanál Input, Opto (práh), Opto Ratio 10:1 / 5:1 / 3:1 / 2:1 / AUTO HF, SC Hz, FET (práh), FET Mode (5 režimů – NORM, LP LIM, 50 %, CLIP + pátý nepojmenovaný; ukládá se číslo 1–5), Attack, Release, Output; společně Bypass (hard-wire, stereo), Limiter Bypass (elektronky zůstávají), Stereo Link, LED, VU, VU Attenuate. Bez mic pre a DI. Zdroj: **oficiální** Owner's Manual rev4/21/11 – 7/29/22, manley.com/s/MSLAM_manual-2012-v2.pdf, dodatek s. 25–27 (+ standardní panel s. 7–10, 12).
+- **openQuestions:** rozmístění; dodatek neuvádí počty poloh krokových přepínačů (Input/Opto/FET/Output/Release uloženy jako natočení); pořadí FET Mode a Ratio; Attack/Release/SC/Link/LED/VU převzaty ze standardu.
+- Builder `Tools/build_gear_2027_01_02i.py`, nápovědy ke všem 24 ovladačům (tipy z dodatku: +18 proti overům, nižší ratio → snížit práh, LP LIM jen na extrémní hlasitost, 50 % na tiché pasáže, raději 2–3 kompresory po pár dB, Output není make-up), Data/hardware_db.json, testy v Tests.cpp (profilů 99 → 100, ratio, režimy, bypassy, hledání „slam“ teď 2).
+- Dávka menší (1 přístroj) – sobota, šetřím limit na neděli.
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos „Manley SLAM“ 0 nových.
+- Celý běh testů: 48663 kontrol OK, 0 selhalo (předchozí záznam 48017; zahrnuje i nové kontroly); nápověda 1729/1729 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: starý ELOP; Shadow Hills jen s hardwarovým manuálem; ladění čtení, až bude Mac připojený.
+
 ## 2027-01-02 13:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Manley Stereo Variable Mu – Mastering verze (`manley.varimu.mastering`, 19" 2U, 16 ovladačů): na kanál IN/BYPASS (hard-wire), COMP 1,5:1 / LIMIT 4:1, Recovery 0,2 / 0,4 / 0,6 / 4 / 8 s, Threshold 24 kroků (LIMIT po 0,5 dB, COMP ~0,25 dB; ukládá se číslo kroku), Output Attenuate po 0,5 dB −11,5 až 0 dB, Attack 11 kroků 90–15 ms, Input 5 poloh po 2 dB; společně LINK (SEP/LINK) a HP SC. Zdroj: **oficiální** Owner's Manual rev Oct 2023, manley.com/s/MSLCHP_manual_2023-v1.pdf, s. 6, 9–11, 14.
 - **openQuestions:** rozmístění, Input s. 11 (5 poloh) × s. 14 (−8…+8 dB), počet kroků Output jen dopočten, směr Threshold, Bypass/Comp-Limit na kanál, pořadí Recovery.

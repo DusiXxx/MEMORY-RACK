@@ -46698,6 +46698,626 @@
      }
     }
    ]
+  },
+  {
+   "id": "manley.slam.mastering",
+   "name": "Manley SLAM! Mastering",
+   "manufacturer": "Manley Laboratories",
+   "formFactor": "19\" 2U",
+   "kind": "compressor",
+   "category": "mastering",
+   "w": 2400,
+   "h": 442,
+   "image": "manley_slam_mastering.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle dodatku Mastering verze v Owner's Manual SLAM! (s. 25–27), ostatní podle standardního panelu; rozmístění orientační – z fotky se nečte. Vypínač, trimr LED, VU a LED měřidla a zadní přepínač vstupů XLR/1/4\" se neukládají.",
+   "sources": [
+    "Manley – „OWNER'S MANUAL – MANLEY SLAM! Stereo Limiter And Micpre“, rev4/21/11ts – 7/29/22cd, dodatek „Mastering version“ s. 25–27, standardní přední panel s. 7–9 (ovladače, které dodatek nemění), oficiální manuál: manley.com/s/MSLAM_manual-2012-v2.pdf (čteno 2. 1. 2027)"
+   ],
+   "openQuestions": [
+    "Rozmístění ovladačů neověřeno – pošli fotku zepředu.",
+    "Dodatek jen říká, že potenciometry jsou rotační přepínače; počet poloh a hodnoty kroků (Input, Opto, FET, Output, Release) neuvádí → uloženo jako natočení.",
+    "FET Mode: 5 režimů, pojmenované jen NORM, LP LIM, 50 % a CLIP, pořadí neuvedeno → ukládá se číslo polohy 1–5.",
+    "Opto Ratio: pořadí poloh (10:1, 5:1, 3:1, 2:1, AUTO HF) na panelu neověřeno.",
+    "Attack, Release, SC Hz, Stereo Link, LED a VU převzaty ze standardní verze – dodatek jejich změnu ani zachování výslovně neuvádí."
+   ],
+   "controls": [
+    {
+     "id": "ch1_input",
+     "name": "Input",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "min",
+     "maxLabel": "max",
+     "verified": false,
+     "note": "INPUT: v Mastering verzi rotační přepínač s aretací místo potenciometru (s. 25); počet poloh manuál neuvádí – ukládá se natočení. Mic/DI vstup chybí.",
+     "x": 280,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "12:00"
+    },
+    {
+     "id": "ch1_ratio",
+     "name": "Opto Ratio",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "10:1",
+      "5:1",
+      "3:1",
+      "2:1",
+      "AUTO HF"
+     ],
+     "verified": false,
+     "note": "OPTO RATIO: 10:1, 5:1, 3:1, 2:1 a AUTO HF (s. 25); spolu s režimem FET nahrazuje přepínač vstupu. Pořadí poloh na panelu neověřeno.",
+     "x": 420,
+     "y": 140,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_opto",
+     "name": "Opto",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "more",
+     "maxLabel": "+26 = out",
+     "verified": false,
+     "note": "OPTO (ELOP): práh, rotační přepínač (s. 25); značení stupnice platí pro 10:1; u standardu úplně doprava (+26) = vypnuto (s. 8). Počet poloh neuveden.",
+     "x": 580,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_sc_hz",
+     "name": "SC Hz",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Flat",
+      "100",
+      "200"
+     ],
+     "verified": false,
+     "note": "SC HZ: filtr postranního řetězce Opto – Flat / 100 / 200 Hz (standard s. 8; dodatek s. 26 zmiňuje 200 Hz).",
+     "x": 720,
+     "y": 140,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_fet",
+     "name": "FET",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "more",
+     "maxLabel": "min",
+     "verified": false,
+     "note": "FET LIMITER: práh, rotační přepínač (s. 25); nastavení +18 pomáhá proti „overům“ (s. 25). Počet poloh neuveden.",
+     "x": 880,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_fet_mode",
+     "name": "FET Mode",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "verified": false,
+     "note": "FET MODE: 5 režimů (s. 25) – manuál jmenuje NORM, LP LIM, 50 % a CLIP, pátý nepojmenuje; pořadí neuvedeno → ukládá se číslo polohy 1–5.",
+     "x": 1020,
+     "y": 140,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_attack",
+     "name": "Attack",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "VF",
+      "F",
+      "M"
+     ],
+     "verified": false,
+     "note": "ATTACK (FET): u standardu VF 0,1 ms / F 1 ms / M 10 ms (s. 8); časy Mastering verze manuál neuvádí (s. 26).",
+     "x": 1160,
+     "y": 140,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_release",
+     "name": "Release",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "2 s",
+     "maxLabel": "10 ms",
+     "verified": false,
+     "note": "RELEASE (FET): u standardu 11 poloh od 2 s po 10 ms (s. 9, 24); pro Mastering verzi neuvedeno – ukládá se natočení.",
+     "x": 1300,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_output",
+     "name": "Output",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "-20 dB",
+     "maxLabel": "+20 dB",
+     "verified": false,
+     "note": "OUTPUT: rotační přepínač (s. 25); u standardu −20 až +20 dB, jednotkový zisk kolem 12 h (s. 7). Podle s. 27 spíš další vstupní úroveň před FET než make-up gain.",
+     "x": 1460,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "unity"
+    },
+    {
+     "id": "ch2_input",
+     "name": "Input",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "min",
+     "maxLabel": "max",
+     "verified": false,
+     "note": "INPUT: v Mastering verzi rotační přepínač s aretací místo potenciometru (s. 25); počet poloh manuál neuvádí – ukládá se natočení. Mic/DI vstup chybí.",
+     "x": 280,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "12:00"
+    },
+    {
+     "id": "ch2_ratio",
+     "name": "Opto Ratio",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "10:1",
+      "5:1",
+      "3:1",
+      "2:1",
+      "AUTO HF"
+     ],
+     "verified": false,
+     "note": "OPTO RATIO: 10:1, 5:1, 3:1, 2:1 a AUTO HF (s. 25); spolu s režimem FET nahrazuje přepínač vstupu. Pořadí poloh na panelu neověřeno.",
+     "x": 420,
+     "y": 330,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_opto",
+     "name": "Opto",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "more",
+     "maxLabel": "+26 = out",
+     "verified": false,
+     "note": "OPTO (ELOP): práh, rotační přepínač (s. 25); značení stupnice platí pro 10:1; u standardu úplně doprava (+26) = vypnuto (s. 8). Počet poloh neuveden.",
+     "x": 580,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_sc_hz",
+     "name": "SC Hz",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Flat",
+      "100",
+      "200"
+     ],
+     "verified": false,
+     "note": "SC HZ: filtr postranního řetězce Opto – Flat / 100 / 200 Hz (standard s. 8; dodatek s. 26 zmiňuje 200 Hz).",
+     "x": 720,
+     "y": 330,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_fet",
+     "name": "FET",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "more",
+     "maxLabel": "min",
+     "verified": false,
+     "note": "FET LIMITER: práh, rotační přepínač (s. 25); nastavení +18 pomáhá proti „overům“ (s. 25). Počet poloh neuveden.",
+     "x": 880,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_fet_mode",
+     "name": "FET Mode",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "verified": false,
+     "note": "FET MODE: 5 režimů (s. 25) – manuál jmenuje NORM, LP LIM, 50 % a CLIP, pátý nepojmenuje; pořadí neuvedeno → ukládá se číslo polohy 1–5.",
+     "x": 1020,
+     "y": 330,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_attack",
+     "name": "Attack",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "VF",
+      "F",
+      "M"
+     ],
+     "verified": false,
+     "note": "ATTACK (FET): u standardu VF 0,1 ms / F 1 ms / M 10 ms (s. 8); časy Mastering verze manuál neuvádí (s. 26).",
+     "x": 1160,
+     "y": 330,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_release",
+     "name": "Release",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "2 s",
+     "maxLabel": "10 ms",
+     "verified": false,
+     "note": "RELEASE (FET): u standardu 11 poloh od 2 s po 10 ms (s. 9, 24); pro Mastering verzi neuvedeno – ukládá se natočení.",
+     "x": 1300,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_output",
+     "name": "Output",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "-20 dB",
+     "maxLabel": "+20 dB",
+     "verified": false,
+     "note": "OUTPUT: rotační přepínač (s. 25); u standardu −20 až +20 dB, jednotkový zisk kolem 12 h (s. 7). Podle s. 27 spíš další vstupní úroveň před FET než make-up gain.",
+     "x": 1460,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "unity"
+    },
+    {
+     "id": "bypass",
+     "name": "Bypass",
+     "group": "Global",
+     "type": "selector",
+     "options": [
+      "In",
+      "Bypass"
+     ],
+     "verified": false,
+     "note": "BYPASS (dřívější levý): celkový „hard-wire“ bypass, stereo (s. 25).",
+     "x": 1640,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1640,
+        114
+       ],
+       [
+        1640,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "limiter_bypass",
+     "name": "Limiter Bypass",
+     "group": "Global",
+     "type": "selector",
+     "options": [
+      "In",
+      "Bypass"
+     ],
+     "verified": false,
+     "note": "LIMITER BYPASS (dřívější pravý): obejde limitery, elektronky a transformátory zůstávají v cestě (s. 25).",
+     "x": 1640,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1640,
+        304
+       ],
+       [
+        1640,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "stereo_link",
+     "name": "Stereo Link",
+     "group": "Global",
+     "type": "selector",
+     "options": [
+      "Stereo Link",
+      "Dual Mono",
+      "Both & Ext"
+     ],
+     "verified": false,
+     "note": "STEREO LINK: jako u standardu (s. 9); dodatek změnu neuvádí.",
+     "x": 1840,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1840,
+        114
+       ],
+       [
+        1840,
+        140
+       ],
+       [
+        1840,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "led",
+     "name": "LED",
+     "group": "Global",
+     "type": "selector",
+     "options": [
+      "GR",
+      "Peak"
+     ],
+     "verified": false,
+     "note": "LED: nahoře GR, uprostřed Peak; dolní pružinová poloha se neukládá (standard s. 9–10).",
+     "x": 1840,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1840,
+        304
+       ],
+       [
+        1840,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "vu_select",
+     "name": "VU",
+     "group": "Global",
+     "type": "selector",
+     "options": [
+      "I/P",
+      "O/P",
+      "GR"
+     ],
+     "verified": false,
+     "note": "VU: vstup / výstup / stažení (standard s. 9, 12).",
+     "x": 2040,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2040,
+        114
+       ],
+       [
+        2040,
+        140
+       ],
+       [
+        2040,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "vu_att",
+     "name": "VU Attenuate",
+     "group": "Global",
+     "type": "selector",
+     "options": [
+      "0",
+      "-3 dB",
+      "-6 dB"
+     ],
+     "verified": false,
+     "note": "VU ATTENUATE: 0 / −3 dB / −6 dB (standard s. 9, 12).",
+     "x": 2040,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2040,
+        304
+       ],
+       [
+        2040,
+        330
+       ],
+       [
+        2040,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    }
+   ]
   }
  ]
 }

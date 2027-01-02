@@ -1001,6 +1001,16 @@
    "status": "profil manley.varimu.mastering hotový – běh 2. 1. 2027 13:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Manley Stereo Variable Mu Owner's Manual rev Oct 2023 (oficiální), manley.com/s/MSLCHP_manual_2023-v1.pdf",
    "note": "krokové Threshold/Attack/Output/Input, 16 ovladačů; rozpor Input s. 11 × s. 14 v openQuestions."
+  },
+  {
+   "id": "manley.slam.mastering",
+   "manufacturer": "Manley",
+   "model": "SLAM! Mastering",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "profil manley.slam.mastering hotový – běh 2. 1. 2027 15:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Manley SLAM! Owner's Manual rev4/21/11 – 7/29/22, dodatek s. 25–27, manley.com/s/MSLAM_manual-2012-v2.pdf",
+   "note": "24 ovladačů; bez mic pre a DI, Opto Ratio + FET Mode místo Source, hard-wire bypass; počty poloh krokových přepínačů v manuálu chybí."
   }
  ]
 }

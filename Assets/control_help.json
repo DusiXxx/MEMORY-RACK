@@ -2180,6 +2180,35 @@
     "link": "Link: SEP = každý kanál sám, LINK = oba kanály se stáhnou o stejný počet dB – u sterea zůstane střed ve středu. Nastav podobně obě strany; měřidla zůstávají samostatná.",
     "hp_sc": "HP SC: horní propust 6 dB/okt. v postranním řetězci (asi −1 až −3 dB na 100 Hz, −4 až −6 dB na 50 Hz) – basy méně řídí kompresi, méně pumpování."
    }
+  },
+  "manley.slam.mastering": {
+   "source": "Manley SLAM! Owner's Manual rev4/21/11 – 7/29/22, dodatek Mastering s. 25–27, standard s. 7–10, 12 (manley.com/s/MSLAM_manual-2012-v2.pdf)",
+   "controls": {
+    "ch1_input": "Input (kanál 1): vstupní úroveň, v Mastering verzi krokový přepínač s aretací – nastavení jde přesně zopakovat. Mic předzesilovač ani DI tu nejsou; vstup XLR nebo 1/4\" (nesymetrický, bez transformátoru) se volí vzadu.",
+    "ch1_ratio": "Opto Ratio (kanál 1): poměr opto limiteru 10:1, 5:1, 3:1, 2:1 nebo AUTO HF (výšky silnější poměr, basy slabší – nejjemnější režim). Při nižším poměru možná musíš snížit práh Opto, aby stažení zůstalo podobné. Značení prahu platí pro 10:1.",
+    "ch1_opto": "Opto (kanál 1): práh ELOP opto limiteru (krokový). Úplně doprava (+26) = bez limitace, doleva víc. Manuál radí raději 2–3 kompresory po pár dB než jeden na 10 dB.",
+    "ch1_sc_hz": "SC Hz (kanál 1): filtr postranního řetězce Opto – Flat / 100 / 200 Hz, basy pak kompresi řídí méně. Pozor: u jasných mixů může 200 Hz limitovat ještě víc (zdůrazňuje výšky).",
+    "ch1_fet": "FET (kanál 1): práh FET limiteru (krokový). Nastavení +18 má pomoct proti digitálním „overům“; u převodníků s 14 dB rezervy je +18 dobrý začátek.",
+    "ch1_fet_mode": "FET Mode (kanál 1): 5 režimů FET limiteru (pořadí v manuálu neuvedeno): NORM; LP LIM – pomáhá v extrémních případech, kdy jde hlavně o hlasitost (ověř Bypassem, kolik dynamiky přibylo); 50 % – zvedne tiché pasáže bez zabití všech transientů; CLIP – ořezávání těsně pod maximem. Ukládá se číslo polohy 1–5.",
+    "ch1_attack": "Attack (kanál 1) (FET): napodobuje chování attacku u kompresorů, ale stejně chytá většinu rychlých špiček. Při pomalejším nastavení možná musíš snížit práh FET.",
+    "ch1_release": "Release (kanál 1) (FET): návrat po limitaci, od pomalého (2 s) po rychlý (10 ms) podle standardní verze. Velmi rychlé časy zkreslují basy.",
+    "ch1_output": "Output (kanál 1): krokový výstup, asi −20 až +20 dB, jednotkový zisk kolem 12 h. Není to make-up gain – ber ho jako další vstupní úroveň za Opto a před FET.",
+    "ch2_input": "Input (kanál 2): vstupní úroveň, v Mastering verzi krokový přepínač s aretací – nastavení jde přesně zopakovat. Mic předzesilovač ani DI tu nejsou; vstup XLR nebo 1/4\" (nesymetrický, bez transformátoru) se volí vzadu.",
+    "ch2_ratio": "Opto Ratio (kanál 2): poměr opto limiteru 10:1, 5:1, 3:1, 2:1 nebo AUTO HF (výšky silnější poměr, basy slabší – nejjemnější režim). Při nižším poměru možná musíš snížit práh Opto, aby stažení zůstalo podobné. Značení prahu platí pro 10:1.",
+    "ch2_opto": "Opto (kanál 2): práh ELOP opto limiteru (krokový). Úplně doprava (+26) = bez limitace, doleva víc. Manuál radí raději 2–3 kompresory po pár dB než jeden na 10 dB.",
+    "ch2_sc_hz": "SC Hz (kanál 2): filtr postranního řetězce Opto – Flat / 100 / 200 Hz, basy pak kompresi řídí méně. Pozor: u jasných mixů může 200 Hz limitovat ještě víc (zdůrazňuje výšky).",
+    "ch2_fet": "FET (kanál 2): práh FET limiteru (krokový). Nastavení +18 má pomoct proti digitálním „overům“; u převodníků s 14 dB rezervy je +18 dobrý začátek.",
+    "ch2_fet_mode": "FET Mode (kanál 2): 5 režimů FET limiteru (pořadí v manuálu neuvedeno): NORM; LP LIM – pomáhá v extrémních případech, kdy jde hlavně o hlasitost (ověř Bypassem, kolik dynamiky přibylo); 50 % – zvedne tiché pasáže bez zabití všech transientů; CLIP – ořezávání těsně pod maximem. Ukládá se číslo polohy 1–5.",
+    "ch2_attack": "Attack (kanál 2) (FET): napodobuje chování attacku u kompresorů, ale stejně chytá většinu rychlých špiček. Při pomalejším nastavení možná musíš snížit práh FET.",
+    "ch2_release": "Release (kanál 2) (FET): návrat po limitaci, od pomalého (2 s) po rychlý (10 ms) podle standardní verze. Velmi rychlé časy zkreslují basy.",
+    "ch2_output": "Output (kanál 2): krokový výstup, asi −20 až +20 dB, jednotkový zisk kolem 12 h. Není to make-up gain – ber ho jako další vstupní úroveň za Opto a před FET.",
+    "bypass": "Bypass: skutečný „hard-wire“ bypass celého přístroje (stereo, oba kanály najednou) – v Mastering verzi není zvlášť pro L a P. Použij k porovnání před/po.",
+    "limiter_bypass": "Limiter Bypass: vypne jen limitery, elektronky a transformátory zůstávají v cestě – slyšíš „zvuk“ přístroje bez limitace.",
+    "stereo_link": "Stereo Link: nahoře Stereo Link (oba kanály stahují stejně), uprostřed Dual Mono, dole Both & Ext. Na vážný mastering je podle manuálu obvykle nejlepší Both & Ext.",
+    "led": "LED: co ukazuje LED měřidlo – nahoře stažení (GR), uprostřed špičky (Peak). Dolní poloha je pružinová (reset špiček / menu).",
+    "vu_select": "VU: co ukazují VU měřidla – I/P vstup, O/P výstup, GR stažení zisku.",
+    "vu_att": "VU Attenuate: posune VU měřidla – 0 (0 VU = +4 dBu), −3 dB, −6 dB. Na mastering manuál doporučuje −3 dB."
+   }
   }
  }
 }
