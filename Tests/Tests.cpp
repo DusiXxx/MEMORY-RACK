@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 91 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 92 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -892,6 +892,14 @@ int main (int argc, char** argv)
             CHECK (f0 != nullptr && f0->find ("ch1_attack")->options.size() == 3 && f0->find ("ch1_attack")->options[1] == "Medium" && f0->find ("ch2_release")->options.size() == 6 && f0->find ("ch2_release")->options[0] == "400 ms" && f0->find ("ch1_release")->options[3] == "4 s");
             CHECK (f0 != nullptr && f0->find ("ch1_threshold")->minLabel == "-24 dB" && f0->find ("ch2_mic_gain")->maxLabel == "60 dB" && f0->find ("ch1_output")->maxLabel == "+20 dB" && f0->find ("ch2_hpf")->options.size() == 3);
             CHECK (f0 != nullptr && f0->find ("stereo_link") != nullptr && f0->find ("aux_bright") != nullptr && f0->find ("ch2_sc_listen") != nullptr && f0->openQuestions.size() >= 3);
+        }
+        // beh 2. 1. 2027 03:16: Manley Massive Passive (Owner's Manual rev Nov 2020 + manley.com), jen rucni zadani
+        {
+            auto* mp = rm::findProfile ("manley.massivepassive");
+            CHECK (mp != nullptr && ! mp->layoutVerified && mp->sources.size() == 2 && rm::loadAsset (mp->image).isValid() && mp->controls.size() == 48);
+            CHECK (mp != nullptr && mp->find ("ch1_b1_freq")->options.size() == 11 && mp->find ("ch1_b1_freq")->options[0] == "22 Hz" && mp->find ("ch2_b4_freq")->options[10] == "27 kHz" && mp->find ("ch1_b2_freq")->options[10] == "3.9 kHz" && mp->find ("ch2_b3_freq")->options[4] == "1 kHz");
+            CHECK (mp != nullptr && mp->find ("ch1_hpf")->options.size() == 6 && mp->find ("ch1_hpf")->options[5] == "220 Hz" && mp->find ("ch2_lpf")->options[4] == "7.5 kHz" && mp->find ("ch1_trim")->minLabel == "-6 dB" && mp->find ("ch2_trim")->maxLabel == "+4 dB");
+            CHECK (mp != nullptr && mp->find ("ch1_b1_mode")->options.size() == 3 && mp->find ("ch2_b4_shape")->options[1] == "Bell" && mp->find ("ch2_eq_in") != nullptr && mp->openQuestions.size() >= 3);
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -2253,6 +2261,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().contains ("drawmer.1961"));
         e->browser.search.setText ("1960", true); pump (10);
         CHECK (e->browser.visibleIds().contains ("drawmer.1960"));
+        e->browser.search.setText ("massive", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("manley.massivepassive"));
         e->browser.search.setText ("6176", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("ua.6176"));
         e->browser.search.setText ("wa73", true); pump (10);

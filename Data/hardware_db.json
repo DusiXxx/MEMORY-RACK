@@ -921,6 +921,16 @@
    "status": "profil drawmer.1960 hotový – běh 2. 1. 2027 01:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Drawmer 1960 Operators' Manual (© 1993), kopie u prodejce r2.gear4music.com/media/18/182814/download_182814.pdf",
    "note": "dvoukanálový elektronkový kompresor s mic předzesilovačem a Aux nástrojovým vstupem, 27 ovladačů."
+  },
+  {
+   "id": "manley.massivepassive",
+   "manufacturer": "Manley",
+   "model": "Massive Passive",
+   "kind": "eq",
+   "format": "19\" 3U",
+   "status": "profil manley.massivepassive hotový – běh 2. 1. 2027 03:16 (jen ruční zadání, rozmístění neověřené, standardní verze)",
+   "manual": "Manley Massive Passive Owner's Manual rev Nov 2020, kopie u prodejce kmraudio.com/cdn/shop/files/Manley_Massive_Passive_Manual_2020.pdf; manley.com/pro/msmp",
+   "note": "stereo elektronkový pasivní EQ, 4 pásma × 11 kmitočtů, HP/LP filtry, Gain Trim, 48 ovladačů. Mastering verze zatím ne."
   }
  ]
 }

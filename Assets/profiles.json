@@ -41073,6 +41073,1322 @@
      }
     }
    ]
+  },
+  {
+   "id": "manley.massivepassive",
+   "name": "Manley Massive Passive",
+   "manufacturer": "Manley Laboratories",
+   "formFactor": "19\" 3U",
+   "kind": "eq",
+   "category": "mixing",
+   "w": 2400,
+   "h": 663,
+   "image": "manley_massive_passive.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a hodnoty podle Owner's Manual (rev Nov 2020) a stránky manley.com, rozmístění orientační – z fotky se nečte. Vypínač a modré LED se neukládají.",
+   "sources": [
+    "Manley – „Owner's Manual, Massive Passive Stereo Tube Equalizer“, rev Nov 2020 (© 2020 Manley Laboratories, Inc.), přední panel s. 5–6, poznámky k použití s. 8, oficiální manuál, kopie u prodejce kmraudio.com/cdn/shop/files/Manley_Massive_Passive_Manual_2020.pdf (čteno 2. 1. 2027)",
+    "Manley Laboratories – oficiální stránka produktu Massive Passive, seznam kmitočtů pásem, filtry, Gain Trim, rozměr 3U: manley.com/pro/msmp (čteno 2. 1. 2027)"
+   ],
+   "openQuestions": [
+    "Rozmístění ovladačů (pořadí pásem, umístění filtrů a Gain Trim) neověřeno – pošli fotku zepředu.",
+    "Jen standardní verze. Mastering verze má jiné filtry (HP 12–39 Hz, LP 15–52 kHz), Gain po krocích max. 11 dB a trim ±2,5 dB – případně samostatný profil.",
+    "Manuál s. 6 píše, že šelf mají dvě spodní (Low Shelf) a dvě horní pásma (High Shelf), jinde „každé ze 4 pásem“ – uloženo Shelf/Bell u všech.",
+    "Pořadí poloh filtrů na panelu a směr Bandwidth (vpravo = úzce) odvozen z popisu „CCW = WIDE“; čísla stupnic Gain a Bandwidth neuvedena.",
+    "FAQ na manley.com zmiňuje nastavování „gain trimmer“ šroubovákem – není jisté, zda je Gain Trim knoflík na panelu."
+   ],
+   "controls": [
+    {
+     "id": "ch1_hpf",
+     "name": "High Pass",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "Off",
+      "22 Hz",
+      "39 Hz",
+      "68 Hz",
+      "120 Hz",
+      "220 Hz"
+     ],
+     "verified": false,
+     "note": "HIGH PASS: Off, 22, 39, 68, 120, 220 Hz, 18 dB/okt. (manley.com; manuál s. 5). Pořadí poloh na panelu neověřeno.",
+     "x": 230,
+     "y": 210,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b1_mode",
+     "name": "Boost/Out/Cut",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Boost",
+      "Out",
+      "Cut"
+     ],
+     "verified": false,
+     "note": "BOOST / OUT / CUT (Low): u každého pásma se volí zdvih nebo útlum, Out = pásmo napevno vyřazené (manuál s. 6).",
+     "x": 350,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        350,
+        184
+       ],
+       [
+        350,
+        210
+       ],
+       [
+        350,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_b1_shape",
+     "name": "Shelf/Bell",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Shelf",
+      "Bell"
+     ],
+     "verified": false,
+     "note": "SHELF / BELL (Low): Low Shelf nebo zvon (manuál s. 6).",
+     "x": 425,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        425,
+        184
+       ],
+       [
+        425,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_b1_gain",
+     "name": "Gain",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Flat",
+     "maxLabel": "20 dB",
+     "verified": false,
+     "note": "GAIN (Low): plynule, vlevo = rovně, max. 20 dB zdvihu nebo útlumu podle Boost/Cut; dosažitelné maximum závisí na Bandwidth (manuál s. 6).",
+     "x": 515,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b1_bw",
+     "name": "Bandwidth",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Wide",
+     "maxLabel": "Narrow",
+     "verified": false,
+     "note": "BANDWIDTH (Low): vlevo = široce; u zvonu Q cca 1 (1) až 2,5–3, u šelfu mění tvar (manuál s. 6–7). Čísla stupnice neuvedena.",
+     "x": 615,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b1_freq",
+     "name": "Frequency",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "22 Hz",
+      "33 Hz",
+      "47 Hz",
+      "68 Hz",
+      "100 Hz",
+      "150 Hz",
+      "220 Hz",
+      "330 Hz",
+      "470 Hz",
+      "680 Hz",
+      "1 kHz"
+     ],
+     "verified": false,
+     "note": "FREQUENCY (Low): 11 poloh 22 Hz – 1 kHz (manley.com). U šelfu je to bod poloviny zdvihu (10 dB), ne −3 dB (manuál s. 6).",
+     "x": 725,
+     "y": 210,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b2_mode",
+     "name": "Boost/Out/Cut",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Boost",
+      "Out",
+      "Cut"
+     ],
+     "verified": false,
+     "note": "BOOST / OUT / CUT (Low Mid): u každého pásma se volí zdvih nebo útlum, Out = pásmo napevno vyřazené (manuál s. 6).",
+     "x": 795,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        795,
+        184
+       ],
+       [
+        795,
+        210
+       ],
+       [
+        795,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_b2_shape",
+     "name": "Shelf/Bell",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Shelf",
+      "Bell"
+     ],
+     "verified": false,
+     "note": "SHELF / BELL (Low Mid): Low Shelf nebo zvon (manuál s. 6).",
+     "x": 870,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        870,
+        184
+       ],
+       [
+        870,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_b2_gain",
+     "name": "Gain",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Flat",
+     "maxLabel": "20 dB",
+     "verified": false,
+     "note": "GAIN (Low Mid): plynule, vlevo = rovně, max. 20 dB zdvihu nebo útlumu podle Boost/Cut; dosažitelné maximum závisí na Bandwidth (manuál s. 6).",
+     "x": 960,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b2_bw",
+     "name": "Bandwidth",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Wide",
+     "maxLabel": "Narrow",
+     "verified": false,
+     "note": "BANDWIDTH (Low Mid): vlevo = široce; u zvonu Q cca 1 (1,5) až 2,5–3, u šelfu mění tvar (manuál s. 6–7). Čísla stupnice neuvedena.",
+     "x": 1060,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b2_freq",
+     "name": "Frequency",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "82 Hz",
+      "120 Hz",
+      "180 Hz",
+      "270 Hz",
+      "390 Hz",
+      "560 Hz",
+      "820 Hz",
+      "1.2 kHz",
+      "1.8 kHz",
+      "2.7 kHz",
+      "3.9 kHz"
+     ],
+     "verified": false,
+     "note": "FREQUENCY (Low Mid): 11 poloh 82 Hz – 3.9 kHz (manley.com). U šelfu je to bod poloviny zdvihu (10 dB), ne −3 dB (manuál s. 6).",
+     "x": 1170,
+     "y": 210,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b3_mode",
+     "name": "Boost/Out/Cut",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Boost",
+      "Out",
+      "Cut"
+     ],
+     "verified": false,
+     "note": "BOOST / OUT / CUT (High Mid): u každého pásma se volí zdvih nebo útlum, Out = pásmo napevno vyřazené (manuál s. 6).",
+     "x": 1240,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1240,
+        184
+       ],
+       [
+        1240,
+        210
+       ],
+       [
+        1240,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_b3_shape",
+     "name": "Shelf/Bell",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Shelf",
+      "Bell"
+     ],
+     "verified": false,
+     "note": "SHELF / BELL (High Mid): High Shelf nebo zvon (manuál s. 6).",
+     "x": 1315,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1315,
+        184
+       ],
+       [
+        1315,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_b3_gain",
+     "name": "Gain",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Flat",
+     "maxLabel": "20 dB",
+     "verified": false,
+     "note": "GAIN (High Mid): plynule, vlevo = rovně, max. 20 dB zdvihu nebo útlumu podle Boost/Cut; dosažitelné maximum závisí na Bandwidth (manuál s. 6).",
+     "x": 1405,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b3_bw",
+     "name": "Bandwidth",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Wide",
+     "maxLabel": "Narrow",
+     "verified": false,
+     "note": "BANDWIDTH (High Mid): vlevo = široce; u zvonu Q cca 1 (1,5) až 2,5–3, u šelfu mění tvar (manuál s. 6–7). Čísla stupnice neuvedena.",
+     "x": 1505,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b3_freq",
+     "name": "Frequency",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "220 Hz",
+      "330 Hz",
+      "470 Hz",
+      "680 Hz",
+      "1 kHz",
+      "1.5 kHz",
+      "2.2 kHz",
+      "3.3 kHz",
+      "4.7 kHz",
+      "6.8 kHz",
+      "10 kHz"
+     ],
+     "verified": false,
+     "note": "FREQUENCY (High Mid): 11 poloh 220 Hz – 10 kHz (manley.com). U šelfu je to bod poloviny zdvihu (10 dB), ne −3 dB (manuál s. 6).",
+     "x": 1615,
+     "y": 210,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b4_mode",
+     "name": "Boost/Out/Cut",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Boost",
+      "Out",
+      "Cut"
+     ],
+     "verified": false,
+     "note": "BOOST / OUT / CUT (High): u každého pásma se volí zdvih nebo útlum, Out = pásmo napevno vyřazené (manuál s. 6).",
+     "x": 1685,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1685,
+        184
+       ],
+       [
+        1685,
+        210
+       ],
+       [
+        1685,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_b4_shape",
+     "name": "Shelf/Bell",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Shelf",
+      "Bell"
+     ],
+     "verified": false,
+     "note": "SHELF / BELL (High): High Shelf nebo zvon (manuál s. 6).",
+     "x": 1760,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1760,
+        184
+       ],
+       [
+        1760,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_b4_gain",
+     "name": "Gain",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Flat",
+     "maxLabel": "20 dB",
+     "verified": false,
+     "note": "GAIN (High): plynule, vlevo = rovně, max. 20 dB zdvihu nebo útlumu podle Boost/Cut; dosažitelné maximum závisí na Bandwidth (manuál s. 6).",
+     "x": 1850,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b4_bw",
+     "name": "Bandwidth",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Wide",
+     "maxLabel": "Narrow",
+     "verified": false,
+     "note": "BANDWIDTH (High): vlevo = široce; u zvonu Q cca 1 (1,5) až 2,5–3, u šelfu mění tvar (manuál s. 6–7). Čísla stupnice neuvedena.",
+     "x": 1950,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b4_freq",
+     "name": "Frequency",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "560 Hz",
+      "820 Hz",
+      "1.2 kHz",
+      "1.8 kHz",
+      "2.7 kHz",
+      "3.9 kHz",
+      "5.6 kHz",
+      "8.2 kHz",
+      "12 kHz",
+      "16 kHz",
+      "27 kHz"
+     ],
+     "verified": false,
+     "note": "FREQUENCY (High): 11 poloh 560 Hz – 27 kHz (manley.com). U šelfu je to bod poloviny zdvihu (10 dB), ne −3 dB (manuál s. 6).",
+     "x": 2060,
+     "y": 210,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_lpf",
+     "name": "Low Pass",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "Off",
+      "18 kHz",
+      "12 kHz",
+      "9 kHz",
+      "7.5 kHz",
+      "6 kHz"
+     ],
+     "verified": false,
+     "note": "LOW PASS: Off, 18, 12, 9, 7,5, 6 kHz (manley.com; manuál s. 5). Pořadí poloh na panelu neověřeno.",
+     "x": 2145,
+     "y": 210,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_trim",
+     "name": "Gain Trim",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "-6 dB",
+     "maxLabel": "+4 dB",
+     "verified": false,
+     "note": "GAIN TRIM: výstupní zisk −6 až +4 dB (manuál s. 5; manley.com).",
+     "x": 2230,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "ch1_eq_in",
+     "name": "EQ In",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Out",
+      "In"
+     ],
+     "verified": false,
+     "note": "EQ IN: tlačítko svítí modře, když je EQ zapnutý včetně filtrů a Gain Trim; nesvítí = elektronky mimo cestu, vstupní zesilovač a výstupní transformátor zůstávají (manuál s. 5).",
+     "x": 2305,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2305,
+        184
+       ],
+       [
+        2305,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_hpf",
+     "name": "High Pass",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "Off",
+      "22 Hz",
+      "39 Hz",
+      "68 Hz",
+      "120 Hz",
+      "220 Hz"
+     ],
+     "verified": false,
+     "note": "HIGH PASS: Off, 22, 39, 68, 120, 220 Hz, 18 dB/okt. (manley.com; manuál s. 5). Pořadí poloh na panelu neověřeno.",
+     "x": 230,
+     "y": 470,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b1_mode",
+     "name": "Boost/Out/Cut",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Boost",
+      "Out",
+      "Cut"
+     ],
+     "verified": false,
+     "note": "BOOST / OUT / CUT (Low): u každého pásma se volí zdvih nebo útlum, Out = pásmo napevno vyřazené (manuál s. 6).",
+     "x": 350,
+     "y": 470,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        350,
+        444
+       ],
+       [
+        350,
+        470
+       ],
+       [
+        350,
+        496
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_b1_shape",
+     "name": "Shelf/Bell",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Shelf",
+      "Bell"
+     ],
+     "verified": false,
+     "note": "SHELF / BELL (Low): Low Shelf nebo zvon (manuál s. 6).",
+     "x": 425,
+     "y": 470,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        425,
+        444
+       ],
+       [
+        425,
+        496
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_b1_gain",
+     "name": "Gain",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Flat",
+     "maxLabel": "20 dB",
+     "verified": false,
+     "note": "GAIN (Low): plynule, vlevo = rovně, max. 20 dB zdvihu nebo útlumu podle Boost/Cut; dosažitelné maximum závisí na Bandwidth (manuál s. 6).",
+     "x": 515,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b1_bw",
+     "name": "Bandwidth",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Wide",
+     "maxLabel": "Narrow",
+     "verified": false,
+     "note": "BANDWIDTH (Low): vlevo = široce; u zvonu Q cca 1 (1) až 2,5–3, u šelfu mění tvar (manuál s. 6–7). Čísla stupnice neuvedena.",
+     "x": 615,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b1_freq",
+     "name": "Frequency",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "22 Hz",
+      "33 Hz",
+      "47 Hz",
+      "68 Hz",
+      "100 Hz",
+      "150 Hz",
+      "220 Hz",
+      "330 Hz",
+      "470 Hz",
+      "680 Hz",
+      "1 kHz"
+     ],
+     "verified": false,
+     "note": "FREQUENCY (Low): 11 poloh 22 Hz – 1 kHz (manley.com). U šelfu je to bod poloviny zdvihu (10 dB), ne −3 dB (manuál s. 6).",
+     "x": 725,
+     "y": 470,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b2_mode",
+     "name": "Boost/Out/Cut",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Boost",
+      "Out",
+      "Cut"
+     ],
+     "verified": false,
+     "note": "BOOST / OUT / CUT (Low Mid): u každého pásma se volí zdvih nebo útlum, Out = pásmo napevno vyřazené (manuál s. 6).",
+     "x": 795,
+     "y": 470,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        795,
+        444
+       ],
+       [
+        795,
+        470
+       ],
+       [
+        795,
+        496
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_b2_shape",
+     "name": "Shelf/Bell",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Shelf",
+      "Bell"
+     ],
+     "verified": false,
+     "note": "SHELF / BELL (Low Mid): Low Shelf nebo zvon (manuál s. 6).",
+     "x": 870,
+     "y": 470,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        870,
+        444
+       ],
+       [
+        870,
+        496
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_b2_gain",
+     "name": "Gain",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Flat",
+     "maxLabel": "20 dB",
+     "verified": false,
+     "note": "GAIN (Low Mid): plynule, vlevo = rovně, max. 20 dB zdvihu nebo útlumu podle Boost/Cut; dosažitelné maximum závisí na Bandwidth (manuál s. 6).",
+     "x": 960,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b2_bw",
+     "name": "Bandwidth",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Wide",
+     "maxLabel": "Narrow",
+     "verified": false,
+     "note": "BANDWIDTH (Low Mid): vlevo = široce; u zvonu Q cca 1 (1,5) až 2,5–3, u šelfu mění tvar (manuál s. 6–7). Čísla stupnice neuvedena.",
+     "x": 1060,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b2_freq",
+     "name": "Frequency",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "82 Hz",
+      "120 Hz",
+      "180 Hz",
+      "270 Hz",
+      "390 Hz",
+      "560 Hz",
+      "820 Hz",
+      "1.2 kHz",
+      "1.8 kHz",
+      "2.7 kHz",
+      "3.9 kHz"
+     ],
+     "verified": false,
+     "note": "FREQUENCY (Low Mid): 11 poloh 82 Hz – 3.9 kHz (manley.com). U šelfu je to bod poloviny zdvihu (10 dB), ne −3 dB (manuál s. 6).",
+     "x": 1170,
+     "y": 470,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b3_mode",
+     "name": "Boost/Out/Cut",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Boost",
+      "Out",
+      "Cut"
+     ],
+     "verified": false,
+     "note": "BOOST / OUT / CUT (High Mid): u každého pásma se volí zdvih nebo útlum, Out = pásmo napevno vyřazené (manuál s. 6).",
+     "x": 1240,
+     "y": 470,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1240,
+        444
+       ],
+       [
+        1240,
+        470
+       ],
+       [
+        1240,
+        496
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_b3_shape",
+     "name": "Shelf/Bell",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Shelf",
+      "Bell"
+     ],
+     "verified": false,
+     "note": "SHELF / BELL (High Mid): High Shelf nebo zvon (manuál s. 6).",
+     "x": 1315,
+     "y": 470,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1315,
+        444
+       ],
+       [
+        1315,
+        496
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_b3_gain",
+     "name": "Gain",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Flat",
+     "maxLabel": "20 dB",
+     "verified": false,
+     "note": "GAIN (High Mid): plynule, vlevo = rovně, max. 20 dB zdvihu nebo útlumu podle Boost/Cut; dosažitelné maximum závisí na Bandwidth (manuál s. 6).",
+     "x": 1405,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b3_bw",
+     "name": "Bandwidth",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Wide",
+     "maxLabel": "Narrow",
+     "verified": false,
+     "note": "BANDWIDTH (High Mid): vlevo = široce; u zvonu Q cca 1 (1,5) až 2,5–3, u šelfu mění tvar (manuál s. 6–7). Čísla stupnice neuvedena.",
+     "x": 1505,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b3_freq",
+     "name": "Frequency",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "220 Hz",
+      "330 Hz",
+      "470 Hz",
+      "680 Hz",
+      "1 kHz",
+      "1.5 kHz",
+      "2.2 kHz",
+      "3.3 kHz",
+      "4.7 kHz",
+      "6.8 kHz",
+      "10 kHz"
+     ],
+     "verified": false,
+     "note": "FREQUENCY (High Mid): 11 poloh 220 Hz – 10 kHz (manley.com). U šelfu je to bod poloviny zdvihu (10 dB), ne −3 dB (manuál s. 6).",
+     "x": 1615,
+     "y": 470,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b4_mode",
+     "name": "Boost/Out/Cut",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Boost",
+      "Out",
+      "Cut"
+     ],
+     "verified": false,
+     "note": "BOOST / OUT / CUT (High): u každého pásma se volí zdvih nebo útlum, Out = pásmo napevno vyřazené (manuál s. 6).",
+     "x": 1685,
+     "y": 470,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1685,
+        444
+       ],
+       [
+        1685,
+        470
+       ],
+       [
+        1685,
+        496
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_b4_shape",
+     "name": "Shelf/Bell",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Shelf",
+      "Bell"
+     ],
+     "verified": false,
+     "note": "SHELF / BELL (High): High Shelf nebo zvon (manuál s. 6).",
+     "x": 1760,
+     "y": 470,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1760,
+        444
+       ],
+       [
+        1760,
+        496
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_b4_gain",
+     "name": "Gain",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Flat",
+     "maxLabel": "20 dB",
+     "verified": false,
+     "note": "GAIN (High): plynule, vlevo = rovně, max. 20 dB zdvihu nebo útlumu podle Boost/Cut; dosažitelné maximum závisí na Bandwidth (manuál s. 6).",
+     "x": 1850,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b4_bw",
+     "name": "Bandwidth",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Wide",
+     "maxLabel": "Narrow",
+     "verified": false,
+     "note": "BANDWIDTH (High): vlevo = široce; u zvonu Q cca 1 (1,5) až 2,5–3, u šelfu mění tvar (manuál s. 6–7). Čísla stupnice neuvedena.",
+     "x": 1950,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b4_freq",
+     "name": "Frequency",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "560 Hz",
+      "820 Hz",
+      "1.2 kHz",
+      "1.8 kHz",
+      "2.7 kHz",
+      "3.9 kHz",
+      "5.6 kHz",
+      "8.2 kHz",
+      "12 kHz",
+      "16 kHz",
+      "27 kHz"
+     ],
+     "verified": false,
+     "note": "FREQUENCY (High): 11 poloh 560 Hz – 27 kHz (manley.com). U šelfu je to bod poloviny zdvihu (10 dB), ne −3 dB (manuál s. 6).",
+     "x": 2060,
+     "y": 470,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_lpf",
+     "name": "Low Pass",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "Off",
+      "18 kHz",
+      "12 kHz",
+      "9 kHz",
+      "7.5 kHz",
+      "6 kHz"
+     ],
+     "verified": false,
+     "note": "LOW PASS: Off, 18, 12, 9, 7,5, 6 kHz (manley.com; manuál s. 5). Pořadí poloh na panelu neověřeno.",
+     "x": 2145,
+     "y": 470,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_trim",
+     "name": "Gain Trim",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "-6 dB",
+     "maxLabel": "+4 dB",
+     "verified": false,
+     "note": "GAIN TRIM: výstupní zisk −6 až +4 dB (manuál s. 5; manley.com).",
+     "x": 2230,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "ch2_eq_in",
+     "name": "EQ In",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Out",
+      "In"
+     ],
+     "verified": false,
+     "note": "EQ IN: tlačítko svítí modře, když je EQ zapnutý včetně filtrů a Gain Trim; nesvítí = elektronky mimo cestu, vstupní zesilovač a výstupní transformátor zůstávají (manuál s. 5).",
+     "x": 2305,
+     "y": 470,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2305,
+        444
+       ],
+       [
+        2305,
+        496
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    }
+   ]
   }
  ]
 }

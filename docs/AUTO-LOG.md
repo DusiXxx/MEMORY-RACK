@@ -2,6 +2,16 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2027-01-02 03:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Manley Massive Passive (`manley.massivepassive`, stereo elektronkový pasivní EQ, standardní verze, 19" 3U, 2 × 24 = 48 ovladačů): na kanál High Pass Off/22/39/68/120/220 Hz; 4 pásma (Low 22 Hz–1 kHz, Low Mid 82 Hz–3,9 kHz, High Mid 220 Hz–10 kHz, High 560 Hz–27 kHz, vždy 11 poloh) s Boost/Out/Cut, Shelf/Bell, Gain (Flat–20 dB), Bandwidth (Wide–Narrow), Frequency; Low Pass Off/18/12/9/7,5/6 kHz; Gain Trim −6 až +4 dB; EQ In. Zdroj: Owner's Manual rev Nov 2020 (© 2020 Manley Laboratories), přední panel s. 5–6, tipy s. 8, kopie u prodejce kmraudio.com/cdn/shop/files/Manley_Massive_Passive_Manual_2020.pdf; kmitočty pásem a 3U z oficiální stránky manley.com/pro/msmp.
+- **openQuestions:** rozmístění, Mastering verze (jiné filtry, krokové Gain ±11 dB, trim ±2,5 dB) zatím ne, rozpor v manuálu, která pásma mají šelf, Gain Trim možná trimr šroubovákem (FAQ), čísla stupnic.
+- Builder `Tools/build_gear_2027_01_02b.py` (nová třída Panel3U), nápovědy ke všem 48 ovladačům (tipy z manuálu: spíš ubírat než přidávat, Bandwidth šelfu začít mezi 11. a 1. hodinou, několik pásem přidat a několik ubrat, nevěřit číslům na knobu), Data/hardware_db.json, testy v Tests.cpp (profilů 91 → 92, polohy kmitočtů a filtrů, rozsah trimu, hledání „massive“).
+- Drawmer 1962 vynechán: digitální, parametry v menu – do profilu s polohami knobů se nehodí.
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos „Manley Massive Passive“ 0 nových.
+- Celý běh testů: 43256 kontrol OK, 0 selhalo (předchozí záznam 40819; zahrnuje i nové kontroly); nápověda 1549/1549 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: Manley Vari-Mu už je → Manley ELOP+ / Core, Massive Passive Mastering; Shadow Hills jen s hardwarovým manuálem; ladění čtení, až bude Mac připojený.
+
 ## 2027-01-02 01:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Drawmer 1960 (`drawmer.1960`, dvoukanálový elektronkový kompresor s mic předzesilovačem a Aux nástrojovým vstupem, 19" 2U, 27 ovladačů): na kanál Source (Line/Mic/Mic +48V/Aux), Mic Gain plynule 0–60 dB, High-Pass Off/50/100 Hz, Threshold −24 dB až ∞ (bez Ratio, měkké koleno), Attack Fast/Medium/Slow, Release 400 ms / 1 s / 2 s / 4 s / auto 400 ms–2 s / auto 200 ms–20 s, Output ±20 dB, VU/GR, Norm/Bypass (elektronka zůstává v cestě), S/C Listen; Aux Bass (+15 dB/40 Hz), Treble (+18 dB/16 kHz), Gain (30/40 dB), Low/High, Flat/EQ, Norm/Bright; Stereo Link. Zdroj: 1960 Operators' Manual (© 1993), s. 5–9, kopie u prodejce r2.gear4music.com/media/18/182814/download_182814.pdf.
 - **openQuestions:** pořadí poloh Source a High-Pass, Aux jednou/na kanál, stupnice Aux, časy Attack v ms, typy ovladačů, rozmístění.
