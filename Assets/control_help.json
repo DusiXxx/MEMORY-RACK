@@ -1989,6 +1989,48 @@
     "ch2_b4_bw": "Bandwidth – pásmo High (kanál 2): vlevo široce, vpravo úzce (zvon Q zhruba 1,5 až 2,5–3). U šelfu mění tvar křivky; manuál radí začít uprostřed (mezi 11. a 1. hodinou).",
     "ch2_b4_freq": "Frequency – pásmo High (kanál 2): 11 poloh 560 Hz, 820 Hz, 1.2 kHz, 1.8 kHz, 2.7 kHz, 3.9 kHz, 5.6 kHz, 8.2 kHz, 12 kHz, 16 kHz, 27 kHz. Pásma se překrývají – pro výrazný zásah manuál radí několik pásem přidat a několik ubrat."
    }
+  },
+  "manley.core": {
+   "source": "Manley CORE Owner's Manual Rev. 4.7 (2018), s. 4–14 (adorama.com/col/productManuals/MLMCORE.pdf)",
+   "controls": {
+    "input_level": "Input Level: atenuátor vstupu (ne hlasitost) pro Mic, Line i DI. Vlevo vypnuto. Nejnižší šum: Input Level hodně doprava a Gain na Low.",
+    "source": "Mic / Line: volí mikrofonní XLR, nebo linkový XLR / DI jack vpředu. DI funguje jen v poloze Line. Tip z manuálu: linka do mic vstupu = saturace.",
+    "hpf": "120Hz: horní propust 120 Hz, mírná (6 dB/okt.) – ubere „pop“ z dechu a rumble.",
+    "gain": "Hi / Low Gain: High přidá 10 dB (interně 20 dB). Manuál: nech na Low, High jen když nestačí Input Level naplno.",
+    "phantom": "48V Phantom: napájení kondenzátorových mikrofonů. Nezapínej s mikrofonem, který fantom nechce.",
+    "phase": "0 / 180: otočí fázi signálu o 180° (např. dva mikrofony na jednom zdroji).",
+    "comp": "Compression: práh ELOP opto kompresoru – doprava víc stažení (max. 16 dB). Sleduj na měřidle v poloze GR. Start: Attack a Release ve 12 h a 1–3 dB stažení, na zpěv pár dB.",
+    "comp_attack": "Attack (kompresor): 60 ms vlevo, 30 ms ve 12 h, 5 ms vpravo. Start doporučený manuálem: 12 h.",
+    "comp_release": "Release (kompresor): 1,5 s vlevo, 1 s ve 12 h, 100 ms vpravo. Start doporučený manuálem: 12 h.",
+    "comp_in": "In / Bypass: tiché vyřazení kompresoru (porovnání s/bez).",
+    "eq_low": "Low: basový šelf (Baxandall, kolem 90 Hz) ±12 dB. Ve 12 h je rovně.",
+    "eq_mid": "Mid: zdvih nebo útlum středů asi ±10 dB na kmitočtu z Frequency.",
+    "eq_hi": "Hi: výškový šelf (Baxandall, kolem 12 kHz) ±12 dB. Ve 12 h je rovně.",
+    "eq_mid_range": "Freq Range: rozsah středů 100 Hz–1 kHz, nebo 1–10 kHz.",
+    "eq_mid_freq": "Frequency: plynule naladí kmitočet středů ve zvoleném rozsahu – zdvihni Mid a „vylaď“, kde to zní.",
+    "limit": "Limiting: práh FET limiteru za EQ. MIN = +20 dBu (LED Limit pak jen hlásí přebuzení), MAX = +3,5 dBu. LED svítí, když signál přejde práh.",
+    "limit_release": "Release (limiter): 300 ms vlevo, 150 ms ve 12 h, 2,3 ms vpravo. Velmi rychlý doběh zkresluje – když to vadí, otoč doleva.",
+    "output": "Output Gain: výstupní zisk −6 až +4 dB na hlavním výstupu (O/P 2). Jednotkový zisk je mezi ryskami kolem 12 h.",
+    "meter": "Meter: co ukazuje VU – O/P 1 (přímý výstup), GR (stažení kompresoru), O/P 2 (hlavní výstup). V DAW drž špičky kolem −6 dBFS."
+   }
+  },
+  "manley.elopplus": {
+   "source": "Manley ELOP+ Owner's Manual Rev. 1.5 (2017), s. 3–4, 6–8, 12 (manley.eu.com/s/ELOP-MANUAL-REV-15_WEB.pdf); manley.com/pro/melpp",
+   "controls": {
+    "ch1_gain": "Gain (kanál 1, levý): vstupní zisk (buzení) kanálu. Jednotkový zisk je zhruba na 1 hodině (7. značka), maximum +13 dB. Limitace obvykle chce trochu dorovnat zisk – porovnávej s In/Bypass.",
+    "ch1_reduction": "Reduction (kanál 1, levý): kolik se limituje/komprimuje (vlastně threshold). Doprava víc stažení; kolem 20 dB už je horní mez, při velmi hlubokém stažení je slyšet zkreslení.",
+    "ch1_hp_sc": "HP SC (kanál 1, levý): horní propust 80 Hz jen v postranním řetězci – kopák a basa pak „nepumpují“ celou kompresi. Zvuk samotný se nefiltruje.",
+    "ch1_in": "In / Bypass (kanál 1, levý): In (svítí) = limiter aktivní. Bypass = bez limitace, ale signál pořád jde přes elektronky s jednotkovým ziskem (není to tvrdý bypass).",
+    "ch1_mode": "Compress / Limit (kanál 1, levý): svítí = komprese asi 3:1 (náběh 75 ms), nesvítí = limitace asi 10:1 (náběh 15 ms); doběh vždy 200 ms, jinak se časy nastavit nedají. Při Link nastav oba kanály stejně.",
+    "ch1_meter": "Meter Select (kanál 1, levý): co ukazuje VU měřidlo – svítí = výstupní úroveň, nesvítí = stažení zisku v dB (podle manuálu; web výrobce to píše obráceně). Na čistou nahrávku do digitálu sleduj raději špičkové měřidlo v DAW.",
+    "ch2_gain": "Gain (kanál 2, pravý): vstupní zisk (buzení) kanálu. Jednotkový zisk je zhruba na 1 hodině (7. značka), maximum +13 dB. Limitace obvykle chce trochu dorovnat zisk – porovnávej s In/Bypass.",
+    "ch2_reduction": "Reduction (kanál 2, pravý): kolik se limituje/komprimuje (vlastně threshold). Doprava víc stažení; kolem 20 dB už je horní mez, při velmi hlubokém stažení je slyšet zkreslení.",
+    "ch2_hp_sc": "HP SC (kanál 2, pravý): horní propust 80 Hz jen v postranním řetězci – kopák a basa pak „nepumpují“ celou kompresi. Zvuk samotný se nefiltruje.",
+    "ch2_in": "In / Bypass (kanál 2, pravý): In (svítí) = limiter aktivní. Bypass = bez limitace, ale signál pořád jde přes elektronky s jednotkovým ziskem (není to tvrdý bypass).",
+    "ch2_mode": "Compress / Limit (kanál 2, pravý): svítí = komprese asi 3:1 (náběh 75 ms), nesvítí = limitace asi 10:1 (náběh 15 ms); doběh vždy 200 ms, jinak se časy nastavit nedají. Při Link nastav oba kanály stejně.",
+    "ch2_meter": "Meter Select (kanál 2, pravý): co ukazuje VU měřidlo – svítí = výstupní úroveň, nesvítí = stažení zisku v dB (podle manuálu; web výrobce to píše obráceně). Na čistou nahrávku do digitálu sleduj raději špičkové měřidlo v DAW.",
+    "link": "Link / Stereo: svítí = oba kanály dostanou stejné stažení zisku (stereo stopy). Ovladače kanálů dál fungují každý zvlášť, tak je nastav stejně a oba na stejný režim Compress/Limit. Trik z manuálu: s Linkem jeden kanál jako kompresor a druhý jako de-esser."
+   }
   }
  }
 }

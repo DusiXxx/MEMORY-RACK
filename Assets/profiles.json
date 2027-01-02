@@ -42389,6 +42389,858 @@
      }
     }
    ]
+  },
+  {
+   "id": "manley.elopplus",
+   "name": "Manley Stereo ELOP+",
+   "manufacturer": "Manley Laboratories",
+   "formFactor": "19\" 2U",
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 2400,
+   "h": 442,
+   "image": "manley_elop_plus.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a hodnoty podle Owner's Manual ELOP+ (Rev. 1.5, 2017) a stránky manley.com, rozmístění orientační – z fotky se nečte. Vypínač a VU měřidla se neukládají.",
+   "sources": [
+    "Manley – „Owner's Manual, Electro-Optical Vacuum Tube Limiter / Compressor“ (ELOP+), © 2015 Manley Laboratories, Inc., Rev. 1.5 ZF 2017, přední panel s. 3–4, použití s. 6–8, specifikace s. 12, oficiální manuál: manley.eu.com/s/ELOP-MANUAL-REV-15_WEB.pdf (čteno 2. 1. 2027)",
+    "Manley Laboratories – oficiální stránka produktu Stereo ELOP+, popis ovladačů 1–9, režim 3:1: manley.com/pro/melpp (čteno 2. 1. 2027)"
+   ],
+   "openQuestions": [
+    "Rozmístění ovladačů neověřeno (diagram v manuálu je obrázek) – pošli fotku zepředu.",
+    "METER SELECT: manuál (s. 3–4) píše rozsvíceno = výstup, stránka manley.com opačně – uloženo podle manuálu.",
+    "HP SC, In/Bypass a Compress/Limit jsou podle popisků diagramu na kanál; manuál to v textu výslovně neuvádí.",
+    "Jen ELOP+ (od 2015). Starý ELOP (1991) nemá přepínač Compress/Limit – případně samostatný profil.",
+    "Stupnice Gain a Reduction bez čísel v dB, manuál uvádí jen „7. značka = 1 hodina = jednotkový zisk“."
+   ],
+   "controls": [
+    {
+     "id": "ch1_gain",
+     "name": "Gain",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "min",
+     "maxLabel": "max",
+     "verified": false,
+     "note": "GAIN: vstupní zisk kanálu, plynule (vodivý plast), jednotkový zisk asi na 7. značce = 1 hodina, max. 13 dB (manuál s. 3, 12).",
+     "x": 520,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "1:00 = 0 dB"
+    },
+    {
+     "id": "ch1_reduction",
+     "name": "Reduction",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "min",
+     "maxLabel": "max",
+     "verified": false,
+     "note": "REDUCTION: míra limitace/komprese („threshold“), ve směru hodin víc, vlevo MIN (manuál s. 3, 11). Stupnice bez dB.",
+     "x": 700,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_hp_sc",
+     "name": "HP SC",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "HP SC: horní propust 80 Hz v postranním řetězci – kompresi řídí jen to nad 80 Hz (interní jumper 150 Hz) (manuál s. 3).",
+     "x": 1500,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1500,
+        114
+       ],
+       [
+        1500,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_in",
+     "name": "In/Bypass",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Bypass",
+      "In"
+     ],
+     "verified": false,
+     "note": "IN / BYPASS: In svítí; Bypass = signál dál jde přes elektronky, ale s jednotkovým ziskem, bez limitace (manuál s. 3, 12).",
+     "x": 1620,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1620,
+        114
+       ],
+       [
+        1620,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_mode",
+     "name": "Compress/Limit",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Limit",
+      "Compress"
+     ],
+     "verified": false,
+     "note": "COMPRESS / LIMIT: rozsvíceno = komprese cca 3:1 (náběh 75 ms), zhasnuto = limitace cca 10:1 (náběh 15 ms), doběh 200 ms (manuál s. 3, 12).",
+     "x": 1740,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1740,
+        114
+       ],
+       [
+        1740,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_meter",
+     "name": "Meter Select",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "GR",
+      "Output"
+     ],
+     "verified": false,
+     "note": "METER SELECT: rozsvíceno = VU ukazuje výstupní úroveň, zhasnuto = stažení zisku v dB (manuál s. 3–4; stránka manley.com uvádí opačně).",
+     "x": 1860,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1860,
+        114
+       ],
+       [
+        1860,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_gain",
+     "name": "Gain",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "min",
+     "maxLabel": "max",
+     "verified": false,
+     "note": "GAIN: vstupní zisk kanálu, plynule (vodivý plast), jednotkový zisk asi na 7. značce = 1 hodina, max. 13 dB (manuál s. 3, 12).",
+     "x": 520,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "1:00 = 0 dB"
+    },
+    {
+     "id": "ch2_reduction",
+     "name": "Reduction",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "min",
+     "maxLabel": "max",
+     "verified": false,
+     "note": "REDUCTION: míra limitace/komprese („threshold“), ve směru hodin víc, vlevo MIN (manuál s. 3, 11). Stupnice bez dB.",
+     "x": 700,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_hp_sc",
+     "name": "HP SC",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "HP SC: horní propust 80 Hz v postranním řetězci – kompresi řídí jen to nad 80 Hz (interní jumper 150 Hz) (manuál s. 3).",
+     "x": 1500,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1500,
+        304
+       ],
+       [
+        1500,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_in",
+     "name": "In/Bypass",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Bypass",
+      "In"
+     ],
+     "verified": false,
+     "note": "IN / BYPASS: In svítí; Bypass = signál dál jde přes elektronky, ale s jednotkovým ziskem, bez limitace (manuál s. 3, 12).",
+     "x": 1620,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1620,
+        304
+       ],
+       [
+        1620,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_mode",
+     "name": "Compress/Limit",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Limit",
+      "Compress"
+     ],
+     "verified": false,
+     "note": "COMPRESS / LIMIT: rozsvíceno = komprese cca 3:1 (náběh 75 ms), zhasnuto = limitace cca 10:1 (náběh 15 ms), doběh 200 ms (manuál s. 3, 12).",
+     "x": 1740,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1740,
+        304
+       ],
+       [
+        1740,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_meter",
+     "name": "Meter Select",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "GR",
+      "Output"
+     ],
+     "verified": false,
+     "note": "METER SELECT: rozsvíceno = VU ukazuje výstupní úroveň, zhasnuto = stažení zisku v dB (manuál s. 3–4; stránka manley.com uvádí opačně).",
+     "x": 1860,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1860,
+        304
+       ],
+       [
+        1860,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "link",
+     "name": "Link",
+     "group": "Global",
+     "type": "selector",
+     "options": [
+      "Off",
+      "Link"
+     ],
+     "verified": false,
+     "note": "LINK / STEREO: rozsvíceno = oba kanály stejné stažení zisku; ovladače kanálů dál fungují samostatně, oba kanály musí mít stejný režim Compress/Limit (manuál s. 4).",
+     "x": 2100,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2100,
+        114
+       ],
+       [
+        2100,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "manley.core",
+   "name": "Manley CORE",
+   "manufacturer": "Manley Laboratories",
+   "formFactor": "19\" 2U",
+   "kind": "preamp",
+   "category": "tracking",
+   "w": 2400,
+   "h": 442,
+   "image": "manley_core.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a hodnoty podle CORE Owner's Manual (Rev. 4.7, 2018), rozmístění orientační (signál teče zprava doleva) – z fotky se nečte. VU měřidlo, LED Limit a DI jack se neukládají.",
+   "sources": [
+    "Manley – „CORE Reference Channel Strip Owner's Manual“, © 2014 Manley Laboratories, Inc., Rev. 4.7 ZF 2018, přední panel s. 4–6, použití s. 6–10, specifikace s. 14, oficiální manuál, kopie u prodejce adorama.com/col/productManuals/MLMCORE.pdf (čteno 2. 1. 2027)"
+   ],
+   "openQuestions": [
+    "Rozmístění ovladačů neověřeno – pošli fotku zepředu.",
+    "Typ přepínačů (tlačítko / páčka) u Mic/Line, 120Hz, Hi/Low, 48V, Phase a Bypass manuál výslovně neuvádí.",
+    "Mic/Line: která poloha svítí, odvozeno z kalibrace („Out = LINE“).",
+    "Stupnice Frequency středů bez čísel; stupnice Compression a Limiting jen MIN–MAX.",
+    "Manuál si odporuje, zda se DI zapíná sám zasunutím jacku, nebo až v poloze Line."
+   ],
+   "controls": [
+    {
+     "id": "input_level",
+     "name": "Input Level",
+     "group": "Preamp",
+     "type": "knob",
+     "minLabel": "off",
+     "maxLabel": "max",
+     "verified": false,
+     "note": "INPUT LEVEL: atenuátor (proměnný pad) pro DI, Mic i Line; vlevo = vypnuto, vpravo max. – asi 40 dB zisku mic při Gain Low, 20 dB u Line (s. 4, 10).",
+     "x": 2150,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "source",
+     "name": "Mic/Line",
+     "group": "Preamp",
+     "type": "selector",
+     "options": [
+      "Line",
+      "Mic"
+     ],
+     "verified": false,
+     "note": "MIC / LINE: volí vstup MIC XLR, nebo LINE XLR / DI jack; DI jen v poloze Line (s. 4).",
+     "x": 2000,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2000,
+        304
+       ],
+       [
+        2000,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "hpf",
+     "name": "120Hz HPF",
+     "group": "Preamp",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "120Hz: horní propust 120 Hz, 6 dB/okt., proti „pop“ (s. 4, 14).",
+     "x": 2100,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2100,
+        304
+       ],
+       [
+        2100,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "gain",
+     "name": "Hi/Low Gain",
+     "group": "Preamp",
+     "type": "selector",
+     "options": [
+      "Low",
+      "High"
+     ],
+     "verified": false,
+     "note": "HI / LOW GAIN: High přidá 10 dB (interním jumperem 20 dB) (s. 4).",
+     "x": 2200,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2200,
+        304
+       ],
+       [
+        2200,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "phantom",
+     "name": "48V Phantom",
+     "group": "Preamp",
+     "type": "selector",
+     "options": [
+      "Off",
+      "48V"
+     ],
+     "verified": false,
+     "note": "48V PHANTOM: fantomové napájení mikrofonu (s. 4, 9).",
+     "x": 2300,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2300,
+        304
+       ],
+       [
+        2300,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "phase",
+     "name": "Phase",
+     "group": "Preamp",
+     "type": "selector",
+     "options": [
+      "0",
+      "180"
+     ],
+     "verified": false,
+     "note": "0 / 180: otočení fáze o 180° (s. 4).",
+     "x": 2300,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2300,
+        114
+       ],
+       [
+        2300,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "comp",
+     "name": "Compression",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "min",
+     "maxLabel": "max",
+     "verified": false,
+     "note": "COMPRESSION (threshold) ELOP: ve směru hodin víc stažení, max. 16 dB GR (s. 5, 14).",
+     "x": 1500,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "comp_attack",
+     "name": "Attack",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "slow",
+     "maxLabel": "fast",
+     "verified": false,
+     "note": "ATTACK: 60 ms vlevo (slow), 30 ms ve 12 h, 5 ms vpravo (fast), při 6 dB komprese (s. 14).",
+     "x": 1620,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "30 ms"
+    },
+    {
+     "id": "comp_release",
+     "name": "Release",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "slow",
+     "maxLabel": "fast",
+     "verified": false,
+     "note": "RELEASE: 1,5 s vlevo (slow), 1 s ve 12 h, 100 ms vpravo (fast) (s. 14).",
+     "x": 1740,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "1 s"
+    },
+    {
+     "id": "comp_in",
+     "name": "In/Bypass",
+     "group": "Compressor",
+     "type": "selector",
+     "options": [
+      "Bypass",
+      "In"
+     ],
+     "verified": false,
+     "note": "IN / BYPASS: tiché vyřazení kompresoru (s. 5). Typ přepínače v manuálu neuveden.",
+     "x": 1620,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1620,
+        304
+       ],
+       [
+        1620,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "eq_low",
+     "name": "Low",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "-12 dB",
+     "maxLabel": "+12 dB",
+     "verified": false,
+     "note": "LOW: šelf Baxandall kolem 90 Hz, −12 až +12 dB, ve 12 h rovně (s. 5).",
+     "x": 900,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "eq_mid",
+     "name": "Mid Boost/Cut",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "-10 dB",
+     "maxLabel": "+10 dB",
+     "verified": false,
+     "note": "MID: zdvih/útlum asi ±10 dB (s. 5).",
+     "x": 1040,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "eq_hi",
+     "name": "Hi",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "-12 dB",
+     "maxLabel": "+12 dB",
+     "verified": false,
+     "note": "HI: šelf Baxandall kolem 12 kHz, −12 až +12 dB, ve 12 h rovně (s. 5).",
+     "x": 1180,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "0"
+    },
+    {
+     "id": "eq_mid_range",
+     "name": "Freq Range",
+     "group": "EQ",
+     "type": "selector",
+     "options": [
+      "100Hz-1kHz",
+      "1kHz-10kHz"
+     ],
+     "verified": false,
+     "note": "FREQUENCY RANGE: páčka rozsahu středů 100 Hz–1 kHz / 1–10 kHz (s. 5).",
+     "x": 960,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        960,
+        304
+       ],
+       [
+        960,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "eq_mid_freq",
+     "name": "Frequency",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "min",
+     "maxLabel": "max",
+     "verified": false,
+     "note": "FREQUENCY: plynulé ladění kmitočtu středů ve zvoleném rozsahu (s. 5).",
+     "x": 1100,
+     "y": 330,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "limit",
+     "name": "Limiting",
+     "group": "Limiter / Output",
+     "type": "knob",
+     "minLabel": "min",
+     "maxLabel": "max",
+     "verified": false,
+     "note": "LIMITING: práh FET limiteru, MIN = +20 dBu (LED pak hlásí přebuzení), MAX = +3,5 dBu (s. 6, 14).",
+     "x": 380,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "limit_release",
+     "name": "Release",
+     "group": "Limiter / Output",
+     "type": "knob",
+     "minLabel": "slow",
+     "maxLabel": "fast",
+     "verified": false,
+     "note": "RELEASE (limiter): 300 ms vlevo, 150 ms ve 12 h, 2,3 ms vpravo (s. 14).",
+     "x": 500,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "150 ms"
+    },
+    {
+     "id": "output",
+     "name": "Output Gain",
+     "group": "Limiter / Output",
+     "type": "knob",
+     "minLabel": "-6 dB",
+     "maxLabel": "+4 dB",
+     "verified": false,
+     "note": "OUTPUT GAIN: aktivní výstupní zisk za limiterem −6 až +4 dB, jednotkový zisk mezi ryskami kolem 12 h (s. 6).",
+     "x": 620,
+     "y": 140,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     },
+     "centreLabel": "unity"
+    },
+    {
+     "id": "meter",
+     "name": "Meter",
+     "group": "Meter",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "O/P 1",
+      "GR",
+      "O/P 2"
+     ],
+     "verified": false,
+     "note": "METER: 3 polohy – O/P 1 (přímý výstup za kompresorem/EQ), GR (stažení kompresoru), O/P 2 (hlavní výstup) (s. 6).",
+     "x": 500,
+     "y": 330,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    }
+   ]
   }
  ]
 }
