@@ -2,6 +2,16 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2027-01-02 17:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Manley Stereo ELOP – starší verze bez „+“ (`manley.elop`, 19" 2U, 11 ovladačů), kusy 9/2000–2016 (MELOPB566 a výš) se sidechain filtrem: na kanál Gain (unity ~1 h, max. +15 dB), In/Bypass (elektronka zůstává v cestě), Reduction (threshold, max. 22 dB GR), Sidechain Filter Flat / 100 Hz / 200 Hz, Meter Select Reduction/Output; společně Stereo Link / Normal. Attack 10 ms a release 2,5 s pevné, bez Compress/Limit. Zdroj: THE ELOP OWNERS MANUAL (obálka 3.31.11cd), s. 4, 6–8, 13–14, kopie barryrudolph.com/recall/manuals/manley_melopb.pdf + oficiální manley.com/legacy/melopb.
+- **openQuestions:** rozmístění; rozdělení na kanál × společné (text neuvádí, podle šablony 2 sady); verze do MELOPB564 mají STEREO ADJUST místo filtru (bez profilu); názvy poloh filtru manuál × web.
+- Zkoušeno a nebráno: SSL 500 G Comp (oficiální User Guide V2.0 má hodnoty jen v obrázku panelu, PDF z shellu blokované 403, kopie manualmachine bez hodnot), Dangerous BAX EQ (v4 manuál uvádí polohy jen „na panelu“, v6 a výkres panelu nešly načíst).
+- Builder `Tools/build_gear_2027_01_02j.py`, nápovědy ke všem 11 ovladačům, Data/hardware_db.json, testy v Tests.cpp (profilů 100 → 101, polohy filtru, chybí Compress/Limit a Attack, hledání „stereo elop“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos „Manley ELOP“ 0 nových.
+- Celý běh testů: 48821 kontrol OK, 0 selhalo (předchozí záznam 48663; zahrnuje i nové kontroly); nápověda 1740/1740 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: ELOP 1994–2000 (STEREO ADJUST) podle manley_elop_1994-1997.pdf; SSL 500 G Comp až s čitelným panelem/recall sheetem; ladění čtení, až bude Mac připojený.
+
 ## 2027-01-02 15:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Manley SLAM! – Mastering verze (`manley.slam.mastering`, 19" 2U, 24 ovladačů): na kanál Input, Opto (práh), Opto Ratio 10:1 / 5:1 / 3:1 / 2:1 / AUTO HF, SC Hz, FET (práh), FET Mode (5 režimů – NORM, LP LIM, 50 %, CLIP + pátý nepojmenovaný; ukládá se číslo 1–5), Attack, Release, Output; společně Bypass (hard-wire, stereo), Limiter Bypass (elektronky zůstávají), Stereo Link, LED, VU, VU Attenuate. Bez mic pre a DI. Zdroj: **oficiální** Owner's Manual rev4/21/11 – 7/29/22, manley.com/s/MSLAM_manual-2012-v2.pdf, dodatek s. 25–27 (+ standardní panel s. 7–10, 12).
 - **openQuestions:** rozmístění; dodatek neuvádí počty poloh krokových přepínačů (Input/Opto/FET/Output/Release uloženy jako natočení); pořadí FET Mode a Ratio; Attack/Release/SC/Link/LED/VU převzaty ze standardu.

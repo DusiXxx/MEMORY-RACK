@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 100 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 101 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -968,6 +968,16 @@ int main (int argc, char** argv)
             rm::ControlValue v;
             CHECK (entry ("manley.slam.mastering", "ch2_ratio", "3:1", v) && v.pos == 2);
             CHECK (! entry ("manley.slam.mastering", "ch1_ratio", "4:1", v));
+        }
+        // beh 2. 1. 2027 17:16: Manley Stereo ELOP (starsi, MELOPB566+; THE ELOP OWNERS MANUAL 3.31.11cd), jen rucni zadani
+        {
+            auto* eo = rm::findProfile ("manley.elop");
+            CHECK (eo != nullptr && ! eo->layoutVerified && eo->sources.size() == 2 && rm::loadAsset (eo->image).isValid() && eo->controls.size() == 11 && eo->category == "mixing");
+            CHECK (eo != nullptr && eo->find ("ch1_sc")->options.size() == 3 && eo->find ("ch2_sc")->options[1] == "100 Hz" && eo->find ("ch1_meter")->options[0] == "Reduction" && eo->find ("link")->options[1] == "Stereo Link");
+            CHECK (eo != nullptr && eo->find ("ch1_mode") == nullptr && eo->find ("ch1_attack") == nullptr && eo->find ("ch2_gain") != nullptr && eo->find ("ch2_reduction") != nullptr && eo->openQuestions.size() >= 3);
+            rm::ControlValue v;
+            CHECK (entry ("manley.elop", "ch2_sc", "200 Hz", v) && v.pos == 2);
+            CHECK (! entry ("manley.elop", "ch1_sc", "80 Hz", v));
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -2333,6 +2343,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 2 && e->browser.visibleIds().contains ("manley.massivepassive") && e->browser.visibleIds().contains ("manley.massivepassive.mastering"));
         e->browser.search.setText ("elop+", true); pump (10);
         CHECK (e->browser.visibleIds().contains ("manley.elopplus") && ! e->browser.visibleIds().contains ("manley.varimu"));
+        e->browser.search.setText ("stereo elop", true); pump (10);
+        CHECK (e->browser.visibleIds().contains ("manley.elop") && e->browser.visibleIds().contains ("manley.elopplus"));
         e->browser.search.setText ("slam", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 2 && e->browser.visibleIds().contains ("manley.slam") && e->browser.visibleIds().contains ("manley.slam.mastering"));
         e->browser.search.setText ("voxbox", true); pump (10);

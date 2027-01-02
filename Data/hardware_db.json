@@ -1011,6 +1011,16 @@
    "status": "profil manley.slam.mastering hotový – běh 2. 1. 2027 15:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Manley SLAM! Owner's Manual rev4/21/11 – 7/29/22, dodatek s. 25–27, manley.com/s/MSLAM_manual-2012-v2.pdf",
    "note": "24 ovladačů; bez mic pre a DI, Opto Ratio + FET Mode místo Source, hard-wire bypass; počty poloh krokových přepínačů v manuálu chybí."
+  },
+  {
+   "id": "manley.elop",
+   "manufacturer": "Manley",
+   "model": "Stereo ELOP (bez +, 2000–2016)",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "profil manley.elop hotový – běh 2. 1. 2027 17:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "THE ELOP OWNERS MANUAL (3.31.11cd), barryrudolph.com/recall/manuals/manley_melopb.pdf; manley.com/legacy/melopb",
+   "note": "11 ovladačů; verze MELOPB566+ se sidechain filtrem; starší kusy (do MELOPB564) mají místo filtru STEREO ADJUST – zatím bez profilu. Attack/release pevné."
   }
  ]
 }

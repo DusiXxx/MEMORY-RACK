@@ -2209,6 +2209,22 @@
     "vu_select": "VU: co ukazují VU měřidla – I/P vstup, O/P výstup, GR stažení zisku.",
     "vu_att": "VU Attenuate: posune VU měřidla – 0 (0 VU = +4 dBu), −3 dB, −6 dB. Na mastering manuál doporučuje −3 dB."
    }
+  },
+  "manley.elop": {
+   "source": "THE ELOP OWNERS MANUAL (3.31.11cd), s. 4, 6–8, 11, 13–14 (barryrudolph.com/recall/manuals/manley_melopb.pdf); manley.com/legacy/melopb",
+   "controls": {
+    "ch1_gain": "Gain (kanál 1, levý): výstupní zisk (make-up), případně úroveň do záznamu. Jednotkový zisk je asi na 7. značce (1 hodina), max. +15 dB. Postup z manuálu: nejdřív Reduction na požadované stažení, pak Gain na úroveň – „nastav a zapomeň“.",
+    "ch1_in": "In / Bypass (kanál 1, levý): In = limiter pracuje. Bypass = bez limitace, ale signál pořád jde přes elektronku s jednotkovým ziskem (není to tvrdý bypass). Hodí se k porovnání.",
+    "ch1_reduction": "Reduction (kanál 1, levý): kolik se limituje (vlastně threshold). Doprava víc, doleva MIN; max. asi 22 dB stažení. Attack (10 ms) a release (2,5 s) jsou pevné a poměr roste s hloubkou stažení. Tip z manuálu: často stačí, když se ručka GR skoro nehýbe.",
+    "ch1_sc": "Sidechain Filter (kanál 1, levý): horní propust jen v postranním řetězci – Flat, 100 Hz nebo 200 Hz. Limituje se pak jen podle kmitočtů nad zvoleným, basy kompresi tolik neřídí; zvuk samotný se nefiltruje.",
+    "ch1_meter": "Meter Select (kanál 1, levý): co ukazuje VU – REDUCTION = stažení zisku v dB, OUTPUT = výstupní úroveň (VU). Manuál radí nespoléhat na shodu VU a špičkových měřidel a pracovat hlavně v režimu Reduction.",
+    "ch2_gain": "Gain (kanál 2, pravý): výstupní zisk (make-up), případně úroveň do záznamu. Jednotkový zisk je asi na 7. značce (1 hodina), max. +15 dB. Postup z manuálu: nejdřív Reduction na požadované stažení, pak Gain na úroveň – „nastav a zapomeň“.",
+    "ch2_in": "In / Bypass (kanál 2, pravý): In = limiter pracuje. Bypass = bez limitace, ale signál pořád jde přes elektronku s jednotkovým ziskem (není to tvrdý bypass). Hodí se k porovnání.",
+    "ch2_reduction": "Reduction (kanál 2, pravý): kolik se limituje (vlastně threshold). Doprava víc, doleva MIN; max. asi 22 dB stažení. Attack (10 ms) a release (2,5 s) jsou pevné a poměr roste s hloubkou stažení. Tip z manuálu: často stačí, když se ručka GR skoro nehýbe.",
+    "ch2_sc": "Sidechain Filter (kanál 2, pravý): horní propust jen v postranním řetězci – Flat, 100 Hz nebo 200 Hz. Limituje se pak jen podle kmitočtů nad zvoleným, basy kompresi tolik neřídí; zvuk samotný se nefiltruje.",
+    "ch2_meter": "Meter Select (kanál 2, pravý): co ukazuje VU – REDUCTION = stažení zisku v dB, OUTPUT = výstupní úroveň (VU). Manuál radí nespoléhat na shodu VU a špičkových měřidel a pracovat hlavně v režimu Reduction.",
+    "link": "Stereo Link: páčka nahoru = STEREO LINK, oba kanály stahují stejně (stereo stopy); dole NORMAL = kanály samostatně. Po přepnutí do Linku se práh a výstup mírně změní – nejdřív se „trefit“ v Normal, pak Link."
+   }
   }
  }
 }
