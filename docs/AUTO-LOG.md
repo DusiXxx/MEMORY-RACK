@@ -2,6 +2,16 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2027-01-02 13:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Manley Stereo Variable Mu – Mastering verze (`manley.varimu.mastering`, 19" 2U, 16 ovladačů): na kanál IN/BYPASS (hard-wire), COMP 1,5:1 / LIMIT 4:1, Recovery 0,2 / 0,4 / 0,6 / 4 / 8 s, Threshold 24 kroků (LIMIT po 0,5 dB, COMP ~0,25 dB; ukládá se číslo kroku), Output Attenuate po 0,5 dB −11,5 až 0 dB, Attack 11 kroků 90–15 ms, Input 5 poloh po 2 dB; společně LINK (SEP/LINK) a HP SC. Zdroj: **oficiální** Owner's Manual rev Oct 2023, manley.com/s/MSLCHP_manual_2023-v1.pdf, s. 6, 9–11, 14.
+- **openQuestions:** rozmístění, Input s. 11 (5 poloh) × s. 14 (−8…+8 dB), počet kroků Output jen dopočten, směr Threshold, Bypass/Comp-Limit na kanál, pořadí Recovery.
+- Builder `Tools/build_gear_2027_01_02h.py`, nápovědy ke všem 16 ovladačům (tipy z manuálu: začít v BYPASS/SEP/COMPRESS, vstupem 3–6 dB stažení, pomalejší Recovery je méně slyšet, LINK drží střed), Data/hardware_db.json, testy v Tests.cpp (profilů 98 → 99, polohy Attack/Output/Input, psaní hodnot, hledání „variable mu“).
+- Dávka menší (1 přístroj) – sobota, šetřím limit na neděli. Vintageking kopie manuálu bez schválení nešla načíst → použit oficiální manuál z manley.com.
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos „Manley Variable Mu“ 0 nových.
+- Celý běh testů: 48017 kontrol OK, 0 selhalo (předchozí záznam 47703; zahrnuje i nové kontroly); nápověda 1705/1705 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: SLAM! Mastering, starý ELOP; Shadow Hills jen s hardwarovým manuálem; ladění čtení, až bude Mac připojený.
+
 ## 2027-01-02 11:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Manley NU MU (`manley.numu`, stereo elektronkový limiter/kompresor, 19" 2U, 17 ovladačů): na kanál Input Level +3 / 0 / −3 dB, Threshold MIN–MAX, Attack SLOW / MID / FAST (0,13 / 0,07 / 0,013 s při 63 %), Recovery 5 poloh 0,1 / 0,16 / 0,32 / 0,64 / 1,7 s, Output −40 až +10 dB (unity ~11 h), Compress (~3:1) / Limit (~10:1); společně In/Bypass (hardwire), HIP, Meter Select GR/Output, Link (levý kanál řídí), HP SC 100 Hz. Zdroj: Owner's Manual © 2016 Rev. 1.3 2017, s. 3–7, 11–15, kopie u prodejce vintageking.com/cdn/shop/files/manley-nu-mu-manual.pdf; 2U z manley.com/pro/mnumu.
 - **openQuestions:** rozmístění (manuál má jen číslované odkazy), Compress/Limit na kanál odvozeno, Bypass/HIP společné nebo na kanál, směr Attack a pořadí Recovery, rozpor 90 % × 30 % u druhé řady časů, Output min −40 dB × −∞.

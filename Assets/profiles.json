@@ -46148,6 +46148,556 @@
      }
     }
    ]
+  },
+  {
+   "id": "manley.varimu.mastering",
+   "name": "Manley Stereo Variable Mu Mastering",
+   "manufacturer": "Manley Laboratories",
+   "formFactor": "19\" 2U",
+   "kind": "compressor",
+   "category": "mastering",
+   "w": 2400,
+   "h": 442,
+   "image": "manley_varimu_mastering.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a hodnoty Mastering verze podle Owner's Manual rev Oct 2023 (s. 11), rozmístění orientační – z fotky se nečte. Vypínač, GR měřidla a trimr METER se neukládají.",
+   "sources": [
+    "Manley – „Owner's Manual – Manley Stereo Variable Mu Limiter Compressor“ (rev Oct 2023, © 2023 Manley Laboratories, Inc.; Regular i Mastering verze), přední panel s. 6, nastavení s. 9, provozní poznámky s. 10, Mastering verze s. 11, specifikace s. 14 (19\" × 3,5\", 2U), oficiální manuál manley.com/s/MSLCHP_manual_2023-v1.pdf (čteno 2. 1. 2027)"
+   ],
+   "openQuestions": [
+    "Rozmístění ovladačů neověřeno (z textu manuálu nejde pořadí zleva doprava) – pošli fotku zepředu.",
+    "INPUT: s. 11 „5 poloh po 2 dB“ × s. 14 seznam −8…+8 dB (9 hodnot, bez uvedení verze) – uloženo podle s. 11; popisky poloh relativně k „0“.",
+    "OUTPUT: krok 0,5 dB a rozsah 0 až −11,5 dB z manuálu, počet kroků 24 jen dopočten.",
+    "THRESHOLD: hodnoty v dB závisí na COMP/LIMIT → ukládá se číslo kroku 1–24; směr stupnice neověřen.",
+    "IN/BYPASS a COMP/LIMIT: manuál neříká, zda jsou na kanál – uloženo na kanál jako u standardní verze (manley.varimu); HP SC „these switches“ (možná 2).",
+    "Pořadí poloh RECOVERY na panelu neověřeno; T-bar a M/S úprava nejsou v profilu."
+   ],
+   "controls": [
+    {
+     "id": "l_bypass",
+     "name": "IN / BYPASS",
+     "group": "Left",
+     "type": "selector",
+     "options": [
+      "IN",
+      "BYPASS"
+     ],
+     "verified": false,
+     "note": "IN / BYPASS: dole = BYPASS, „hard-wire“ – obejde celý limiter (s. 6, 14).",
+     "x": 300,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        300,
+        114
+       ],
+       [
+        300,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "l_mode",
+     "name": "COMP / LIMIT",
+     "group": "Left",
+     "type": "selector",
+     "options": [
+      "COMP",
+      "LIMIT"
+     ],
+     "verified": false,
+     "note": "COMPRESS 1,5:1 / LIMIT 4:1, nad 12 dB redukce až 20:1 (s. 6).",
+     "x": 450,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        450,
+        114
+       ],
+       [
+        450,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "l_recovery",
+     "name": "RECOVERY",
+     "group": "Left",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "0.2 s",
+      "0.4 s",
+      "0.6 s",
+      "4 s",
+      "8 s"
+     ],
+     "verified": false,
+     "note": "RECOVERY: 5polohový přepínač 200 ms / 400 ms / 600 ms / 4 s / 8 s (s. 11). Pořadí na panelu neověřeno.",
+     "x": 640,
+     "y": 140,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "l_threshold",
+     "name": "THRESHOLD",
+     "group": "Left",
+     "type": "stepped",
+     "steps": 24,
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24"
+     ],
+     "verified": false,
+     "note": "THRESHOLD: 24 kroků, v LIMIT po 0,5 dB (rozsah 12 dB), v COMPRESS asi po 0,25 dB (6 dB) (s. 10–11). Ukládá se číslo kroku 1–24; směr neověřen.",
+     "x": 860,
+     "y": 140,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "l_output",
+     "name": "OUTPUT",
+     "group": "Left",
+     "type": "stepped",
+     "steps": 24,
+     "options": [
+      "-11.5 dB",
+      "-11 dB",
+      "-10.5 dB",
+      "-10 dB",
+      "-9.5 dB",
+      "-9 dB",
+      "-8.5 dB",
+      "-8 dB",
+      "-7.5 dB",
+      "-7 dB",
+      "-6.5 dB",
+      "-6 dB",
+      "-5.5 dB",
+      "-5 dB",
+      "-4.5 dB",
+      "-4 dB",
+      "-3.5 dB",
+      "-3 dB",
+      "-2.5 dB",
+      "-2 dB",
+      "-1.5 dB",
+      "-1 dB",
+      "-0.5 dB",
+      "0 dB"
+     ],
+     "verified": false,
+     "note": "OUTPUT ATTENUATE: krokový po 0,5 dB, zcela doleva −11,5 dB, zcela doprava 0 dB; referenční jednotkový zisk −11,5 (s. 11). Počet kroků (24) odvozen z rozsahu.",
+     "x": 1080,
+     "y": 140,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "l_attack",
+     "name": "ATTACK",
+     "group": "Left",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "90 ms",
+      "80 ms",
+      "70 ms",
+      "60 ms",
+      "50 ms",
+      "40 ms",
+      "35 ms",
+      "30 ms",
+      "25 ms",
+      "20 ms",
+      "15 ms"
+     ],
+     "verified": false,
+     "note": "ATTACK: 11 kroků, doprava (fast) 15 ms, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90 ms (slow) doleva (s. 11).",
+     "x": 1300,
+     "y": 140,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "l_input",
+     "name": "INPUT",
+     "group": "Left",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "-4 dB",
+      "-2 dB",
+      "0",
+      "+2 dB",
+      "+4 dB"
+     ],
+     "verified": false,
+     "note": "INPUT LEVEL: 5polohový přepínač, každý krok na obě strany 2 dB; poloha „0“ ubírá 4 dB (s. 11). Seznam na s. 14 (−8…+8 dB) je pro Regular verzi.",
+     "x": 1520,
+     "y": 140,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "r_bypass",
+     "name": "IN / BYPASS",
+     "group": "Right",
+     "type": "selector",
+     "options": [
+      "IN",
+      "BYPASS"
+     ],
+     "verified": false,
+     "note": "IN / BYPASS: dole = BYPASS, „hard-wire“ – obejde celý limiter (s. 6, 14).",
+     "x": 300,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        300,
+        304
+       ],
+       [
+        300,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "r_mode",
+     "name": "COMP / LIMIT",
+     "group": "Right",
+     "type": "selector",
+     "options": [
+      "COMP",
+      "LIMIT"
+     ],
+     "verified": false,
+     "note": "COMPRESS 1,5:1 / LIMIT 4:1, nad 12 dB redukce až 20:1 (s. 6).",
+     "x": 450,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        450,
+        304
+       ],
+       [
+        450,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "r_recovery",
+     "name": "RECOVERY",
+     "group": "Right",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "0.2 s",
+      "0.4 s",
+      "0.6 s",
+      "4 s",
+      "8 s"
+     ],
+     "verified": false,
+     "note": "RECOVERY: 5polohový přepínač 200 ms / 400 ms / 600 ms / 4 s / 8 s (s. 11). Pořadí na panelu neověřeno.",
+     "x": 640,
+     "y": 330,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "r_threshold",
+     "name": "THRESHOLD",
+     "group": "Right",
+     "type": "stepped",
+     "steps": 24,
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24"
+     ],
+     "verified": false,
+     "note": "THRESHOLD: 24 kroků, v LIMIT po 0,5 dB (rozsah 12 dB), v COMPRESS asi po 0,25 dB (6 dB) (s. 10–11). Ukládá se číslo kroku 1–24; směr neověřen.",
+     "x": 860,
+     "y": 330,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "r_output",
+     "name": "OUTPUT",
+     "group": "Right",
+     "type": "stepped",
+     "steps": 24,
+     "options": [
+      "-11.5 dB",
+      "-11 dB",
+      "-10.5 dB",
+      "-10 dB",
+      "-9.5 dB",
+      "-9 dB",
+      "-8.5 dB",
+      "-8 dB",
+      "-7.5 dB",
+      "-7 dB",
+      "-6.5 dB",
+      "-6 dB",
+      "-5.5 dB",
+      "-5 dB",
+      "-4.5 dB",
+      "-4 dB",
+      "-3.5 dB",
+      "-3 dB",
+      "-2.5 dB",
+      "-2 dB",
+      "-1.5 dB",
+      "-1 dB",
+      "-0.5 dB",
+      "0 dB"
+     ],
+     "verified": false,
+     "note": "OUTPUT ATTENUATE: krokový po 0,5 dB, zcela doleva −11,5 dB, zcela doprava 0 dB; referenční jednotkový zisk −11,5 (s. 11). Počet kroků (24) odvozen z rozsahu.",
+     "x": 1080,
+     "y": 330,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "r_attack",
+     "name": "ATTACK",
+     "group": "Right",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "90 ms",
+      "80 ms",
+      "70 ms",
+      "60 ms",
+      "50 ms",
+      "40 ms",
+      "35 ms",
+      "30 ms",
+      "25 ms",
+      "20 ms",
+      "15 ms"
+     ],
+     "verified": false,
+     "note": "ATTACK: 11 kroků, doprava (fast) 15 ms, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90 ms (slow) doleva (s. 11).",
+     "x": 1300,
+     "y": 330,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "r_input",
+     "name": "INPUT",
+     "group": "Right",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "-4 dB",
+      "-2 dB",
+      "0",
+      "+2 dB",
+      "+4 dB"
+     ],
+     "verified": false,
+     "note": "INPUT LEVEL: 5polohový přepínač, každý krok na obě strany 2 dB; poloha „0“ ubírá 4 dB (s. 11). Seznam na s. 14 (−8…+8 dB) je pro Regular verzi.",
+     "x": 1520,
+     "y": 330,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "link",
+     "name": "LINK",
+     "group": "Stereo",
+     "type": "selector",
+     "options": [
+      "SEP",
+      "LINK"
+     ],
+     "verified": false,
+     "note": "LINK: SEP = kanály samostatně, LINK = oba kanály stáhne o stejný počet dB; měřidla zůstávají samostatná (s. 6, 9, 15).",
+     "x": 1800,
+     "y": 140,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1800,
+        114
+       ],
+       [
+        1800,
+        166
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "hp_sc",
+     "name": "HP SC",
+     "group": "Stereo",
+     "type": "selector",
+     "options": [
+      "OUT",
+      "IN"
+     ],
+     "verified": false,
+     "note": "HP SC IN/OUT: horní propust 6 dB/okt. v postranním řetězci, typicky −1 až −3 dB na 100 Hz, −4 až −6 dB na 50 Hz (s. 6).",
+     "x": 1800,
+     "y": 330,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1800,
+        304
+       ],
+       [
+        1800,
+        356
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    }
+   ]
   }
  ]
 }

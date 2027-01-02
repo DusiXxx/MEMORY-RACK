@@ -991,6 +991,16 @@
    "status": "profil manley.numu hotový – běh 2. 1. 2027 11:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Manley NU MU Owner's Manual © 2016 Rev. 1.3 2017, kopie u prodejce vintageking.com/cdn/shop/files/manley-nu-mu-manual.pdf",
    "note": "stereo elektronkový limiter/kompresor s HIP, 17 ovladačů; společné/na kanál u Compress/Limit, Bypass a HIP v openQuestions."
+  },
+  {
+   "id": "manley.varimu.mastering",
+   "manufacturer": "Manley",
+   "model": "Stereo Variable Mu Mastering",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "profil manley.varimu.mastering hotový – běh 2. 1. 2027 13:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Manley Stereo Variable Mu Owner's Manual rev Oct 2023 (oficiální), manley.com/s/MSLCHP_manual_2023-v1.pdf",
+   "note": "krokové Threshold/Attack/Output/Input, 16 ovladačů; rozpor Input s. 11 × s. 14 v openQuestions."
   }
  ]
 }

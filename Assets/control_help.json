@@ -2159,6 +2159,27 @@
     "link": "Link: levý kanál řídí Threshold, Attack a Recovery obou kanálů (stereo, obraz se neposouvá). Output každý kanál zvlášť. Oba kanály musí být ve stejném režimu Compress/Limit.",
     "hp_sc": "HP SC: basy pod 100 Hz méně ovládají kompresi (pevný filtr 6 dB/okt. v postranním řetězci) – méně pumpování od kopáku a basy."
    }
+  },
+  "manley.varimu.mastering": {
+   "source": "Manley Stereo Variable Mu Owner's Manual rev Oct 2023, s. 6, 9–11, 14 (manley.com/s/MSLCHP_manual_2023-v1.pdf)",
+   "controls": {
+    "l_bypass": "In / Bypass (levý kanál): dole = BYPASS, signál jde drátem mimo limiter („hard-wire“). Manuál radí začít v BYPASS a pak porovnávat se zapnutým.",
+    "l_mode": "Comp / Limit (levý kanál): COMPRESS = 1,5:1 s měkkým kolenem, LIMIT = 4:1 ostřeji, nad 12 dB stažení až 20:1. Začni v COMPRESS. Při LINK musí mít oba kanály stejný režim.",
+    "l_recovery": "Recovery (levý kanál): návrat po stažení – 200 ms, 400 ms, 600 ms, 4 s nebo 8 s. Pomalejší Recovery bývá nejméně slyšet.",
+    "l_threshold": "Threshold (levý kanál): práh ve 24 krocích – v LIMIT po 0,5 dB (12 dB), v COMPRESS asi po 0,25 dB (6 dB), takže se dá přesně opakovat. Na limitaci: Threshold u MIN, Attack u FAST a vstupem nastav 2–4 dB.",
+    "l_output": "Output Attenuate (levý kanál): výstup po 0,5 dB, zcela doprava 0 dB, zcela doleva −11,5 dB (referenční jednotkový zisk −11,5). Použij k dorovnání hlasitosti proti Bypass.",
+    "l_attack": "Attack (levý kanál): 11 kroků od 90 ms (doleva, pomalý) po 15 ms (doprava, rychlý): 90, 80, 70, 60, 50, 40, 35, 30, 25, 20, 15 ms. Začni ve 12 h.",
+    "l_input": "Input (levý kanál): vstup ve 5 polohách, každý krok na obě strany 2 dB (poloha „0“ ubírá 4 dB). Nastav jím 3–6 dB stažení na měřidle; obvykle 2–6 dB.",
+    "r_bypass": "In / Bypass (pravý kanál): dole = BYPASS, signál jde drátem mimo limiter („hard-wire“). Manuál radí začít v BYPASS a pak porovnávat se zapnutým.",
+    "r_mode": "Comp / Limit (pravý kanál): COMPRESS = 1,5:1 s měkkým kolenem, LIMIT = 4:1 ostřeji, nad 12 dB stažení až 20:1. Začni v COMPRESS. Při LINK musí mít oba kanály stejný režim.",
+    "r_recovery": "Recovery (pravý kanál): návrat po stažení – 200 ms, 400 ms, 600 ms, 4 s nebo 8 s. Pomalejší Recovery bývá nejméně slyšet.",
+    "r_threshold": "Threshold (pravý kanál): práh ve 24 krocích – v LIMIT po 0,5 dB (12 dB), v COMPRESS asi po 0,25 dB (6 dB), takže se dá přesně opakovat. Na limitaci: Threshold u MIN, Attack u FAST a vstupem nastav 2–4 dB.",
+    "r_output": "Output Attenuate (pravý kanál): výstup po 0,5 dB, zcela doprava 0 dB, zcela doleva −11,5 dB (referenční jednotkový zisk −11,5). Použij k dorovnání hlasitosti proti Bypass.",
+    "r_attack": "Attack (pravý kanál): 11 kroků od 90 ms (doleva, pomalý) po 15 ms (doprava, rychlý): 90, 80, 70, 60, 50, 40, 35, 30, 25, 20, 15 ms. Začni ve 12 h.",
+    "r_input": "Input (pravý kanál): vstup ve 5 polohách, každý krok na obě strany 2 dB (poloha „0“ ubírá 4 dB). Nastav jím 3–6 dB stažení na měřidle; obvykle 2–6 dB.",
+    "link": "Link: SEP = každý kanál sám, LINK = oba kanály se stáhnou o stejný počet dB – u sterea zůstane střed ve středu. Nastav podobně obě strany; měřidla zůstávají samostatná.",
+    "hp_sc": "HP SC: horní propust 6 dB/okt. v postranním řetězci (asi −1 až −3 dB na 100 Hz, −4 až −6 dB na 50 Hz) – basy méně řídí kompresi, méně pumpování."
+   }
   }
  }
 }

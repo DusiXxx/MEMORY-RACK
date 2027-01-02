@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 98 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 99 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -945,6 +945,18 @@ int main (int argc, char** argv)
             CHECK (nm != nullptr && nm->find ("ch1_recovery")->options.size() == 5 && nm->find ("ch1_recovery")->options[0] == "0.1 s" && nm->find ("ch2_recovery")->options[4] == "1.7 s" && nm->find ("ch2_input")->options[2] == "-3 dB");
             CHECK (nm != nullptr && nm->find ("ch1_output")->minLabel == "-40 dB" && nm->find ("ch1_output")->maxLabel == "+10 dB" && nm->find ("ch2_attack")->centreLabel == "Mid" && nm->find ("ch1_mode")->options[1] == "Compress");
             CHECK (nm != nullptr && nm->find ("hip") != nullptr && nm->find ("hp_sc") != nullptr && nm->find ("link") != nullptr && nm->find ("meter")->options[0] == "GR" && nm->find ("power") == nullptr && nm->openQuestions.size() >= 3);
+        }
+        // beh 2. 1. 2027 13:16: Manley Stereo Variable Mu Mastering (oficialni Owner's Manual rev Oct 2023, s. 6, 9-11, 14), jen rucni zadani
+        {
+            auto* vm = rm::findProfile ("manley.varimu.mastering");
+            CHECK (vm != nullptr && ! vm->layoutVerified && vm->sources.size() == 1 && rm::loadAsset (vm->image).isValid() && vm->controls.size() == 16 && vm->category == "mastering");
+            CHECK (vm != nullptr && vm->find ("l_attack")->options.size() == 11 && vm->find ("l_attack")->options[0] == "90 ms" && vm->find ("r_attack")->options[10] == "15 ms" && vm->find ("l_threshold")->options.size() == 24);
+            CHECK (vm != nullptr && vm->find ("r_output")->options.size() == 24 && vm->find ("r_output")->options[0] == "-11.5 dB" && vm->find ("l_output")->options[23] == "0 dB" && vm->find ("l_input")->options.size() == 5 && vm->find ("l_input")->options[2] == "0");
+            CHECK (vm != nullptr && vm->find ("l_recovery")->options[3] == "4 s" && vm->find ("link")->options[1] == "LINK" && vm->find ("hp_sc") != nullptr && vm->find ("power") == nullptr && vm->openQuestions.size() >= 3);
+            rm::ControlValue v;
+            CHECK (entry ("manley.varimu.mastering", "l_attack", "35 ms", v) && v.pos == 6);
+            CHECK (entry ("manley.varimu.mastering", "r_output", "-6 dB", v) && v.pos == 11);
+            CHECK (! entry ("manley.varimu.mastering", "l_attack", "45 ms", v));
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -2316,6 +2328,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("manley.voxbox"));
         e->browser.search.setText ("nu mu", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("manley.numu"));
+        e->browser.search.setText ("variable mu", true); pump (10);
+        CHECK (e->browser.visibleIds().contains ("manley.varimu") && e->browser.visibleIds().contains ("manley.varimu.mastering"));
         e->browser.search.setText ("6176", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("ua.6176"));
         e->browser.search.setText ("wa73", true); pump (10);
