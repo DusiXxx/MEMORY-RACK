@@ -47621,6 +47621,491 @@
      }
     }
    ]
+  },
+  {
+   "id": "empiricallabs.fatso",
+   "name": "Empirical Labs FATSO EL7x",
+   "manufacturer": "Empirical Labs",
+   "formFactor": "19\" 1U",
+   "kind": "compressor",
+   "category": "mixing",
+   "w": 2400,
+   "h": 221,
+   "image": "empiricallabs_fatso.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače podle uživatelského manuálu FATSO EL7x, rozmístění orientační – z fotky se nečte. LED měřidla se neukládají.",
+   "sources": [
+    "Empirical Labs – „USERS MANUAL – FULL ANALOG TAPE SIMULATOR & OPTIMIZER WITH KNEE COMPRESSOR – FATSO EL7x“, s. 4 (vlastnosti, 2 kanály, single height), 6 (rychlý start), 8–9 (recall sheet), 10–16 (Warmth, kompresory, Tranny, link, bypass), kopie u prodejce: c3.zzounds.com/media/fatso_el7x_manual-15f4450f48d9c6b01e45a10ae1795ab3.pdf (čteno 2. 1. 2027)"
+   ],
+   "openQuestions": [
+    "Rozmístění ovladačů neověřeno – pošli fotku zepředu.",
+    "Tlačítko TRANNY/Bypass: manuál nevypisuje, jaké stavy TRANNY tlačítko cykluje a jak je ukazují LED – uložen jen Bypass; stav TRANNY zapiš do poznámky.",
+    "Typy kompresoru jsou uložené jako 4 LED (jako v recall sheetu s. 8–9); manuál neuvádí, jestli jde kompresor úplně vypnout.",
+    "Maximum 10½ manuál uvádí pro knoby obecně (s. 4), ne výslovně pro Input/Output.",
+    "Starší link (stisk obou WARMTH, různé kompresory v kanálech, s. 14) se neukládá zvlášť.",
+    "Výška „single height“ / 1,75\" (s. 4, 15) – 1U odvozeno."
+   ],
+   "controls": [
+    {
+     "id": "ch1_input",
+     "name": "Input",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "10½",
+     "verified": false,
+     "note": "INPUT: plynulý knob („drive“), stupnice 0 až 10½ (s. 4, 15, 16); víc vstupu = víc komprese a Warmth.",
+     "x": 320,
+     "y": 118,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_output",
+     "name": "Output",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "10½",
+     "verified": false,
+     "note": "OUTPUT: kalibrovaný výstup; pro +4 začít na 7,5, pro −10 zařízení 5,5–7 (s. 16).",
+     "x": 430,
+     "y": 118,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_warmth",
+     "name": "Warmth",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 8,
+     "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "verified": false,
+     "note": "WARMTH: krokový, 8 rozsahů – 0 = bez akce (žádná LED), až 7 (s. 13); ovládá se tlačítkem (s. 15).",
+     "x": 540,
+     "y": 118,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_buss",
+     "name": "Buss",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "Kompresor BUSS – LED (s. 11, recall sheet s. 8–9). Typy se volí tlačítkem COMP.",
+     "x": 650,
+     "y": 118,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        650,
+        92
+       ],
+       [
+        650,
+        144
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_eleven",
+     "name": "Eleven",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "Kompresor ELEVEN – LED (s. 11, recall sheet).",
+     "x": 720,
+     "y": 118,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        720,
+        92
+       ],
+       [
+        720,
+        144
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_track",
+     "name": "Track",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "Kompresor TRACK – červená LED (s. 10–11).",
+     "x": 790,
+     "y": 118,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        790,
+        92
+       ],
+       [
+        790,
+        144
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_spank",
+     "name": "Spank",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "Kompresor SPANK – lze kombinovat s ostatními třemi, celkem 7 typů (s. 11).",
+     "x": 860,
+     "y": 118,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        860,
+        92
+       ],
+       [
+        860,
+        144
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_bypass",
+     "name": "Bypass",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "BYPASS: multiplexovaný s tlačítkem TRANNY, hardwarové relé, svítí červená LED (s. 15).",
+     "x": 950,
+     "y": 118,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        950,
+        92
+       ],
+       [
+        950,
+        144
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_input",
+     "name": "Input",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "10½",
+     "verified": false,
+     "note": "INPUT: plynulý knob („drive“), stupnice 0 až 10½ (s. 4, 15, 16); víc vstupu = víc komprese a Warmth.",
+     "x": 1320,
+     "y": 118,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_output",
+     "name": "Output",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "10½",
+     "verified": false,
+     "note": "OUTPUT: kalibrovaný výstup; pro +4 začít na 7,5, pro −10 zařízení 5,5–7 (s. 16).",
+     "x": 1430,
+     "y": 118,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_warmth",
+     "name": "Warmth",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 8,
+     "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "verified": false,
+     "note": "WARMTH: krokový, 8 rozsahů – 0 = bez akce (žádná LED), až 7 (s. 13); ovládá se tlačítkem (s. 15).",
+     "x": 1540,
+     "y": 118,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_buss",
+     "name": "Buss",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "Kompresor BUSS – LED (s. 11, recall sheet s. 8–9). Typy se volí tlačítkem COMP.",
+     "x": 1650,
+     "y": 118,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1650,
+        92
+       ],
+       [
+        1650,
+        144
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_eleven",
+     "name": "Eleven",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "Kompresor ELEVEN – LED (s. 11, recall sheet).",
+     "x": 1720,
+     "y": 118,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1720,
+        92
+       ],
+       [
+        1720,
+        144
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_track",
+     "name": "Track",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "Kompresor TRACK – červená LED (s. 10–11).",
+     "x": 1790,
+     "y": 118,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1790,
+        92
+       ],
+       [
+        1790,
+        144
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_spank",
+     "name": "Spank",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "Kompresor SPANK – lze kombinovat s ostatními třemi, celkem 7 typů (s. 11).",
+     "x": 1860,
+     "y": 118,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1860,
+        92
+       ],
+       [
+        1860,
+        144
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_bypass",
+     "name": "Bypass",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "BYPASS: multiplexovaný s tlačítkem TRANNY, hardwarové relé, svítí červená LED (s. 15).",
+     "x": 1950,
+     "y": 118,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1950,
+        92
+       ],
+       [
+        1950,
+        144
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "link",
+     "name": "Stereo Link",
+     "group": "Global",
+     "type": "selector",
+     "options": [
+      "Off",
+      "On"
+     ],
+     "verified": false,
+     "note": "LINK: stisk obou tlačítek COMP naráz, svítí oranžová LED na obou kanálech (s. 14).",
+     "x": 2250,
+     "y": 118,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2250,
+        92
+       ],
+       [
+        2250,
+        144
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    }
+   ]
   }
  ]
 }

@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 101 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 102 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -978,6 +978,16 @@ int main (int argc, char** argv)
             rm::ControlValue v;
             CHECK (entry ("manley.elop", "ch2_sc", "200 Hz", v) && v.pos == 2);
             CHECK (! entry ("manley.elop", "ch1_sc", "80 Hz", v));
+        }
+        // beh 2. 1. 2027 19:16: Empirical Labs FATSO EL7x (Users Manual s. 4, 6, 8-16), jen rucni zadani
+        {
+            auto* fa = rm::findProfile ("empiricallabs.fatso");
+            CHECK (fa != nullptr && ! fa->layoutVerified && fa->sources.size() == 1 && rm::loadAsset (fa->image).isValid() && fa->controls.size() == 17 && fa->category == "mixing");
+            CHECK (fa != nullptr && fa->find ("ch1_warmth")->options.size() == 8 && fa->find ("ch2_warmth")->options[7] == "7" && fa->find ("ch1_input")->maxLabel == "10½" && fa->find ("link") != nullptr);
+            CHECK (fa != nullptr && fa->find ("ch2_spank") != nullptr && fa->find ("ch1_tranny") == nullptr && fa->find ("ch1_bypass") != nullptr && fa->openQuestions.size() >= 3);
+            rm::ControlValue v;
+            CHECK (entry ("empiricallabs.fatso", "ch1_warmth", "3", v) && v.pos == 3);
+            CHECK (! entry ("empiricallabs.fatso", "ch1_warmth", "Spank", v));
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -2345,6 +2355,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().contains ("manley.elopplus") && ! e->browser.visibleIds().contains ("manley.varimu"));
         e->browser.search.setText ("stereo elop", true); pump (10);
         CHECK (e->browser.visibleIds().contains ("manley.elop") && e->browser.visibleIds().contains ("manley.elopplus"));
+        e->browser.search.setText ("fatso", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("empiricallabs.fatso"));
         e->browser.search.setText ("slam", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 2 && e->browser.visibleIds().contains ("manley.slam") && e->browser.visibleIds().contains ("manley.slam.mastering"));
         e->browser.search.setText ("voxbox", true); pump (10);

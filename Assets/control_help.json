@@ -2225,6 +2225,28 @@
     "ch2_meter": "Meter Select (kanál 2, pravý): co ukazuje VU – REDUCTION = stažení zisku v dB, OUTPUT = výstupní úroveň (VU). Manuál radí nespoléhat na shodu VU a špičkových měřidel a pracovat hlavně v režimu Reduction.",
     "link": "Stereo Link: páčka nahoru = STEREO LINK, oba kanály stahují stejně (stereo stopy); dole NORMAL = kanály samostatně. Po přepnutí do Linku se práh a výstup mírně změní – nejdřív se „trefit“ v Normal, pak Link."
    }
+  },
+  "empiricallabs.fatso": {
+   "source": "FATSO EL7x Users Manual, s. 4, 6, 8–16 (c3.zzounds.com/media/fatso_el7x_manual-15f4450f48d9c6b01e45a10ae1795ab3.pdf)",
+   "controls": {
+    "ch1_input": "Input (kanál 1): vstup/„drive“ – čím víc, tím víc komprese i Warmth. Postup z manuálu: nejdřív nastav kompresor, pak vstupem zhruba 5 dB stažení (GR) na začátek. Stupnice 0 až 10½.",
+    "ch1_output": "Output (kanál 1): kalibrovaný výstup. Pro rychlé nastavení na +4 začni na 7,5, pro −10 zařízení na 5,5 až 7. Stupnice 0 až 10½.",
+    "ch1_warmth": "Warmth (kanál 1): 8 kroků, 0 = vypnuto (žádná LED) až 7. Je to výškový „zkrocovač“ (horní bargraf ukazuje stažení na 20 kHz), ne de-esser. 3–5 dB je na většině signálů už hodně; když svítí všechny LED, „opravdu víš, co děláš“.",
+    "ch1_buss": "Buss (kanál 1): kompresor typu BUSS (LED). Typ se přepíná tlačítkem COMP dokola. Manuál: 5 a víc dB BUSS komprese je už hodně tvrdé.",
+    "ch1_eleven": "Eleven (kanál 1): kompresor typu ELEVEN (LED), volí se tlačítkem COMP. Při pumpování nebo lupancích v basech manuál radí zkusit jiný typ.",
+    "ch1_track": "Track (kanál 1): kompresor TRACK („tracking“), svítí červená LED. Volí se tlačítkem COMP.",
+    "ch1_spank": "Spank (kanál 1): kompresor SPANK – jde zapnout i spolu s Buss, Eleven nebo Track, takže je celkem 7 typů (poměrů). Zapni LED, které svítí.",
+    "ch1_bypass": "Bypass (kanál 1): hardwarový bypass (relé), svítí červená LED. Je na stejném tlačítku jako TRANNY: podržením (starší kusy dvojklik) se jde v nabídce zpět, takže se z libovolného stavu dá jedním stiskem do bypassu.",
+    "ch2_input": "Input (kanál 2): vstup/„drive“ – čím víc, tím víc komprese i Warmth. Postup z manuálu: nejdřív nastav kompresor, pak vstupem zhruba 5 dB stažení (GR) na začátek. Stupnice 0 až 10½.",
+    "ch2_output": "Output (kanál 2): kalibrovaný výstup. Pro rychlé nastavení na +4 začni na 7,5, pro −10 zařízení na 5,5 až 7. Stupnice 0 až 10½.",
+    "ch2_warmth": "Warmth (kanál 2): 8 kroků, 0 = vypnuto (žádná LED) až 7. Je to výškový „zkrocovač“ (horní bargraf ukazuje stažení na 20 kHz), ne de-esser. 3–5 dB je na většině signálů už hodně; když svítí všechny LED, „opravdu víš, co děláš“.",
+    "ch2_buss": "Buss (kanál 2): kompresor typu BUSS (LED). Typ se přepíná tlačítkem COMP dokola. Manuál: 5 a víc dB BUSS komprese je už hodně tvrdé.",
+    "ch2_eleven": "Eleven (kanál 2): kompresor typu ELEVEN (LED), volí se tlačítkem COMP. Při pumpování nebo lupancích v basech manuál radí zkusit jiný typ.",
+    "ch2_track": "Track (kanál 2): kompresor TRACK („tracking“), svítí červená LED. Volí se tlačítkem COMP.",
+    "ch2_spank": "Spank (kanál 2): kompresor SPANK – jde zapnout i spolu s Buss, Eleven nebo Track, takže je celkem 7 typů (poměrů). Zapni LED, které svítí.",
+    "ch2_bypass": "Bypass (kanál 2): hardwarový bypass (relé), svítí červená LED. Je na stejném tlačítku jako TRANNY: podržením (starší kusy dvojklik) se jde v nabídce zpět, takže se z libovolného stavu dá jedním stiskem do bypassu.",
+    "link": "Stereo Link: stiskni obě tlačítka COMP naráz, na obou kanálech svítí oranžová LED. Manuál: u room mikrofonů nelinkované kanály často znějí víc stereo."
+   }
   }
  }
 }

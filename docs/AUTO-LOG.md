@@ -2,6 +2,16 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2027-01-02 19:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Empirical Labs FATSO EL7x (`empiricallabs.fatso`, 19" 1U, 17 ovladačů): na kanál Input („drive“, 0–10½), Output (kalibrovaný, +4 → 7,5), Warmth 8 kroků 0–7, kompresory jako 4 LED Buss / Eleven / Track / Spank (Spank kombinovatelný, celkem 7 typů), Bypass (hardwarové relé, multiplex s TRANNY); společně Stereo Link (obě COMP naráz, oranžová LED). Zdroj: FATSO EL7x Users Manual, s. 4, 6, 8–16, kopie u prodejce c3.zzounds.com/media/fatso_el7x_manual-15f4450f48d9c6b01e45a10ae1795ab3.pdf.
+- **openQuestions:** rozmístění; stavy tlačítka TRANNY manuál nevypisuje (neukládá se); jestli jde kompresor úplně vypnout; 10½ uvedeno pro knoby obecně; starší link přes WARMTH; 1U odvozeno z „single height“.
+- Zkoušeno a nebráno: Golden Age COMP-54 (manuál vintageking bez hodnot Threshold/Ratio/Attack/Release/HPF).
+- Builder `Tools/build_gear_2027_01_02k.py` (nová třída Panel1U), nápovědy ke všem 17 ovladačům, Data/hardware_db.json, testy v Tests.cpp (profilů 101 → 102, Warmth 0–7, žádný TRANNY, hledání „fatso“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos „Empirical Labs Fatso“ 0 nových.
+- Celý běh testů: 49165 kontrol OK, 0 selhalo (předchozí záznam 48821; zahrnuje i nové kontroly); nápověda 1757/1757 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: ELOP 1994–2000 (STEREO ADJUST); Golden Age COMP-54 jen s manuálem s hodnotami (MkIII?); ladění čtení, až bude Mac připojený.
+
 ## 2027-01-02 17:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Manley Stereo ELOP – starší verze bez „+“ (`manley.elop`, 19" 2U, 11 ovladačů), kusy 9/2000–2016 (MELOPB566 a výš) se sidechain filtrem: na kanál Gain (unity ~1 h, max. +15 dB), In/Bypass (elektronka zůstává v cestě), Reduction (threshold, max. 22 dB GR), Sidechain Filter Flat / 100 Hz / 200 Hz, Meter Select Reduction/Output; společně Stereo Link / Normal. Attack 10 ms a release 2,5 s pevné, bez Compress/Limit. Zdroj: THE ELOP OWNERS MANUAL (obálka 3.31.11cd), s. 4, 6–8, 13–14, kopie barryrudolph.com/recall/manuals/manley_melopb.pdf + oficiální manley.com/legacy/melopb.
 - **openQuestions:** rozmístění; rozdělení na kanál × společné (text neuvádí, podle šablony 2 sady); verze do MELOPB564 mají STEREO ADJUST místo filtru (bez profilu); názvy poloh filtru manuál × web.
