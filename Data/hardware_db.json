@@ -961,6 +961,26 @@
    "status": "profil manley.slam hotový – běh 2. 1. 2027 07:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Manley SLAM! Owner's Manual rev4/21/11 – 7/29/22, manley.com/s/MSLAM_manual-2012-v2.pdf",
    "note": "stereo elektronkový Opto + FET limiter s mic předzesilovačem, 22 ovladačů. Mastering verze zatím ne."
+  },
+  {
+   "id": "manley.voxbox",
+   "manufacturer": "Manley",
+   "model": "VOXBOX",
+   "kind": "preamp",
+   "format": "19\" 3U",
+   "status": "profil manley.voxbox hotový – běh 2. 1. 2027 09:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Manley VOXBOX Owner's Manual rev Aug 2021, api.meleven.de/out/sea/ef.63.32.ef.63.32.ef.63.32.ef.63.32.ef.63.32.MVBXmanualen.PDF",
+   "note": "kanálový pás: elektronkový mic pre, opto kompresor, pasivní EQ (Pultec styl), de-esser/limiter, 21 ovladačů."
+  },
+  {
+   "id": "manley.massivepassive.mastering",
+   "manufacturer": "Manley",
+   "model": "Massive Passive Mastering",
+   "kind": "eq",
+   "format": "19\" 3U",
+   "status": "profil manley.massivepassive.mastering hotový – běh 2. 1. 2027 09:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Manley Massive Passive Owner's Manual rev Nov 2020 (Mastering Version s. 9), kopie u prodejce kmraudio.com/cdn/shop/files/Manley_Massive_Passive_Manual_2020.pdf",
+   "note": "mastering verze: HP 12–39 Hz, LP 15–52 kHz, Gain s aretacemi max. 11 dB, Gain Trim ±2,5 dB po 0,5 dB, 48 ovladačů."
   }
  ]
 }

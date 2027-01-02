@@ -43810,6 +43810,1870 @@
      }
     }
    ]
+  },
+  {
+   "id": "manley.voxbox",
+   "name": "Manley VOXBOX",
+   "manufacturer": "Manley Laboratories",
+   "formFactor": "19\" 3U",
+   "kind": "preamp",
+   "category": "tracking",
+   "w": 2400,
+   "h": 663,
+   "image": "manley_voxbox.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a hodnoty podle Owner's Manual VOXBOX (rev Aug 2021), rozmístění orientační – z fotky se nečte. Nástrojový jack, vypínač, VU a přepínač měřidla se neukládají.",
+   "sources": [
+    "Manley – „OWNER'S MANUAL – MANLEY VOXBOX REFERENCE CHANNEL STRIP“, rev Aug 2021, © 2021 Manley Laboratories, Quick Start s. 4, Mic Pre s. 6, Compressor s. 7, EQ & De-esser s. 8, tipy s. 12–13, kopie u prodejce: api.meleven.de/out/sea/ef.63.32.ef.63.32.ef.63.32.ef.63.32.ef.63.32.MVBXmanualen.PDF (čteno 2. 1. 2027)",
+    "Starší revize téhož manuálu pro kontrolu: rev3/15/2011 (barryrudolph.com/recall/manuals/manley_mvbx.pdf) a rev4/2015 (manualmachine.com/manley/voxbox/20863553-owners-manual) – Low Peak tam „až 10 dB“ (čteno 2. 1. 2027)"
+   ],
+   "openQuestions": [
+    "Rozmístění ovladačů neověřeno (manuál neuvádí pořadí zleva doprava) – pošli fotku zepředu.",
+    "Výška 3U jen ze specifikací (nečteno doslovně) – ověřit.",
+    "Polohy kmitočtových přepínačů EQ (3 × 11 poloh), De-Ess Select (kromě 3 kHz a LIMIT) a Gain (kromě 40/50/60 dB) ověřený text nevypisuje – uloženo jako natočení.",
+    "Attack: počet a pořadí poloh neuvedeny (uloženo Fast/Medium/Slow). Low Filter: popisky poloh odvozeny z „FLAT = BYPASS“ a „80 nebo 120 Hz“.",
+    "Low Peak: rev 2021 „až 14 dB“, starší revize „až 10 dB“ – záleží na výrobní sérii.",
+    "Přepínač měřidla (Meter Select) vynechán: ověřené jsou jen polohy EQ Out a Pre O/P; zvuk neovlivňuje."
+   ],
+   "controls": [
+    {
+     "id": "phantom",
+     "name": "Phantom",
+     "group": "Mic Pre",
+     "type": "selector",
+     "options": [
+      "Off",
+      "48V"
+     ],
+     "verified": false,
+     "note": "PHANTOM POWER: 48 V, svítí LED (s. 6). Jen pro FET kondenzátory.",
+     "x": 150,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        150,
+        184
+       ],
+       [
+        150,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "phase",
+     "name": "Phase",
+     "group": "Mic Pre",
+     "type": "selector",
+     "options": [
+      "0",
+      "Line",
+      "180"
+     ],
+     "verified": false,
+     "note": "PHASE: třípolohový – 0 / LINE (uprostřed, odpojí mic transformátor; i pro nástrojový vstup) / 180 (s. 4, 6).",
+     "x": 280,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        280,
+        184
+       ],
+       [
+        280,
+        210
+       ],
+       [
+        280,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "low_filter",
+     "name": "Low Filter",
+     "group": "Mic Pre",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Flat",
+      "80 Hz",
+      "120 Hz"
+     ],
+     "verified": false,
+     "note": "LOW FILTER: horní propust 6 dB/okt.; FLAT = bypass, manuál zmiňuje řez na 80 nebo 120 Hz (s. 6, 13). Popisky poloh na panelu neověřeny.",
+     "x": 420,
+     "y": 210,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "input",
+     "name": "Input",
+     "group": "Mic Pre",
+     "type": "knob",
+     "minLabel": "min",
+     "maxLabel": "max",
+     "verified": false,
+     "note": "INPUT: atenuátor (ne hlasitost) před předzesilovačem i kompresorem, výchozí úplně doprava (s. 6, 13). Stupnice neuvedena.",
+     "x": 150,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "gain",
+     "name": "Gain",
+     "group": "Mic Pre",
+     "type": "knob",
+     "minLabel": "40 dB",
+     "maxLabel": "60 dB",
+     "verified": false,
+     "note": "GAIN: nastavuje zápornou zpětnou vazbu, není to pad; manuál uvádí 40, 50 a 60 dB (s. 6, 13). Počet poloh neověřen – ukládá se natočení.",
+     "x": 300,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "comp_in",
+     "name": "Compressor",
+     "group": "Compressor",
+     "type": "selector",
+     "options": [
+      "Bypass",
+      "In"
+     ],
+     "verified": false,
+     "note": "COMPRESSOR BYPASS: nahoru = kompresor zapnutý, přepíná se bez lupnutí (s. 7).",
+     "x": 620,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        620,
+        184
+       ],
+       [
+        620,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "comp_threshold",
+     "name": "Threshold",
+     "group": "Compressor",
+     "type": "knob",
+     "minLabel": "min",
+     "maxLabel": "more",
+     "verified": false,
+     "note": "COMPRESSOR THRESHOLD: doprava víc komprese; ratio závisí na signálu, zhruba 3:1; make-up gain nemá (s. 7). Stupnice neuvedena.",
+     "x": 760,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "link",
+     "name": "Link",
+     "group": "Compressor",
+     "type": "selector",
+     "options": [
+      "Off",
+      "Link"
+     ],
+     "verified": false,
+     "note": "LINK: nahoru spojí s druhým VOXBOXem přes zadní RCA Link (kompresor i de-esser) (s. 7).",
+     "x": 900,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        900,
+        184
+       ],
+       [
+        900,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "attack",
+     "name": "Attack",
+     "group": "Compressor",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Fast",
+      "Medium",
+      "Slow"
+     ],
+     "verified": false,
+     "note": "ATTACK: manuál jmenuje Fast / Medium / Slow, časy ani počet poloh neuvádí (s. 7).",
+     "x": 690,
+     "y": 470,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "release",
+     "name": "Release",
+     "group": "Compressor",
+     "type": "stepped",
+     "steps": 5,
+     "options": [
+      "Fast",
+      "Med Fast",
+      "Med",
+      "Med Slow",
+      "Slow"
+     ],
+     "verified": false,
+     "note": "RELEASE: Fast / Med Fast / Med / Med Slow / Slow (s. 7). Časy v manuálu (ověřené části) neuvedeny.",
+     "x": 850,
+     "y": 470,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "eq_in",
+     "name": "EQ",
+     "group": "EQ",
+     "type": "selector",
+     "options": [
+      "Bypass",
+      "In"
+     ],
+     "verified": false,
+     "note": "EQ BYPASS: nahoru = EQ zapnutý (pasivní EQ ve stylu Pultec) (s. 8).",
+     "x": 1080,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1080,
+        184
+       ],
+       [
+        1080,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "eq_input",
+     "name": "EQ Input",
+     "group": "EQ",
+     "type": "stepped",
+     "steps": 3,
+     "options": [
+      "Line In",
+      "Pre O/P",
+      "Insert"
+     ],
+     "verified": false,
+     "note": "EQ INPUT: tři vstupy EQ – Line In / Pre O/P / Insert, přepíná relé (s. 4, 8). Pořadí poloh neověřeno.",
+     "x": 1080,
+     "y": 470,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "low_freq",
+     "name": "Low Peak Freq",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "20 Hz",
+     "maxLabel": "1 kHz",
+     "verified": false,
+     "note": "LOW PEAK FREQUENCY: 11 poloh mezi 20 Hz a 1 kHz (s. 8). Jednotlivé polohy manuál nevypisuje – ukládá se natočení.",
+     "x": 1240,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "low_peak",
+     "name": "Low Peak",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "14 dB",
+     "verified": false,
+     "note": "LOW PEAK: zdvih basů od 0 (rovně) obvykle až do 14 dB (rev 2021; starší revize „až 10 dB“) (s. 8).",
+     "x": 1240,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "mid_freq",
+     "name": "Mid Dip Freq",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "200 Hz",
+     "maxLabel": "7 kHz",
+     "verified": false,
+     "note": "MID DIP FREQUENCY: 11 pásem 200 Hz – 7 kHz („1k5“ = 1 500 Hz) (s. 8). Polohy manuál nevypisuje – ukládá se natočení.",
+     "x": 1400,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "mid_dip",
+     "name": "Mid Dip",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "-12 dB",
+     "verified": false,
+     "note": "MID DIP: útlum od 0 (rovně) do −12 dB (s. 8).",
+     "x": 1400,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "high_freq",
+     "name": "High Peak Freq",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "1k5",
+     "maxLabel": "20 kHz",
+     "verified": false,
+     "note": "HIGH PEAK FREQUENCY: 11 poloh 1,5 kHz (1k5) – 20 kHz (s. 8). Polohy manuál nevypisuje – ukládá se natočení.",
+     "x": 1560,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "high_peak",
+     "name": "High Peak",
+     "group": "EQ",
+     "type": "knob",
+     "minLabel": "0",
+     "maxLabel": "10 dB",
+     "verified": false,
+     "note": "HIGH PEAK: zdvih výšek od 0 (rovně) až do 10 dB (s. 8).",
+     "x": 1560,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "deess_in",
+     "name": "De-Ess",
+     "group": "De-Esser",
+     "type": "selector",
+     "options": [
+      "Bypass",
+      "In"
+     ],
+     "verified": false,
+     "note": "DE-ESS BYPASS: nahoru = de-esser / limiter zapnutý, lze přepínat za chodu (s. 8).",
+     "x": 1760,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1760,
+        184
+       ],
+       [
+        1760,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "deess_select",
+     "name": "De-Ess Select",
+     "group": "De-Esser",
+     "type": "knob",
+     "minLabel": "",
+     "maxLabel": "",
+     "verified": false,
+     "note": "DE-ESS SELECT: otočný přepínač pásma de-esseru, mimo jiné 3 kHz; poloha LIMIT = plochý opto limiter jako LA-2A (s. 8). Ostatní polohy a jejich pořadí v ověřeném textu nejsou – ukládá se natočení.",
+     "x": 1900,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "deess_threshold",
+     "name": "Threshold",
+     "group": "De-Esser",
+     "type": "knob",
+     "minLabel": "min",
+     "maxLabel": "more",
+     "verified": false,
+     "note": "THRESHOLD (de-esser): doprava víc de-essingu; v poloze LIMIT nastav proti přebuzení (s. 8). Stupnice neuvedena.",
+     "x": 1900,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    }
+   ]
+  },
+  {
+   "id": "manley.massivepassive.mastering",
+   "name": "Manley Massive Passive Mastering",
+   "manufacturer": "Manley Laboratories",
+   "formFactor": "19\" 3U",
+   "kind": "eq",
+   "category": "mastering",
+   "w": 2400,
+   "h": 663,
+   "image": "manley_massive_passive_mastering.jpg",
+   "profileVersion": 1,
+   "layoutVerified": false,
+   "anchor": "",
+   "imageNote": "Vlastní kresba (ne fotografie výrobce). Ovladače a hodnoty podle Owner's Manual (rev Nov 2020), kapitola Mastering Version, rozmístění orientační – z fotky se nečte. Vypínač a modré LED se neukládají.",
+   "sources": [
+    "Manley – „Owner's Manual, Massive Passive Stereo Tube Equalizer“, rev Nov 2020 (© 2020 Manley Laboratories, Inc.), Mastering Version s. 9, specifikace Mastering s. 30, recall šablona Mastering s. 32, přední panel (společné) s. 5–6, oficiální manuál, kopie u prodejce kmraudio.com/cdn/shop/files/Manley_Massive_Passive_Manual_2020.pdf (čteno 2. 1. 2027)",
+    "Manley Laboratories – oficiální stránka produktu Massive Passive, seznam kmitočtů pásem, filtry, Gain Trim, rozměr 3U: manley.com/pro/msmp (čteno 2. 1. 2027)"
+   ],
+   "openQuestions": [
+    "Rozmístění ovladačů neověřeno – pošli fotku zepředu.",
+    "Kmitočty pásem převzaty ze standardní verze (text Mastering verze změnu neuvádí, recall šablona s. 32 má stejné popisky) – ověřit na panelu.",
+    "Gain pásem je s aretacemi, manuál zmiňuje „16 kroků“ v useknuté větě a velikost kroku závislou na Bandwidth – uloženo jako natočení Flat–11 dB.",
+    "Strmost filtrů: manuál s. 9 píše jednou 18 dB/okt. (52K 30 dB/okt.), jinde „36 dB/oct“ – rozpor.",
+    "Pořadí poloh HP/LP a směr Gain Trim na panelu neověřeny."
+   ],
+   "controls": [
+    {
+     "id": "ch1_hpf",
+     "name": "High Pass",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "Off",
+      "12 Hz",
+      "16 Hz",
+      "23 Hz",
+      "30 Hz",
+      "39 Hz"
+     ],
+     "verified": false,
+     "note": "HIGH PASS (Mastering): OFF, 12, 16, 23, 30, 39 Hz, obvykle 18 dB/okt. (manuál s. 9). Pořadí poloh na panelu neověřeno.",
+     "x": 230,
+     "y": 210,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b1_mode",
+     "name": "Boost/Out/Cut",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Boost",
+      "Out",
+      "Cut"
+     ],
+     "verified": false,
+     "note": "BOOST / OUT / CUT (Low): zdvih nebo útlum, Out = pásmo vyřazené (manuál s. 6).",
+     "x": 350,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        350,
+        184
+       ],
+       [
+        350,
+        210
+       ],
+       [
+        350,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_b1_shape",
+     "name": "Shelf/Bell",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Shelf",
+      "Bell"
+     ],
+     "verified": false,
+     "note": "SHELF / BELL (Low): Low Shelf nebo zvon (manuál s. 6).",
+     "x": 425,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        425,
+        184
+       ],
+       [
+        425,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_b1_gain",
+     "name": "Gain",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Flat",
+     "maxLabel": "11 dB",
+     "verified": false,
+     "note": "GAIN (Low, Mastering): knob s mechanickými aretacemi na stejném potenciometru, max. 11 dB zdvihu nebo útlumu; velikost kroku závisí na Bandwidth (manuál s. 9, 30). Počet kroků jasně neuveden – ukládá se natočení.",
+     "x": 515,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b1_bw",
+     "name": "Bandwidth",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Wide",
+     "maxLabel": "Narrow",
+     "verified": false,
+     "note": "BANDWIDTH (Low): vlevo = široce; nominální Q 1,5–3 (manuál s. 6–7, 30). Čísla stupnice neuvedena.",
+     "x": 615,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b1_freq",
+     "name": "Frequency",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "22 Hz",
+      "33 Hz",
+      "47 Hz",
+      "68 Hz",
+      "100 Hz",
+      "150 Hz",
+      "220 Hz",
+      "330 Hz",
+      "470 Hz",
+      "680 Hz",
+      "1 kHz"
+     ],
+     "verified": false,
+     "note": "FREQUENCY (Low): 11 poloh 22 Hz – 1 kHz; u Mastering verze text kmitočty nemění, šablona s. 32 má stejné popisky (manuál s. 30, 32; manley.com).",
+     "x": 725,
+     "y": 210,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b2_mode",
+     "name": "Boost/Out/Cut",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Boost",
+      "Out",
+      "Cut"
+     ],
+     "verified": false,
+     "note": "BOOST / OUT / CUT (Low Mid): zdvih nebo útlum, Out = pásmo vyřazené (manuál s. 6).",
+     "x": 795,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        795,
+        184
+       ],
+       [
+        795,
+        210
+       ],
+       [
+        795,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_b2_shape",
+     "name": "Shelf/Bell",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Shelf",
+      "Bell"
+     ],
+     "verified": false,
+     "note": "SHELF / BELL (Low Mid): Low Shelf nebo zvon (manuál s. 6).",
+     "x": 870,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        870,
+        184
+       ],
+       [
+        870,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_b2_gain",
+     "name": "Gain",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Flat",
+     "maxLabel": "11 dB",
+     "verified": false,
+     "note": "GAIN (Low Mid, Mastering): knob s mechanickými aretacemi na stejném potenciometru, max. 11 dB zdvihu nebo útlumu; velikost kroku závisí na Bandwidth (manuál s. 9, 30). Počet kroků jasně neuveden – ukládá se natočení.",
+     "x": 960,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b2_bw",
+     "name": "Bandwidth",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Wide",
+     "maxLabel": "Narrow",
+     "verified": false,
+     "note": "BANDWIDTH (Low Mid): vlevo = široce; nominální Q 1,5–3 (manuál s. 6–7, 30). Čísla stupnice neuvedena.",
+     "x": 1060,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b2_freq",
+     "name": "Frequency",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "82 Hz",
+      "120 Hz",
+      "180 Hz",
+      "270 Hz",
+      "390 Hz",
+      "560 Hz",
+      "820 Hz",
+      "1.2 kHz",
+      "1.8 kHz",
+      "2.7 kHz",
+      "3.9 kHz"
+     ],
+     "verified": false,
+     "note": "FREQUENCY (Low Mid): 11 poloh 82 Hz – 3.9 kHz; u Mastering verze text kmitočty nemění, šablona s. 32 má stejné popisky (manuál s. 30, 32; manley.com).",
+     "x": 1170,
+     "y": 210,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b3_mode",
+     "name": "Boost/Out/Cut",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Boost",
+      "Out",
+      "Cut"
+     ],
+     "verified": false,
+     "note": "BOOST / OUT / CUT (High Mid): zdvih nebo útlum, Out = pásmo vyřazené (manuál s. 6).",
+     "x": 1240,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1240,
+        184
+       ],
+       [
+        1240,
+        210
+       ],
+       [
+        1240,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_b3_shape",
+     "name": "Shelf/Bell",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Shelf",
+      "Bell"
+     ],
+     "verified": false,
+     "note": "SHELF / BELL (High Mid): High Shelf nebo zvon (manuál s. 6).",
+     "x": 1315,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1315,
+        184
+       ],
+       [
+        1315,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_b3_gain",
+     "name": "Gain",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Flat",
+     "maxLabel": "11 dB",
+     "verified": false,
+     "note": "GAIN (High Mid, Mastering): knob s mechanickými aretacemi na stejném potenciometru, max. 11 dB zdvihu nebo útlumu; velikost kroku závisí na Bandwidth (manuál s. 9, 30). Počet kroků jasně neuveden – ukládá se natočení.",
+     "x": 1405,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b3_bw",
+     "name": "Bandwidth",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Wide",
+     "maxLabel": "Narrow",
+     "verified": false,
+     "note": "BANDWIDTH (High Mid): vlevo = široce; nominální Q 1,5–3 (manuál s. 6–7, 30). Čísla stupnice neuvedena.",
+     "x": 1505,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b3_freq",
+     "name": "Frequency",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "220 Hz",
+      "330 Hz",
+      "470 Hz",
+      "680 Hz",
+      "1 kHz",
+      "1.5 kHz",
+      "2.2 kHz",
+      "3.3 kHz",
+      "4.7 kHz",
+      "6.8 kHz",
+      "10 kHz"
+     ],
+     "verified": false,
+     "note": "FREQUENCY (High Mid): 11 poloh 220 Hz – 10 kHz; u Mastering verze text kmitočty nemění, šablona s. 32 má stejné popisky (manuál s. 30, 32; manley.com).",
+     "x": 1615,
+     "y": 210,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b4_mode",
+     "name": "Boost/Out/Cut",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Boost",
+      "Out",
+      "Cut"
+     ],
+     "verified": false,
+     "note": "BOOST / OUT / CUT (High): zdvih nebo útlum, Out = pásmo vyřazené (manuál s. 6).",
+     "x": 1685,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1685,
+        184
+       ],
+       [
+        1685,
+        210
+       ],
+       [
+        1685,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_b4_shape",
+     "name": "Shelf/Bell",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Shelf",
+      "Bell"
+     ],
+     "verified": false,
+     "note": "SHELF / BELL (High): High Shelf nebo zvon (manuál s. 6).",
+     "x": 1760,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1760,
+        184
+       ],
+       [
+        1760,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch1_b4_gain",
+     "name": "Gain",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Flat",
+     "maxLabel": "11 dB",
+     "verified": false,
+     "note": "GAIN (High, Mastering): knob s mechanickými aretacemi na stejném potenciometru, max. 11 dB zdvihu nebo útlumu; velikost kroku závisí na Bandwidth (manuál s. 9, 30). Počet kroků jasně neuveden – ukládá se natočení.",
+     "x": 1850,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b4_bw",
+     "name": "Bandwidth",
+     "group": "Channel 1",
+     "type": "knob",
+     "minLabel": "Wide",
+     "maxLabel": "Narrow",
+     "verified": false,
+     "note": "BANDWIDTH (High): vlevo = široce; nominální Q 1,5–3 (manuál s. 6–7, 30). Čísla stupnice neuvedena.",
+     "x": 1950,
+     "y": 210,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_b4_freq",
+     "name": "Frequency",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "560 Hz",
+      "820 Hz",
+      "1.2 kHz",
+      "1.8 kHz",
+      "2.7 kHz",
+      "3.9 kHz",
+      "5.6 kHz",
+      "8.2 kHz",
+      "12 kHz",
+      "16 kHz",
+      "27 kHz"
+     ],
+     "verified": false,
+     "note": "FREQUENCY (High): 11 poloh 560 Hz – 27 kHz; u Mastering verze text kmitočty nemění, šablona s. 32 má stejné popisky (manuál s. 30, 32; manley.com).",
+     "x": 2060,
+     "y": 210,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_lpf",
+     "name": "Low Pass",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "Off",
+      "52 kHz",
+      "40 kHz",
+      "27 kHz",
+      "20 kHz",
+      "15 kHz"
+     ],
+     "verified": false,
+     "note": "LOW PASS (Mastering): OFF, 52K, 40K, 27K, 20K, 15K; 52K strmější (manuál s. 9). Pořadí poloh na panelu neověřeno.",
+     "x": 2145,
+     "y": 210,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_trim",
+     "name": "Gain Trim",
+     "group": "Channel 1",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "-2.5 dB",
+      "-2 dB",
+      "-1.5 dB",
+      "-1 dB",
+      "-0.5 dB",
+      "0 dB",
+      "+0.5 dB",
+      "+1 dB",
+      "+1.5 dB",
+      "+2 dB",
+      "+2.5 dB"
+     ],
+     "verified": false,
+     "note": "GAIN TRIM (Mastering): 11polohový přepínač Grayhill po 0,5 dB, −2,5 až +2,5 dB (manuál s. 9).",
+     "x": 2230,
+     "y": 210,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch1_eq_in",
+     "name": "EQ In",
+     "group": "Channel 1",
+     "type": "selector",
+     "options": [
+      "Out",
+      "In"
+     ],
+     "verified": false,
+     "note": "EQ IN: tlačítko; bypass vyřadí EQ i elektronky, ale není hardwire (manuál s. 4, 30).",
+     "x": 2305,
+     "y": 210,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2305,
+        184
+       ],
+       [
+        2305,
+        236
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_hpf",
+     "name": "High Pass",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "Off",
+      "12 Hz",
+      "16 Hz",
+      "23 Hz",
+      "30 Hz",
+      "39 Hz"
+     ],
+     "verified": false,
+     "note": "HIGH PASS (Mastering): OFF, 12, 16, 23, 30, 39 Hz, obvykle 18 dB/okt. (manuál s. 9). Pořadí poloh na panelu neověřeno.",
+     "x": 230,
+     "y": 470,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b1_mode",
+     "name": "Boost/Out/Cut",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Boost",
+      "Out",
+      "Cut"
+     ],
+     "verified": false,
+     "note": "BOOST / OUT / CUT (Low): zdvih nebo útlum, Out = pásmo vyřazené (manuál s. 6).",
+     "x": 350,
+     "y": 470,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        350,
+        444
+       ],
+       [
+        350,
+        470
+       ],
+       [
+        350,
+        496
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_b1_shape",
+     "name": "Shelf/Bell",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Shelf",
+      "Bell"
+     ],
+     "verified": false,
+     "note": "SHELF / BELL (Low): Low Shelf nebo zvon (manuál s. 6).",
+     "x": 425,
+     "y": 470,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        425,
+        444
+       ],
+       [
+        425,
+        496
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_b1_gain",
+     "name": "Gain",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Flat",
+     "maxLabel": "11 dB",
+     "verified": false,
+     "note": "GAIN (Low, Mastering): knob s mechanickými aretacemi na stejném potenciometru, max. 11 dB zdvihu nebo útlumu; velikost kroku závisí na Bandwidth (manuál s. 9, 30). Počet kroků jasně neuveden – ukládá se natočení.",
+     "x": 515,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b1_bw",
+     "name": "Bandwidth",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Wide",
+     "maxLabel": "Narrow",
+     "verified": false,
+     "note": "BANDWIDTH (Low): vlevo = široce; nominální Q 1,5–3 (manuál s. 6–7, 30). Čísla stupnice neuvedena.",
+     "x": 615,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b1_freq",
+     "name": "Frequency",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "22 Hz",
+      "33 Hz",
+      "47 Hz",
+      "68 Hz",
+      "100 Hz",
+      "150 Hz",
+      "220 Hz",
+      "330 Hz",
+      "470 Hz",
+      "680 Hz",
+      "1 kHz"
+     ],
+     "verified": false,
+     "note": "FREQUENCY (Low): 11 poloh 22 Hz – 1 kHz; u Mastering verze text kmitočty nemění, šablona s. 32 má stejné popisky (manuál s. 30, 32; manley.com).",
+     "x": 725,
+     "y": 470,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b2_mode",
+     "name": "Boost/Out/Cut",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Boost",
+      "Out",
+      "Cut"
+     ],
+     "verified": false,
+     "note": "BOOST / OUT / CUT (Low Mid): zdvih nebo útlum, Out = pásmo vyřazené (manuál s. 6).",
+     "x": 795,
+     "y": 470,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        795,
+        444
+       ],
+       [
+        795,
+        470
+       ],
+       [
+        795,
+        496
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_b2_shape",
+     "name": "Shelf/Bell",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Shelf",
+      "Bell"
+     ],
+     "verified": false,
+     "note": "SHELF / BELL (Low Mid): Low Shelf nebo zvon (manuál s. 6).",
+     "x": 870,
+     "y": 470,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        870,
+        444
+       ],
+       [
+        870,
+        496
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_b2_gain",
+     "name": "Gain",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Flat",
+     "maxLabel": "11 dB",
+     "verified": false,
+     "note": "GAIN (Low Mid, Mastering): knob s mechanickými aretacemi na stejném potenciometru, max. 11 dB zdvihu nebo útlumu; velikost kroku závisí na Bandwidth (manuál s. 9, 30). Počet kroků jasně neuveden – ukládá se natočení.",
+     "x": 960,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b2_bw",
+     "name": "Bandwidth",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Wide",
+     "maxLabel": "Narrow",
+     "verified": false,
+     "note": "BANDWIDTH (Low Mid): vlevo = široce; nominální Q 1,5–3 (manuál s. 6–7, 30). Čísla stupnice neuvedena.",
+     "x": 1060,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b2_freq",
+     "name": "Frequency",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "82 Hz",
+      "120 Hz",
+      "180 Hz",
+      "270 Hz",
+      "390 Hz",
+      "560 Hz",
+      "820 Hz",
+      "1.2 kHz",
+      "1.8 kHz",
+      "2.7 kHz",
+      "3.9 kHz"
+     ],
+     "verified": false,
+     "note": "FREQUENCY (Low Mid): 11 poloh 82 Hz – 3.9 kHz; u Mastering verze text kmitočty nemění, šablona s. 32 má stejné popisky (manuál s. 30, 32; manley.com).",
+     "x": 1170,
+     "y": 470,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b3_mode",
+     "name": "Boost/Out/Cut",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Boost",
+      "Out",
+      "Cut"
+     ],
+     "verified": false,
+     "note": "BOOST / OUT / CUT (High Mid): zdvih nebo útlum, Out = pásmo vyřazené (manuál s. 6).",
+     "x": 1240,
+     "y": 470,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1240,
+        444
+       ],
+       [
+        1240,
+        470
+       ],
+       [
+        1240,
+        496
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_b3_shape",
+     "name": "Shelf/Bell",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Shelf",
+      "Bell"
+     ],
+     "verified": false,
+     "note": "SHELF / BELL (High Mid): High Shelf nebo zvon (manuál s. 6).",
+     "x": 1315,
+     "y": 470,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1315,
+        444
+       ],
+       [
+        1315,
+        496
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_b3_gain",
+     "name": "Gain",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Flat",
+     "maxLabel": "11 dB",
+     "verified": false,
+     "note": "GAIN (High Mid, Mastering): knob s mechanickými aretacemi na stejném potenciometru, max. 11 dB zdvihu nebo útlumu; velikost kroku závisí na Bandwidth (manuál s. 9, 30). Počet kroků jasně neuveden – ukládá se natočení.",
+     "x": 1405,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b3_bw",
+     "name": "Bandwidth",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Wide",
+     "maxLabel": "Narrow",
+     "verified": false,
+     "note": "BANDWIDTH (High Mid): vlevo = široce; nominální Q 1,5–3 (manuál s. 6–7, 30). Čísla stupnice neuvedena.",
+     "x": 1505,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b3_freq",
+     "name": "Frequency",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "220 Hz",
+      "330 Hz",
+      "470 Hz",
+      "680 Hz",
+      "1 kHz",
+      "1.5 kHz",
+      "2.2 kHz",
+      "3.3 kHz",
+      "4.7 kHz",
+      "6.8 kHz",
+      "10 kHz"
+     ],
+     "verified": false,
+     "note": "FREQUENCY (High Mid): 11 poloh 220 Hz – 10 kHz; u Mastering verze text kmitočty nemění, šablona s. 32 má stejné popisky (manuál s. 30, 32; manley.com).",
+     "x": 1615,
+     "y": 470,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b4_mode",
+     "name": "Boost/Out/Cut",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Boost",
+      "Out",
+      "Cut"
+     ],
+     "verified": false,
+     "note": "BOOST / OUT / CUT (High): zdvih nebo útlum, Out = pásmo vyřazené (manuál s. 6).",
+     "x": 1685,
+     "y": 470,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1685,
+        444
+       ],
+       [
+        1685,
+        470
+       ],
+       [
+        1685,
+        496
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_b4_shape",
+     "name": "Shelf/Bell",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Shelf",
+      "Bell"
+     ],
+     "verified": false,
+     "note": "SHELF / BELL (High): High Shelf nebo zvon (manuál s. 6).",
+     "x": 1760,
+     "y": 470,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        1760,
+        444
+       ],
+       [
+        1760,
+        496
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    },
+    {
+     "id": "ch2_b4_gain",
+     "name": "Gain",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Flat",
+     "maxLabel": "11 dB",
+     "verified": false,
+     "note": "GAIN (High, Mastering): knob s mechanickými aretacemi na stejném potenciometru, max. 11 dB zdvihu nebo útlumu; velikost kroku závisí na Bandwidth (manuál s. 9, 30). Počet kroků jasně neuveden – ukládá se natočení.",
+     "x": 1850,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b4_bw",
+     "name": "Bandwidth",
+     "group": "Channel 2",
+     "type": "knob",
+     "minLabel": "Wide",
+     "maxLabel": "Narrow",
+     "verified": false,
+     "note": "BANDWIDTH (High): vlevo = široce; nominální Q 1,5–3 (manuál s. 6–7, 30). Čísla stupnice neuvedena.",
+     "x": 1950,
+     "y": 470,
+     "r": 24,
+     "angleMin": -150,
+     "angleMax": 150,
+     "draw": {
+      "kind": "vknob",
+      "style": "skirt",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_b4_freq",
+     "name": "Frequency",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "560 Hz",
+      "820 Hz",
+      "1.2 kHz",
+      "1.8 kHz",
+      "2.7 kHz",
+      "3.9 kHz",
+      "5.6 kHz",
+      "8.2 kHz",
+      "12 kHz",
+      "16 kHz",
+      "27 kHz"
+     ],
+     "verified": false,
+     "note": "FREQUENCY (High): 11 poloh 560 Hz – 27 kHz; u Mastering verze text kmitočty nemění, šablona s. 32 má stejné popisky (manuál s. 30, 32; manley.com).",
+     "x": 2060,
+     "y": 470,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_lpf",
+     "name": "Low Pass",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 6,
+     "options": [
+      "Off",
+      "52 kHz",
+      "40 kHz",
+      "27 kHz",
+      "20 kHz",
+      "15 kHz"
+     ],
+     "verified": false,
+     "note": "LOW PASS (Mastering): OFF, 52K, 40K, 27K, 20K, 15K; 52K strmější (manuál s. 9). Pořadí poloh na panelu neověřeno.",
+     "x": 2145,
+     "y": 470,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_trim",
+     "name": "Gain Trim",
+     "group": "Channel 2",
+     "type": "stepped",
+     "steps": 11,
+     "options": [
+      "-2.5 dB",
+      "-2 dB",
+      "-1.5 dB",
+      "-1 dB",
+      "-0.5 dB",
+      "0 dB",
+      "+0.5 dB",
+      "+1 dB",
+      "+1.5 dB",
+      "+2 dB",
+      "+2.5 dB"
+     ],
+     "verified": false,
+     "note": "GAIN TRIM (Mastering): 11polohový přepínač Grayhill po 0,5 dB, −2,5 až +2,5 dB (manuál s. 9).",
+     "x": 2230,
+     "y": 470,
+     "r": 20,
+     "angleMin": -120,
+     "angleMax": 120,
+     "draw": {
+      "kind": "vknob",
+      "style": "chicken",
+      "colour": "#202020"
+     }
+    },
+    {
+     "id": "ch2_eq_in",
+     "name": "EQ In",
+     "group": "Channel 2",
+     "type": "selector",
+     "options": [
+      "Out",
+      "In"
+     ],
+     "verified": false,
+     "note": "EQ IN: tlačítko; bypass vyřadí EQ i elektronky, ale není hardwire (manuál s. 4, 30).",
+     "x": 2305,
+     "y": 470,
+     "r": 30,
+     "draw": {
+      "kind": "vlever",
+      "points": [
+       [
+        2305,
+        444
+       ],
+       [
+        2305,
+        496
+       ]
+      ],
+      "colour": "#d8d8d8"
+     }
+    }
+   ]
   }
  ]
 }

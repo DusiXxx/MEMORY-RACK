@@ -2,6 +2,16 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2027-01-02 09:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Manley VOXBOX (`manley.voxbox`, kanálový pás 19" 3U, 21 ovladačů): Phantom 48V, Phase 0 / Line / 180, Low Filter (Flat / 80 / 120 Hz), Input (atenuátor, výchozí naplno), Gain 40–60 dB; opto kompresor – In, Threshold (~3:1), Attack Fast/Medium/Slow, Release Fast / Med Fast / Med / Med Slow / Slow, Link; pasivní EQ – In, EQ Input Line In / Pre O/P / Insert, Low Peak 20 Hz–1 kHz (11 poloh) + 0–14 dB, Mid Dip 200 Hz–7 kHz + 0 až −12 dB, High Peak 1k5–20 kHz + 0–10 dB; De-Ess In, Select (3 kHz … LIMIT), Threshold. Zdroj: Owner's Manual rev Aug 2021, s. 4, 6–8, 12–13, kopie u prodejce api.meleven.de/…/MVBXmanualen.PDF; kontrola rev 2011 (barryrudolph.com) a rev 2015 (manualmachine.com).
+- **Nový přístroj (jen ruční zadání):** Manley Massive Passive Mastering (`manley.massivepassive.mastering`, 48 ovladačů): HP Off/12/16/23/30/39 Hz, LP Off/52K/40K/27K/20K/15K, Gain pásem s aretacemi max. 11 dB, Gain Trim 11 poloh po 0,5 dB −2,5 až +2,5 dB, ostatní jako standard. Zdroj: Owner's Manual rev Nov 2020, s. 9, 30, 32 (kmraudio.com/cdn/shop/files/Manley_Massive_Passive_Manual_2020.pdf).
+- **openQuestions:** VOXBOX – polohy kmitočtových přepínačů, De-Ess Select a Gain ověřený text nevypisuje (uloženo jako natočení), Attack počet poloh, Low Peak 14 vs. 10 dB podle revize, 3U jen ze specifikací, Meter Select vynechán; Mastering – kmitočty pásem převzaty ze standardu (šablona s. 32), počet kroků Gain, rozpor strmosti filtrů.
+- Buildery `Tools/build_gear_2027_01_02e.py` a `…02f.py`, nápovědy ke všem 69 ovladačům, Data/hardware_db.json (2 položky), testy v Tests.cpp (profilů 95 → 97, polohy, rozsahy, hledání „voxbox“ a „massive“ (teď 2), filtr předzesilovačů 20 → 21).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos „Manley Voxbox“ 0 nových.
+- Celý běh testů: 47362 kontrol OK, 0 selhalo (předchozí záznam 44425; zahrnuje i nové kontroly); nápověda 1672/1672 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: SLAM! Mastering, starý ELOP; Shadow Hills jen s hardwarovým manuálem; ladění čtení, až bude Mac připojený.
+
 ## 2027-01-02 07:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Manley SLAM! (`manley.slam`, stereo elektronkový Opto + FET limiter s mic předzesilovačem, 19" 2U, 22 ovladačů): na kanál Source (Line / DI / Mic / Mic ø / Mic 100 Hz), Input (Mic/DI ~60 dB, Line −20 až +20, 12 h), Opto (ELOP) práh (+26 = vypnuto, 9 h ≈ 4 dB), SC Hz Flat/100/200, FET práh, Attack VF 0,1 / F 1 / M 10 ms, Release 11 poloh 2 s–10 ms + CLIP, Output −20 až +20 dB, Limit (modré tlačítko, ne tvrdý bypass); společně Stereo Link / Dual Mono / Both & Ext, LED GR/Peak, VU I/P / O/P / GR, VU Attenuate 0 / −3 / −6 dB. Zdroj: oficiální Owner's Manual rev4/21/11 – 7/29/22, manley.com/s/MSLAM_manual-2012-v2.pdf, s. 4, 8–10, 12, 15–20, 24.
 - **openQuestions:** rozmístění, zdvojení po kanálech („L&R“), mezipolohy a směr Release (uloženo jako natočení), typ Source a SC Hz, VU přepínače společné/na kanál, Mastering verze zatím ne.

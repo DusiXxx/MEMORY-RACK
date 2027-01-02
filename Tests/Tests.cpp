@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 95 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 97 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -922,6 +922,21 @@ int main (int argc, char** argv)
             CHECK (sl != nullptr && sl->find ("ch1_source")->options.size() == 5 && sl->find ("ch1_source")->options[4] == "Mic 100 Hz" && sl->find ("ch2_sc_hz")->options[2] == "200" && sl->find ("ch1_attack")->options[0] == "VF");
             CHECK (sl != nullptr && sl->find ("ch2_release")->minLabel == "2 s" && sl->find ("ch2_release")->maxLabel == "10 ms" && sl->find ("ch1_output")->minLabel == "-20 dB" && sl->find ("ch1_opto")->maxLabel == "+26 = out");
             CHECK (sl != nullptr && sl->find ("stereo_link")->options.size() == 3 && sl->find ("stereo_link")->options[2] == "Both & Ext" && sl->find ("vu_att")->options[1] == "-3 dB" && sl->find ("ch2_limit") != nullptr && sl->openQuestions.size() >= 3);
+        }
+        // beh 2. 1. 2027 09:16: Manley VOXBOX (Owner's Manual rev Aug 2021), jen rucni zadani
+        {
+            auto* vb = rm::findProfile ("manley.voxbox");
+            CHECK (vb != nullptr && ! vb->layoutVerified && vb->sources.size() == 2 && rm::loadAsset (vb->image).isValid() && vb->controls.size() == 21);
+            CHECK (vb != nullptr && vb->find ("phase")->options.size() == 3 && vb->find ("phase")->options[1] == "Line" && vb->find ("release")->options.size() == 5 && vb->find ("release")->options[3] == "Med Slow" && vb->find ("eq_input")->options[2] == "Insert");
+            CHECK (vb != nullptr && vb->find ("low_freq")->minLabel == "20 Hz" && vb->find ("low_freq")->maxLabel == "1 kHz" && vb->find ("mid_dip")->maxLabel == "-12 dB" && vb->find ("high_freq")->minLabel == "1k5" && vb->find ("gain")->maxLabel == "60 dB");
+            CHECK (vb != nullptr && vb->find ("deess_select") != nullptr && vb->find ("deess_threshold") != nullptr && vb->find ("link") != nullptr && vb->find ("meter") == nullptr && vb->openQuestions.size() >= 3);
+        }
+        // beh 2. 1. 2027 09:16: Manley Massive Passive Mastering (Owner's Manual rev Nov 2020, s. 9, 30, 32), jen rucni zadani
+        {
+            auto* mm = rm::findProfile ("manley.massivepassive.mastering");
+            CHECK (mm != nullptr && ! mm->layoutVerified && mm->sources.size() == 2 && rm::loadAsset (mm->image).isValid() && mm->controls.size() == 48 && mm->category == "mastering");
+            CHECK (mm != nullptr && mm->find ("ch1_hpf")->options.size() == 6 && mm->find ("ch1_hpf")->options[1] == "12 Hz" && mm->find ("ch2_lpf")->options[1] == "52 kHz" && mm->find ("ch2_lpf")->options[5] == "15 kHz");
+            CHECK (mm != nullptr && mm->find ("ch1_trim")->options.size() == 11 && mm->find ("ch1_trim")->options[0] == "-2.5 dB" && mm->find ("ch2_trim")->options[5] == "0 dB" && mm->find ("ch1_b2_gain")->maxLabel == "11 dB" && mm->openQuestions.size() >= 3);
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -2284,18 +2299,20 @@ int main (int argc, char** argv)
         e->browser.search.setText ("1960", true); pump (10);
         CHECK (e->browser.visibleIds().contains ("drawmer.1960"));
         e->browser.search.setText ("massive", true); pump (10);
-        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("manley.massivepassive"));
+        CHECK (e->browser.visibleIds().size() == 2 && e->browser.visibleIds().contains ("manley.massivepassive") && e->browser.visibleIds().contains ("manley.massivepassive.mastering"));
         e->browser.search.setText ("elop+", true); pump (10);
         CHECK (e->browser.visibleIds().contains ("manley.elopplus") && ! e->browser.visibleIds().contains ("manley.varimu"));
         e->browser.search.setText ("slam", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("manley.slam"));
+        e->browser.search.setText ("voxbox", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("manley.voxbox"));
         e->browser.search.setText ("6176", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("ua.6176"));
         e->browser.search.setText ("wa73", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("warmaudio.wa73"));
         e->browser.search.setText ("", true);
         e->browser.kindBox.setSelectedId (4, juce::sendNotificationSync);       // predzesilovace
-        CHECK (e->browser.visibleIds().size() == 20 && e->browser.visibleIds().contains ("manley.core") && e->browser.visibleIds().contains ("drawmer.1977") && e->browser.visibleIds().contains ("drawmer.1979") && e->browser.visibleIds().contains ("tubetech.mp2a") && e->browser.visibleIds().contains ("tubetech.mec1a") && e->browser.visibleIds().contains ("ua.6176") && e->browser.visibleIds().contains ("tubetech.mp1a") && e->browser.visibleIds().contains ("focusrite.isa428") && e->browser.visibleIds().contains ("warmaudio.wa73") && e->browser.visibleIds().contains ("rupertneve.portico2.ch") && e->browser.visibleIds().contains ("focusrite.isatwo") && e->browser.visibleIds().contains ("ua.2610") && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
+        CHECK (e->browser.visibleIds().size() == 21 && e->browser.visibleIds().contains ("manley.voxbox") && e->browser.visibleIds().contains ("manley.core") && e->browser.visibleIds().contains ("drawmer.1977") && e->browser.visibleIds().contains ("drawmer.1979") && e->browser.visibleIds().contains ("tubetech.mp2a") && e->browser.visibleIds().contains ("tubetech.mec1a") && e->browser.visibleIds().contains ("ua.6176") && e->browser.visibleIds().contains ("tubetech.mp1a") && e->browser.visibleIds().contains ("focusrite.isa428") && e->browser.visibleIds().contains ("warmaudio.wa73") && e->browser.visibleIds().contains ("rupertneve.portico2.ch") && e->browser.visibleIds().contains ("focusrite.isatwo") && e->browser.visibleIds().contains ("ua.2610") && e->browser.visibleIds().contains ("heritage.73jr2") && e->browser.visibleIds().contains ("warmaudio.wa273eq"));
         e->browser.kindBox.setSelectedId (1, juce::sendNotificationSync);
         e->browser.formatBox.setSelectedId (4, juce::sendNotificationSync);     // patchbaye (Samson, Neutrik, dbx PB-48, Behringer PX3000)
         CHECK (e->browser.visibleIds().size() == 4 && e->browser.visibleIds().contains ("dbx.pb48") && e->browser.visibleIds().contains ("behringer.px3000"));
