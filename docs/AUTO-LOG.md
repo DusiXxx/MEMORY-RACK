@@ -2,6 +2,15 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2027-01-02 01:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Drawmer 1960 (`drawmer.1960`, dvoukanálový elektronkový kompresor s mic předzesilovačem a Aux nástrojovým vstupem, 19" 2U, 27 ovladačů): na kanál Source (Line/Mic/Mic +48V/Aux), Mic Gain plynule 0–60 dB, High-Pass Off/50/100 Hz, Threshold −24 dB až ∞ (bez Ratio, měkké koleno), Attack Fast/Medium/Slow, Release 400 ms / 1 s / 2 s / 4 s / auto 400 ms–2 s / auto 200 ms–20 s, Output ±20 dB, VU/GR, Norm/Bypass (elektronka zůstává v cestě), S/C Listen; Aux Bass (+15 dB/40 Hz), Treble (+18 dB/16 kHz), Gain (30/40 dB), Low/High, Flat/EQ, Norm/Bright; Stereo Link. Zdroj: 1960 Operators' Manual (© 1993), s. 5–9, kopie u prodejce r2.gear4music.com/media/18/182814/download_182814.pdf.
+- **openQuestions:** pořadí poloh Source a High-Pass, Aux jednou/na kanál, stupnice Aux, časy Attack v ms, typy ovladačů, rozmístění.
+- Builder `Tools/build_gear_2027_01_02a.py`, nápovědy ke všem 27 ovladačům (tipy z manuálu: Attack Medium + Release 6 jako start, měřidlo na GR, Aux s Bright a ~5 dB redukce, Mic do horního a Aux do dolního kanálu), Data/hardware_db.json, testy v Tests.cpp (profilů 90 → 91, polohy Attack/Release, rozsahy, hledání „1960“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos „Drawmer 1960“ 0 nových.
+- Celý běh testů: 40819 kontrol OK, 0 selhalo (předchozí záznam 40011; zahrnuje i nové kontroly); nápověda 1501/1501 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: Drawmer DS404 (manuál se zatím nenašel), 1962; Shadow Hills jen s hardwarovým manuálem; ladění čtení, až bude Mac připojený.
+
 ## 2027-01-01 23:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Drawmer 1961 Vacuum Tube Equaliser (`drawmer.1961`, dvoukanálový elektronkový EQ, 19" 2U, 2 × 22 = 44 ovladačů): na kanál Input −20 až +20 dB; High-Pass 15–500 Hz + In; Bass / Low-Mid / High-Mid / Treble – Hz přepínač 6 poloh (20–200 Hz, 100 Hz–1 kHz, 500 Hz–5 kHz, 2,5–25 kHz), Octave 0,3–3 okt., Cut/Boost ±18 dB, In; Low-Pass 2,5–56 kHz + In; EQ Out. Zdroj: Operators Manual (© 1995), s. 5–7 (pořadí zleva doprava), tipy s. 7–9, kopie u prodejce r2.gear4music.com/media/18/182858/download_182858.pdf.
 - **openQuestions:** přesné rozmístění, Input/EQ Out na kanál (manuál popisuje ovladače jednou pro oba identické kanály), typ Input, směr stupnic.

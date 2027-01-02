@@ -1904,6 +1904,38 @@
     "ch2_treble_gain": "Treble Cut/Boost (kanál 2): ±18 dB.",
     "ch2_treble_in": "Treble In (kanál 2): zařadí tuto sekci (svítí LED)."
    }
+  },
+  "drawmer.1960": {
+   "source": "Drawmer 1960 Operators' Manual (© 1993), s. 5–9 (r2.gear4music.com/media/18/182814/download_182814.pdf)",
+   "controls": {
+    "aux_bass": "Aux Bass: pasivní zdvih basů až o 15 dB na 40 Hz (jen s Flat/EQ v poloze EQ).",
+    "aux_treble": "Aux Treble: pasivní zdvih výšek až o 18 dB na 16 kHz (jen s EQ).",
+    "aux_gain": "Aux Gain: zisk nástrojového vstupu (2,2 MΩ, kytara, klávesy) až 30 dB (Low), 40 dB (High). Víc Gain přebudí vstupní stupeň jako elektronkové kombo.",
+    "aux_sens": "Low / High: citlivost Aux vstupu, High = o 10 dB víc.",
+    "aux_eq": "Flat / EQ: Flat vyřadí Bass a Treble – rovná odezva nebo porovnání A/B.",
+    "aux_bright": "Norm / Bright: Bright přidá 10 dB kolem 2 kHz (jen s EQ). Tip z manuálu pro Aux: Bright, Attack Medium, Release 6 a Threshold na ~5 dB redukce ve špičkách.",
+    "stereo_link": "Stereo Link: oba kanály dostanou stejnou redukci zisku (průměr nastavení obou) – obraz neujíždí. Manuál: na stereo zapni a oba kanály nastav stejně, jinak nech Off.",
+    "ch1_source": "Source (kanál 1): vstup Line, Mic, Mic +48V nebo Aux (přední jack). +48V jen pro mikrofony, které ho potřebují (svítí LED). Při Aux i Mic zároveň manuál radí mikrofon do horního kanálu a Aux do dolního (menší přeslech).",
+    "ch1_mic_gain": "Mic Gain (kanál 1): zisk mikrofonního předzesilovače plynule 0–60 dB. Když svítí Clip, uber.",
+    "ch1_hpf": "High Pass (kanál 1): Off / 50 Hz / 100 Hz – odřízne rumble a otřesy pódia.",
+    "ch1_threshold": "Threshold (kanál 1): −24 dB až „nekonečno“ (bez komprese). Ratio nemá, kompresor má měkké koleno. Manuál: s hrající hudbou točíš, až měřidlo v GR ukáže požadovanou redukci.",
+    "ch1_attack": "Attack (kanál 1): Fast / Medium / Slow; skutečný čas ovlivňuje i Release. Manuál: začni na Medium.",
+    "ch1_release": "Release (kanál 1): 1–4 pevně 400 ms, 1 s, 2 s, 4 s; 5 automatika 400 ms–2 s; 6 automatika 200 ms–20 s podle signálu. Manuál: začni na 6.",
+    "ch1_output": "Output (kanál 1): výstupní zisk ±20 dB – po nastavení Threshold jím vrať úroveň ztracenou kompresí.",
+    "ch1_meter": "VU / GR (kanál 1): VU = výstupní úroveň (−10 až +10 dB vůči +4 dBu, nereaguje na krátké špičky), GR = redukce zisku. Při nastavování manuál doporučuje GR.",
+    "ch1_mode": "Norm / Bypass (kanál 1): Norm = přes kompresor, Bypass = kompresor mimo, elektronkový stupeň ale zůstává (výstup z insert return).",
+    "ch1_sc_listen": "S/C Listen (kanál 1): poslech postranního řetězce – kontrola EQ zasunutého do side chain (např. de-esser).",
+    "ch2_source": "Source (kanál 2): vstup Line, Mic, Mic +48V nebo Aux (přední jack). +48V jen pro mikrofony, které ho potřebují (svítí LED). Při Aux i Mic zároveň manuál radí mikrofon do horního kanálu a Aux do dolního (menší přeslech).",
+    "ch2_mic_gain": "Mic Gain (kanál 2): zisk mikrofonního předzesilovače plynule 0–60 dB. Když svítí Clip, uber.",
+    "ch2_hpf": "High Pass (kanál 2): Off / 50 Hz / 100 Hz – odřízne rumble a otřesy pódia.",
+    "ch2_threshold": "Threshold (kanál 2): −24 dB až „nekonečno“ (bez komprese). Ratio nemá, kompresor má měkké koleno. Manuál: s hrající hudbou točíš, až měřidlo v GR ukáže požadovanou redukci.",
+    "ch2_attack": "Attack (kanál 2): Fast / Medium / Slow; skutečný čas ovlivňuje i Release. Manuál: začni na Medium.",
+    "ch2_release": "Release (kanál 2): 1–4 pevně 400 ms, 1 s, 2 s, 4 s; 5 automatika 400 ms–2 s; 6 automatika 200 ms–20 s podle signálu. Manuál: začni na 6.",
+    "ch2_output": "Output (kanál 2): výstupní zisk ±20 dB – po nastavení Threshold jím vrať úroveň ztracenou kompresí.",
+    "ch2_meter": "VU / GR (kanál 2): VU = výstupní úroveň (−10 až +10 dB vůči +4 dBu, nereaguje na krátké špičky), GR = redukce zisku. Při nastavování manuál doporučuje GR.",
+    "ch2_mode": "Norm / Bypass (kanál 2): Norm = přes kompresor, Bypass = kompresor mimo, elektronkový stupeň ale zůstává (výstup z insert return).",
+    "ch2_sc_listen": "S/C Listen (kanál 2): poslech postranního řetězce – kontrola EQ zasunutého do side chain (např. de-esser)."
+   }
   }
  }
 }
