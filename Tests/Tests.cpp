@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 97 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 98 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -937,6 +937,14 @@ int main (int argc, char** argv)
             CHECK (mm != nullptr && ! mm->layoutVerified && mm->sources.size() == 2 && rm::loadAsset (mm->image).isValid() && mm->controls.size() == 48 && mm->category == "mastering");
             CHECK (mm != nullptr && mm->find ("ch1_hpf")->options.size() == 6 && mm->find ("ch1_hpf")->options[1] == "12 Hz" && mm->find ("ch2_lpf")->options[1] == "52 kHz" && mm->find ("ch2_lpf")->options[5] == "15 kHz");
             CHECK (mm != nullptr && mm->find ("ch1_trim")->options.size() == 11 && mm->find ("ch1_trim")->options[0] == "-2.5 dB" && mm->find ("ch2_trim")->options[5] == "0 dB" && mm->find ("ch1_b2_gain")->maxLabel == "11 dB" && mm->openQuestions.size() >= 3);
+        }
+        // beh 2. 1. 2027 11:16: Manley NU MU (Owner's Manual (c) 2016 Rev. 1.3 2017), jen rucni zadani
+        {
+            auto* nm = rm::findProfile ("manley.numu");
+            CHECK (nm != nullptr && ! nm->layoutVerified && nm->sources.size() == 2 && rm::loadAsset (nm->image).isValid() && nm->controls.size() == 17);
+            CHECK (nm != nullptr && nm->find ("ch1_recovery")->options.size() == 5 && nm->find ("ch1_recovery")->options[0] == "0.1 s" && nm->find ("ch2_recovery")->options[4] == "1.7 s" && nm->find ("ch2_input")->options[2] == "-3 dB");
+            CHECK (nm != nullptr && nm->find ("ch1_output")->minLabel == "-40 dB" && nm->find ("ch1_output")->maxLabel == "+10 dB" && nm->find ("ch2_attack")->centreLabel == "Mid" && nm->find ("ch1_mode")->options[1] == "Compress");
+            CHECK (nm != nullptr && nm->find ("hip") != nullptr && nm->find ("hp_sc") != nullptr && nm->find ("link") != nullptr && nm->find ("meter")->options[0] == "GR" && nm->find ("power") == nullptr && nm->openQuestions.size() >= 3);
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -2306,6 +2314,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("manley.slam"));
         e->browser.search.setText ("voxbox", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("manley.voxbox"));
+        e->browser.search.setText ("nu mu", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("manley.numu"));
         e->browser.search.setText ("6176", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("ua.6176"));
         e->browser.search.setText ("wa73", true); pump (10);

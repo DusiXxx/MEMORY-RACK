@@ -981,6 +981,16 @@
    "status": "profil manley.massivepassive.mastering hotový – běh 2. 1. 2027 09:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Manley Massive Passive Owner's Manual rev Nov 2020 (Mastering Version s. 9), kopie u prodejce kmraudio.com/cdn/shop/files/Manley_Massive_Passive_Manual_2020.pdf",
    "note": "mastering verze: HP 12–39 Hz, LP 15–52 kHz, Gain s aretacemi max. 11 dB, Gain Trim ±2,5 dB po 0,5 dB, 48 ovladačů."
+  },
+  {
+   "id": "manley.numu",
+   "manufacturer": "Manley",
+   "model": "NU MU",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "profil manley.numu hotový – běh 2. 1. 2027 11:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Manley NU MU Owner's Manual © 2016 Rev. 1.3 2017, kopie u prodejce vintageking.com/cdn/shop/files/manley-nu-mu-manual.pdf",
+   "note": "stereo elektronkový limiter/kompresor s HIP, 17 ovladačů; společné/na kanál u Compress/Limit, Bypass a HIP v openQuestions."
   }
  ]
 }

@@ -2137,6 +2137,28 @@
     "ch2_b4_bw": "Bandwidth – pásmo High (kanál 2): vlevo široce, vpravo úzce (Q zhruba 1,5–3). U šelfu mění tvar křivky; manuál radí začít uprostřed (mezi 11. a 1. hodinou).",
     "ch2_b4_freq": "Frequency – pásmo High (kanál 2): 11 poloh 560 Hz, 820 Hz, 1.2 kHz, 1.8 kHz, 2.7 kHz, 3.9 kHz, 5.6 kHz, 8.2 kHz, 12 kHz, 16 kHz, 27 kHz (podle šablony stejné jako standardní verze). Pásma se překrývají – několik pásem můžeš přidat a několik ubrat."
    }
+  },
+  "manley.numu": {
+   "source": "Manley NU MU Owner's Manual © 2016, Rev. 1.3 2017, s. 3–7, 11–15 (vintageking.com/cdn/shop/files/manley-nu-mu-manual.pdf)",
+   "controls": {
+    "ch1_input": "Input Level (kanál 1): páčka +3 / 0 / −3 dB – přizpůsobí vstup (max. +18 / +21 / +25 dBu). Jednotkový zisk: 0 dB. Na mix manuál radí doladit vstup tak, aby limitace byla 2–4 dB.",
+    "ch1_threshold": "Threshold (kanál 1): od jaké úrovně začne stahovat. Doleva (MIN) = stahuje víc. Nejčistší nastavení na mix podle manuálu: Threshold blízko MIN, Attack blízko FAST a vstupem nastavit 2–4 dB. S HIP nastav práh tak, aby komprimoval častěji než obvykle.",
+    "ch1_attack": "Attack (kanál 1): jak dlouho musí špička trvat, než začne stažení – SLOW 0,13 s, MID 0,07 s, FAST 0,013 s (při 63 % stažení). Střední Attack a Recovery drží hlasitost a málo mění vyvážení mixu.",
+    "ch1_recovery": "Recovery (kanál 1): návrat po stažení, 5 poloh 0,1 / 0,16 / 0,32 / 0,64 / 1,7 s (63 %). Střední hodnoty jsou na mix nejbezpečnější.",
+    "ch1_output": "Output (kanál 1): výstup a dorovnání hlasitosti (make-up), −40 až +10 dB. Jednotkový zisk asi v 11 h (kolem 9. značky). Porovnej s Bypass, než přidáš hlasitost.",
+    "ch1_mode": "Compress / Limit (kanál 1): svítí = Compress (jemně, kolem 3:1), nesvítí = Limit (kolem 10:1). Při Link musí mít oba kanály stejný režim.",
+    "ch2_input": "Input Level (kanál 2): páčka +3 / 0 / −3 dB – přizpůsobí vstup (max. +18 / +21 / +25 dBu). Jednotkový zisk: 0 dB. Na mix manuál radí doladit vstup tak, aby limitace byla 2–4 dB.",
+    "ch2_threshold": "Threshold (kanál 2): od jaké úrovně začne stahovat. Doleva (MIN) = stahuje víc. Nejčistší nastavení na mix podle manuálu: Threshold blízko MIN, Attack blízko FAST a vstupem nastavit 2–4 dB. S HIP nastav práh tak, aby komprimoval častěji než obvykle.",
+    "ch2_attack": "Attack (kanál 2): jak dlouho musí špička trvat, než začne stažení – SLOW 0,13 s, MID 0,07 s, FAST 0,013 s (při 63 % stažení). Střední Attack a Recovery drží hlasitost a málo mění vyvážení mixu.",
+    "ch2_recovery": "Recovery (kanál 2): návrat po stažení, 5 poloh 0,1 / 0,16 / 0,32 / 0,64 / 1,7 s (63 %). Střední hodnoty jsou na mix nejbezpečnější.",
+    "ch2_output": "Output (kanál 2): výstup a dorovnání hlasitosti (make-up), −40 až +10 dB. Jednotkový zisk asi v 11 h (kolem 9. značky). Porovnej s Bypass, než přidáš hlasitost.",
+    "ch2_mode": "Compress / Limit (kanál 2): svítí = Compress (jemně, kolem 3:1), nesvítí = Limit (kolem 10:1). Při Link musí mít oba kanály stejný režim.",
+    "bypass": "In / Bypass: svítí = přístroj v cestě. Bypass je „hardwire“ – signál teče i s vypnutým přístrojem. Použij na porovnání zpracovaného a původního zvuku.",
+    "hip": "HIP: zvedne tiché pasáže a hlasité nemačká (jako „upward“ komprese). S HIP nastav Threshold tak, aby v tichých místech uvolňoval a v hlasitých stále komprimoval.",
+    "meter": "Meter Select: společné pro oba VU – svítí = výstup, nesvítí = stažení (GR, 0 VU = bez stažení). Typicky 2–6 dB stažení.",
+    "link": "Link: levý kanál řídí Threshold, Attack a Recovery obou kanálů (stereo, obraz se neposouvá). Output každý kanál zvlášť. Oba kanály musí být ve stejném režimu Compress/Limit.",
+    "hp_sc": "HP SC: basy pod 100 Hz méně ovládají kompresi (pevný filtr 6 dB/okt. v postranním řetězci) – méně pumpování od kopáku a basy."
+   }
   }
  }
 }

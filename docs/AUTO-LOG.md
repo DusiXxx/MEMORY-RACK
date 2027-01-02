@@ -2,6 +2,16 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2027-01-02 11:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Manley NU MU (`manley.numu`, stereo elektronkový limiter/kompresor, 19" 2U, 17 ovladačů): na kanál Input Level +3 / 0 / −3 dB, Threshold MIN–MAX, Attack SLOW / MID / FAST (0,13 / 0,07 / 0,013 s při 63 %), Recovery 5 poloh 0,1 / 0,16 / 0,32 / 0,64 / 1,7 s, Output −40 až +10 dB (unity ~11 h), Compress (~3:1) / Limit (~10:1); společně In/Bypass (hardwire), HIP, Meter Select GR/Output, Link (levý kanál řídí), HP SC 100 Hz. Zdroj: Owner's Manual © 2016 Rev. 1.3 2017, s. 3–7, 11–15, kopie u prodejce vintageking.com/cdn/shop/files/manley-nu-mu-manual.pdf; 2U z manley.com/pro/mnumu.
+- **openQuestions:** rozmístění (manuál má jen číslované odkazy), Compress/Limit na kanál odvozeno, Bypass/HIP společné nebo na kanál, směr Attack a pořadí Recovery, rozpor 90 % × 30 % u druhé řady časů, Output min −40 dB × −∞.
+- Builder `Tools/build_gear_2027_01_02g.py`, nápovědy ke všem 17 ovladačům (tipy z manuálu: Threshold u MIN + Attack FAST + 2–4 dB vstupem, střední Attack/Recovery na mix, 2–6 dB GR, porovnávat s Bypass), Data/hardware_db.json, testy v Tests.cpp (profilů 97 → 98, polohy, rozsahy, hledání „nu mu“).
+- Dávka menší (1 přístroj) – sobota, šetřím limit na neděli.
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos „Manley Nu Mu“ 0 nových.
+- Celý běh testů: 47703 kontrol OK, 0 selhalo (předchozí záznam 47362; zahrnuje i nové kontroly); nápověda 1689/1689 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: SLAM! Mastering, starý ELOP, Variable Mu Mastering; Shadow Hills jen s hardwarovým manuálem; ladění čtení, až bude Mac připojený.
+
 ## 2027-01-02 09:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Manley VOXBOX (`manley.voxbox`, kanálový pás 19" 3U, 21 ovladačů): Phantom 48V, Phase 0 / Line / 180, Low Filter (Flat / 80 / 120 Hz), Input (atenuátor, výchozí naplno), Gain 40–60 dB; opto kompresor – In, Threshold (~3:1), Attack Fast/Medium/Slow, Release Fast / Med Fast / Med / Med Slow / Slow, Link; pasivní EQ – In, EQ Input Line In / Pre O/P / Insert, Low Peak 20 Hz–1 kHz (11 poloh) + 0–14 dB, Mid Dip 200 Hz–7 kHz + 0 až −12 dB, High Peak 1k5–20 kHz + 0–10 dB; De-Ess In, Select (3 kHz … LIMIT), Threshold. Zdroj: Owner's Manual rev Aug 2021, s. 4, 6–8, 12–13, kopie u prodejce api.meleven.de/…/MVBXmanualen.PDF; kontrola rev 2011 (barryrudolph.com) a rev 2015 (manualmachine.com).
 - **Nový přístroj (jen ruční zadání):** Manley Massive Passive Mastering (`manley.massivepassive.mastering`, 48 ovladačů): HP Off/12/16/23/30/39 Hz, LP Off/52K/40K/27K/20K/15K, Gain pásem s aretacemi max. 11 dB, Gain Trim 11 poloh po 0,5 dB −2,5 až +2,5 dB, ostatní jako standard. Zdroj: Owner's Manual rev Nov 2020, s. 9, 30, 32 (kmraudio.com/cdn/shop/files/Manley_Massive_Passive_Manual_2020.pdf).
