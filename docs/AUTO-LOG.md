@@ -2,6 +2,15 @@
 
 Nové záznamy nahoru. Databáze přístrojů a jejich stav: `Data/hardware_db.json`.
 
+## 2027-01-02 07:16 – naplánovaný běh
+- **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Manley SLAM! (`manley.slam`, stereo elektronkový Opto + FET limiter s mic předzesilovačem, 19" 2U, 22 ovladačů): na kanál Source (Line / DI / Mic / Mic ø / Mic 100 Hz), Input (Mic/DI ~60 dB, Line −20 až +20, 12 h), Opto (ELOP) práh (+26 = vypnuto, 9 h ≈ 4 dB), SC Hz Flat/100/200, FET práh, Attack VF 0,1 / F 1 / M 10 ms, Release 11 poloh 2 s–10 ms + CLIP, Output −20 až +20 dB, Limit (modré tlačítko, ne tvrdý bypass); společně Stereo Link / Dual Mono / Both & Ext, LED GR/Peak, VU I/P / O/P / GR, VU Attenuate 0 / −3 / −6 dB. Zdroj: oficiální Owner's Manual rev4/21/11 – 7/29/22, manley.com/s/MSLAM_manual-2012-v2.pdf, s. 4, 8–10, 12, 15–20, 24.
+- **openQuestions:** rozmístění, zdvojení po kanálech („L&R“), mezipolohy a směr Release (uloženo jako natočení), typ Source a SC Hz, VU přepínače společné/na kanál, Mastering verze zatím ne.
+- Builder `Tools/build_gear_2027_01_02d.py`, nápovědy ke všem 22 ovladačům (tipy z manuálu: 2–6 dB na mix, Opto na zpěv s SC 100/200, Release pod 100 ms zkresluje basy, CLIP na kytaru/synth, Both & Ext na mastering, VU −3 dB na mastering), Data/hardware_db.json, testy v Tests.cpp (profilů 94 → 95, polohy, rozsahy, hledání „slam“).
+- Mac: v této session nepřipojený → skutečné fotky neměřeny, algoritmus beze změny (rmcv-0.14.0). Fotky z internetu: fetch_open_photos „Manley SLAM“ 0 nových.
+- Celý běh testů: 44425 kontrol OK, 0 selhalo (předchozí záznam 43878; zahrnuje i nové kontroly); nápověda 1603/1603 ovladačů.
+- Čísla: umělá sada 761/910, 1 špatně → stejné. Skutečné fotky a rack: neměřeno (Mac), kód čtení nezměněn.
+- Další běh: Manley Voxbox, Massive Passive Mastering, SLAM! Mastering; Shadow Hills jen s hardwarovým manuálem; ladění čtení, až bude Mac připojený.
+
 ## 2027-01-02 05:16 – naplánovaný běh
 - **Nový přístroj (jen ruční zadání, z fotky se nečte – rozmístění neověřené):** Manley Stereo ELOP+ (`manley.elopplus`, stereo elektronkový opto limiter/kompresor, 19" 2U, 13 ovladačů): na kanál Gain (jednotkový zisk ~1 h, max. +13 dB), Reduction (threshold), HP SC 80 Hz, In/Bypass (elektronky zůstávají v cestě), Compress (~3:1, náběh 75 ms) / Limit (~10:1, 15 ms), doběh pevně 200 ms, Meter Select GR/Output; Link. Zdroj: oficiální Owner's Manual (© 2015, Rev. 1.5 ZF 2017) manley.eu.com/s/ELOP-MANUAL-REV-15_WEB.pdf, s. 3–4, 6–8, 12; manley.com/pro/melpp.
 - **Nový přístroj (jen ruční zadání):** Manley CORE (`manley.core`, kanálový pás, 19" 2U, 19 ovladačů): Input Level (atenuátor), Mic/Line, 120Hz HPF, Hi/Low Gain (+10 dB), 48V, Phase; ELOP kompresor Compression (max. 16 dB GR), Attack 60–30–5 ms, Release 1,5 s–1 s–100 ms, In/Bypass; EQ Low ±12 dB (90 Hz), Mid ±10 dB + rozsah 100 Hz–1 kHz / 1–10 kHz + Frequency, Hi ±12 dB (12 kHz); FET limiter Limiting (+20 až +3,5 dBu), Release 300–150–2,3 ms; Output Gain −6 až +4 dB; Meter O/P 1 / GR / O/P 2. Zdroj: Owner's Manual (© 2014, Rev. 4.7 ZF 2018), s. 4–6, 14, kopie u prodejce adorama.com/col/productManuals/MLMCORE.pdf.

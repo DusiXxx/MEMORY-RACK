@@ -199,7 +199,7 @@ int main (int argc, char** argv)
 
     section ("profily");
     {
-        CHECK (rm::profiles().size() == 94 && rm::defaultRack().size() == 5);
+        CHECK (rm::profiles().size() == 95 && rm::defaultRack().size() == 5);
         juce::StringArray ids;
         for (auto& p : rm::profiles())
         {
@@ -914,6 +914,14 @@ int main (int argc, char** argv)
             CHECK (co != nullptr && ! co->layoutVerified && co->sources.size() == 1 && rm::loadAsset (co->image).isValid() && co->controls.size() == 19);
             CHECK (co != nullptr && co->find ("meter")->options.size() == 3 && co->find ("meter")->options[1] == "GR" && co->find ("eq_mid_range")->options[1] == "1kHz-10kHz" && co->find ("eq_low")->minLabel == "-12 dB" && co->find ("output")->maxLabel == "+4 dB");
             CHECK (co != nullptr && co->find ("comp_attack")->centreLabel == "30 ms" && co->find ("limit_release") != nullptr && co->find ("phantom") != nullptr && co->openQuestions.size() >= 3);
+        }
+        // beh 2. 1. 2027 07:16: Manley SLAM! (Owner's Manual rev4/21/11 - 7/29/22, manley.com), jen rucni zadani
+        {
+            auto* sl = rm::findProfile ("manley.slam");
+            CHECK (sl != nullptr && ! sl->layoutVerified && sl->sources.size() == 1 && rm::loadAsset (sl->image).isValid() && sl->controls.size() == 22);
+            CHECK (sl != nullptr && sl->find ("ch1_source")->options.size() == 5 && sl->find ("ch1_source")->options[4] == "Mic 100 Hz" && sl->find ("ch2_sc_hz")->options[2] == "200" && sl->find ("ch1_attack")->options[0] == "VF");
+            CHECK (sl != nullptr && sl->find ("ch2_release")->minLabel == "2 s" && sl->find ("ch2_release")->maxLabel == "10 ms" && sl->find ("ch1_output")->minLabel == "-20 dB" && sl->find ("ch1_opto")->maxLabel == "+26 = out");
+            CHECK (sl != nullptr && sl->find ("stereo_link")->options.size() == 3 && sl->find ("stereo_link")->options[2] == "Both & Ext" && sl->find ("vu_att")->options[1] == "-3 dB" && sl->find ("ch2_limit") != nullptr && sl->openQuestions.size() >= 3);
         }
         // zobrazeni = zpet stejny text (manualove jednotky)
         auto* att = rm::findProfile ("api.2500plus")->find ("attack");
@@ -2279,6 +2287,8 @@ int main (int argc, char** argv)
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("manley.massivepassive"));
         e->browser.search.setText ("elop+", true); pump (10);
         CHECK (e->browser.visibleIds().contains ("manley.elopplus") && ! e->browser.visibleIds().contains ("manley.varimu"));
+        e->browser.search.setText ("slam", true); pump (10);
+        CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("manley.slam"));
         e->browser.search.setText ("6176", true); pump (10);
         CHECK (e->browser.visibleIds().size() == 1 && e->browser.visibleIds().contains ("ua.6176"));
         e->browser.search.setText ("wa73", true); pump (10);

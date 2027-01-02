@@ -2031,6 +2031,33 @@
     "ch2_meter": "Meter Select (kanál 2, pravý): co ukazuje VU měřidlo – svítí = výstupní úroveň, nesvítí = stažení zisku v dB (podle manuálu; web výrobce to píše obráceně). Na čistou nahrávku do digitálu sleduj raději špičkové měřidlo v DAW.",
     "link": "Link / Stereo: svítí = oba kanály dostanou stejné stažení zisku (stereo stopy). Ovladače kanálů dál fungují každý zvlášť, tak je nastav stejně a oba na stejný režim Compress/Limit. Trik z manuálu: s Linkem jeden kanál jako kompresor a druhý jako de-esser."
    }
+  },
+  "manley.slam": {
+   "source": "Manley SLAM! Owner's Manual rev4/21/11 – 7/29/22, s. 4, 8–10, 12, 15–19 (manley.com/s/MSLAM_manual-2012-v2.pdf)",
+   "controls": {
+    "ch1_source": "Source (kanál 1): vstup – Line (+4 dBu, s Input naplno i −10 dBV), DI (nástroj přes mic předzesilovač), Mic (60 dB zisku, dalších 20 dB Outputem), Mic ø (otočená polarita), Mic 100 Hz (ořízne basy pod 100 Hz). Fantom 48 V je vzadu a platí jen v polohách Mic – zapínej jen když je potřeba.",
+    "ch1_input": "Input (kanál 1): první hlasitost (zisk). U Mic a DI asi 60 dB rozsahu – začni stažený; u Line −20 až +20, normálně 12 h. Nastav jako první: VU na I/P, Attenuate 0, a Input na 0 VU.",
+    "ch1_opto": "Opto (kanál 1): práh ELOP opto limiteru. Úplně doprava (+26) = bez limitace, doleva víc. 9 h ≈ 4 dB stažení. Na zpěv Opto obvykle s filtrem SC 100 (200, když syčí „s“). Většina lidí chce do 6 dB, na mix 2–6 dB.",
+    "ch1_sc_hz": "SC Hz (kanál 1): filtr v postranním řetězci Opto limiteru – Flat vypnuto, 100 / 200 = basy pod kmitočtem řídí kompresi méně (nepumpuje). 200 navíc zdůrazní výšky kolem 6 kHz → zkrotí výšky a trochu de-essuje. Na FET nepůsobí.",
+    "ch1_fet": "FET (kanál 1): práh rychlého FET limiteru (za Opto). Začni úplně doprava a stahuj, dokud nelimituje tolik, kolik chceš. Po změně Attack ho možná musíš doladit.",
+    "ch1_attack": "Attack (kanál 1) (FET): VF 0,1 ms, F 1 ms, M 10 ms. VF nejlíp chytá „overy“ a zní nejčistěji, ale méně průrazně.",
+    "ch1_release": "Release (kanál 1) (FET): 11 poloh od 2 s (nejpomalejší) po 10 ms (nejrychlejší) + CLIP. Pomalejší než 100 ms je bezpečné, na mix 1 s až 0,1 s (0,1 s už je na hraně). 10 a 25 ms zaručeně zkreslí basy. CLIP = ořezávání, hodí se na mírně zkreslenou kytaru nebo „ztučnění“ synthu.",
+    "ch1_output": "Output (kanál 1): poslední hlasitost, asi −20 až +20 dB, jednotkový zisk kolem 12 h; většinou mezi 12 h a 3 h. Není to klasický make-up gain.",
+    "ch1_limit": "Limit (kanál 1): zapne oba limitery (Opto + FET) a Output, svítí modře. Vypnuto není tvrdý bypass – signál dál jde přes předzesilovač.",
+    "ch2_source": "Source (kanál 2): vstup – Line (+4 dBu, s Input naplno i −10 dBV), DI (nástroj přes mic předzesilovač), Mic (60 dB zisku, dalších 20 dB Outputem), Mic ø (otočená polarita), Mic 100 Hz (ořízne basy pod 100 Hz). Fantom 48 V je vzadu a platí jen v polohách Mic – zapínej jen když je potřeba.",
+    "ch2_input": "Input (kanál 2): první hlasitost (zisk). U Mic a DI asi 60 dB rozsahu – začni stažený; u Line −20 až +20, normálně 12 h. Nastav jako první: VU na I/P, Attenuate 0, a Input na 0 VU.",
+    "ch2_opto": "Opto (kanál 2): práh ELOP opto limiteru. Úplně doprava (+26) = bez limitace, doleva víc. 9 h ≈ 4 dB stažení. Na zpěv Opto obvykle s filtrem SC 100 (200, když syčí „s“). Většina lidí chce do 6 dB, na mix 2–6 dB.",
+    "ch2_sc_hz": "SC Hz (kanál 2): filtr v postranním řetězci Opto limiteru – Flat vypnuto, 100 / 200 = basy pod kmitočtem řídí kompresi méně (nepumpuje). 200 navíc zdůrazní výšky kolem 6 kHz → zkrotí výšky a trochu de-essuje. Na FET nepůsobí.",
+    "ch2_fet": "FET (kanál 2): práh rychlého FET limiteru (za Opto). Začni úplně doprava a stahuj, dokud nelimituje tolik, kolik chceš. Po změně Attack ho možná musíš doladit.",
+    "ch2_attack": "Attack (kanál 2) (FET): VF 0,1 ms, F 1 ms, M 10 ms. VF nejlíp chytá „overy“ a zní nejčistěji, ale méně průrazně.",
+    "ch2_release": "Release (kanál 2) (FET): 11 poloh od 2 s (nejpomalejší) po 10 ms (nejrychlejší) + CLIP. Pomalejší než 100 ms je bezpečné, na mix 1 s až 0,1 s (0,1 s už je na hraně). 10 a 25 ms zaručeně zkreslí basy. CLIP = ořezávání, hodí se na mírně zkreslenou kytaru nebo „ztučnění“ synthu.",
+    "ch2_output": "Output (kanál 2): poslední hlasitost, asi −20 až +20 dB, jednotkový zisk kolem 12 h; většinou mezi 12 h a 3 h. Není to klasický make-up gain.",
+    "ch2_limit": "Limit (kanál 2): zapne oba limitery (Opto + FET) a Output, svítí modře. Vypnuto není tvrdý bypass – signál dál jde přes předzesilovač.",
+    "stereo_link": "Stereo Link: nahoře Stereo Link (oba kanály stahují stejně), uprostřed Dual Mono (každý zvlášť), dole Both & Ext. Podle manuálu na nástroje stačí Stereo Link, na vážný mastering je obvykle nejlepší Both & Ext. CLIP se nelinkuje.",
+    "led": "LED: co ukazuje LED měřidlo – nahoře stažení (GR), uprostřed špičky (Peak). Dolní poloha je pružinová: krátce = reset držené špičky, déle než 0,5 s = menu režimů.",
+    "vu_select": "VU: co ukazují VU měřidla – I/P vstup, O/P výstup, GR stažení zisku. V bypassu ručka Opto GR spadne pod nulu.",
+    "vu_att": "VU Attenuate: posune VU měřidla – 0 (0 VU = +4 dBu), −3 dB, −6 dB. V GR bez vlivu. Manuál doporučuje na mastering −3 dB."
+   }
   }
  }
 }

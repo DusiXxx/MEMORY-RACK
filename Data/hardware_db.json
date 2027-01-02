@@ -951,6 +951,16 @@
    "status": "profil manley.elopplus hotový – běh 2. 1. 2027 05:16 (jen ruční zadání, rozmístění neověřené)",
    "manual": "Manley ELOP+ Owner's Manual Rev. 1.5 ZF 2017, manley.eu.com/s/ELOP-MANUAL-REV-15_WEB.pdf; manley.com/pro/melpp",
    "note": "stereo elektronkový opto limiter/kompresor, pevné časy, 13 ovladačů. Starý ELOP (1991) zatím ne."
+  },
+  {
+   "id": "manley.slam",
+   "manufacturer": "Manley",
+   "model": "SLAM!",
+   "kind": "compressor",
+   "format": "19\" 2U",
+   "status": "profil manley.slam hotový – běh 2. 1. 2027 07:16 (jen ruční zadání, rozmístění neověřené)",
+   "manual": "Manley SLAM! Owner's Manual rev4/21/11 – 7/29/22, manley.com/s/MSLAM_manual-2012-v2.pdf",
+   "note": "stereo elektronkový Opto + FET limiter s mic předzesilovačem, 22 ovladačů. Mastering verze zatím ne."
   }
  ]
 }
